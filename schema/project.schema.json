@@ -1,0 +1,309 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mgifford.github.io/schema/project.schema.json",
+  "title": "Project Atlas discovery metadata",
+  "description": "Versioned interchange document for a public software, research or demonstration project. Only include fields that can be supported by evidence.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "name",
+    "description",
+    "repository",
+    "status",
+    "metadata"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "0.1.0"
+    },
+    "id": {
+      "type": "string",
+      "format": "uri",
+      "description": "Stable project identifier. Use the registry URI based on the immutable GitHub numeric id."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "alternateNames": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
+    },
+    "description": {
+      "type": "string",
+      "minLength": 20,
+      "maxLength": 300,
+      "description": "Concise, factual summary suitable for a catalogue card."
+    },
+    "purpose": {
+      "type": "string",
+      "maxLength": 2000,
+      "description": "Extended explanation of why the project exists and what problem it addresses."
+    },
+    "audiences": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
+    },
+    "website": { "$ref": "#/$defs/webLink" },
+    "repository": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["url", "id", "fullName"],
+      "properties": {
+        "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+        "id": { "type": "integer", "minimum": 1, "description": "Immutable GitHub repository id." },
+        "fullName": { "type": "string", "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$" },
+        "defaultBranch": { "type": "string", "minLength": 1 }
+      }
+    },
+    "documentation": { "$ref": "#/$defs/link" },
+    "sitemap": { "$ref": "#/$defs/link" },
+    "llmsTxt": { "$ref": "#/$defs/link" },
+    "citation": { "$ref": "#/$defs/link" },
+    "topics": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+      "uniqueItems": true
+    },
+    "standards": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1 },
+          "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+          "relationship": {
+            "enum": ["implements", "conformsTo", "evaluates", "uses", "documents", "informedBy"]
+          }
+        }
+      }
+    },
+    "themes": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
+    },
+    "license": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "spdx": { "type": "string", "minLength": 1 },
+        "url": { "type": "string", "format": "uri", "pattern": "^https://" }
+      }
+    },
+    "maintainers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1 },
+          "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+          "github": { "type": "string", "pattern": "^[A-Za-z0-9-]+$" }
+        }
+      }
+    },
+    "status": {
+      "enum": ["experimental", "active", "maintained", "dormant", "archived", "historical", "unknown"]
+    },
+    "governance": { "$ref": "#/$defs/link" },
+    "accessibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "statement": { "$ref": "#/$defs/link" },
+        "conformanceClaimed": {
+          "type": "boolean",
+          "description": "True only when a specific conformance claim is published and can be verified."
+        },
+        "notes": { "type": "string", "maxLength": 1000 }
+      }
+    },
+    "sustainability": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "statement": { "$ref": "#/$defs/link" },
+        "notes": { "type": "string", "maxLength": 1000 }
+      }
+    },
+    "methodology": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "summary": { "type": "string", "maxLength": 2000 },
+        "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+        "reproduction": { "type": "string", "maxLength": 2000 }
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1, "maxLength": 500 }
+    },
+    "research": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title", "url"],
+        "properties": {
+          "title": { "type": "string", "minLength": 1 },
+          "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+          "publishedAt": { "type": "string", "format": "date" },
+          "contentModifiedAt": { "type": "string", "format": "date" }
+        }
+      }
+    },
+    "datasets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "url"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1 },
+          "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+          "format": { "type": "string" },
+          "license": { "type": "string" },
+          "contentModifiedAt": { "type": "string", "format": "date" }
+        }
+      }
+    },
+    "apis": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "url"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1 },
+          "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+          "documentation": { "type": "string", "format": "uri", "pattern": "^https://" },
+          "authentication": { "enum": ["none", "optional", "required", "unknown"] }
+        }
+      }
+    },
+    "mcp": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "endpoint", "transport"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1 },
+          "endpoint": { "type": "string", "format": "uri", "pattern": "^https://" },
+          "transport": { "enum": ["streamable-http", "sse", "stdio", "unknown"] },
+          "documentation": { "type": "string", "format": "uri", "pattern": "^https://" },
+          "readOnly": { "type": "boolean" },
+          "authentication": { "enum": ["none", "optional", "required", "unknown"] }
+        }
+      }
+    },
+    "relatedProjects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "relation", "provenance"],
+        "properties": {
+          "id": { "type": "string", "format": "uri" },
+          "relation": {
+            "enum": [
+              "dependsOn",
+              "implements",
+              "evaluates",
+              "providesEvidenceFor",
+              "extends",
+              "comparesWith",
+              "sharesMethodologyWith",
+              "relatedResearch",
+              "usesStandard",
+              "providesDatasetFor",
+              "informedBy"
+            ]
+          },
+          "rationale": { "type": "string", "maxLength": 500 },
+          "provenance": { "$ref": "#/$defs/provenance" }
+        }
+      }
+    },
+    "contentModifiedAt": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Evidence-backed public content modification time. Omit when unknown; never use crawl or generation time."
+    },
+    "releases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["version", "url"],
+        "properties": {
+          "version": { "type": "string", "minLength": 1 },
+          "date": { "type": "string", "format": "date" },
+          "url": { "type": "string", "format": "uri", "pattern": "^https://" }
+        }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["provenance", "verifiedAt"],
+      "properties": {
+        "provenance": { "$ref": "#/$defs/provenance" },
+        "verifiedAt": { "type": "string", "format": "date-time" },
+        "conflicts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["field", "selected", "other", "reason"],
+            "properties": {
+              "field": { "type": "string" },
+              "selected": { "type": "string" },
+              "other": { "type": "string" },
+              "reason": { "type": "string" }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "provenance": {
+      "enum": ["project-declared", "editorial", "github-verified", "website-extracted", "inferred"]
+    },
+    "webLink": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["url"],
+      "properties": {
+        "url": { "type": "string", "format": "uri", "pattern": "^https?://" },
+        "canonical": { "type": "string", "format": "uri", "pattern": "^https?://" },
+        "label": { "type": "string", "maxLength": 120 },
+        "verifiedAt": { "type": "string", "format": "date-time" },
+        "status": { "enum": ["verified", "unverified", "stale", "unavailable", "invalid"] }
+      }
+    },
+    "link": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["url"],
+      "properties": {
+        "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+        "canonical": { "type": "string", "format": "uri", "pattern": "^https://" },
+        "label": { "type": "string", "maxLength": 120 },
+        "verifiedAt": { "type": "string", "format": "date-time" },
+        "status": { "enum": ["verified", "unverified", "stale", "unavailable", "invalid"] }
+      }
+    }
+  }
+}

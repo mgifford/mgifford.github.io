@@ -28,8 +28,12 @@ jobs:
       - name: Install Playwright browser
         run: npx playwright install --with-deps chromium
 
-      - name: Build merged site data and static activity pages
+      - name: Build merged site data, static catalogue, and activity pages
         run: npm run build:all
+
+      - name: Check generated artifacts are current
+        run: |
+          git diff --exit-code -- index.html projects.json projects.jsonld llms.txt activity.html contributions.html workstreams.html reports.html sitemap.xml reports data/site-data.json
 
       - name: Validate generated data schema
         run: npm run validate:data

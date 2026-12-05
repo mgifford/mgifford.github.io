@@ -256,7 +256,7 @@ async function collectRepository(client, candidate, context) {
         mapped += 1;
       }
     }
-    record("releases", result, { records: mapped, reason: null });
+    record("releases", result, { records: mapped, reason: result.complete ? null : result.reason });
   }
 
   // Latest workflow run for the busiest repositories.
@@ -274,7 +274,7 @@ async function collectRepository(client, candidate, context) {
       ? mapWorkflowRunRecord(fullName, latest, { ...options, includeWorkflowFailures: true })
       : null;
     if (event) events.push(event);
-    record("workflows", result, { records: event ? 1 : 0, reason: null });
+    record("workflows", result, { records: event ? 1 : 0, reason: result.complete ? null : result.reason });
   }
 
   return { events, observations, openWork };
@@ -848,17 +848,20 @@ export function summarizeSources(observations, { token, offline, budget }) {
     ["workflows", { label: "Workflow runs (bounded set)", note: "Only the latest completed run for a bounded set of repositories." }],
     ["public-events", { label: "Public contribution events", note: "At most 300 events and roughly 90 days. Payloads are truncated, so these events are coarse and marked as such." }],
     ["external-search", { label: "Authored issues and pull requests outside owned repositories", note: "Search API is capped at 50 results per query." }],
-    ["external-search-commits", { label: "Authored commits outside owned repositories", note: "Search API is capped at 50 results per query." }]
+    ["external-search-commits", { label: "Authored commits outside owned repositories", note: "Search API is capped at 50 results per query." }],
+    ["all", { label: "Repository-level collection errors", note: "Covers failures that are not attributable to one endpoint." }]
   ]);
 
-  const sourceRows = [...groups.entries()].map(([id, meta]) => ({
-    ...summarizeSource(
-      id,
-      meta.label,
-      observations.filter((observation) => observation.source === id)
-    ),
-    note: meta.note
-  }));
+  const sourceRows = [...groups.entries()]
+    .filter(([id]) => id !== "all" || observations.some((observation) => observation.source === "all"))
+    .map(([id, meta]) => ({
+      ...summarizeSource(
+        id,
+        meta.label,
+        observations.filter((observation) => observation.source === id)
+      ),
+      note: meta.note
+    }));
 
   if (!token && !offline) {
     return sourceRows.map((source) => ({

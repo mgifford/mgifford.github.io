@@ -1,0 +1,1211 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://mgifford.github.io/#catalogue",
+      "name": "Project Atlas project catalogue",
+      "url": "https://mgifford.github.io/",
+      "description": "A curated catalogue of public open-source projects, research and demonstrations, with links to source repositories and published websites.",
+      "mainEntity": {
+        "@id": "https://mgifford.github.io/projects.jsonld#project-list"
+      },
+      "maintainer": {
+        "@id": "https://ox.ca/#person"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://mgifford.github.io/projects.jsonld#project-list",
+      "numberOfItems": 60,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-21006958"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-83059128"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-85870974"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-95514878"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-107865368"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-120917333"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1105554463"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1105657430"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1128339335"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1161819766"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1162900470"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1163444812"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1176957442"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1194841047"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1195393104"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1251739128"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1253652828"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1260623724"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1265240651"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1267320395"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1269321666"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 22,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1284396675"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 23,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1285410317"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 24,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1287804213"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 25,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1301964782"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 26,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1306120634"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 27,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1311987374"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 28,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1316424825"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 29,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1320928112"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 30,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1334637534"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 31,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1341785930"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 32,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1345423384"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 33,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1351038844"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 34,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1354929065"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 35,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1354929621"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 36,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1367733069"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 37,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1368505146"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 38,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1373165084"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 39,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1378409497"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 40,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1381442889"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 41,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1391048138"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 42,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1395281711"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 43,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1398328303"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 44,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1399520465"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 45,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1409960235"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 46,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1418143482"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 47,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1418643895"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 48,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1421021999"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 49,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1421214489"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 50,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1427014979"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 51,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1431505479"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 52,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1431506100"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 53,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1441418138"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 54,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1449586319"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 55,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1455604327"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 56,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1455631135"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 57,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1457961563"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 58,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1464571556"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 59,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1465267745"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 60,
+          "item": {
+            "@id": "https://mgifford.github.io/projects.json#repo-1469096400"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ox.ca/#person",
+      "name": "Mike Gifford",
+      "url": "https://ox.ca/",
+      "sameAs": [
+        "https://github.com/mgifford"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-21006958",
+      "name": "mgifford.github.io",
+      "description": "Curated table of contents and maintenance dashboard for repositories.",
+      "codeRepository": "https://github.com/mgifford/mgifford.github.io",
+      "url": "http://mgifford.github.io/",
+      "keywords": [
+        "Web Platform"
+      ],
+      "alternateName": [
+        "Repo Catalog and Maintenance Dashboard"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-83059128",
+      "name": "open-source-contracting",
+      "description": "Problem: Many institutions use open source software. Unfortunately, the procurement process usually restricts collaboration and participation. By adding these elements to boilerplate contracts we hope to encourage better practices. Supporting more effective engagement will allow us to build / mai...",
+      "codeRepository": "https://github.com/mgifford/open-source-contracting",
+      "url": "https://mgifford.github.io/open-source-contracting/",
+      "keywords": [
+        "General",
+        "collaboration",
+        "contracting",
+        "open",
+        "opensource",
+        "procurement"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-85870974",
+      "name": "a11y-contracting",
+      "description": "Accessibility Contracting Best Practices Building Accessibility Best Practices into Contracting",
+      "codeRepository": "https://github.com/mgifford/a11y-contracting",
+      "url": "https://mgifford.github.io/a11y-contracting/",
+      "keywords": [
+        "Accessibility",
+        "a11y",
+        "accessibility",
+        "best-practices",
+        "contracting",
+        "disabilities",
+        "ict-accessibility",
+        "procurement",
+        "procurement-policy",
+        "wcag"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-95514878",
+      "name": "a11y-courses",
+      "description": "Accessibility Courses Courses, webinars, educational videos, and more, offered in web accessibility.",
+      "codeRepository": "https://github.com/mgifford/a11y-courses",
+      "url": "https://github.com/mgifford/a11y-courses",
+      "keywords": [
+        "Accessibility",
+        "a11y",
+        "accessibility",
+        "accessibility-professionals",
+        "courses",
+        "digital-accessibility",
+        "lists"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-107865368",
+      "name": "Drupal-Accessibility-Quicksheet",
+      "description": "Maintained by Mike Gifford, Drupal 8 Core Accessibility Maintainer",
+      "codeRepository": "https://github.com/mgifford/Drupal-Accessibility-Quicksheet",
+      "url": "https://github.com/mgifford/Drupal-Accessibility-Quicksheet",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-120917333",
+      "name": "Personas",
+      "description": "Personas are an imaginary but reliable and realistic representations of your key audience. These should reflect what your user research and web analytics tells you about your audience.",
+      "codeRepository": "https://github.com/mgifford/Personas",
+      "url": "https://github.com/mgifford/Personas",
+      "keywords": [
+        "Accessibility",
+        "accessibility"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1105554463",
+      "name": "airtime2",
+      "description": "Privacyfocused meeting participation analyzer for Zoom and Microsoft Teams transcripts.",
+      "codeRepository": "https://github.com/mgifford/airtime2",
+      "url": "https://mgifford.github.io/airtime2/",
+      "keywords": [
+        "AI and Automation",
+        "meetings",
+        "participation",
+        "tracking",
+        "vtt",
+        "zoom-meetings"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1105657430",
+      "name": "contrast-plus",
+      "description": "A practical contrast checker that reports both: WCAG 2.x contrast ratio (the compliance metric used today in most policies) APCA Lc (Accessible Perceptual Contrast Algorithm, a perceptual readability metric)",
+      "codeRepository": "https://github.com/mgifford/contrast-plus",
+      "url": "https://mgifford.github.io/contrast-plus/",
+      "keywords": [
+        "Accessibility",
+        "a11y",
+        "accessibility",
+        "accessibility-checker",
+        "apca",
+        "color-contrast",
+        "color-contrast-checker",
+        "color-contrast-checkers",
+        "wcag-contrast"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1128339335",
+      "name": "content-first-wireframe",
+      "description": "A textbased wireframing tool that prioritizes semantic structure and accessibility from the start. Built with a contentfirst approach using a Domain Specific Language (DSL) that enables screen reader users and nondesigners to participate in the design process.",
+      "codeRepository": "https://github.com/mgifford/content-first-wireframe",
+      "url": "https://mgifford.github.io/content-first-wireframe/",
+      "keywords": [
+        "Accessibility",
+        "accessibility",
+        "wireframe",
+        "wireframe-creation",
+        "wireframes-templates"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1161819766",
+      "name": "ACCESSIBILITY.md",
+      "description": "The open standard for project accessibility transparency, governance, and AIassisted inclusion.",
+      "codeRepository": "https://github.com/mgifford/ACCESSIBILITY.md",
+      "url": "https://mgifford.github.io/ACCESSIBILITY.md",
+      "keywords": [
+        "Accessibility",
+        "a11y",
+        "accessibility",
+        "agents",
+        "ai",
+        "ai-agents",
+        "llm",
+        "web-accessibility"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1162900470",
+      "name": "open-scans",
+      "description": "Opensource accessibility testing and performance investigation, with transparent evidence and comparisons across multiple testing tools.",
+      "codeRepository": "https://github.com/mgifford/open-scans",
+      "url": "https://mgifford.github.io/open-scans",
+      "keywords": [
+        "Accessibility",
+        "accessibility",
+        "accessibility-checker",
+        "accessibility-testing",
+        "axe-core",
+        "monitoring-tool"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1163444812",
+      "name": "daily-dap",
+      "description": "Daily DAP benchmarks the quality and accessibility of the most visited U.S. government pages. It prioritizes hightraffic pages because regressions on those pages affect the most people seeking public services.",
+      "codeRepository": "https://github.com/mgifford/daily-dap",
+      "url": "https://mgifford.github.io/daily-dap/",
+      "keywords": [
+        "Civic Tech",
+        "accessibility",
+        "federal-government",
+        "government",
+        "monitoring",
+        "section508",
+        "usa"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1176957442",
+      "name": "pdf-crawler",
+      "description": "A free, zeroinfrastructure PDF accessibility scanner. Point it at any website, it will begin a process that might take an hour to crawl your site, discover most of the PDFs and then flag common accessibility issues. It then posts a public report of the discoveries. All through a GitHub issue. No...",
+      "codeRepository": "https://github.com/mgifford/pdf-crawler",
+      "url": "https://mgifford.github.io/pdf-crawler/",
+      "keywords": [
+        "Accessibility",
+        "a11y",
+        "accessibility",
+        "pdf",
+        "pdf-accessibility"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1194841047",
+      "name": "accessibility-skills",
+      "description": "AI agent skills derived from examples/ best practice guides. Each skill distills a full example into agentactionable rules. The examples/ file is always the canonical source of truth.",
+      "codeRepository": "https://github.com/mgifford/accessibility-skills",
+      "url": "https://github.com/mgifford/accessibility-skills",
+      "keywords": [
+        "Accessibility",
+        "accessibility",
+        "ai",
+        "ai-tools",
+        "claude-skills",
+        "llm"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1195393104",
+      "name": "EchoLocate",
+      "description": "Live, inbrowser captioning with local transcripts and simulated speaker grouping.",
+      "codeRepository": "https://github.com/mgifford/EchoLocate",
+      "url": "https://mgifford.github.io/EchoLocate/",
+      "keywords": [
+        "AI and Automation",
+        "accessibility",
+        "deaf-communications",
+        "speech-to-text"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1251739128",
+      "name": "drupal-diff",
+      "description": "This repository provides a reproducible workflow to compare:",
+      "codeRepository": "https://github.com/mgifford/drupal-diff",
+      "url": "https://mgifford.github.io/drupal-diff/",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1253652828",
+      "name": "vital-core",
+      "description": "Opensource, continuous website quality monitoring for accessibility, performance, sustainability, and the public interest.",
+      "codeRepository": "https://github.com/mgifford/vital-core",
+      "url": "https://mgifford.github.io/vital-core/",
+      "keywords": [
+        "Accessibility",
+        "a11y",
+        "a11y-testing",
+        "accessibility",
+        "accessibility-scanner"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1260623724",
+      "name": "susty-house",
+      "description": "A progressive web application for assessing and improving the sustainability of your home. Inspired by the WCAGEM structured evaluation methodology, it guides homeowners and professionals through a roombyroom sustainability review with scored categories, capacity filtered recommendations, and exp...",
+      "codeRepository": "https://github.com/mgifford/susty-house",
+      "url": "https://mgifford.github.io/susty-house/",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1265240651",
+      "name": "wsg-webmcp-experiment",
+      "description": "Experimental browserbased prototype for exposing the W3C Web Sustainability Guidelines as structured WebMCP tools.",
+      "codeRepository": "https://github.com/mgifford/wsg-webmcp-experiment",
+      "url": "https://mgifford.github.io/wsg-webmcp-experiment/",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1267320395",
+      "name": "awesome-webmcp",
+      "description": "A curated list of awesome things related to the WebMCP proposal.",
+      "codeRepository": "https://github.com/mgifford/awesome-webmcp",
+      "url": "https://github.com/mgifford/awesome-webmcp",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1269321666",
+      "name": "neighbourhood-solar",
+      "description": "Residentled. Vendorneutral. No commission. Fork for your street.",
+      "codeRepository": "https://github.com/mgifford/neighbourhood-solar",
+      "url": "https://mgifford.github.io/neighbourhood-solar/",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1284396675",
+      "name": "un-web-tv-downloader",
+      "description": "A Python script that fetches download links from media.un.org / webtv.un.org.",
+      "codeRepository": "https://github.com/mgifford/un-web-tv-downloader",
+      "url": "https://github.com/mgifford/un-web-tv-downloader",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1285410317",
+      "name": "publiccode-editor",
+      "description": "A web editor to generate and validate publiccode.yml files",
+      "codeRepository": "https://github.com/mgifford/publiccode-editor",
+      "url": "https://mgifford.github.io/publiccode-editor/",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1287804213",
+      "name": "bellwether",
+      "description": "A localfirst evaluation report and evidence tool for the W3C Web Sustainability Guidelines (WSG), conceptually parallel to the WCAGEM Report Tool and aligned with the STAR evaluation methodology.",
+      "codeRepository": "https://github.com/mgifford/bellwether",
+      "url": "https://mgifford.github.io/bellwether/",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1301964782",
+      "name": "uswds-sandbox",
+      "description": "A comprehensive demonstration site for the U.S. Web Design System (USWDS) with working examples of every component, complete page templates, and design patterns for common government website tasks.",
+      "codeRepository": "https://github.com/mgifford/uswds-sandbox",
+      "url": "https://mgifford.github.io/uswds-sandbox/",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1306120634",
+      "name": "generated_content_a11y",
+      "description": "A Drupal module that turns generatedcontent into an accessibility testing sandbox: it generates realistic content (articles, pages, comments, media, taxonomy, a field zoo) and can seed intentional, catalogued accessibility bugs into that content so you can measure whether your automated accessibi...",
+      "codeRepository": "https://github.com/mgifford/generated_content_a11y",
+      "url": "https://github.com/mgifford/generated_content_a11y",
+      "keywords": [
+        "Accessibility",
+        "accessibility",
+        "drupal"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1311987374",
+      "name": "ContractingHQ",
+      "description": "ContractingHQ | KTHQ — The OneStop Resource for Contracting Officers",
+      "codeRepository": "https://github.com/mgifford/ContractingHQ",
+      "url": "https://github.com/mgifford/ContractingHQ",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1316424825",
+      "name": "upstream-first",
+      "description": "Upstream First is a set of agent skills for placing changes in the right opensource project and preparing contributions that maintainers can review, accept, and sustain.",
+      "codeRepository": "https://github.com/mgifford/upstream-first",
+      "url": "https://github.com/mgifford/upstream-first",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1320928112",
+      "name": "ontario-home-energy-futures",
+      "description": "Ontario Home Energy Futures is a free, opensource planning tool that helps Ontario households explore how electricity rates, changing consumption, solar installation costs, financing, net metering, and neighbourhood grouppurchase discounts could affect their energy costs over the next 10–30 years.",
+      "codeRepository": "https://github.com/mgifford/ontario-home-energy-futures",
+      "url": "https://mgifford.github.io/ontario-home-energy-futures/",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1334637534",
+      "name": "firefox-energy-scanner",
+      "description": "Measure observed clientside browser energy and modelled CO2e for websites and authenticated application interfaces, using Playwright, Firefox, and CO2.js.",
+      "codeRepository": "https://github.com/mgifford/firefox-energy-scanner",
+      "url": "https://mgifford.github.io/firefox-energy-scanner/",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1341785930",
+      "name": "accessibility-sandbox",
+      "description": "Small, testable web accessibility experiments:",
+      "codeRepository": "https://github.com/mgifford/accessibility-sandbox",
+      "url": "https://mgifford.github.io/accessibility-sandbox/",
+      "keywords": [
+        "Accessibility",
+        "accessibility"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1345423384",
+      "name": "open-data-guide",
+      "description": "Open Data Guide is a localfirst research workspace for helping nonspecialists explore public datasets. Paste a direct CSV, JSON, or Parquet URL, or a dataset page from a public data catalog or data repository. The application retrieves catalog metadata, lets the user save dataset markers and boun...",
+      "codeRepository": "https://github.com/mgifford/open-data-guide",
+      "url": "https://mgifford.github.io/open-data-guide/",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1351038844",
+      "name": "open-accessibility-workbench",
+      "description": "Turn a wall of accessibility findings into a small, roleaware set of explainable remediation tasks, then give each person the evidence, context, guidance, and validation they need to take the next useful action.",
+      "codeRepository": "https://github.com/mgifford/open-accessibility-workbench",
+      "url": "https://mgifford.github.io/open-accessibility-workbench/",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1354929065",
+      "name": "year-in-review-cif",
+      "description": "Yearinreview CIF This repository generates a datavisualization of the work completed by the 2026 Summer Cohort of the CodingItFoward Fellows at the CMS Open Source Program Office (OSPO).",
+      "codeRepository": "https://github.com/mgifford/year-in-review-cif",
+      "url": "https://mgifford.github.io/year-in-review-cif/",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1354929621",
+      "name": "medicare_monthly_enrollment_dashboard",
+      "description": "Medicare Monthly Enrollment Dashboard An opensource, clientside reimplementation of CMS's Medicare Monthly Enrollment Dashboard, built with HTML/CSS/JS and deployable as a static site.",
+      "codeRepository": "https://github.com/mgifford/medicare_monthly_enrollment_dashboard",
+      "url": "https://mgifford.github.io/medicare_monthly_enrollment_dashboard/",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1367733069",
+      "name": "sunclipse",
+      "description": "Predicting brilliant sunsights and sunclipses.",
+      "codeRepository": "https://github.com/mgifford/sunclipse",
+      "url": "https://mgifford.github.io/sunclipse/",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1368505146",
+      "name": "audio-news",
+      "description": "A solutionsoriented audio reader: it turns public RSS feeds into short, spoken, actionoriented news segments. Each story is reframed with the Solutions Journalism Network (SJN) fourpillar framework — into a solutions arc or a crisisandmutualaid arc — and read aloud through the browser's own speec...",
+      "codeRepository": "https://github.com/mgifford/audio-news",
+      "url": "https://github.com/mgifford/audio-news",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1373165084",
+      "name": "SOW-PWS-Builder",
+      "description": "A free, selfcontained browser tool that walks a program office through scope decisions and assembles a contractfileready Statement of Work or Performance Work Statement — aware of the Revolutionary FAR Overhaul (RFO) and Executive Order 14402.",
+      "codeRepository": "https://github.com/mgifford/SOW-PWS-Builder",
+      "url": "https://github.com/mgifford/SOW-PWS-Builder",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1378409497",
+      "name": "whisper-web",
+      "description": "This is a web application that allows you to transcribe sound and video files to text completely locally in your web browser.",
+      "codeRepository": "https://github.com/mgifford/whisper-web",
+      "url": "https://mgifford.github.io/whisper-web/",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1381442889",
+      "name": "FerroEHR",
+      "description": "A pureRust openEHR® Clinical Data Repository. Every conformance claim is measured.",
+      "codeRepository": "https://github.com/mgifford/FerroEHR",
+      "url": "https://mgifford.github.io/FerroEHR/",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1391048138",
+      "name": "DiDay",
+      "description": "Digital Independence Day / Journée de l'indépendance numérique",
+      "codeRepository": "https://github.com/mgifford/DiDay",
+      "url": "https://diday.ca/",
+      "keywords": [
+        "General",
+        "canada",
+        "didayday",
+        "soverign-data"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1395281711",
+      "name": "FOSDEM-website",
+      "description": "Hugo static site for fosdem.org: the edition announcement, news, and the standing pages.",
+      "codeRepository": "https://github.com/mgifford/FOSDEM-website",
+      "url": "https://mgifford.github.io/FOSDEM-website/",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1398328303",
+      "name": "speedlify2",
+      "description": "Measure web performance across a list of sites and compare the results over time. Lighthouse for lab data, the Chrome UX Report for realuser field data, appendonly JSON logs for history, and a static Build Awesome site for output.",
+      "codeRepository": "https://github.com/mgifford/speedlify2",
+      "url": "https://www.speedlify.dev/",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1399520465",
+      "name": "drupal-core-lab",
+      "description": "A reproducible testing environment for investigating Drupal Core issues, evaluating proposed fixes, and collecting evidence for the Drupal community.",
+      "codeRepository": "https://github.com/mgifford/drupal-core-lab",
+      "url": "https://mgifford.github.io/drupal-core-lab/",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1409960235",
+      "name": "EchoDeMontolieu",
+      "description": "A community project that helps people find out what is happening in the village of Montolieu (Aude, Occitanie, France), known as the Village du Livre et des Arts. It points to the pages of the Mairie and other local sites and does not replace them. When information lives somewhere else, the aim i...",
+      "codeRepository": "https://github.com/mgifford/EchoDeMontolieu",
+      "url": "https://mgifford.github.io/EchoDeMontolieu/",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1418143482",
+      "name": "alfa-integrations",
+      "description": "This repository contains integrations of Siteimprove's [Alfa accessibility checker][alfa] with various external tools, notably:",
+      "codeRepository": "https://github.com/mgifford/alfa-integrations",
+      "url": "https://github.com/mgifford/alfa-integrations",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1418643895",
+      "name": "vital-core-data",
+      "description": "This repository stores scan results and historical evidence generated by VITAL Scans.",
+      "codeRepository": "https://github.com/mgifford/vital-core-data",
+      "url": "https://github.com/mgifford/vital-core-data",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1421021999",
+      "name": "pdf_alt_text",
+      "description": "This module integrates the PDF AltText Generator into Drupal 10 & 11. It automatically extracts images and surrounding context from PDF media entities and provides accessible alttexts generated by a Vision LLM (such as Qwen3.827B, Qwen2.5VL, or Gemma4) in compliance with WCAG 2.1 (Success Criteri...",
+      "codeRepository": "https://github.com/mgifford/pdf_alt_text",
+      "url": "https://github.com/mgifford/pdf_alt_text",
+      "keywords": [
+        "Accessibility",
+        "accessibility",
+        "drupal",
+        "pdf"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1421214489",
+      "name": "pdf-alt-fixer",
+      "description": "Browser + Actions companion to pdfcrawler. Separate repo by design: the crawler finds ImageAltTextTest failures, this tool drafts fixes.",
+      "codeRepository": "https://github.com/mgifford/pdf-alt-fixer",
+      "url": "https://mgifford.github.io/pdf-alt-fixer/",
+      "keywords": [
+        "Accessibility",
+        "a11y",
+        "accessibility",
+        "alt-text",
+        "pdf",
+        "vision-llm"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1427014979",
+      "name": "permutations",
+      "description": "A service can report 99 % accessibility and still fail a quarter of the people who try to use it. This repository exists to show that this is arithmetic, not opinion — and to teach the arithmetic to people who were never shown it.",
+      "codeRepository": "https://github.com/mgifford/permutations",
+      "url": "https://mgifford.github.io/permutations/",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1431505479",
+      "name": "vital-core-nsf",
+      "description": "An open source website quality engine. It crawls 5–20 domains slowly and politely across each week, scans thousands of pages per domain with axecore and Siteimprove Alfa (the open source engine behind Siteimprove's commercial checker), measures page weight, estimated energy costs, image inventory...",
+      "codeRepository": "https://github.com/mgifford/vital-core-nsf",
+      "url": "https://mgifford.github.io/vital-core-nsf/",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1431506100",
+      "name": "vital-core-nsf-data",
+      "description": "vitalcorensfdata NSF Data",
+      "codeRepository": "https://github.com/mgifford/vital-core-nsf-data",
+      "url": "https://github.com/mgifford/vital-core-nsf-data",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1441418138",
+      "name": "mena-policy-observatory",
+      "description": "Trilingual (English/French/Arabic), GitHub Pagesready static research catalogue.",
+      "codeRepository": "https://github.com/mgifford/mena-policy-observatory",
+      "url": "https://mgifford.github.io/mena-policy-observatory/",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1449586319",
+      "name": "openacr-release-evidence",
+      "description": "A releasescoped, sourcetraceable accessibility evidence pipeline for Drupal Core, Drupal CMS and LocalGov Drupal. This does not certify accessibility or automatically determine conformance. It collects public issue evidence, classifies releasespecific applicability, and produces a draft evidence...",
+      "codeRepository": "https://github.com/mgifford/openacr-release-evidence",
+      "url": "https://mgifford.github.io/openacr-release-evidence/",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1455604327",
+      "name": "open-market-research-mcp",
+      "description": "An opensource, evidencefirst market research companion for digital government acquisition and the DITAP curriculum.",
+      "codeRepository": "https://github.com/mgifford/open-market-research-mcp",
+      "url": "https://mgifford.github.io/open-market-research-mcp/",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1455631135",
+      "name": "WCAG_by_Role",
+      "description": "An independent, static, rolefiltered view of WCAG 2.2 and W3C Accessibility Roles and Responsibilities Mapping (ARRM). Built for GitHub Pages using Python's standard library and browsernative HTML, CSS and JavaScript.",
+      "codeRepository": "https://github.com/mgifford/WCAG_by_Role",
+      "url": "https://mgifford.github.io/WCAG_by_Role/",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1457961563",
+      "name": "Containers-Hamlet",
+      "description": "Six individual woodland retreats that happen to share a community.",
+      "codeRepository": "https://github.com/mgifford/Containers-Hamlet",
+      "url": "https://mgifford.github.io/Containers-Hamlet/",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1464571556",
+      "name": "FASTER",
+      "description": "Framework for Accessible, Secure, Traceable, Evidencebased Review",
+      "codeRepository": "https://github.com/mgifford/FASTER",
+      "url": "https://mgifford.github.io/FASTER/",
+      "keywords": [
+        "Accessibility",
+        "accessibility",
+        "agpl",
+        "code-review",
+        "github",
+        "provenance",
+        "repository-review",
+        "static-site",
+        "webmcp"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1465267745",
+      "name": "design-system-lab",
+      "description": "An independent, MITlicensed laboratory for testing proposed improvements and new components against a stable USWDS release, with reproducible evidence and humanreviewed decisions.",
+      "codeRepository": "https://github.com/mgifford/design-system-lab",
+      "url": "https://mgifford.github.io/design-system-lab/",
+      "keywords": [
+        "General"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mgifford.github.io/projects.json#repo-1469096400",
+      "name": "blocknote-diff-lab",
+      "description": "BlockNote Accessibility Diff Lab (starter kit)",
+      "codeRepository": "https://github.com/mgifford/blocknote-diff-lab",
+      "url": "https://mgifford.github.io/blocknote-diff-lab/",
+      "keywords": [
+        "General"
+      ]
+    }
+  ]
+}

@@ -8,6 +8,9 @@ const FILES = {
   changes: "data/generated/changes.json",
   screenshots: "data/generated/screenshots.json",
   siteData: "data/site-data.json",
+  registry: "projects.json",
+  registryJsonLd: "projects.jsonld",
+  llmsTxt: "llms.txt",
   activityIndex: "data/generated/activity/repository-index.json",
   contributions: "data/generated/activity/personal-contributions.json",
   activityData: "data/activity-data.json",
@@ -153,6 +156,60 @@ function validateEvent(event, label) {
   }
 }
 
+
+function validateRegistryJson(data) {
+  ensureString(data.schemaVersion, "registry.schemaVersion");
+  ensureString(data.canonical, "registry.canonical");
+  ensureString(data.owner, "registry.owner");
+  ensureString(data.sourceSnapshotAt, "registry.sourceSnapshotAt");
+  ensureArray(data.projects, "registry.projects");
+  ensureNumber(data.counts?.projects, "registry.counts.projects");
+  if (data.counts.projects !== data.projects.length) {
+    fail(`registry.counts.projects (${data.counts.projects}) does not match projects length (${data.projects.length})`);
+  }
+
+  const ids = new Set();
+  for (const [index, project] of data.projects.entries()) {
+    ensureString(project.id, `registry.projects[${index}].id`);
+    if (!/^https:\/\/mgifford\.github\.io\/projects\.json#repo-\d+$/.test(project.id)) {
+      fail(`Invalid stable project id at registry.projects[${index}]: ${project.id}`);
+    }
+    if (ids.has(project.id)) fail(`Duplicate project id in registry: ${project.id}`);
+    ids.add(project.id);
+    ensureString(project.name, `registry.projects[${index}].name`);
+    ensureString(project.description, `registry.projects[${index}].description`);
+    if (project.description.length > 300) fail(`Project description exceeds 300 characters: ${project.id}`);
+    if (!["experimental", "active", "maintained", "dormant", "archived", "historical", "unknown"].includes(project.status)) {
+      fail(`Invalid project status at ${project.id}: ${project.status}`);
+    }
+    if (!Number.isInteger(project.repository?.id)) fail(`Missing numeric repository id at ${project.id}`);
+    if (!String(project.repository?.url || "").startsWith("https://github.com/")) {
+      fail(`Project repository URL must be GitHub at ${project.id}`);
+    }
+    if (project.website && !/^https?:\/\//.test(String(project.website.url || ""))) {
+      fail(`Project website must be HTTP(S) at ${project.id}`);
+    }
+    if (!["github-verified", "project-declared", "editorial", "website-extracted", "inferred"].includes(project.metadata?.provenance)) {
+      fail(`Invalid provenance at ${project.id}: ${project.metadata?.provenance}`);
+    }
+    ensureString(project.metadata?.verifiedAt, `registry.projects[${index}].metadata.verifiedAt`);
+  }
+}
+
+function validateRegistryJsonLd(data) {
+  if (data["@context"] !== "https://schema.org") fail("projects.jsonld must use the schema.org context");
+  ensureArray(data["@graph"], "registryJsonLd.@graph");
+  if (!data["@graph"].some((node) => node["@type"] === "ItemList")) fail("projects.jsonld is missing an ItemList");
+}
+
+function validateLlmsTxt(text) {
+  ensureString(text, "llmsTxt");
+  if (text.length > 200 * 1024) fail("llms.txt exceeds the 200 KB budget");
+  if (!text.startsWith("# Project Atlas")) fail("llms.txt must start with the project title");
+  if (!text.includes("https://mgifford.github.io/projects.json")) fail("llms.txt must link to projects.json");
+  if (/<script/i.test(text)) fail("llms.txt contains a script element");
+}
+
 function validateActivityCoverage(data, label) {
   if (!data.coverage || typeof data.coverage !== "object") fail(`Expected ${label}.coverage object`);
   ensureArray(data.coverage.sources, `${label}.coverage.sources`);
@@ -257,11 +314,17 @@ async function main() {
   const changes = await readJson(FILES.changes);
   const screenshots = await readJson(FILES.screenshots);
   const siteData = await readJson(FILES.siteData);
+  const registry = await readJson(FILES.registry);
+  const registryJsonLd = await readJson(FILES.registryJsonLd);
+  const llmsTxt = await readFile(FILES.llmsTxt, "utf8");
 
   validateReposJson(repos);
   validateChangesJson(changes);
   validateScreenshotsJson(screenshots);
   validateSiteDataJson(siteData);
+  validateRegistryJson(registry);
+  validateRegistryJsonLd(registryJsonLd);
+  validateLlmsTxt(llmsTxt);
 
   const activityIndex = await readJson(FILES.activityIndex);
   const contributions = await readJson(FILES.contributions);
@@ -279,6 +342,8 @@ async function main() {
   ensureSizeBudget(FILES.activityExtended, 8 * 1024 * 1024);
   ensureSizeBudget(FILES.contributions, 2 * 1024 * 1024);
   ensureSizeBudget(FILES.activityIndex, 2 * 1024 * 1024);
+  ensureSizeBudget(FILES.registry, 4 * 1024 * 1024);
+  ensureSizeBudget(FILES.registryJsonLd, 4 * 1024 * 1024);
 
   console.log(
     `Generated data schema checks passed (${activityData.events.length} recent + ${activityExtended.events.length} older events, ${

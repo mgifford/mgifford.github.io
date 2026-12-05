@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "0.1.0",
+  "id": "https://mgifford.github.io/projects.json#repo-1",
+  "name": "Example Atlas project",
+  "alternateNames": ["Example project"],
+  "description": "A minimal example showing how a participating repository declares discovery metadata.",
+  "purpose": "Demonstrates the optional project.json convention. Replace this example with facts that the project can support with evidence.",
+  "audiences": ["developers", "researchers"],
+  "website": {
+    "url": "https://example.github.io/example-project/",
+    "canonical": "https://example.github.io/example-project/",
+    "verifiedAt": "2026-12-05T00:00:00Z",
+    "status": "verified"
+  },
+  "repository": {
+    "url": "https://github.com/example/example-project",
+    "id": 1,
+    "fullName": "example/example-project",
+    "defaultBranch": "main"
+  },
+  "documentation": {
+    "url": "https://example.github.io/example-project/docs/",
+    "status": "unverified"
+  },
+  "sitemap": {
+    "url": "https://example.github.io/example-project/sitemap.xml",
+    "status": "verified"
+  },
+  "llmsTxt": {
+    "url": "https://example.github.io/example-project/llms.txt",
+    "status": "unverified"
+  },
+  "topics": ["accessibility", "open-standards"],
+  "themes": ["Accessibility"],
+  "standards": [
+    {
+      "name": "WCAG 2.2",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "relationship": "evaluates"
+    }
+  ],
+  "license": {
+    "spdx": "AGPL-3.0-only",
+    "url": "https://spdx.org/licenses/AGPL-3.0-only.html"
+  },
+  "maintainers": [
+    {
+      "name": "Example Maintainer",
+      "url": "https://example.com/",
+      "github": "example"
+    }
+  ],
+  "status": "experimental",
+  "accessibility": {
+    "conformanceClaimed": false,
+    "notes": "This example does not claim WCAG conformance."
+  },
+  "sustainability": {
+    "notes": "Static site with no third-party requests."
+  },
+  "methodology": {
+    "summary": "Describe how evidence is produced and how findings can be reproduced."
+  },
+  "limitations": ["Example data only; not a real project."],
+  "relatedProjects": [
+    {
+      "id": "https://mgifford.github.io/projects.json#repo-2",
+      "relation": "relatedResearch",
+      "rationale": "Shares the same evaluation method.",
+      "provenance": "project-declared"
+    }
+  ],
+  "contentModifiedAt": "2026-12-01T00:00:00Z",
+  "releases": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-01",
+      "url": "https://github.com/example/example-project/releases/tag/v0.1.0"
+    }
+  ],
+  "metadata": {
+    "provenance": "project-declared",
+    "verifiedAt": "2026-12-05T00:00:00Z",
+    "conflicts": []
+  }
+}

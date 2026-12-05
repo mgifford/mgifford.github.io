@@ -1,0 +1,47 @@
+# Project Atlas
+
+> A curated, evidence-linked catalogue of public open-source projects, research and demonstrations maintained by Mike Gifford. Project pages describe software and published outputs; the Open Learning Network covers concepts and sources.
+
+## Catalogue and interfaces
+
+- [Project catalogue](https://mgifford.github.io/)
+- [Machine-readable project registry](https://mgifford.github.io/projects.json)
+- [JSON-LD project graph](https://mgifford.github.io/projects.jsonld)
+- [Recent activity](https://mgifford.github.io/activity.html)
+- [Contribution evidence](https://mgifford.github.io/contributions.html)
+- [Workstreams](https://mgifford.github.io/workstreams.html)
+- [Activity reports](https://mgifford.github.io/reports.html)
+
+## Themes
+
+- General: 298 projects
+- Accessibility: 41 projects
+- AI and Automation: 5 projects
+- Web Platform: 4 projects
+- Civic Tech: 2 projects
+
+## Featured projects
+
+- [a11y-contracting](https://mgifford.github.io/a11y-contracting/): Accessibility Contracting Best Practices Building Accessibility Best Practices into Contracting Source: https://github.com/mgifford/a11y-contracting
+- [a11y-courses](https://github.com/mgifford/a11y-courses): Accessibility Courses Courses, webinars, educational videos, and more, offered in web accessibility. Source: https://github.com/mgifford/a11y-courses
+- [accessibility-skills](https://github.com/mgifford/accessibility-skills): AI agent skills derived from examples/ best practice guides. Each skill distills a full example into agentactionable rules. The examples/ file is always the canonical source of... Source: https://github.com/mgifford/accessibility-skills
+- [ACCESSIBILITY.md](https://mgifford.github.io/ACCESSIBILITY.md): The open standard for project accessibility transparency, governance, and AIassisted inclusion. Source: https://github.com/mgifford/ACCESSIBILITY.md
+- [airtime2](https://mgifford.github.io/airtime2/): Privacyfocused meeting participation analyzer for Zoom and Microsoft Teams transcripts. Source: https://github.com/mgifford/airtime2
+- [content-first-wireframe](https://mgifford.github.io/content-first-wireframe/): A textbased wireframing tool that prioritizes semantic structure and accessibility from the start. Built with a contentfirst approach using a Domain Specific Language (DSL) that... Source: https://github.com/mgifford/content-first-wireframe
+- [contrast-plus](https://mgifford.github.io/contrast-plus/): A practical contrast checker that reports both: WCAG 2.x contrast ratio (the compliance metric used today in most policies) APCA Lc (Accessible Perceptual Contrast Algorithm, a... Source: https://github.com/mgifford/contrast-plus
+- [daily-dap](https://mgifford.github.io/daily-dap/): Daily DAP benchmarks the quality and accessibility of the most visited U.S. government pages. It prioritizes hightraffic pages because regressions on those pages affect the most... Source: https://github.com/mgifford/daily-dap
+- [Drupal-Accessibility-Quicksheet](https://github.com/mgifford/Drupal-Accessibility-Quicksheet): Maintained by Mike Gifford, Drupal 8 Core Accessibility Maintainer Source: https://github.com/mgifford/Drupal-Accessibility-Quicksheet
+- [EchoLocate](https://mgifford.github.io/EchoLocate/): Live, inbrowser captioning with local transcripts and simulated speaker grouping. Source: https://github.com/mgifford/EchoLocate
+- [open-scans](https://mgifford.github.io/open-scans): Opensource accessibility testing and performance investigation, with transparent evidence and comparisons across multiple testing tools. Source: https://github.com/mgifford/open-scans
+- [open-source-contracting](https://mgifford.github.io/open-source-contracting/): Problem: Many institutions use open source software. Unfortunately, the procurement process usually restricts collaboration and participation. By adding these elements to boiler... Source: https://github.com/mgifford/open-source-contracting
+- [pdf-crawler](https://mgifford.github.io/pdf-crawler/): A free, zeroinfrastructure PDF accessibility scanner. Point it at any website, it will begin a process that might take an hour to crawl your site, discover most of the PDFs and... Source: https://github.com/mgifford/pdf-crawler
+- [Personas](https://github.com/mgifford/Personas): Personas are an imaginary but reliable and realistic representations of your key audience. These should reflect what your user research and web analytics tells you about your au... Source: https://github.com/mgifford/Personas
+- [vital-core](https://mgifford.github.io/vital-core/): Opensource, continuous website quality monitoring for accessibility, performance, sustainability, and the public interest. Source: https://github.com/mgifford/vital-core
+
+## Limitations
+
+- Website links are declared by the source repository and are not HTTP-verified in this build.
+- Repository activity is not evidence that a published site changed.
+- Structured data describes the visible catalogue; it does not imply standards conformance or endorsement.
+- No claim is made about search ranking, AI citations or MCP client support.
+

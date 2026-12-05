@@ -1,9 +1,40 @@
 import { manualRankValue, parseFiltersFromUrl as _parseFiltersFromUrl, buildFilterSearch, sortRepos as _sortRepos, filterRepos as _filterRepos, applyPublicScope as _applyPublicScope } from "./filters.mjs";
+import { escapeAttribute, escapeHtml } from "./render.mjs";
 
 const DATA_PATH = "data/site-data.json";
 const OWNER_ACTION_PREFS_KEY = "mgiffordRepoCatalogOwnerActionPrefs";
 const DEFAULT_SNOOZE_DAYS = 7;
 const THEME_KEY = "mgiffordRepoCatalogTheme";
+
+// Storage can throw (blocked cookies, privacy modes) and can contain values
+// written by older versions. Never let either condition stop the catalogue
+// from rendering.
+function readStorage(key) {
+  try {
+    return window.localStorage.getItem(key);
+  } catch {
+    return null;
+  }
+}
+
+function writeStorage(key, value) {
+  try {
+    window.localStorage.setItem(key, value);
+  } catch {
+    // Persistence is an enhancement; the current page still works.
+  }
+}
+
+function readJsonStorage(key, fallback) {
+  const raw = readStorage(key);
+  if (!raw) return fallback;
+  try {
+    const parsed = JSON.parse(raw);
+    return parsed && typeof parsed === "object" ? parsed : fallback;
+  } catch {
+    return fallback;
+  }
+}
 
 const els = {
   storyStats: document.querySelector("#story-stats"),
@@ -58,11 +89,11 @@ const state = {
     page: 0,
     pageSize: 10
   },
-  ownerActionPrefs: JSON.parse(window.localStorage.getItem(OWNER_ACTION_PREFS_KEY) || "{}")
+  ownerActionPrefs: readJsonStorage(OWNER_ACTION_PREFS_KEY, {})
 };
 
 function isOwnerMode() {
-  return !els.ownerPanel.hidden;
+  return Boolean(els.ownerPanel) && !els.ownerPanel.hidden;
 }
 
 function getCurrentTheme() {
@@ -74,7 +105,7 @@ function applyTheme(theme, persist = true) {
   document.documentElement.setAttribute("data-theme", theme);
 
   if (persist) {
-    window.localStorage.setItem(THEME_KEY, theme);
+    writeStorage(THEME_KEY, theme);
   }
 
   const nextAction = theme === "dark" ? "light" : "dark";
@@ -84,13 +115,13 @@ function applyTheme(theme, persist = true) {
 }
 
 function initTheme() {
-  const savedTheme = window.localStorage.getItem(THEME_KEY);
+  const savedTheme = readStorage(THEME_KEY);
   const mediaQuery = window.matchMedia("(prefers-color-scheme: dark)");
 
   applyTheme(savedTheme || (mediaQuery.matches ? "dark" : "light"), false);
 
   mediaQuery.addEventListener("change", (event) => {
-    const override = window.localStorage.getItem(THEME_KEY);
+    const override = readStorage(THEME_KEY);
     if (override) return;
     applyTheme(event.matches ? "dark" : "light", false);
   });
@@ -103,10 +134,10 @@ function toggleTheme() {
 
 function renderOwnerBadge() {
   const active = isOwnerMode();
-  els.ownerBadge.hidden = !active;
-  els.heroActions.hidden = !active;
-  els.enableOwner.hidden = true;
-  els.clearOwner.hidden = !active;
+  if (els.ownerBadge) els.ownerBadge.hidden = !active;
+  if (els.heroActions) els.heroActions.hidden = !active;
+  if (els.enableOwner) els.enableOwner.hidden = true;
+  if (els.clearOwner) els.clearOwner.hidden = !active;
 }
 
 function parseFiltersFromUrl() {
@@ -120,7 +151,7 @@ function syncUrlWithFilters() {
 }
 
 function persistOwnerActionPrefs() {
-  window.localStorage.setItem(OWNER_ACTION_PREFS_KEY, JSON.stringify(state.ownerActionPrefs));
+  writeStorage(OWNER_ACTION_PREFS_KEY, JSON.stringify(state.ownerActionPrefs));
 }
 
 function isActionDismissed(url) {
@@ -192,15 +223,15 @@ function renderStoryStats() {
 
   els.storyStats.innerHTML = `
     <article class="story__card">
-      <strong>${total}</strong>
+      <strong>${escapeHtml(total)}</strong>
       <span>Repositories tracked</span>
     </article>
     <article class="story__card">
-      <strong>${featured}</strong>
+      <strong>${escapeHtml(featured)}</strong>
       <span>Featured projects</span>
     </article>
     <article class="story__card">
-      <strong>${themes}</strong>
+      <strong>${escapeHtml(themes)}</strong>
       <span>Curated themes</span>
     </article>
   `;
@@ -267,8 +298,8 @@ function renderFeaturedNarrativeRow() {
       (repo) => `
         <article class="featured-row__item">
           <p class="featured-row__label">Featured</p>
-          <h2 class="featured-row__title"><a href="${repo.url}" target="_blank" rel="noreferrer noopener">${repo.cardTitle || repo.name}</a></h2>
-          <p class="featured-row__impact">${shortImpactText(repo)}</p>
+          <h2 class="featured-row__title"><a href="${escapeAttribute(repo.url)}" target="_blank" rel="noreferrer noopener">${escapeHtml(repo.cardTitle || repo.name)}</a></h2>
+          <p class="featured-row__impact">${escapeHtml(shortImpactText(repo))}</p>
         </article>
       `
     )
@@ -342,11 +373,11 @@ function renderRepos() {
 
     const readmeUrl = `${repo.url}/blob/${repo.defaultBranch || "main"}/README.md`;
     const linkParts = [
-      `<a href="${repo.url}" target="_blank" rel="noreferrer noopener">Repository</a>`,
-      `<a href="${readmeUrl}" target="_blank" rel="noreferrer noopener">README</a>`
+      `<a href="${escapeAttribute(repo.url)}" target="_blank" rel="noreferrer noopener">Repository</a>`,
+      `<a href="${escapeAttribute(readmeUrl)}" target="_blank" rel="noreferrer noopener">README</a>`
     ];
     if (liveUrl && liveUrl !== repo.url) {
-      linkParts.unshift(`<a href="${liveUrl}" target="_blank" rel="noreferrer noopener">Live Site</a>`);
+      linkParts.unshift(`<a href="${escapeAttribute(liveUrl)}" target="_blank" rel="noreferrer noopener">Live Site</a>`);
     }
     links.innerHTML = linkParts.join(" · ");
 
@@ -586,13 +617,13 @@ function renderOwnerMetrics(metrics) {
   const readmeNeedsAttention = state.data.summary?.readmeNeedsAttention || 0;
   const backlog = document.createElement("div");
   backlog.className = "owner__metric";
-  backlog.innerHTML = `<strong>READMEs to improve:</strong> ${readmeNeedsAttention}`;
+  backlog.innerHTML = `<strong>READMEs to improve:</strong> ${escapeHtml(readmeNeedsAttention)}`;
   els.ownerMetrics.appendChild(backlog);
 
   for (const metric of metrics) {
     const div = document.createElement("div");
     div.className = "owner__metric";
-    div.innerHTML = `<strong>${metricLabel(metric)}:</strong> ${metric.total} <small>${metric.note || ""}</small>`;
+    div.innerHTML = `<strong>${escapeHtml(metricLabel(metric))}:</strong> ${escapeHtml(metric.total)} <small>${escapeHtml(metric.note || "")}</small>`;
     els.ownerMetrics.appendChild(div);
   }
 }
@@ -627,7 +658,8 @@ function renderImpactDashboard() {
     for (const [index, item] of pageItems.entries()) {
       const div = document.createElement("div");
       div.className = "impact__item";
-      div.innerHTML = `<strong>${state.ownerActions.page * state.ownerActions.pageSize + index + 1}.</strong> <a href="${item.url}" target="_blank" rel="noreferrer noopener">${item.title}</a><div class="impact__meta">${item.reason}</div><div class="impact__item-actions"><button type="button" class="btn btn--ghost impact__action" data-action="snooze" data-url="${item.url}">Snooze 7d</button><button type="button" class="btn btn--ghost impact__action" data-action="dismiss" data-url="${item.url}">Dismiss</button></div>`;
+      const itemUrl = escapeAttribute(item.url);
+      div.innerHTML = `<strong>${state.ownerActions.page * state.ownerActions.pageSize + index + 1}.</strong> <a href="${itemUrl}" target="_blank" rel="noreferrer noopener">${escapeHtml(item.title)}</a><div class="impact__meta">${escapeHtml(item.reason)}</div><div class="impact__item-actions"><button type="button" class="btn btn--ghost impact__action" data-action="snooze" data-url="${itemUrl}">Snooze 7d</button><button type="button" class="btn btn--ghost impact__action" data-action="dismiss" data-url="${itemUrl}">Dismiss</button></div>`;
       els.impactList.append(div);
     }
   }
@@ -677,6 +709,7 @@ async function loadOwnerDashboard() {
 }
 
 function enableOwnerMode() {
+  if (!els.ownerAccess) return;
   els.ownerAccess.hidden = false;
   els.ownerAccess.scrollIntoView({ behavior: "smooth", block: "start" });
 }
@@ -696,10 +729,10 @@ function disableOwnerMode() {
   const publicDefault = state.data?.sortingDefaults?.public || "stars";
   state.filters.sortBy = publicDefault;
   els.sortBy.value = publicDefault;
-  els.ownerPanel.hidden = true;
+  if (els.ownerPanel) els.ownerPanel.hidden = true;
   els.archivedWrap.hidden = true;
   els.publicScopeWrap.hidden = false;
-  els.clearOwner.hidden = true;
+  if (els.clearOwner) els.clearOwner.hidden = true;
   renderOwnerBadge();
   renderRepos();
 }
@@ -840,6 +873,10 @@ async function init() {
   renderOwnerBadge();
   initTheme();
 
+  // Reveal interactive controls only after the catalogue data has loaded. Until
+  // this point the static, build-time catalogue remains the usable view.
+  const controls = document.querySelector(".controls");
+  if (controls) controls.hidden = false;
   renderRepos();
 }
 
