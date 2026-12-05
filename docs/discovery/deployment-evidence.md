@@ -81,6 +81,18 @@ full incremental path:
 - Pages deployment: https://github.com/mgifford/mgifford.github.io/actions/runs/47558021957
 - Live non-public check after deploy: `/tests/accessibility.test.mjs` → 404
 
+## project.json ingestion evidence
+
+- Daily run: https://github.com/mgifford/mgifford.github.io/actions/runs/47564308386
+- Commit: `032cbf9`
+- Pages deployment: https://github.com/mgifford/mgifford.github.io/actions/runs/47564381548
+- Ingested: 1 valid declaration (Project Atlas), 353 missing, 0 invalid.
+- Registry: `projectDeclared: 1`, Atlas `provenance: project-declared`, 4 recorded conflicts (description, website, status, themes).
+- Live declaration: https://mgifford.github.io/project.json (200).
+
+The daily run rechecks adopted declarations first, then uses the remaining budget for
+new discovery. The weekly run checks every repository.
+
 ## Link and canonical audit evidence
 
 - Daily run: https://github.com/mgifford/mgifford.github.io/actions/runs/47561562084

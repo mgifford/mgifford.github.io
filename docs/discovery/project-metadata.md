@@ -103,8 +103,9 @@ conceptual relationship must not be rendered as a technical integration.
 
 ## Automated ingestion
 
-The daily discovery workflow checks a rotating subset of repositories for a root
-`project.json` and the weekly workflow checks all repositories. The source is the
+The daily discovery workflow rechecks every adopted declaration first, then uses
+the remaining budget for a rotating subset of new repositories. The weekly workflow
+checks all repositories. The source is the
 repository's `raw.githubusercontent.com` URL for its default branch.
 
 - Valid declarations are stored in

@@ -45,7 +45,7 @@ jobs:
         run: npm run validate:curation
 
       - name: Validate project metadata convention
-        run: npm run validate:metadata
+        run: npm run validate:metadata -- project.json schema/examples/project.json
 
       - name: Run tests
         run: npm test
