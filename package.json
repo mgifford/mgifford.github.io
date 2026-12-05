@@ -24,7 +24,8 @@
     "validate:metadata": "node scripts/validate-project-metadata.mjs",
     "build:discovery": "node scripts/build-discovery-report.mjs",
     "build:mcp": "node scripts/build-mcp-directory.mjs",
-    "discovery:audit": "node scripts/audit-discovery.mjs"
+    "discovery:audit": "node scripts/audit-discovery.mjs",
+    "audit:links": "node scripts/audit-links.mjs"
   },
   "engines": {
     "node": ">=22"

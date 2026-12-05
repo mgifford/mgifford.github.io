@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "cursor": 2,
+  "summary": {
+    "checked": 2,
+    "pass": 1,
+    "warning": 0,
+    "fail": 0,
+    "unableToVerify": 1,
+    "brokenLinks": 0
+  },
+  "projects": {
+    "mgifford/18f.gsa.gov": {
+      "repository": "mgifford/18f.gsa.gov",
+      "website": "https://18f.gsa.gov",
+      "overall": "unable-to-verify",
+      "homepage": {
+        "status": "unable-to-verify",
+        "reason": "fetch failed"
+      },
+      "canonical": null,
+      "redirects": null,
+      "links": [],
+      "verifiedAt": null
+    },
+    "mgifford/a11y-contracting": {
+      "repository": "mgifford/a11y-contracting",
+      "website": "https://mgifford.github.io/a11y-contracting/",
+      "overall": "pass",
+      "homepage": {
+        "status": 200,
+        "ok": true,
+        "finalUrl": "https://mgifford.github.io/a11y-contracting/"
+      },
+      "canonical": {
+        "status": "pass",
+        "value": "https://mgifford.github.io/a11y-contracting/"
+      },
+      "redirects": {
+        "count": 0,
+        "crossOrigin": false,
+        "chain": []
+      },
+      "links": [],
+      "verifiedAt": "2026-12-05T19:43:53.948Z",
+      "robots": {
+        "noindex": false,
+        "nofollow": false
+      }
+    }
+  }
+}

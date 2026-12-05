@@ -36,6 +36,11 @@ jobs:
       - name: Audit every declared project website
         run: npm run discovery:audit -- --all
 
+      - name: Audit homepages, redirects, canonicals and links
+        env:
+          LINK_AUDIT_MAX_LINKS: "3"
+        run: npm run audit:links -- --all
+
       - name: Rebuild sitemap and discovery report
         run: |
           npm run build:sitemap

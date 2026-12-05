@@ -16,12 +16,12 @@
       "unable-to-verify": 0
     },
     "checkStatus": {
-      "pass": 909,
+      "pass": 910,
       "warning": 219,
       "fail": 0,
       "not-applicable": 288,
       "not-tested": 354,
-      "unable-to-verify": 0
+      "unable-to-verify": 1
     }
   },
   "siteChecks": [
@@ -63,9 +63,9 @@
     },
     {
       "id": "external_urls",
-      "label": "Live website status and canonical URLs",
-      "status": "not-tested",
-      "evidence": "No bounded live audit has run."
+      "label": "Live homepage, redirect and canonical checks",
+      "status": "warning",
+      "evidence": "2 checked: 1 pass, 0 warning, 0 fail, 1 unable to verify; 0 broken links."
     },
     {
       "id": "mcp",
@@ -107,6 +107,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "unable-to-verify",
+          "evidence": "fetch failed"
         }
       },
       "recommendations": [
@@ -235,6 +239,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -11418,9 +11426,9 @@
     }
   ],
   "limitations": [
-    "Website links are declarations from the repository snapshot and are not HTTP-verified.",
+    "Website links are declarations from the repository snapshot; homepage and same-origin link checks are a bounded sample, not full-site validation.",
     "A missing sitemap is a warning only; not every project needs one.",
-    "project.json adoption, live URL checks, MCP checks and external accessibility checks are not implemented.",
+    "project.json adoption, MCP checks and external accessibility checks are not implemented.",
     "No aggregate SEO/AEO score is calculated."
   ]
 }

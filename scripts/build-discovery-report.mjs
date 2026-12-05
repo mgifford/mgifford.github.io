@@ -7,6 +7,7 @@
  * "not tested" or "warning", never as a pass. There is no composite score.
  */
 
+import { existsSync } from "node:fs";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import yaml from "js-yaml";
 
@@ -39,7 +40,7 @@ function hasDescription(repo) {
   return text.length >= 40 && !/^No summary available yet\.?$/i.test(text);
 }
 
-function projectChecks(repo, { owner, registeredProjects, registryIds }) {
+function projectChecks(repo, { owner, registeredProjects, registryIds, linkRecord = null }) {
   const website = liveUrlFor(repo, owner);
   const stableId = registryIds.has(repo.id);
   const registered = registeredProjects.has(repo.fullName);
@@ -67,7 +68,17 @@ function projectChecks(repo, { owner, registeredProjects, registryIds }) {
     projectMetadata: {
       status: "not-tested",
       evidence: "project.json ingestion is not implemented yet; only the validator exists."
-    }
+    },
+    ...(linkRecord
+      ? {
+          homepageLinks: {
+            status: linkRecord.overall || "not-tested",
+            evidence: linkRecord.overall === "pass"
+              ? "Homepage, canonical and checked same-origin links passed."
+              : linkRecord.homepage?.reason || linkRecord.canonical?.reason || "See data/generated/discovery/links.json."
+          }
+        }
+      : {})
   };
 
   const recommendations = [];
@@ -105,7 +116,7 @@ function countStatuses(checks) {
   return counts;
 }
 
-export function buildDiscoveryReport(data, registry, sitemapConfig, { catalogueCards = 0 } = {}) {
+export function buildDiscoveryReport(data, registry, sitemapConfig, { catalogueCards = 0, linkState = null } = {}) {
   const owner = data.owner || "mgifford";
   const registeredProjects = new Set(
     (sitemapConfig?.projects || []).filter((entry) => entry.status === "verified").map((entry) => entry.project)
@@ -116,7 +127,12 @@ export function buildDiscoveryReport(data, registry, sitemapConfig, { catalogueC
 
   const projects = (data.repos || [])
     .map((repo) => {
-      const result = projectChecks(repo, { owner, registeredProjects, registryIds });
+      const result = projectChecks(repo, {
+        owner,
+        registeredProjects,
+        registryIds,
+        linkRecord: linkState?.projects?.[repo.fullName] || null
+      });
       return {
         repository: repo.fullName,
         url: repo.url,
@@ -173,9 +189,17 @@ export function buildDiscoveryReport(data, registry, sitemapConfig, { catalogueC
     },
     {
       id: "external_urls",
-      label: "Live website status and canonical URLs",
-      status: "not-tested",
-      evidence: "No bounded live audit has run."
+      label: "Live homepage, redirect and canonical checks",
+      status: !linkState
+        ? "not-tested"
+        : (linkState.summary?.fail || 0) > 0
+          ? "fail"
+          : (linkState.summary?.warning || 0) > 0 || (linkState.summary?.unableToVerify || 0) > 0
+            ? "warning"
+            : "pass",
+      evidence: linkState
+        ? `${linkState.summary?.checked || 0} checked: ${linkState.summary?.pass || 0} pass, ${linkState.summary?.warning || 0} warning, ${linkState.summary?.fail || 0} fail, ${linkState.summary?.unableToVerify || 0} unable to verify; ${linkState.summary?.brokenLinks || 0} broken links.`
+        : "No bounded link audit has run."
     },
     {
       id: "mcp",
@@ -210,9 +234,9 @@ export function buildDiscoveryReport(data, registry, sitemapConfig, { catalogueC
     siteChecks,
     projects,
     limitations: [
-      "Website links are declarations from the repository snapshot and are not HTTP-verified.",
+      "Website links are declarations from the repository snapshot; homepage and same-origin link checks are a bounded sample, not full-site validation.",
       "A missing sitemap is a warning only; not every project needs one.",
-      "project.json adoption, live URL checks, MCP checks and external accessibility checks are not implemented.",
+      "project.json adoption, MCP checks and external accessibility checks are not implemented.",
       "No aggregate SEO/AEO score is calculated."
     ]
   };
@@ -318,10 +342,13 @@ export async function buildDiscoveryReportFiles() {
   const data = JSON.parse(await readFile(SITE_DATA, "utf8"));
   const registry = JSON.parse(await readFile(REGISTRY, "utf8"));
   const sitemapConfig = yaml.load(await readFile(SITEMAPS, "utf8")) || {};
+  const linkState = existsSync("data/generated/discovery/links.json")
+    ? JSON.parse(await readFile("data/generated/discovery/links.json", "utf8"))
+    : null;
   const indexHtml = await readFile("index.html", "utf8");
   const catalogueCards = (indexHtml.match(/<article class="card"/g) || []).length;
   const timeZone = data.activity?.timezone || "America/Toronto";
-  const report = buildDiscoveryReport(data, registry, sitemapConfig, { catalogueCards });
+  const report = buildDiscoveryReport(data, registry, sitemapConfig, { catalogueCards, linkState });
 
   await mkdir("discovery", { recursive: true });
   await writeFile(OUTPUT_JSON, `${JSON.stringify(report, null, 2)}\n`, "utf8");

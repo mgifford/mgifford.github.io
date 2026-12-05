@@ -64,6 +64,14 @@ jobs:
             npm run discovery:audit
           fi
 
+      - name: Audit homepages, redirects, canonicals and links
+        run: |
+          if [ "${{ github.event.inputs.full }}" = "true" ]; then
+            LINK_AUDIT_MAX_LINKS=5 npm run audit:links -- --all
+          else
+            npm run audit:links
+          fi
+
       - name: Rebuild sitemap and discovery report
         run: |
           npm run build:sitemap
