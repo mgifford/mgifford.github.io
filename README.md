@@ -315,6 +315,8 @@ The project is a static website with a Node.js data pipeline.
 | `scripts/capture-pages-screenshots.mjs` | Project screenshot capture |
 | `.github/workflows/weekly-sync.yml` | Scheduled repository and activity updates |
 | `.github/workflows/semi-monthly-reports.yml` | Pay-period reports on the 1st, 14th, 15th and last day |
+| `.github/workflows/discovery-daily.yml` | Bounded conditional sitemap audit |
+| `.github/workflows/discovery-weekly.yml` | Full sitemap reconciliation |
 | `.github/workflows/monthly-screenshots.yml` | Scheduled screenshot updates |
 
 Generated datasets should normally be updated through their build scripts rather than edited manually.
@@ -445,6 +447,7 @@ Changes to project descriptions should remain factual and traceable to the corre
 - [Discovery workflow design](docs/discovery/workflows.md).
 - [Baseline discovery audit](docs/discovery/baseline-audit.md).
 - [Discovery decisions and lessons](docs/discovery/decisions.md).
+- [Deployment evidence](docs/discovery/deployment-evidence.md).
 - [MCP server directory](mcp/) and [machine-readable directory](.well-known/mcp-servers.json).
 - [GitHub Actions](.github/workflows/).
 

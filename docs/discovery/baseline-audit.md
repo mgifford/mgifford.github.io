@@ -8,21 +8,21 @@ crawled for this baseline; their status is `not-tested`.
 
 | Measure | Value | Source |
 | --- | ---: | --- |
-| Catalogue repositories | 350 | `data/site-data.json` |
+| Catalogue repositories | 354 | live `data/site-data.json` |
 | Archived repositories | 116 | `summary.archived` |
 | Forked repositories | 189 | `repos[].fork` |
-| Repositories with GitHub Pages | 139 | `repos[].hasPages` |
-| Repositories with an explicit homepage | 199 | `repos[].homepage` |
-| Repositories with any live site (Pages or homepage) | 206 | derived |
+| Repositories with GitHub Pages | 143 | `repos[].hasPages` |
+| Repositories with an explicit homepage | 203 | `repos[].homepage` |
+| Repositories with any live site (Pages or homepage) | 210 | derived |
 | Repositories with a screenshot | 98 | `repos[].screenshot` |
 | Featured projects | 15 | `summary.featured` |
 | Themes | 5 | `data/themes` |
-| Repositories with no description | 29 | `repos[].description` |
+| Repositories with no description | 30 | `repos[].description` |
 | READMEs flagged for attention | 41 | `summary.readmeNeedsAttention` |
-| Activity events (90-day store) | 5,618 | `activity-data.json` |
+| Activity events (90-day store) | 7,244 | `activity-data.json` |
 | Browser-window events (7 days) | 1,444 | `activity-data.json` |
-| Last activity collection | 2026-11-23 | `generatedAt` |
-| Last repository snapshot | 2026-11-23 | `freshness.repoSnapshotGeneratedAt` |
+| Last activity collection | 2026-12-05 | `generatedAt` |
+| Last repository snapshot | 2026-12-05 | `freshness.repoSnapshotGeneratedAt` |
 | Last screenshot refresh | 2026-12-02 | `freshness.screenshotsGeneratedAt` |
 
 ## Check results
@@ -55,8 +55,9 @@ crawled for this baseline; their status is `not-tested`.
 | Stale-data behaviour | **fixed in Phase 1** | Browser ranges now end at `data.window.end` and disclose the snapshot end |
 | Merge attribution | **fail** | 1,100 merged PR events credit the author, not the merger |
 | Partial-source disclosure | **fail** | Some release/workflow failures can be reported as `ok` |
-| Public discovery dashboard | **pass** | `/discovery/` and `discovery/latest.json`; 350 projects, 214 warnings, no score |
-| Automated tests | **pass** | 370/370 pass after anchoring ranges to the snapshot |
+| Public discovery dashboard | **pass** | `/discovery/` and `discovery/latest.json`; 354 projects, no score |
+| Production deployment verified | **pass** | Pages build + live HTTP checks on 2026-12-05; see deployment-evidence.md |
+| Automated tests | **pass** | 384/384 pass |
 
 ## Reproduction
 

@@ -37,6 +37,7 @@ The site has three goals:
   - scripts/build-sitemap.mjs (sitemap index + Atlas urlset)
   - scripts/build-discovery-report.mjs (discovery dashboard)
   - scripts/build-mcp-directory.mjs (static /mcp/ directory)
+  - scripts/audit-discovery.mjs (conditional sitemap audit)
   - scripts/capture-pages-screenshots.mjs
 - Discovery design and metadata
   - docs/discovery/ (architecture, workflows, baseline audit, decisions)
@@ -62,7 +63,10 @@ The site has three goals:
   - sitemap.xml (index) and atlas-sitemap.xml
   - discovery/index.html and discovery/latest.json
   - mcp/index.html and .well-known/mcp-servers.json
+  - data/generated/discovery/state.json
 - Automation
+  - .github/workflows/discovery-daily.yml
+  - .github/workflows/discovery-weekly.yml
   - .github/workflows/weekly-sync.yml
   - .github/workflows/semi-monthly-reports.yml
   - .github/workflows/monthly-screenshots.yml
@@ -176,6 +180,7 @@ npm run build:pages
 npm run build:sitemap
 npm run build:mcp
 npm run build:discovery
+npm run discovery:audit
 ```
 
 Rebuild merged frontend data and static pages:

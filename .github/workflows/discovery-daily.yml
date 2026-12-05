@@ -1,0 +1,64 @@
+name: Daily Discovery Refresh
+
+on:
+  schedule:
+    # Off-peak; the audit uses conditional HTTP and a bounded project subset.
+    - cron: "23 7 * * *"
+  workflow_dispatch:
+    inputs:
+      full:
+        description: "Audit every declared website instead of the daily subset"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atlas-publish
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Audit project sitemaps
+        run: |
+          if [ "${{ github.event.inputs.full }}" = "true" ]; then
+            npm run discovery:audit -- --all
+          else
+            npm run discovery:audit
+          fi
+
+      - name: Rebuild sitemap and discovery report
+        run: |
+          npm run build:sitemap
+          npm run build:discovery
+
+      - name: Validate
+        run: npm run validate:data
+
+      - name: Commit changed discovery state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- data/generated/discovery sitemap.xml atlas-sitemap.xml discovery; then
+            echo "No discovery changes to commit"
+          else
+            git add data/generated/discovery sitemap.xml atlas-sitemap.xml discovery
+            git commit -m "chore: daily discovery refresh"
+            git push
+          fi

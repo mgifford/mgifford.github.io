@@ -97,7 +97,7 @@ explicit project metadata; it must not call GitHub independently.
 10. Releases and workflow failures can be recorded as `status: "ok"` because
     some failure reasons are not classified as availability failures.
 11. Merged pull requests are attributed to the PR author, not the merger.
-12. There is no daily incremental refresh and no content fingerprinting.
+12. Daily and weekly discovery workflows now exist; the daily job audits a bounded rotating subset and the weekly job audits all declared websites. Conditional HTTP, content hashes and a shared publish lock are implemented. Repository metadata still refreshes on the weekly sync.
 
 ### Security, accessibility, sustainability
 
@@ -196,8 +196,8 @@ Where a reliable content date is unavailable, omit `lastmod`.
 
 ### Phase 3 — continuous maintenance
 
-- Daily incremental workflow (conditional requests, hashes, affected rebuilds).
-- Weekly reconciliation workflow and discovery reports.
+- Daily incremental workflow (conditional requests, hashes, affected rebuilds). Implemented for sitemap/URL discovery; repository metadata remains weekly.
+- Weekly reconciliation workflow. Initial implementation complete; live URL/accessibility checks remain future work.
 - Sitemap index and project sitemap validation.
 - Failure recovery and stale-record policy.
 - Optional IndexNow/Search Console configuration.
