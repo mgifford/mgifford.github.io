@@ -17,7 +17,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: semi-monthly-reports
+  group: atlas-publish
   cancel-in-progress: false
 
 jobs:

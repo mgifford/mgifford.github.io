@@ -17,6 +17,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: atlas-publish
+  cancel-in-progress: false
+
 jobs:
   screenshots:
     runs-on: ubuntu-latest

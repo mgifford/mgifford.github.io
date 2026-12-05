@@ -14,7 +14,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: weekly-sync
+  group: atlas-publish
   cancel-in-progress: false
 
 jobs:

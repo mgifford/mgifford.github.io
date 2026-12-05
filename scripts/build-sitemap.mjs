@@ -11,6 +11,7 @@
  * build has no evidence of page modification dates.
  */
 
+import { existsSync } from "node:fs";
 import { readFile, writeFile } from "node:fs/promises";
 import yaml from "js-yaml";
 
@@ -103,9 +104,25 @@ export function buildSitemapIndex(projectSitemaps = []) {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rows.join("\n")}\n</sitemapindex>\n`;
 }
 
-export async function buildSitemaps({ configPath = CONFIG_PATH } = {}) {
+export async function buildSitemaps({ configPath = CONFIG_PATH, auditPath = "data/generated/discovery/state.json" } = {}) {
   const config = yaml.load(await readFile(configPath, "utf8")) || {};
-  const projects = selectProjectSitemaps(config);
+  let discovered = [];
+  if (existsSync(auditPath)) {
+    const audit = JSON.parse(await readFile(auditPath, "utf8"));
+    discovered = Object.values(audit.projects || {})
+      .filter((project) => project.status === "verified" && project.sitemap)
+      .map((project) => ({
+        project: project.repository,
+        sitemap: project.sitemap,
+        kind: "urlset",
+        status: "verified",
+        verifiedAt: project.lastValid?.verifiedAt || project.verifiedAt || null
+      }));
+  }
+  const projects = selectProjectSitemaps({
+    ...config,
+    projects: [...(config.projects || []), ...discovered]
+  });
   const atlas = buildAtlasSitemap();
   const root = buildSitemapIndex(projects);
 
