@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "cursor": 2,
+  "cursor": 22,
   "summary": {
-    "checked": 2,
-    "pass": 1,
-    "warning": 0,
-    "fail": 0,
-    "unableToVerify": 1,
+    "checked": 22,
+    "pass": 5,
+    "warning": 11,
+    "fail": 1,
+    "unableToVerify": 5,
     "brokenLinks": 0
   },
   "projects": {
@@ -43,6 +43,956 @@
       },
       "links": [],
       "verifiedAt": "2026-12-05T19:43:53.948Z",
+      "robots": {
+        "noindex": false,
+        "nofollow": false
+      }
+    },
+    "mgifford/a11y-maps": {
+      "repository": "mgifford/a11y-maps",
+      "website": "https://mgifford.github.io/a11y-maps/",
+      "overall": "warning",
+      "homepage": {
+        "status": 200,
+        "ok": true,
+        "finalUrl": "https://mgifford.github.io/a11y-maps/"
+      },
+      "canonical": {
+        "status": "warning",
+        "reason": "missing"
+      },
+      "redirects": {
+        "count": 0,
+        "crossOrigin": false,
+        "chain": []
+      },
+      "links": [
+        {
+          "url": "https://mgifford.github.io/a11y-maps/recipes/01-hello-map.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/a11y-maps/recipes/01-hello-map.html"
+        },
+        {
+          "url": "https://mgifford.github.io/a11y-maps/recipes/02-map-list-sync.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/a11y-maps/recipes/02-map-list-sync.html"
+        },
+        {
+          "url": "https://mgifford.github.io/a11y-maps/recipes/03-patterns.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/a11y-maps/recipes/03-patterns.html"
+        },
+        {
+          "url": "https://mgifford.github.io/a11y-maps/recipes/04-directions.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/a11y-maps/recipes/04-directions.html"
+        },
+        {
+          "url": "https://mgifford.github.io/a11y-maps/recipes/05-filtered.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/a11y-maps/recipes/05-filtered.html"
+        }
+      ],
+      "verifiedAt": "2026-12-05T19:47:35.889Z",
+      "robots": {
+        "noindex": false,
+        "nofollow": false
+      }
+    },
+    "mgifford/a11y-mermaid-studio": {
+      "repository": "mgifford/a11y-mermaid-studio",
+      "website": "https://mgifford.github.io/a11y-mermaid-studio/",
+      "overall": "warning",
+      "homepage": {
+        "status": 200,
+        "ok": true,
+        "finalUrl": "https://mgifford.github.io/a11y-mermaid-studio/"
+      },
+      "canonical": {
+        "status": "warning",
+        "reason": "missing"
+      },
+      "redirects": {
+        "count": 0,
+        "crossOrigin": false,
+        "chain": []
+      },
+      "links": [],
+      "verifiedAt": "2026-12-05T19:47:35.889Z",
+      "robots": {
+        "noindex": false,
+        "nofollow": false
+      }
+    },
+    "mgifford/a11y-style-guide": {
+      "repository": "mgifford/a11y-style-guide",
+      "website": "http://a11y-style-guide.com/style-guide",
+      "overall": "warning",
+      "homepage": {
+        "status": 200,
+        "ok": true,
+        "finalUrl": "https://a11y-style-guide.com/style-guide/"
+      },
+      "canonical": {
+        "status": "warning",
+        "reason": "missing"
+      },
+      "redirects": {
+        "count": 2,
+        "crossOrigin": false,
+        "chain": [
+          {
+            "from": "http://a11y-style-guide.com/style-guide",
+            "to": "https://a11y-style-guide.com/style-guide",
+            "status": 301
+          },
+          {
+            "from": "https://a11y-style-guide.com/style-guide",
+            "to": "https://a11y-style-guide.com/style-guide/",
+            "status": 301
+          }
+        ]
+      },
+      "links": [
+        {
+          "url": "https://a11y-style-guide.com/style-guide/section-cards.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://a11y-style-guide.com/style-guide/section-cards.html"
+        },
+        {
+          "url": "https://a11y-style-guide.com/style-guide/section-forms.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://a11y-style-guide.com/style-guide/section-forms.html"
+        },
+        {
+          "url": "https://a11y-style-guide.com/style-guide/section-general.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://a11y-style-guide.com/style-guide/section-general.html"
+        },
+        {
+          "url": "https://a11y-style-guide.com/style-guide/section-media.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://a11y-style-guide.com/style-guide/section-media.html"
+        },
+        {
+          "url": "https://a11y-style-guide.com/style-guide/section-navigation.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://a11y-style-guide.com/style-guide/section-navigation.html"
+        },
+        {
+          "url": "https://a11y-style-guide.com/style-guide/section-structure.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://a11y-style-guide.com/style-guide/section-structure.html"
+        },
+        {
+          "url": "https://a11y-style-guide.com/style-guide/section-resources.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://a11y-style-guide.com/style-guide/section-resources.html"
+        }
+      ],
+      "verifiedAt": "2026-12-05T19:47:35.889Z",
+      "robots": {
+        "noindex": false,
+        "nofollow": false
+      }
+    },
+    "mgifford/a11y-svg": {
+      "repository": "mgifford/a11y-svg",
+      "website": "https://mgifford.github.io/a11y-svg/",
+      "overall": "warning",
+      "homepage": {
+        "status": 200,
+        "ok": true,
+        "finalUrl": "https://mgifford.github.io/a11y-svg/"
+      },
+      "canonical": {
+        "status": "warning",
+        "reason": "missing"
+      },
+      "redirects": {
+        "count": 0,
+        "crossOrigin": false,
+        "chain": []
+      },
+      "links": [],
+      "verifiedAt": "2026-12-05T19:47:35.889Z",
+      "robots": {
+        "noindex": false,
+        "nofollow": false
+      }
+    },
+    "mgifford/a11y.reviews": {
+      "repository": "mgifford/a11y.reviews",
+      "website": "https://a11y.reviews",
+      "overall": "warning",
+      "homepage": {
+        "status": 200,
+        "ok": true,
+        "finalUrl": "https://a11y.reviews"
+      },
+      "canonical": {
+        "status": "warning",
+        "reason": "missing"
+      },
+      "redirects": {
+        "count": 0,
+        "crossOrigin": false,
+        "chain": []
+      },
+      "links": [],
+      "verifiedAt": "2026-12-05T19:47:35.889Z",
+      "robots": {
+        "noindex": false,
+        "nofollow": false
+      }
+    },
+    "mgifford/a11yproject.com": {
+      "repository": "mgifford/a11yproject.com",
+      "website": "https://a11yproject.com",
+      "overall": "warning",
+      "homepage": {
+        "status": 200,
+        "ok": true,
+        "finalUrl": "https://www.a11yproject.com/"
+      },
+      "canonical": {
+        "status": "warning",
+        "reason": "missing"
+      },
+      "redirects": {
+        "count": 1,
+        "crossOrigin": true,
+        "chain": [
+          {
+            "from": "https://a11yproject.com",
+            "to": "https://www.a11yproject.com/",
+            "status": 301
+          }
+        ]
+      },
+      "links": [
+        {
+          "url": "https://www.a11yproject.com/posts/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.a11yproject.com/posts/"
+        },
+        {
+          "url": "https://www.a11yproject.com/spotlight/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.a11yproject.com/spotlight/"
+        },
+        {
+          "url": "https://www.a11yproject.com/resources/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.a11yproject.com/resources/"
+        },
+        {
+          "url": "https://www.a11yproject.com/about/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.a11yproject.com/about/"
+        },
+        {
+          "url": "https://www.a11yproject.com/checklist/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.a11yproject.com/checklist/"
+        },
+        {
+          "url": "https://www.a11yproject.com/resources/testing-accessibility/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.a11yproject.com/resources/testing-accessibility/"
+        },
+        {
+          "url": "https://www.a11yproject.com/resources/introduction-to-web-accessibility/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.a11yproject.com/resources/introduction-to-web-accessibility/"
+        },
+        {
+          "url": "https://www.a11yproject.com/spotlight/frank-elavsky",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.a11yproject.com/spotlight/frank-elavsky/"
+        },
+        {
+          "url": "https://www.a11yproject.com/posts/automated-tools-can-ensure-full-accessibility-compliance/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.a11yproject.com/posts/automated-tools-can-ensure-full-accessibility-compliance/"
+        },
+        {
+          "url": "https://www.a11yproject.com/posts/what-is-semantic-html/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.a11yproject.com/posts/what-is-semantic-html/"
+        }
+      ],
+      "verifiedAt": "2026-12-05T19:47:35.889Z",
+      "robots": {
+        "noindex": false,
+        "nofollow": false
+      }
+    },
+    "mgifford/a11ywatch": {
+      "repository": "mgifford/a11ywatch",
+      "website": "https://a11ywatch.com",
+      "overall": "unable-to-verify",
+      "homepage": {
+        "status": "unable-to-verify",
+        "reason": "fetch failed"
+      },
+      "canonical": null,
+      "redirects": null,
+      "links": [],
+      "verifiedAt": null
+    },
+    "mgifford/aar": {
+      "repository": "mgifford/aar",
+      "website": "https://w3c-cg.github.io/aar/",
+      "overall": "pass",
+      "homepage": {
+        "status": 200,
+        "ok": true,
+        "finalUrl": "https://w3c-cg.github.io/aar/"
+      },
+      "canonical": {
+        "status": "pass",
+        "value": "https://w3c-cg.github.io/aar/"
+      },
+      "redirects": {
+        "count": 0,
+        "crossOrigin": false,
+        "chain": []
+      },
+      "links": [
+        {
+          "url": "https://w3c-cg.github.io/aar/resources/teaching_accessibility_to_young_coders/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://w3c-cg.github.io/aar/resources/teaching_accessibility_to_young_coders/"
+        }
+      ],
+      "verifiedAt": "2026-12-05T19:47:35.889Z",
+      "robots": {
+        "noindex": false,
+        "nofollow": false
+      }
+    },
+    "mgifford/accessibility": {
+      "repository": "mgifford/accessibility",
+      "website": "https://pages.18f.gov/accessibility/",
+      "overall": "unable-to-verify",
+      "homepage": {
+        "status": "unable-to-verify",
+        "reason": "fetch failed"
+      },
+      "canonical": null,
+      "redirects": null,
+      "links": [],
+      "verifiedAt": null
+    },
+    "mgifford/accessibility-1": {
+      "repository": "mgifford/accessibility-1",
+      "website": "https://accessibility.civicactions.com/",
+      "overall": "warning",
+      "homepage": {
+        "status": 200,
+        "ok": true,
+        "finalUrl": "https://accessibility.civicactions.com/"
+      },
+      "canonical": {
+        "status": "warning",
+        "reason": "missing"
+      },
+      "redirects": {
+        "count": 0,
+        "crossOrigin": false,
+        "chain": []
+      },
+      "links": [
+        {
+          "url": "https://accessibility.civicactions.com/about/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://accessibility.civicactions.com/about/"
+        },
+        {
+          "url": "https://accessibility.civicactions.com/about/people/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://accessibility.civicactions.com/about/people/"
+        },
+        {
+          "url": "https://accessibility.civicactions.com/about/contact",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://accessibility.civicactions.com/about/contact"
+        },
+        {
+          "url": "https://accessibility.civicactions.com/about/join",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://accessibility.civicactions.com/about/join"
+        },
+        {
+          "url": "https://accessibility.civicactions.com/calendar",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://accessibility.civicactions.com/calendar"
+        },
+        {
+          "url": "https://accessibility.civicactions.com/news/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://accessibility.civicactions.com/news/"
+        },
+        {
+          "url": "https://accessibility.civicactions.com/playbook/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://accessibility.civicactions.com/playbook/"
+        },
+        {
+          "url": "https://accessibility.civicactions.com/guide/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://accessibility.civicactions.com/guide/"
+        },
+        {
+          "url": "https://accessibility.civicactions.com/search",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://accessibility.civicactions.com/search"
+        },
+        {
+          "url": "https://accessibility.civicactions.com/join",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://accessibility.civicactions.com/join"
+        }
+      ],
+      "verifiedAt": "2026-12-05T19:47:35.889Z",
+      "robots": {
+        "noindex": false,
+        "nofollow": false
+      }
+    },
+    "mgifford/accessibility-for-teams": {
+      "repository": "mgifford/accessibility-for-teams",
+      "website": "https://accessibility.digital.gov",
+      "overall": "unable-to-verify",
+      "homepage": {
+        "status": "unable-to-verify",
+        "reason": "fetch failed"
+      },
+      "canonical": null,
+      "redirects": null,
+      "links": [],
+      "verifiedAt": null
+    },
+    "mgifford/accessibility-handbook": {
+      "repository": "mgifford/accessibility-handbook",
+      "website": "https://cds-accessibility-handbook.herokuapp.com/",
+      "overall": "fail",
+      "homepage": {
+        "status": 404,
+        "ok": false,
+        "finalUrl": "https://cds-accessibility-handbook.herokuapp.com/"
+      },
+      "canonical": {
+        "status": "not-tested",
+        "reason": "homepage missing"
+      },
+      "redirects": {
+        "count": 0,
+        "crossOrigin": false,
+        "chain": []
+      },
+      "links": [],
+      "verifiedAt": "2026-12-05T19:47:35.889Z"
+    },
+    "mgifford/accessibility-manual": {
+      "repository": "mgifford/accessibility-manual",
+      "website": "https://accessibility-manual.dwp.gov.uk",
+      "overall": "unable-to-verify",
+      "homepage": {
+        "status": 503,
+        "ok": false,
+        "finalUrl": "https://accessibility-manual.dwp.gov.uk"
+      },
+      "canonical": null,
+      "redirects": {
+        "count": 0,
+        "crossOrigin": false,
+        "chain": []
+      },
+      "links": [],
+      "verifiedAt": "2026-12-05T19:47:35.889Z"
+    },
+    "mgifford/accessibility-sandbox": {
+      "repository": "mgifford/accessibility-sandbox",
+      "website": "https://mgifford.github.io/accessibility-sandbox/",
+      "overall": "pass",
+      "homepage": {
+        "status": 200,
+        "ok": true,
+        "finalUrl": "https://mgifford.github.io/accessibility-sandbox/"
+      },
+      "canonical": {
+        "status": "pass",
+        "value": "https://mgifford.github.io/accessibility-sandbox/"
+      },
+      "redirects": {
+        "count": 0,
+        "crossOrigin": false,
+        "chain": []
+      },
+      "links": [
+        {
+          "url": "https://mgifford.github.io/accessibility-sandbox/hidden/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/accessibility-sandbox/hidden/"
+        },
+        {
+          "url": "https://mgifford.github.io/accessibility-sandbox/disabled/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/accessibility-sandbox/disabled/"
+        },
+        {
+          "url": "https://mgifford.github.io/accessibility-sandbox/ai-report",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/accessibility-sandbox/ai-report/"
+        }
+      ],
+      "verifiedAt": "2026-12-05T19:47:35.889Z",
+      "robots": {
+        "noindex": false,
+        "nofollow": false
+      }
+    },
+    "mgifford/accessibility-tools": {
+      "repository": "mgifford/accessibility-tools",
+      "website": "https://mgifford.github.io/accessibility-tools/",
+      "overall": "warning",
+      "homepage": {
+        "status": 200,
+        "ok": true,
+        "finalUrl": "https://mgifford.github.io/accessibility-tools/"
+      },
+      "canonical": {
+        "status": "warning",
+        "reason": "missing"
+      },
+      "redirects": {
+        "count": 0,
+        "crossOrigin": false,
+        "chain": []
+      },
+      "links": [
+        {
+          "url": "https://mgifford.github.io/accessibility-tools/reports/latest/report.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/accessibility-tools/reports/latest/report.html"
+        },
+        {
+          "url": "https://mgifford.github.io/accessibility-tools/reports.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/accessibility-tools/reports.html"
+        },
+        {
+          "url": "https://mgifford.github.io/accessibility-tools/archive.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/accessibility-tools/archive.html"
+        }
+      ],
+      "verifiedAt": "2026-12-05T19:47:35.889Z",
+      "robots": {
+        "noindex": false,
+        "nofollow": false
+      }
+    },
+    "mgifford/ACCESSIBILITY.md": {
+      "repository": "mgifford/ACCESSIBILITY.md",
+      "website": "https://mgifford.github.io/ACCESSIBILITY.md",
+      "overall": "pass",
+      "homepage": {
+        "status": 200,
+        "ok": true,
+        "finalUrl": "https://mgifford.github.io/ACCESSIBILITY.md/"
+      },
+      "canonical": {
+        "status": "pass",
+        "value": "https://mgifford.github.io/ACCESSIBILITY.md/"
+      },
+      "redirects": {
+        "count": 1,
+        "crossOrigin": false,
+        "chain": [
+          {
+            "from": "https://mgifford.github.io/ACCESSIBILITY.md",
+            "to": "https://mgifford.github.io/ACCESSIBILITY.md/",
+            "status": 301
+          }
+        ]
+      },
+      "links": [
+        {
+          "url": "https://mgifford.github.io/ACCESSIBILITY.md/examples/ACCESSIBILITY-template.md",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ACCESSIBILITY.md/examples/ACCESSIBILITY-template.md"
+        },
+        {
+          "url": "https://mgifford.github.io/ACCESSIBILITY.md/examples/CI_CD_ACCESSIBILITY_BEST_PRACTICES.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ACCESSIBILITY.md/examples/CI_CD_ACCESSIBILITY_BEST_PRACTICES.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ACCESSIBILITY.md/examples/AXE_RULES_COVERAGE.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ACCESSIBILITY.md/examples/AXE_RULES_COVERAGE.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ACCESSIBILITY.md/examples/SHIFT_LEFT_ACCESSIBILITY_AUTOMATION.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ACCESSIBILITY.md/examples/SHIFT_LEFT_ACCESSIBILITY_AUTOMATION.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ACCESSIBILITY.md/examples/MANUAL_ACCESSIBILITY_TESTING_GUIDE.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ACCESSIBILITY.md/examples/MANUAL_ACCESSIBILITY_TESTING_GUIDE.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ACCESSIBILITY.md/examples/BEHAVIORAL_ACCESSIBILITY_AUTOMATION.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ACCESSIBILITY.md/examples/BEHAVIORAL_ACCESSIBILITY_AUTOMATION.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ACCESSIBILITY.md/examples/ACCESSIBILITY_BUG_REPORTING_BEST_PRACTICES.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ACCESSIBILITY.md/examples/ACCESSIBILITY_BUG_REPORTING_BEST_PRACTICES.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ACCESSIBILITY.md/examples/CONTENT_DESIGN_ACCESSIBILITY_BEST_PRACTICES.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ACCESSIBILITY.md/examples/CONTENT_DESIGN_ACCESSIBILITY_BEST_PRACTICES.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ACCESSIBILITY.md/examples/PLAIN_LANGUAGE_ACCESSIBILITY_BEST_PRACTICES.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ACCESSIBILITY.md/examples/PLAIN_LANGUAGE_ACCESSIBILITY_BEST_PRACTICES.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ACCESSIBILITY.md/examples/IMAGE_ALT_TEXT_ACCESSIBILITY_BEST_PRACTICES.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ACCESSIBILITY.md/examples/IMAGE_ALT_TEXT_ACCESSIBILITY_BEST_PRACTICES.html"
+        }
+      ],
+      "verifiedAt": "2026-12-05T19:47:35.889Z",
+      "robots": {
+        "noindex": false,
+        "nofollow": false
+      }
+    },
+    "mgifford/accessible-buildings": {
+      "repository": "mgifford/accessible-buildings",
+      "website": "https://mgifford.github.io/accessible-buildings/",
+      "overall": "pass",
+      "homepage": {
+        "status": 200,
+        "ok": true,
+        "finalUrl": "https://mgifford.github.io/accessible-buildings/"
+      },
+      "canonical": {
+        "status": "pass",
+        "value": "https://mgifford.github.io/accessible-buildings/"
+      },
+      "redirects": {
+        "count": 0,
+        "crossOrigin": false,
+        "chain": []
+      },
+      "links": [
+        {
+          "url": "https://mgifford.github.io/accessible-buildings/framework/access-chain/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/accessible-buildings/framework/access-chain/"
+        },
+        {
+          "url": "https://mgifford.github.io/accessible-buildings/framework/building-layout/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/accessible-buildings/framework/building-layout/"
+        },
+        {
+          "url": "https://mgifford.github.io/accessible-buildings/framework/photo-guidance/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/accessible-buildings/framework/photo-guidance/"
+        },
+        {
+          "url": "https://mgifford.github.io/accessible-buildings/framework/audio-descriptions/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/accessible-buildings/framework/audio-descriptions/"
+        },
+        {
+          "url": "https://mgifford.github.io/accessible-buildings/framework/quiet-spaces/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/accessible-buildings/framework/quiet-spaces/"
+        },
+        {
+          "url": "https://mgifford.github.io/accessible-buildings/framework/emergency-support/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/accessible-buildings/framework/emergency-support/"
+        },
+        {
+          "url": "https://mgifford.github.io/accessible-buildings/framework/emergency-readiness/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/accessible-buildings/framework/emergency-readiness/"
+        },
+        {
+          "url": "https://mgifford.github.io/accessible-buildings/framework/event-spaces/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/accessible-buildings/framework/event-spaces/"
+        },
+        {
+          "url": "https://mgifford.github.io/accessible-buildings/framework/museums/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/accessible-buildings/framework/museums/"
+        },
+        {
+          "url": "https://mgifford.github.io/accessible-buildings/publishing/website-placement/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/accessible-buildings/publishing/website-placement/"
+        }
+      ],
+      "verifiedAt": "2026-12-05T19:47:35.889Z",
+      "robots": {
+        "noindex": false,
+        "nofollow": false
+      }
+    },
+    "mgifford/aedesproject-uif": {
+      "repository": "mgifford/aedesproject-uif",
+      "website": "https://mgifford.github.io/aedesproject-uif/",
+      "overall": "warning",
+      "homepage": {
+        "status": 200,
+        "ok": true,
+        "finalUrl": "https://mgifford.github.io/aedesproject-uif/"
+      },
+      "canonical": {
+        "status": "warning",
+        "reason": "missing"
+      },
+      "redirects": {
+        "count": 0,
+        "crossOrigin": false,
+        "chain": []
+      },
+      "links": [
+        {
+          "url": "https://mgifford.github.io/aedesproject-uif/2026-season-review.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/aedesproject-uif/2026-season-review.html"
+        },
+        {
+          "url": "https://mgifford.github.io/aedesproject-uif/notebooks/06_current_season_monitoring.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/aedesproject-uif/notebooks/06_current_season_monitoring.html"
+        },
+        {
+          "url": "https://mgifford.github.io/aedesproject-uif/notebooks/01_west_nile_virus_surveillance.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/aedesproject-uif/notebooks/01_west_nile_virus_surveillance.html"
+        },
+        {
+          "url": "https://mgifford.github.io/aedesproject-uif/notebooks/02_tick_disease_surveillance.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/aedesproject-uif/notebooks/02_tick_disease_surveillance.html"
+        },
+        {
+          "url": "https://mgifford.github.io/aedesproject-uif/notebooks/07_regional_tracking.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/aedesproject-uif/notebooks/07_regional_tracking.html"
+        },
+        {
+          "url": "https://mgifford.github.io/aedesproject-uif/notebooks/04_climate_disease_correlation.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/aedesproject-uif/notebooks/04_climate_disease_correlation.html"
+        },
+        {
+          "url": "https://mgifford.github.io/aedesproject-uif/notebooks/05_climate_change_impact_analysis.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/aedesproject-uif/notebooks/05_climate_change_impact_analysis.html"
+        },
+        {
+          "url": "https://mgifford.github.io/aedesproject-uif/notebooks/03_multi_disease_dashboard.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/aedesproject-uif/notebooks/03_multi_disease_dashboard.html"
+        },
+        {
+          "url": "https://mgifford.github.io/aedesproject-uif/notebooks/08_comprehensive_surveillance_dashboard.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/aedesproject-uif/notebooks/08_comprehensive_surveillance_dashboard.html"
+        },
+        {
+          "url": "https://mgifford.github.io/aedesproject-uif/notebooks/09_model_validation_report.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/aedesproject-uif/notebooks/09_model_validation_report.html"
+        }
+      ],
+      "verifiedAt": "2026-12-05T19:47:35.889Z",
+      "robots": {
+        "noindex": false,
+        "nofollow": false
+      }
+    },
+    "mgifford/ai-browser-test": {
+      "repository": "mgifford/ai-browser-test",
+      "website": "https://mgifford.github.io/ai-browser-test/",
+      "overall": "warning",
+      "homepage": {
+        "status": 200,
+        "ok": true,
+        "finalUrl": "https://mgifford.github.io/ai-browser-test/"
+      },
+      "canonical": {
+        "status": "warning",
+        "reason": "missing"
+      },
+      "redirects": {
+        "count": 0,
+        "crossOrigin": false,
+        "chain": []
+      },
+      "links": [
+        {
+          "url": "https://mgifford.github.io/ai-browser-test/prompt-simulator.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ai-browser-test/prompt-simulator.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ai-browser-test/browser-ai-configuration.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ai-browser-test/browser-ai-configuration.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ai-browser-test/experiment-recipes.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ai-browser-test/experiment-recipes.html"
+        },
+        {
+          "url": "https://mgifford.github.io/SUSTAINABILITY.md/reporting-sustainability-metrics/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/SUSTAINABILITY.md/reporting-sustainability-metrics/"
+        }
+      ],
+      "verifiedAt": "2026-12-05T19:47:35.889Z",
+      "robots": {
+        "noindex": false,
+        "nofollow": false
+      }
+    },
+    "mgifford/AirScript": {
+      "repository": "mgifford/AirScript",
+      "website": "https://mgifford.github.io/AirScript/",
+      "overall": "warning",
+      "homepage": {
+        "status": 200,
+        "ok": true,
+        "finalUrl": "https://mgifford.github.io/AirScript/"
+      },
+      "canonical": {
+        "status": "warning",
+        "reason": "missing"
+      },
+      "redirects": {
+        "count": 0,
+        "crossOrigin": false,
+        "chain": []
+      },
+      "links": [
+        {
+          "url": "https://mgifford.github.io/AirScript/demo/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/AirScript/demo/"
+        },
+        {
+          "url": "https://mgifford.github.io/AirScript/demo/speaker.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/AirScript/demo/speaker.html"
+        },
+        {
+          "url": "https://mgifford.github.io/AirScript/local-setup.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/AirScript/local-setup.html"
+        },
+        {
+          "url": "https://mgifford.github.io/AirScript/mac-internet-sharing.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/AirScript/mac-internet-sharing.html"
+        }
+      ],
+      "verifiedAt": "2026-12-05T19:47:35.889Z",
       "robots": {
         "noindex": false,
         "nofollow": false

@@ -1,6 +1,6 @@
 # Repository Sync Report
 
-Generated: 2026-12-05T19:09:56.645Z
+Generated: 2026-12-05T19:47:20.126Z
 Owner: mgifford
 
 - Previous repos: 354
@@ -33,8 +33,8 @@ An entry can appear under Updated without any new commits.
 ## Updated
 
 - mgifford/daily-dap (push or unreported metadata change)
-- mgifford/eu-plus-government-scans (push or unreported metadata change)
 - mgifford/mgifford.github.io (push or unreported metadata change)
 - mgifford/occ (push or unreported metadata change)
 - mgifford/oln (push or unreported metadata change)
+- mgifford/open-scans (push or unreported metadata change)
 - mgifford/pdf-crawler (push or unreported metadata change)
