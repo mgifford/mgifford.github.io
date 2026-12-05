@@ -111,6 +111,9 @@ export async function buildSitemaps({ configPath = CONFIG_PATH, auditPath = "dat
     const audit = JSON.parse(await readFile(auditPath, "utf8"));
     discovered = Object.values(audit.projects || {})
       .filter((project) => project.status === "verified" && project.sitemap)
+      // Keep external discoveries in the audit state for reporting, but do not
+      // put off-domain URLs in this domain's sitemap index.
+      .filter((project) => project.sitemap.startsWith("https://mgifford.github.io/"))
       .map((project) => ({
         project: project.repository,
         sitemap: project.sitemap,
