@@ -8,8 +8,9 @@
  *
  * Outputs:
  *   activity.html, contributions.html, workstreams.html, reports.html
- *   sitemap.xml
  *   reports/activity/latest-week.md, latest-month.md
+ *
+ * The domain sitemap is owned by scripts/build-sitemap.mjs.
  */
 
 import { existsSync } from "node:fs";
@@ -534,28 +535,6 @@ ${filterForm("contributions", { showWorkstream: true, showCategory: true, showRe
     await writeFileEnsured(file, contents);
   }
 
-  const sitemapEntries = [
-    { loc: `${SITE_URL}/`, lastmod: generatedAt, priority: "1.0" },
-    { loc: `${SITE_URL}/activity.html`, lastmod: generatedAt, priority: "0.9" },
-    { loc: `${SITE_URL}/contributions.html`, lastmod: generatedAt, priority: "0.8" },
-    { loc: `${SITE_URL}/workstreams.html`, lastmod: generatedAt, priority: "0.7" },
-    { loc: `${SITE_URL}/reports.html`, lastmod: generatedAt, priority: "0.6" }
-  ];
-  const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${sitemapEntries
-  .map(
-    (entry) => `  <url>
-    <loc>${entry.loc}</loc>
-    <lastmod>${entry.lastmod.slice(0, 10)}</lastmod>
-    <priority>${entry.priority}</priority>
-  </url>`
-  )
-  .join("\n")}
-</urlset>
-`;
-  await writeFileEnsured("sitemap.xml", sitemap);
-
   await writeFileEnsured(
     "reports/activity/latest-week.md",
     buildReportMarkdown({
@@ -581,7 +560,7 @@ ${sitemapEntries
     })
   );
 
-  console.log(`Wrote ${Object.keys(outputs).length} static pages, sitemap.xml, and 2 activity reports.`);
+  console.log(`Wrote ${Object.keys(outputs).length} static pages and 2 activity reports.`);
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {

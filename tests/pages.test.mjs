@@ -137,10 +137,15 @@ test("reports.html contains deterministic reports and links to Markdown sources"
   assert.match(html, /reports\/activity\/latest-month\.md/);
 });
 
-test("sitemap.xml lists every public page", async () => {
-  const sitemap = await readFile(join(ROOT_DIR, "sitemap.xml"), "utf8");
+test("sitemap index references the Atlas urlset and verified project sitemaps", async () => {
+  const index = await readFile(join(ROOT_DIR, "sitemap.xml"), "utf8");
+  const atlas = await readFile(join(ROOT_DIR, "atlas-sitemap.xml"), "utf8");
+
+  assert.match(index, /<sitemapindex /);
+  assert.match(index, /atlas-sitemap\.xml/);
+  assert.match(index, /https:\/\/mgifford\.github\.io\/oln\/sitemap\.xml/);
   for (const loc of ["https://mgifford.github.io/", "activity.html", "contributions.html", "workstreams.html", "reports.html"]) {
-    assert.ok(sitemap.includes(loc), `sitemap missing ${loc}`);
+    assert.ok(atlas.includes(loc), `Atlas sitemap missing ${loc}`);
   }
 });
 

@@ -49,7 +49,7 @@ inferred, with conflict records.
 **Why:** project maintainers own their descriptions; the centre must not silently
 overwrite them, and readers need provenance.
 
-### D6 — Sitemap index, not a flat list of ecosystem URLs
+### D6 — Sitemap index, not a flat list of ecosystem URLs (implemented)
 
 **Decision:** `/sitemap.xml` becomes an index; Atlas pages live in
 `/atlas-sitemap.xml`; project sitemaps are referenced only after verification.

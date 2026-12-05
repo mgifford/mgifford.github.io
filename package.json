@@ -11,7 +11,7 @@
     "build:data": "node scripts/build-site-data.mjs",
     "build:catalog": "node scripts/build-catalog.mjs",
     "build:pages": "node scripts/build-pages.mjs",
-    "build:all": "npm run build:data && npm run build:registry && npm run build:catalog && npm run build:pages",
+    "build:all": "npm run build:data && npm run build:registry && npm run build:catalog && npm run build:pages && npm run build:sitemap",
     "validate:data": "node scripts/validate-generated-data.mjs",
     "validate:curation": "node scripts/validate-curation.mjs",
     "sync:all": "npm run sync:repos && npm run sync:activity && npm run build:all",
@@ -19,7 +19,8 @@
     "start": "node scripts/serve.mjs",
     "test": "node --test",
     "test:a11y": "node --test tests/accessibility.test.mjs",
-    "build:registry": "node scripts/build-registry.mjs"
+    "build:registry": "node scripts/build-registry.mjs",
+    "build:sitemap": "node scripts/build-sitemap.mjs"
   },
   "engines": {
     "node": ">=22"

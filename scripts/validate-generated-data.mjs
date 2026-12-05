@@ -11,6 +11,8 @@ const FILES = {
   registry: "projects.json",
   registryJsonLd: "projects.jsonld",
   llmsTxt: "llms.txt",
+  sitemap: "sitemap.xml",
+  atlasSitemap: "atlas-sitemap.xml",
   activityIndex: "data/generated/activity/repository-index.json",
   contributions: "data/generated/activity/personal-contributions.json",
   activityData: "data/activity-data.json",
@@ -210,6 +212,33 @@ function validateLlmsTxt(text) {
   if (/<script/i.test(text)) fail("llms.txt contains a script element");
 }
 
+
+function validateSitemapIndex(text) {
+  ensureString(text, "sitemap");
+  if (!text.includes("<sitemapindex ") || !text.includes("</sitemapindex>")) {
+    fail("sitemap.xml must be a sitemap index");
+  }
+  const locs = [...text.matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/g)].map((match) => match[1]);
+  if (!locs.length) fail("sitemap.xml contains no child sitemaps");
+  for (const loc of locs) {
+    if (!loc.startsWith("https://mgifford.github.io/")) fail(`Sitemap child is outside the domain scope: ${loc}`);
+  }
+  if (!locs.includes("https://mgifford.github.io/atlas-sitemap.xml")) {
+    fail("sitemap.xml must reference atlas-sitemap.xml");
+  }
+}
+
+function validateAtlasSitemap(text) {
+  ensureString(text, "atlasSitemap");
+  if (!text.includes("<urlset ") || !text.includes("</urlset>")) fail("atlas-sitemap.xml must be a urlset");
+  const locs = [...text.matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/g)].map((match) => match[1]);
+  for (const loc of locs) {
+    if (!loc.startsWith("https://mgifford.github.io/")) fail(`Atlas sitemap URL is outside the domain scope: ${loc}`);
+  }
+  if (locs.length < 5) fail("atlas-sitemap.xml is missing public pages");
+  if (/<lastmod>/.test(text)) fail("atlas-sitemap.xml must not invent lastmod values");
+}
+
 function validateActivityCoverage(data, label) {
   if (!data.coverage || typeof data.coverage !== "object") fail(`Expected ${label}.coverage object`);
   ensureArray(data.coverage.sources, `${label}.coverage.sources`);
@@ -317,6 +346,8 @@ async function main() {
   const registry = await readJson(FILES.registry);
   const registryJsonLd = await readJson(FILES.registryJsonLd);
   const llmsTxt = await readFile(FILES.llmsTxt, "utf8");
+  const sitemap = await readFile(FILES.sitemap, "utf8");
+  const atlasSitemap = await readFile(FILES.atlasSitemap, "utf8");
 
   validateReposJson(repos);
   validateChangesJson(changes);
@@ -325,6 +356,8 @@ async function main() {
   validateRegistryJson(registry);
   validateRegistryJsonLd(registryJsonLd);
   validateLlmsTxt(llmsTxt);
+  validateSitemapIndex(sitemap);
+  validateAtlasSitemap(atlasSitemap);
 
   const activityIndex = await readJson(FILES.activityIndex);
   const contributions = await readJson(FILES.contributions);

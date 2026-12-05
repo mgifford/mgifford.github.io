@@ -33,9 +33,9 @@ crawled for this baseline; their status is `not-tested`.
 | Catalogue usable with JavaScript disabled | **pass** | 60 cards, filters hidden, source/site/README links present |
 | Owner-only markup absent from public HTML | **pass** | No owner panel, OAuth instructions, or owner token references in `index.html` |
 | Existing public URLs preserved | **pass** | `/`, four generated pages, `sitemap.xml`, reports unchanged |
-| Root sitemap valid XML | **pass** | 5 URLs, all Atlas pages |
-| Root sitemap covers project websites | **fail** | 0 of 206 live sites represented |
-| Project sitemap discovery | **not-tested** | No discovery or validation pipeline yet |
+| Root sitemap valid XML | **pass** | Sitemap index; Atlas urlset plus 2 verified project sitemaps |
+| Root sitemap covers project websites | **partial** | 2 of 206 declared live sites registered (OLN, OCC); others unverified |
+| Project sitemap discovery | **partial** | Explicit verified registry; no automatic discovery/validation yet |
 | `projects.json` / `projects.jsonld` | **pass (unverified URLs)** | 350 registry records, 206 website links marked `unverified`; JSON-LD covers the 60 visible cards |
 | `llms.txt` | **pass** | Compact index linking to the catalogue, registry, activity and 15 featured projects |
 | Project metadata convention | **draft** | Schema v0.1.0 and example added; no repository has adopted it yet |
@@ -55,7 +55,7 @@ crawled for this baseline; their status is `not-tested`.
 | Stale-data behaviour | **fixed in Phase 1** | Browser ranges now end at `data.window.end` and disclose the snapshot end |
 | Merge attribution | **fail** | 1,100 merged PR events credit the author, not the merger |
 | Partial-source disclosure | **fail** | Some release/workflow failures can be reported as `ok` |
-| Automated tests | **pass** | 354/354 pass after anchoring ranges to the snapshot |
+| Automated tests | **pass** | 359/359 pass after anchoring ranges to the snapshot |
 
 ## Reproduction
 

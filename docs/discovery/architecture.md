@@ -152,12 +152,13 @@ Relationships and OLN cross-references use the URI, not the repository name.
 
 ### Sitemap model
 
-- `/sitemap.xml` becomes a sitemap index.
+- `/sitemap.xml` is a sitemap index (implemented).
 - `/atlas-sitemap.xml` lists Atlas pages (activity, contributions, workstreams,
-  reports, thematic pages).
-- Each verified project may contribute `/project-sitemap.xml` or an external
-  sitemap URL recorded in the registry. Only verified, canonical, public URLs
-  are included.
+  reports; thematic pages later).
+- Each verified project may contribute its sitemap through
+  `data/discovery/sitemaps.yml`. Only verified, in-scope, `urlset` sitemaps are
+  published; nested indexes and out-of-scope hosts are rejected. OLN and OCC are
+  registered initially.
 - The build preserves the last known valid project sitemap during temporary
   failures and marks it stale; it never fabricates `lastmod`.
 - Nested project sitemap indexes are flattened one level; unsupported nesting is

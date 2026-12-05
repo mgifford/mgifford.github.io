@@ -1,0 +1,21 @@
+# Explicit project sitemap registry.
+#
+# Only add a sitemap after verifying that it returns HTTP 200 and contains a
+# urlset (not another sitemap index). URLs must stay inside mgifford.github.io.
+# The build never guesses a project sitemap path and never crawls to discover one.
+schemaVersion: 1
+
+projects:
+  - project: mgifford/oln
+    sitemap: https://mgifford.github.io/oln/sitemap.xml
+    kind: urlset
+    verifiedAt: "2026-12-05"
+    status: verified
+    note: Open Learning Network knowledge pages.
+
+  - project: mgifford/occ
+    sitemap: https://mgifford.github.io/occ/sitemap.xml
+    kind: urlset
+    verifiedAt: "2026-12-05"
+    status: verified
+    note: Open Concept Catalogue architecture and assurance pages.

@@ -56,7 +56,7 @@ jobs:
       - name: Commit updates
         run: |
           screenshots_changed=false
-          if ! git diff --quiet -- data/generated/screenshots.json data/site-data.json index.html projects.json projects.jsonld llms.txt src/assets/screenshots; then
+          if ! git diff --quiet -- data/generated/screenshots.json data/site-data.json index.html projects.json projects.jsonld llms.txt sitemap.xml atlas-sitemap.xml src/assets/screenshots; then
             screenshots_changed=true
           fi
 
