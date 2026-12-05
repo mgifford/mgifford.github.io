@@ -61,6 +61,29 @@ contain “health”, so `q=health` does not match it.
   over one another.
 - The daily/weekly discovery jobs are defined but not yet observed on a schedule.
 
+## Scheduled discovery evidence
+
+Both discovery workflows were dispatched on `master` after the sitemap-scope and
+publish-race fixes:
+
+- Daily: https://github.com/mgifford/mgifford.github.io/actions/runs/47555393307
+- Weekly: https://github.com/mgifford/mgifford.github.io/actions/runs/47555396915
+- Daily commit: `dd95a23`
+- Weekly commit: `d9cb00a`
+- Pages build: `d9cb00a`, built at `2026-12-05T18:44:53Z`
+
+Audit result after the full weekly run:
+
+- 210 declared websites checked
+- 25 verified sitemaps
+- 152 missing
+- 15 invalid
+- 18 unavailable
+
+The deployed sitemap index now contains the Atlas sitemap plus seven project
+sitemaps: DigitalPolicies, dot-gov-scans, inclusive-emergency-readiness,
+o-hat-standalone, OCC, OLN and WCAG_by_Role.
+
 ## Remaining risks
 
 - Legacy branch deployment is not the explicitly preferred Actions deployment.

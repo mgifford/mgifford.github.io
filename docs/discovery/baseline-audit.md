@@ -34,8 +34,8 @@ crawled for this baseline; their status is `not-tested`.
 | Owner-only markup absent from public HTML | **pass** | No owner panel, OAuth instructions, or owner token references in `index.html` |
 | Existing public URLs preserved | **pass** | `/`, four generated pages, `sitemap.xml`, reports unchanged |
 | Root sitemap valid XML | **pass** | Sitemap index; Atlas urlset plus 2 verified project sitemaps |
-| Root sitemap covers project websites | **partial** | 2 of 206 declared live sites registered (OLN, OCC); others unverified |
-| Project sitemap discovery | **partial** | Explicit verified registry; no automatic discovery/validation yet |
+| Root sitemap covers project websites | **partial** | 25 verified project sitemaps across 210 declared sites; 7 in the deployed index |
+| Project sitemap discovery | **partial** | Automated conditional audit and weekly reconciliation; editorial registry still supplements it |
 | `projects.json` / `projects.jsonld` | **pass (unverified URLs)** | 350 registry records, 206 website links marked `unverified`; JSON-LD covers the 60 visible cards |
 | `llms.txt` | **pass** | Compact index linking to the catalogue, registry, activity and 15 featured projects |
 | Project metadata convention | **draft** | Schema v0.1.0 and example added; no repository has adopted it yet |
