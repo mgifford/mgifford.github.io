@@ -72,7 +72,8 @@ test("atlas sitemap contains the public pages and no fabricated lastmod", () => 
     "https://mgifford.github.io/activity.html",
     "https://mgifford.github.io/contributions.html",
     "https://mgifford.github.io/workstreams.html",
-    "https://mgifford.github.io/reports.html"
+    "https://mgifford.github.io/reports.html",
+    "https://mgifford.github.io/discovery/"
   ]) {
     assert.ok(xml.includes(`<loc>${loc}</loc>`), `missing ${loc}`);
   }

@@ -33,7 +33,7 @@ jobs:
 
       - name: Check generated artifacts are current
         run: |
-          git diff --exit-code -- index.html projects.json projects.jsonld llms.txt activity.html contributions.html workstreams.html reports.html sitemap.xml atlas-sitemap.xml reports data/site-data.json
+          git diff --exit-code -- index.html discovery projects.json projects.jsonld llms.txt activity.html contributions.html workstreams.html reports.html sitemap.xml atlas-sitemap.xml reports data/site-data.json
 
       - name: Validate generated data schema
         run: npm run validate:data

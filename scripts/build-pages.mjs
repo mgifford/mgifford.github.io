@@ -42,7 +42,8 @@ const PAGE_FILES = {
   activity: "activity.html",
   contributions: "contributions.html",
   workstreams: "workstreams.html",
-  reports: "reports.html"
+  reports: "reports.html",
+  discovery: "discovery/"
 };
 
 const NAV = [
@@ -50,7 +51,8 @@ const NAV = [
   { id: "activity", label: "Recent Activity", href: "activity.html" },
   { id: "contributions", label: "My Contributions", href: "contributions.html" },
   { id: "workstreams", label: "Workstreams", href: "workstreams.html" },
-  { id: "reports", label: "Reports", href: "reports.html" }
+  { id: "reports", label: "Reports", href: "reports.html" },
+  { id: "discovery", label: "Discovery", href: "discovery/" }
 ];
 
 async function readJson(path, fallback) {
@@ -120,7 +122,7 @@ function siteFooter(generatedAt, timeZone) {
 </footer>`;
 }
 
-function pageShell({ pageId, title, description, h1, lede, tools = "", body, generatedAt, timeZone }) {
+export function pageShell({ pageId, title, description, h1, lede, tools = "", body, generatedAt, timeZone }) {
   const canonical = `${SITE_URL}/${PAGE_FILES[pageId] || ""}`;
   return `<!doctype html>
 <html lang="en">

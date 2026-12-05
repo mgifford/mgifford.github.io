@@ -213,6 +213,7 @@ export function buildLlmsTxt(registry, data) {
     `- [Contribution evidence](${SITE_URL}/contributions.html)`,
     `- [Workstreams](${SITE_URL}/workstreams.html)`,
     `- [Activity reports](${SITE_URL}/reports.html)`,
+    `- [Discovery audit](${SITE_URL}/discovery/)`,
     "",
     "## Themes",
     ""

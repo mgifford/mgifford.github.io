@@ -35,6 +35,7 @@ The site has three goals:
   - scripts/build-catalog.mjs (static catalogue region in index.html)
   - scripts/build-pages.mjs
   - scripts/build-sitemap.mjs (sitemap index + Atlas urlset)
+  - scripts/build-discovery-report.mjs (discovery dashboard)
   - scripts/capture-pages-screenshots.mjs
 - Discovery design and metadata
   - docs/discovery/ (architecture, workflows, baseline audit, decisions)
@@ -58,6 +59,7 @@ The site has three goals:
   - reports/changes-latest.md
   - reports/activity/latest-week.md, latest-month.md
   - sitemap.xml (index) and atlas-sitemap.xml
+  - discovery/index.html and discovery/latest.json
 - Automation
   - .github/workflows/weekly-sync.yml
   - .github/workflows/monthly-screenshots.yml
@@ -167,6 +169,7 @@ npm run build:registry
 npm run build:catalog
 npm run build:pages
 npm run build:sitemap
+npm run build:discovery
 ```
 
 Rebuild merged frontend data and static pages:

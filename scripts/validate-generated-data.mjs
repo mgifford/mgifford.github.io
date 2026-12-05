@@ -13,6 +13,7 @@ const FILES = {
   llmsTxt: "llms.txt",
   sitemap: "sitemap.xml",
   atlasSitemap: "atlas-sitemap.xml",
+  discovery: "discovery/latest.json",
   activityIndex: "data/generated/activity/repository-index.json",
   contributions: "data/generated/activity/personal-contributions.json",
   activityData: "data/activity-data.json",
@@ -239,6 +240,27 @@ function validateAtlasSitemap(text) {
   if (/<lastmod>/.test(text)) fail("atlas-sitemap.xml must not invent lastmod values");
 }
 
+
+function validateDiscoveryJson(data) {
+  ensureString(data.schemaVersion, "discovery.schemaVersion");
+  ensureString(data.sourceSnapshotAt, "discovery.sourceSnapshotAt");
+  ensureArray(data.projects, "discovery.projects");
+  ensureNumber(data.summary?.projects, "discovery.summary.projects");
+  if (data.summary.projects !== data.projects.length) {
+    fail(`discovery.summary.projects (${data.summary.projects}) does not match projects length (${data.projects.length})`);
+  }
+  const statuses = new Set(["pass", "warning", "fail", "not-applicable", "not-tested", "unable-to-verify"]);
+  for (const [index, project] of data.projects.entries()) {
+    ensureString(project.repository, `discovery.projects[${index}].repository`);
+    if (!statuses.has(project.overall)) fail(`Invalid discovery overall status at ${index}`);
+    if (!project.checks || typeof project.checks !== "object") fail(`Missing discovery checks at ${index}`);
+    for (const [id, check] of Object.entries(project.checks)) {
+      if (!statuses.has(check.status)) fail(`Invalid discovery status at ${index}.${id}`);
+    }
+  }
+  if ("score" in data.summary) fail("Discovery report must not publish an aggregate score");
+}
+
 function validateActivityCoverage(data, label) {
   if (!data.coverage || typeof data.coverage !== "object") fail(`Expected ${label}.coverage object`);
   ensureArray(data.coverage.sources, `${label}.coverage.sources`);
@@ -348,6 +370,7 @@ async function main() {
   const llmsTxt = await readFile(FILES.llmsTxt, "utf8");
   const sitemap = await readFile(FILES.sitemap, "utf8");
   const atlasSitemap = await readFile(FILES.atlasSitemap, "utf8");
+  const discovery = await readJson(FILES.discovery);
 
   validateReposJson(repos);
   validateChangesJson(changes);
@@ -358,6 +381,7 @@ async function main() {
   validateLlmsTxt(llmsTxt);
   validateSitemapIndex(sitemap);
   validateAtlasSitemap(atlasSitemap);
+  validateDiscoveryJson(discovery);
 
   const activityIndex = await readJson(FILES.activityIndex);
   const contributions = await readJson(FILES.contributions);
@@ -377,6 +401,7 @@ async function main() {
   ensureSizeBudget(FILES.activityIndex, 2 * 1024 * 1024);
   ensureSizeBudget(FILES.registry, 4 * 1024 * 1024);
   ensureSizeBudget(FILES.registryJsonLd, 4 * 1024 * 1024);
+  ensureSizeBudget(FILES.discovery, 4 * 1024 * 1024);
 
   console.log(
     `Generated data schema checks passed (${activityData.events.length} recent + ${activityExtended.events.length} older events, ${

@@ -108,10 +108,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          if git diff --quiet -- data reports index.html projects.json projects.jsonld llms.txt activity.html contributions.html workstreams.html reports.html sitemap.xml atlas-sitemap.xml src/assets/screenshots; then
+          if git diff --quiet -- data reports index.html discovery projects.json projects.jsonld llms.txt activity.html contributions.html workstreams.html reports.html sitemap.xml atlas-sitemap.xml src/assets/screenshots; then
             echo "No generated changes to commit"
           else
-            git add data reports index.html projects.json projects.jsonld llms.txt activity.html contributions.html workstreams.html reports.html sitemap.xml atlas-sitemap.xml src/assets/screenshots
+            git add data reports index.html discovery projects.json projects.jsonld llms.txt activity.html contributions.html workstreams.html reports.html sitemap.xml atlas-sitemap.xml src/assets/screenshots
             git commit -m "chore: weekly activity and catalogue sync"
             git push
           fi
