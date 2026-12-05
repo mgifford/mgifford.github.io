@@ -88,7 +88,8 @@ o-hat-standalone, OCC, OLN and WCAG_by_Role.
 
 - Legacy branch deployment is not the explicitly preferred Actions deployment.
 - `https_enforced` is false at the Pages level.
-- The daily and weekly discovery workflows have not yet completed a production
-  run; their first scheduled results must be verified.
+- The daily and weekly discovery workflows completed manual production
+  dispatches successfully on 2026-12-05. Their scheduled cadence has not yet
+  been observed.
 - OCC's card is v0.2.0 with 14 tools while its live endpoint still exposes 8;
   this is an OCC deployment/card issue, not an Atlas publication failure.
