@@ -41,7 +41,8 @@ GitHub API
 - `/` catalogue, `/activity.html`, `/contributions.html`, `/workstreams.html`,
   `/reports.html`
 - `/sitemap.xml` (5 URLs, all Atlas pages)
-- `/.well-known/mcp.json` (OLN MCP discovery document)
+- `/.well-known/mcp.json` (OLN MCP discovery document, unchanged)
+- `/mcp/` static directory and `/.well-known/mcp-servers.json` (OLN + OCC links)
 - `/robots.txt` (domain-level, points at the sitemap)
 - `/reports/activity/latest-{week,month}.md`
 
@@ -249,7 +250,7 @@ Where a reliable content date is unavailable, omit `lastmod`.
 
 16. Typed relationship graph and accessible HTML.
 17. OLN cross-reference layer.
-18. MCP service registry and optional read-only Atlas MCP.
+18. ~~MCP service directory~~; optional read-only Atlas MCP remains future work.
 19. AEO evaluation fixtures and repository recommendation reports.
 20. Reusable adoption package for other GitHub users/organizations.
 

@@ -41,8 +41,8 @@ crawled for this baseline; their status is `not-tested`.
 | Project metadata convention | **draft** | Schema v0.1.0 and example added; no repository has adopted it yet |
 | Structured data (JSON-LD) | **partial** | Embedded `CollectionPage` + a 60-card graph matching visible content; no per-project HTML pages yet |
 | MCP discovery document present | **pass** | `/.well-known/mcp.json` describes the OLN read-only server |
-| Federated MCP registry | **fail** | No `mcp-servers.json` or `/mcp/` directory |
-| MCP endpoint reachability | **not-tested** | Live connection check not implemented |
+| MCP directory | **pass** | `/mcp/` and `/.well-known/mcp-servers.json` link the authoritative OLN and OCC cards |
+| MCP endpoint reachability | **partial** | OCC initialized and returned 8 tools; OLN endpoint not re-checked in this baseline |
 | Project relationships | **fail** | Workstreams group projects; no typed relationships |
 | Thematic landing pages | **fail** | 5 theme labels, no pages or editorial introductions |
 | Meaningful descriptions | **warning** | 29 repositories have no description; 41 READMEs need attention |

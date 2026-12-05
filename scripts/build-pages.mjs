@@ -61,7 +61,8 @@ const NAV = [
   { id: "contributions", label: "My Contributions", href: "contributions.html" },
   { id: "workstreams", label: "Workstreams", href: "workstreams.html" },
   { id: "reports", label: "Reports", href: "reports.html" },
-  { id: "discovery", label: "Discovery", href: "discovery/" }
+  { id: "discovery", label: "Discovery", href: "discovery/" },
+  { id: "mcp", label: "MCP", href: "mcp/" }
 ];
 
 async function readJson(path, fallback) {
@@ -127,7 +128,7 @@ ${items}
 function siteFooter(generatedAt, timeZone) {
   return `<footer class="site-footer">
   <p>Project Atlas is a static catalogue of public GitHub work. Activity is collected from public GitHub data; private repositories and authenticated-only signals are never published.</p>
-  <p class="muted">Activity data generated ${escapeHtml(generatedAt ? formatLocalDateTime(generatedAt, timeZone) : "not yet generated")} · Reporting time zone: ${escapeHtml(timeZone)} · <a href="https://github.com/mgifford/mgifford.github.io">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  <p class="muted">Activity data generated ${escapeHtml(generatedAt ? formatLocalDateTime(generatedAt, timeZone) : "not yet generated")} · Reporting time zone: ${escapeHtml(timeZone)} · <a href="mcp/">MCP servers<span class="visually-hidden"> (static directory)</span></a> · <a href="https://github.com/mgifford/mgifford.github.io">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a></p>
 </footer>`;
 }
 

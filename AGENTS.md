@@ -36,6 +36,7 @@ The site has three goals:
   - scripts/build-pages.mjs
   - scripts/build-sitemap.mjs (sitemap index + Atlas urlset)
   - scripts/build-discovery-report.mjs (discovery dashboard)
+  - scripts/build-mcp-directory.mjs (static /mcp/ directory)
   - scripts/capture-pages-screenshots.mjs
 - Discovery design and metadata
   - docs/discovery/ (architecture, workflows, baseline audit, decisions)
@@ -60,6 +61,7 @@ The site has three goals:
   - reports/activity/current-pay-period.md, previous-pay-period.md
   - sitemap.xml (index) and atlas-sitemap.xml
   - discovery/index.html and discovery/latest.json
+  - mcp/index.html and .well-known/mcp-servers.json
 - Automation
   - .github/workflows/weekly-sync.yml
   - .github/workflows/semi-monthly-reports.yml
@@ -172,6 +174,7 @@ npm run build:registry
 npm run build:catalog
 npm run build:pages
 npm run build:sitemap
+npm run build:mcp
 npm run build:discovery
 ```
 
