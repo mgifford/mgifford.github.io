@@ -6,15 +6,16 @@ Last verified: 2026-12-05.
 
 Verified through the GitHub Pages API:
 
-- `build_type`: **legacy** (branch deployment)
-- `source`: **master**, path **/**
+- `build_type`: **workflow** (GitHub Actions artifact deployment)
+- source branch metadata remains `master` /**
 - status: **built**
 - custom domain: none
-- HTTPS enforcement: not enabled at the Pages level
+- HTTPS enforcement: not enabled; GitHub reports “The certificate does not exist yet”
 
-This is not the Actions-based Pages deployment mechanism. The current branch
-deployment is working and was verified end to end, but migrating to the explicit
-`actions/deploy-pages` flow remains an open operational task.
+Deployment uses `.github/workflows/pages.yml` with `actions/upload-pages-artifact`
+and `actions/deploy-pages`. It triggers on push to `master`, manual dispatch, and
+successful completion of every publishing workflow, so `GITHUB_TOKEN` commits
+still deploy.
 
 ## End-to-end refresh
 
@@ -61,6 +62,13 @@ contain “health”, so `q=health` does not match it.
   over one another.
 - The daily/weekly discovery jobs are defined but not yet observed on a schedule.
 
+## Actions deployment evidence
+
+- Pages workflow: https://github.com/mgifford/mgifford.github.io/actions/runs/47556758588
+- Daily discovery → Pages chain: https://github.com/mgifford/mgifford.github.io/actions/runs/47556908875 → https://github.com/mgifford/mgifford.github.io/actions/runs/47556936602
+- Artifact deployment excludes tests, scripts, workflows, `node_modules`, and git metadata.
+- Verified live: `/tests/accessibility.test.mjs`, `/scripts/audit-discovery.mjs` and `/package.json` return **404**; `/`, `/mcp/`, `/.well-known/mcp.json`, `projects.json`, sitemap, discovery and brand assets return **200**.
+
 ## Scheduled discovery evidence
 
 Both discovery workflows were dispatched on `master` after the sitemap-scope and
@@ -86,8 +94,8 @@ o-hat-standalone, OCC, OLN and WCAG_by_Role.
 
 ## Remaining risks
 
-- Legacy branch deployment is not the explicitly preferred Actions deployment.
-- `https_enforced` is false at the Pages level.
+- `https_enforced` is false; the Pages API rejected enabling it with “The certificate does not exist yet”. Recheck after certificate provisioning.
+- The first natural scheduled run has not occurred; the chain was verified by manual dispatch.
 - The daily and weekly discovery workflows completed manual production
   dispatches successfully on 2026-12-05. Their scheduled cadence has not yet
   been observed.
