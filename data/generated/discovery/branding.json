@@ -1,0 +1,812 @@
+{
+  "schemaVersion": 1,
+  "cursor": 12,
+  "projects": {
+    "mgifford/ACCESSIBILITY.md": {
+      "website": "https://mgifford.github.io/ACCESSIBILITY.md",
+      "checkedAt": "2026-12-05T19:20:09.051Z",
+      "checks": {
+        "homepage": {
+          "status": "pass",
+          "evidence": "Homepage returned HTML.",
+          "url": "https://mgifford.github.io/ACCESSIBILITY.md/"
+        },
+        "favicon": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "faviconFallback": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "socialImage": {
+          "status": "pass",
+          "evidence": "HTTP image response and dimensions verified.",
+          "url": "https://mgifford.github.io/ACCESSIBILITY.md/assets/images/social-preview.png",
+          "mime": "image/png",
+          "bytes": 40143,
+          "dimensions": [
+            1200,
+            630
+          ]
+        },
+        "socialAlt": {
+          "status": "pass",
+          "evidence": "Open Graph image alternative text is present."
+        },
+        "socialCard": {
+          "status": "pass",
+          "evidence": "Large image card declared."
+        },
+        "socialDimensions": {
+          "status": "pass",
+          "evidence": "Declared dimensions match image header."
+        }
+      }
+    },
+    "mgifford/AirScript": {
+      "website": "https://mgifford.github.io/AirScript/",
+      "checkedAt": "2026-12-05T19:20:09.051Z",
+      "checks": {
+        "homepage": {
+          "status": "pass",
+          "evidence": "Homepage returned HTML.",
+          "url": "https://mgifford.github.io/AirScript/"
+        },
+        "favicon": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "faviconFallback": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "socialImage": {
+          "status": "warning",
+          "evidence": "No declared social image."
+        },
+        "socialAlt": {
+          "status": "warning",
+          "evidence": "Missing Open Graph image alternative text."
+        },
+        "socialCard": {
+          "status": "warning",
+          "evidence": "No summary_large_image card declared."
+        },
+        "socialDimensions": {
+          "status": "warning",
+          "evidence": "Missing declared Open Graph width or height."
+        }
+      }
+    },
+    "mgifford/CKEditor5-A11yFirst": {
+      "website": "https://mgifford.github.io/CKEditor5-A11yFirst/",
+      "checkedAt": "2026-12-05T19:20:09.051Z",
+      "checks": {
+        "homepage": {
+          "status": "pass",
+          "evidence": "Homepage returned HTML.",
+          "url": "https://mgifford.github.io/CKEditor5-A11yFirst/"
+        },
+        "favicon": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "faviconFallback": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "socialImage": {
+          "status": "warning",
+          "evidence": "No declared social image."
+        },
+        "socialAlt": {
+          "status": "warning",
+          "evidence": "Missing Open Graph image alternative text."
+        },
+        "socialCard": {
+          "status": "warning",
+          "evidence": "No summary_large_image card declared."
+        },
+        "socialDimensions": {
+          "status": "warning",
+          "evidence": "Missing declared Open Graph width or height."
+        }
+      }
+    },
+    "mgifford/Containers-Hamlet": {
+      "website": "https://mgifford.github.io/Containers-Hamlet/",
+      "checkedAt": "2026-12-05T19:20:09.051Z",
+      "checks": {
+        "homepage": {
+          "status": "pass",
+          "evidence": "Homepage returned HTML.",
+          "url": "https://mgifford.github.io/Containers-Hamlet/"
+        },
+        "favicon": {
+          "status": "pass",
+          "evidence": "HTTP image response and dimensions verified.",
+          "url": "https://mgifford.github.io/Containers-Hamlet/assets/favicon.svg",
+          "mime": "image/svg+xml",
+          "bytes": 278,
+          "dimensions": [
+            64,
+            64
+          ]
+        },
+        "faviconFallback": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "socialImage": {
+          "status": "warning",
+          "evidence": "No declared social image."
+        },
+        "socialAlt": {
+          "status": "warning",
+          "evidence": "Missing Open Graph image alternative text."
+        },
+        "socialCard": {
+          "status": "warning",
+          "evidence": "No summary_large_image card declared."
+        },
+        "socialDimensions": {
+          "status": "warning",
+          "evidence": "Missing declared Open Graph width or height."
+        }
+      }
+    },
+    "mgifford/daily-dap": {
+      "website": "https://mgifford.github.io/daily-dap/",
+      "checkedAt": "2026-12-05T19:20:09.051Z",
+      "checks": {
+        "homepage": {
+          "status": "pass",
+          "evidence": "Homepage returned HTML.",
+          "url": "https://mgifford.github.io/daily-dap/"
+        },
+        "favicon": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "faviconFallback": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "socialImage": {
+          "status": "warning",
+          "evidence": "No declared social image."
+        },
+        "socialAlt": {
+          "status": "warning",
+          "evidence": "Missing Open Graph image alternative text."
+        },
+        "socialCard": {
+          "status": "warning",
+          "evidence": "No summary_large_image card declared."
+        },
+        "socialDimensions": {
+          "status": "warning",
+          "evidence": "Missing declared Open Graph width or height."
+        }
+      }
+    },
+    "mgifford/DigitalPolicies": {
+      "website": "https://mgifford.github.io/DigitalPolicies/",
+      "checkedAt": "2026-12-05T19:20:09.051Z",
+      "checks": {
+        "homepage": {
+          "status": "pass",
+          "evidence": "Homepage returned HTML.",
+          "url": "https://mgifford.github.io/DigitalPolicies/"
+        },
+        "favicon": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "faviconFallback": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "socialImage": {
+          "status": "warning",
+          "evidence": "No declared social image."
+        },
+        "socialAlt": {
+          "status": "pass",
+          "evidence": "Open Graph image alternative text is present."
+        },
+        "socialCard": {
+          "status": "warning",
+          "evidence": "No summary_large_image card declared."
+        },
+        "socialDimensions": {
+          "status": "unable-to-verify",
+          "evidence": "Cannot compare declared dimensions to the image."
+        }
+      }
+    },
+    "mgifford/drupal-core-lab": {
+      "website": "https://mgifford.github.io/drupal-core-lab/",
+      "checkedAt": "2026-12-05T19:20:09.051Z",
+      "checks": {
+        "homepage": {
+          "status": "pass",
+          "evidence": "Homepage returned HTML.",
+          "url": "https://mgifford.github.io/drupal-core-lab/"
+        },
+        "favicon": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "faviconFallback": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "socialImage": {
+          "status": "warning",
+          "evidence": "No declared social image."
+        },
+        "socialAlt": {
+          "status": "warning",
+          "evidence": "Missing Open Graph image alternative text."
+        },
+        "socialCard": {
+          "status": "warning",
+          "evidence": "No summary_large_image card declared."
+        },
+        "socialDimensions": {
+          "status": "warning",
+          "evidence": "Missing declared Open Graph width or height."
+        }
+      }
+    },
+    "mgifford/Drupal-docs": {
+      "website": "https://mgifford.github.io/Drupal-docs/",
+      "checkedAt": "2026-12-05T19:20:09.051Z",
+      "checks": {
+        "homepage": {
+          "status": "pass",
+          "evidence": "Homepage returned HTML.",
+          "url": "https://mgifford.github.io/Drupal-docs/"
+        },
+        "favicon": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "faviconFallback": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "socialImage": {
+          "status": "warning",
+          "evidence": "No declared social image."
+        },
+        "socialAlt": {
+          "status": "warning",
+          "evidence": "Missing Open Graph image alternative text."
+        },
+        "socialCard": {
+          "status": "warning",
+          "evidence": "No summary_large_image card declared."
+        },
+        "socialDimensions": {
+          "status": "warning",
+          "evidence": "Missing declared Open Graph width or height."
+        }
+      }
+    },
+    "mgifford/EchoDeMontolieu": {
+      "website": "https://mgifford.github.io/EchoDeMontolieu/",
+      "checkedAt": "2026-12-05T19:20:09.051Z",
+      "checks": {
+        "homepage": {
+          "status": "pass",
+          "evidence": "Homepage returned HTML.",
+          "url": "https://mgifford.github.io/EchoDeMontolieu/"
+        },
+        "favicon": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "faviconFallback": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "socialImage": {
+          "status": "warning",
+          "evidence": "No declared social image."
+        },
+        "socialAlt": {
+          "status": "warning",
+          "evidence": "Missing Open Graph image alternative text."
+        },
+        "socialCard": {
+          "status": "warning",
+          "evidence": "No summary_large_image card declared."
+        },
+        "socialDimensions": {
+          "status": "warning",
+          "evidence": "Missing declared Open Graph width or height."
+        }
+      }
+    },
+    "mgifford/EchoLocate": {
+      "website": "https://mgifford.github.io/EchoLocate/",
+      "checkedAt": "2026-12-05T19:20:09.051Z",
+      "checks": {
+        "homepage": {
+          "status": "pass",
+          "evidence": "Homepage returned HTML.",
+          "url": "https://mgifford.github.io/EchoLocate/"
+        },
+        "favicon": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "faviconFallback": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "socialImage": {
+          "status": "warning",
+          "evidence": "No declared social image."
+        },
+        "socialAlt": {
+          "status": "warning",
+          "evidence": "Missing Open Graph image alternative text."
+        },
+        "socialCard": {
+          "status": "warning",
+          "evidence": "No summary_large_image card declared."
+        },
+        "socialDimensions": {
+          "status": "warning",
+          "evidence": "Missing declared Open Graph width or height."
+        }
+      }
+    },
+    "mgifford/EHRCON25-Barcelona": {
+      "website": "https://mgifford.github.io/EHRCON25-Barcelona/",
+      "checkedAt": "2026-12-05T19:20:09.051Z",
+      "checks": {
+        "homepage": {
+          "status": "pass",
+          "evidence": "Homepage returned HTML.",
+          "url": "https://mgifford.github.io/EHRCON25-Barcelona/"
+        },
+        "favicon": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "faviconFallback": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "socialImage": {
+          "status": "warning",
+          "evidence": "No declared social image."
+        },
+        "socialAlt": {
+          "status": "warning",
+          "evidence": "Missing Open Graph image alternative text."
+        },
+        "socialCard": {
+          "status": "warning",
+          "evidence": "No summary_large_image card declared."
+        },
+        "socialDimensions": {
+          "status": "warning",
+          "evidence": "Missing declared Open Graph width or height."
+        }
+      }
+    },
+    "mgifford/FASTER": {
+      "website": "https://mgifford.github.io/FASTER/",
+      "checkedAt": "2026-12-05T19:20:09.051Z",
+      "checks": {
+        "homepage": {
+          "status": "pass",
+          "evidence": "Homepage returned HTML.",
+          "url": "https://mgifford.github.io/FASTER/"
+        },
+        "favicon": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "faviconFallback": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "socialImage": {
+          "status": "warning",
+          "evidence": "No declared social image."
+        },
+        "socialAlt": {
+          "status": "warning",
+          "evidence": "Missing Open Graph image alternative text."
+        },
+        "socialCard": {
+          "status": "warning",
+          "evidence": "No summary_large_image card declared."
+        },
+        "socialDimensions": {
+          "status": "warning",
+          "evidence": "Missing declared Open Graph width or height."
+        }
+      }
+    },
+    "mgifford/FerroEHR": {
+      "website": "https://mgifford.github.io/FerroEHR/",
+      "checkedAt": "2026-12-05T19:20:09.051Z",
+      "checks": {
+        "homepage": {
+          "status": "pass",
+          "evidence": "Homepage returned HTML.",
+          "url": "https://mgifford.github.io/FerroEHR/"
+        },
+        "favicon": {
+          "status": "pass",
+          "evidence": "HTTP image response and dimensions verified.",
+          "url": "https://mgifford.github.io/FerroEHR/assets/logo-mark.svg",
+          "mime": "image/svg+xml",
+          "bytes": 1248,
+          "dimensions": [
+            64,
+            64
+          ]
+        },
+        "faviconFallback": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "socialImage": {
+          "status": "not-tested",
+          "evidence": "Asset is outside the audit host.",
+          "url": "https://ferroehr.eu/assets/social-card.png"
+        },
+        "socialAlt": {
+          "status": "pass",
+          "evidence": "Open Graph image alternative text is present."
+        },
+        "socialCard": {
+          "status": "pass",
+          "evidence": "Large image card declared."
+        },
+        "socialDimensions": {
+          "status": "unable-to-verify",
+          "evidence": "Cannot compare declared dimensions to the image."
+        }
+      }
+    },
+    "mgifford/FOSDEM-website": {
+      "website": "https://mgifford.github.io/FOSDEM-website/",
+      "checkedAt": "2026-12-05T19:20:09.051Z",
+      "checks": {
+        "homepage": {
+          "status": "pass",
+          "evidence": "Homepage returned HTML.",
+          "url": "https://mgifford.github.io/FOSDEM-website/"
+        },
+        "favicon": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "faviconFallback": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "socialImage": {
+          "status": "warning",
+          "evidence": "No declared social image."
+        },
+        "socialAlt": {
+          "status": "warning",
+          "evidence": "Missing Open Graph image alternative text."
+        },
+        "socialCard": {
+          "status": "warning",
+          "evidence": "No summary_large_image card declared."
+        },
+        "socialDimensions": {
+          "status": "warning",
+          "evidence": "Missing declared Open Graph width or height."
+        }
+      }
+    },
+    "mgifford/mgifford.github.io": {
+      "website": "https://mgifford.github.io/",
+      "checkedAt": "2026-12-05T19:20:09.051Z",
+      "checks": {
+        "homepage": {
+          "status": "pass",
+          "evidence": "Homepage returned HTML.",
+          "url": "https://mgifford.github.io/"
+        },
+        "favicon": {
+          "status": "pass",
+          "evidence": "HTTP image response and dimensions verified.",
+          "url": "https://mgifford.github.io/brand/favicon.svg",
+          "mime": "image/svg+xml",
+          "bytes": 477,
+          "dimensions": [
+            64,
+            64
+          ]
+        },
+        "faviconFallback": {
+          "status": "pass",
+          "evidence": "HTTP image response and dimensions verified.",
+          "url": "https://mgifford.github.io/brand/favicon.ico",
+          "mime": "image/vnd.microsoft.icon",
+          "bytes": 11348,
+          "dimensions": [
+            16,
+            16
+          ]
+        },
+        "socialImage": {
+          "status": "pass",
+          "evidence": "HTTP image response and dimensions verified.",
+          "url": "https://mgifford.github.io/brand/social.png",
+          "mime": "image/png",
+          "bytes": 41251,
+          "dimensions": [
+            1200,
+            630
+          ]
+        },
+        "socialAlt": {
+          "status": "pass",
+          "evidence": "Open Graph image alternative text is present."
+        },
+        "socialCard": {
+          "status": "pass",
+          "evidence": "Large image card declared."
+        },
+        "socialDimensions": {
+          "status": "pass",
+          "evidence": "Declared dimensions match image header."
+        }
+      }
+    },
+    "mgifford/occ": {
+      "website": "https://mgifford.github.io/occ/",
+      "checkedAt": "2026-12-05T19:20:09.051Z",
+      "checks": {
+        "homepage": {
+          "status": "pass",
+          "evidence": "Homepage returned HTML.",
+          "url": "https://mgifford.github.io/occ/"
+        },
+        "favicon": {
+          "status": "pass",
+          "evidence": "HTTP image response and dimensions verified.",
+          "url": "https://mgifford.github.io/occ/brand/favicon.svg",
+          "mime": "image/svg+xml",
+          "bytes": 508,
+          "dimensions": [
+            64,
+            64
+          ]
+        },
+        "faviconFallback": {
+          "status": "pass",
+          "evidence": "HTTP image response and dimensions verified.",
+          "url": "https://mgifford.github.io/occ/brand/favicon.ico",
+          "mime": "image/vnd.microsoft.icon",
+          "bytes": 9458,
+          "dimensions": [
+            16,
+            16
+          ]
+        },
+        "socialImage": {
+          "status": "pass",
+          "evidence": "HTTP image response and dimensions verified.",
+          "url": "https://mgifford.github.io/occ/brand/social.png",
+          "mime": "image/png",
+          "bytes": 39468,
+          "dimensions": [
+            1200,
+            630
+          ]
+        },
+        "socialAlt": {
+          "status": "pass",
+          "evidence": "Open Graph image alternative text is present."
+        },
+        "socialCard": {
+          "status": "pass",
+          "evidence": "Large image card declared."
+        },
+        "socialDimensions": {
+          "status": "pass",
+          "evidence": "Declared dimensions match image header."
+        }
+      }
+    },
+    "mgifford/oln": {
+      "website": "https://mgifford.github.io/oln/",
+      "checkedAt": "2026-12-05T19:20:09.051Z",
+      "checks": {
+        "homepage": {
+          "status": "pass",
+          "evidence": "Homepage returned HTML.",
+          "url": "https://mgifford.github.io/oln/"
+        },
+        "favicon": {
+          "status": "pass",
+          "evidence": "HTTP image response and dimensions verified.",
+          "url": "https://mgifford.github.io/oln/brand/favicon.svg",
+          "mime": "image/svg+xml",
+          "bytes": 636,
+          "dimensions": [
+            64,
+            64
+          ]
+        },
+        "faviconFallback": {
+          "status": "pass",
+          "evidence": "HTTP image response and dimensions verified.",
+          "url": "https://mgifford.github.io/oln/brand/favicon.ico",
+          "mime": "image/vnd.microsoft.icon",
+          "bytes": 9349,
+          "dimensions": [
+            16,
+            16
+          ]
+        },
+        "socialImage": {
+          "status": "pass",
+          "evidence": "HTTP image response and dimensions verified.",
+          "url": "https://mgifford.github.io/oln/brand/social.png",
+          "mime": "image/png",
+          "bytes": 45463,
+          "dimensions": [
+            1200,
+            630
+          ]
+        },
+        "socialAlt": {
+          "status": "pass",
+          "evidence": "Open Graph image alternative text is present."
+        },
+        "socialCard": {
+          "status": "pass",
+          "evidence": "Large image card declared."
+        },
+        "socialDimensions": {
+          "status": "pass",
+          "evidence": "Declared dimensions match image header."
+        }
+      }
+    },
+    "mgifford/open-scans": {
+      "website": "https://mgifford.github.io/open-scans/",
+      "checkedAt": "2026-12-05T19:20:09.051Z",
+      "checks": {
+        "homepage": {
+          "status": "pass",
+          "evidence": "Homepage returned HTML.",
+          "url": "https://mgifford.github.io/open-scans/"
+        },
+        "favicon": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "faviconFallback": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "socialImage": {
+          "status": "warning",
+          "evidence": "Use a PNG or JPEG for broad social preview compatibility.",
+          "url": "https://mgifford.github.io/open-scans/social-preview.svg",
+          "mime": "image/svg+xml",
+          "bytes": 3232,
+          "dimensions": [
+            1200,
+            630
+          ]
+        },
+        "socialAlt": {
+          "status": "pass",
+          "evidence": "Open Graph image alternative text is present."
+        },
+        "socialCard": {
+          "status": "warning",
+          "evidence": "No summary_large_image card declared."
+        },
+        "socialDimensions": {
+          "status": "pass",
+          "evidence": "Declared dimensions match image header."
+        }
+      }
+    },
+    "mgifford/sunclipse": {
+      "website": "https://mgifford.github.io/sunclipse/",
+      "checkedAt": "2026-12-05T19:20:09.051Z",
+      "checks": {
+        "homepage": {
+          "status": "pass",
+          "evidence": "Homepage returned HTML.",
+          "url": "https://mgifford.github.io/sunclipse/"
+        },
+        "favicon": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "faviconFallback": {
+          "status": "warning",
+          "evidence": "No declared favicon."
+        },
+        "socialImage": {
+          "status": "warning",
+          "evidence": "No declared social image."
+        },
+        "socialAlt": {
+          "status": "warning",
+          "evidence": "Missing Open Graph image alternative text."
+        },
+        "socialCard": {
+          "status": "warning",
+          "evidence": "No summary_large_image card declared."
+        },
+        "socialDimensions": {
+          "status": "warning",
+          "evidence": "Missing declared Open Graph width or height."
+        }
+      }
+    },
+    "mgifford/vital-core": {
+      "website": "https://mgifford.github.io/vital-core/",
+      "checkedAt": "2026-12-05T19:20:09.051Z",
+      "checks": {
+        "homepage": {
+          "status": "pass",
+          "evidence": "Homepage returned HTML.",
+          "url": "https://mgifford.github.io/vital-core/"
+        },
+        "favicon": {
+          "status": "pass",
+          "evidence": "HTTP image response and dimensions verified.",
+          "url": "https://mgifford.github.io/vital-core/favicon.svg",
+          "mime": "image/svg+xml",
+          "bytes": 351,
+          "dimensions": [
+            64,
+            64
+          ]
+        },
+        "faviconFallback": {
+          "status": "pass",
+          "evidence": "HTTP image response and dimensions verified.",
+          "url": "https://mgifford.github.io/vital-core/favicon.png",
+          "mime": "image/png",
+          "bytes": 1447,
+          "dimensions": [
+            64,
+            64
+          ]
+        },
+        "socialImage": {
+          "status": "warning",
+          "evidence": "No declared social image."
+        },
+        "socialAlt": {
+          "status": "warning",
+          "evidence": "Missing Open Graph image alternative text."
+        },
+        "socialCard": {
+          "status": "warning",
+          "evidence": "No summary_large_image card declared."
+        },
+        "socialDimensions": {
+          "status": "warning",
+          "evidence": "Missing declared Open Graph width or height."
+        }
+      }
+    }
+  }
+}

@@ -64,6 +64,9 @@ jobs:
             npm run discovery:audit
           fi
 
+      - name: Audit project branding (bounded rotation)
+        run: npm run discovery:branding
+
       - name: Rebuild sitemap and discovery report
         run: |
           npm run build:sitemap

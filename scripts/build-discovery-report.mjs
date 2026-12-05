@@ -10,6 +10,7 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import yaml from "js-yaml";
 
+import { brandingSummary } from "./audit-branding.mjs";
 import { pageShell } from "./build-pages.mjs";
 import { liveUrlFor } from "./build-catalog.mjs";
 import { escapeHtml, externalLink } from "../src/render.mjs";
@@ -105,7 +106,7 @@ function countStatuses(checks) {
   return counts;
 }
 
-export function buildDiscoveryReport(data, registry, sitemapConfig, { catalogueCards = 0 } = {}) {
+export function buildDiscoveryReport(data, registry, sitemapConfig, { catalogueCards = 0, brandingState = {} } = {}) {
   const owner = data.owner || "mgifford";
   const registeredProjects = new Set(
     (sitemapConfig?.projects || []).filter((entry) => entry.status === "verified").map((entry) => entry.project)
@@ -198,7 +199,7 @@ export function buildDiscoveryReport(data, registry, sitemapConfig, { catalogueC
     schemaVersion: "0.1.0",
     sourceSnapshotAt,
     methodology:
-      "Local, deterministic checks over the curated repository snapshot, projects.json and the explicit sitemap registry. No external URL, MCP or accessibility audit is claimed.",
+      "Local, deterministic checks over the curated repository snapshot, projects.json and the explicit sitemap registry. Separate branding evidence is reported from bounded homepage checks when available; no general external URL, MCP or accessibility audit is claimed.",
     summary: {
       projects: projects.length,
       withWebsite: websiteCount,
@@ -208,6 +209,7 @@ export function buildDiscoveryReport(data, registry, sitemapConfig, { catalogueC
       checkStatus: statusCounts
     },
     siteChecks,
+    branding: Object.entries(brandingState.projects || {}).map(([repository, record]) => ({ repository, ...brandingSummary(record), ...record })),
     projects,
     limitations: [
       "Website links are declarations from the repository snapshot and are not HTTP-verified.",
@@ -247,6 +249,13 @@ export function renderDiscoveryHtml(report, { generatedAt, timeZone }) {
   const capped = report.projects.filter((project) => project.overall === "warning" || project.overall === "fail").length;
   const shown = Math.min(150, capped);
 
+  const branding = report.branding || [];
+  const brandingRows = branding.map(record => `<tr><th scope="row">${escapeHtml(record.repository)}</th><td>${statusCell(record.status)}</td><td>${escapeHtml(record.checkedAt || "Unknown")}</td><td>${escapeHtml(record.evidence)}</td></tr>`).join("\n");
+  const brandingSection = `<section class="atlas-section" aria-labelledby="branding-heading">
+  <h2 id="branding-heading">Branding and social previews</h2>
+  <p>${branding.length} homepage branding records. Checks are restricted to the mgifford.github.io host; external sites and unchecked projects are not verified. See <a href="latest.json">the complete JSON report</a> for individual checks, dimensions and MIME types.</p>
+  <div class="table-wrap"><table class="data-table"><caption>Latest observed homepage branding evidence, not a search ranking or accessibility certification.</caption><thead><tr><th scope="col">Project</th><th scope="col">Result</th><th scope="col">Checked (UTC)</th><th scope="col">Evidence or action</th></tr></thead><tbody>${brandingRows || '<tr><td colspan="4">No branding checks have run.</td></tr>'}</tbody></table></div>
+</section>`;
   const body = `<section class="atlas-section" aria-labelledby="discovery-summary-heading">
   <h2 id="discovery-summary-heading">Summary</h2>
   <dl class="discovery-summary">
@@ -257,7 +266,7 @@ export function renderDiscoveryHtml(report, { generatedAt, timeZone }) {
     <div><dt>Project records passing</dt><dd>${summary.projectStatus.pass || 0}</dd></div>
     <div><dt>Project records with warnings</dt><dd>${summary.projectStatus.warning || 0}</dd></div>
   </dl>
-  <p class="muted">Snapshot: ${escapeHtml(formatLocalDateTime(report.sourceSnapshotAt, timeZone))}. This is a local audit, not a ranking or a conformance claim.</p>
+  <p class="muted">Snapshot: ${escapeHtml(formatLocalDateTime(report.sourceSnapshotAt, timeZone))}. Catalogue snapshot; branding checks have their own observation dates. Not a ranking or conformance claim.</p>
 </section>
 <section class="atlas-section" aria-labelledby="discovery-site-checks-heading">
   <h2 id="discovery-site-checks-heading">Site and infrastructure checks</h2>
@@ -284,14 +293,15 @@ ${projectRows(report.projects) || '<tr><td colspan="5">No project warnings recor
     </table>
   </div>
 </section>
+${brandingSection}
 <section class="atlas-section" aria-labelledby="discovery-method-heading">
   <h2 id="discovery-method-heading">Method and limitations</h2>
   <p>${escapeHtml(report.methodology)}</p>
   <h3>Status meanings</h3>
   <ul>
-    <li><strong>Pass</strong>: supported by local evidence.</li>
+    <li><strong>Pass</strong>: supported by the recorded evidence.</li>
     <li><strong>Warning</strong>: an actionable gap, not a failure of the project.</li>
-    <li><strong>Fail</strong>: the local evidence is missing or invalid.</li>
+    <li><strong>Fail</strong>: the checked evidence is invalid or a referenced resource is missing.</li>
     <li><strong>Not applicable</strong>: the check does not apply.</li>
     <li><strong>Not tested</strong>: no bounded check has run.</li>
     <li><strong>Unable to verify</strong>: a check ran but the result is inconclusive.</li>
@@ -321,7 +331,10 @@ export async function buildDiscoveryReportFiles() {
   const indexHtml = await readFile("index.html", "utf8");
   const catalogueCards = (indexHtml.match(/<article class="card"/g) || []).length;
   const timeZone = data.activity?.timezone || "America/Toronto";
-  const report = buildDiscoveryReport(data, registry, sitemapConfig, { catalogueCards });
+  let brandingState = {};
+  try { brandingState = JSON.parse(await readFile("data/generated/discovery/branding.json", "utf8")); }
+  catch (error) { if (error.code !== "ENOENT") throw error; }
+  const report = buildDiscoveryReport(data, registry, sitemapConfig, { catalogueCards, brandingState });
 
   await mkdir("discovery", { recursive: true });
   await writeFile(OUTPUT_JSON, `${JSON.stringify(report, null, 2)}\n`, "utf8");
