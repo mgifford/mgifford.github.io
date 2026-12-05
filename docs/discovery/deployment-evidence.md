@@ -69,6 +69,18 @@ contain “health”, so `q=health` does not match it.
 - Artifact deployment excludes tests, scripts, workflows, `node_modules`, and git metadata.
 - Verified live: `/tests/accessibility.test.mjs`, `/scripts/audit-discovery.mjs` and `/package.json` return **404**; `/`, `/mcp/`, `/.well-known/mcp.json`, `projects.json`, sitemap, discovery and brand assets return **200**.
 
+## Daily repository metadata evidence
+
+The daily job’s ETag/fingerprint check detected a metadata change and exercised the
+full incremental path:
+
+- Daily run: https://github.com/mgifford/mgifford.github.io/actions/runs/47557946591
+- Commit: `f20fe1f`
+- Files changed: 10 (`repos.json`, `site-data.json`, `projects.json`, discovery state, index and changes report)
+- Report editions: **not changed** (`SKIP_REPORTS=1` kept `reports.html` and `reports/activity/*` frozen)
+- Pages deployment: https://github.com/mgifford/mgifford.github.io/actions/runs/47558021957
+- Live non-public check after deploy: `/tests/accessibility.test.mjs` → 404
+
 ## Scheduled discovery evidence
 
 Both discovery workflows were dispatched on `master` after the sitemap-scope and
