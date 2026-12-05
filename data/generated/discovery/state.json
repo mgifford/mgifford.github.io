@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "cursor": 103,
+  "cursor": 123,
   "totalProjects": 210,
   "summary": {
     "checked": 210,
@@ -1680,8 +1680,8 @@
       "finalUrl": "https://mgifford.github.io/medicare_monthly_enrollment_dashboard/sitemap.xml",
       "urls": 0,
       "hash": null,
-      "etag": "W/\"6b0dce9a-211\"",
-      "lastModified": "Mon, 30 Nov 2026 19:29:30 GMT",
+      "etag": "W/\"6b0dce9b-211\"",
+      "lastModified": "Mon, 30 Nov 2026 19:29:31 GMT",
       "verifiedAt": null,
       "reason": "invalid-url:/medicare_monthly_enrollment_dashboard/404.html",
       "lastValid": null
@@ -1725,8 +1725,8 @@
       "finalUrl": "http://mgifford.github.io/sitemap.xml",
       "urls": 0,
       "hash": null,
-      "etag": "W/\"6b145a4f-175\"",
-      "lastModified": "Sat, 05 Dec 2026 18:39:11 GMT",
+      "etag": "W/\"6b1470e4-35a\"",
+      "lastModified": "Sat, 05 Dec 2026 20:15:32 GMT",
       "verifiedAt": null,
       "reason": "nested-sitemap-index",
       "lastValid": null
@@ -1766,7 +1766,7 @@
       "website": "https://www.mongodb.com/",
       "sitemap": "https://www.mongodb.com/sitemap.xml",
       "status": "invalid",
-      "httpStatus": 200,
+      "httpStatus": 304,
       "finalUrl": "https://www.mongodb.com/sitemap-index.xml",
       "urls": 0,
       "hash": null,
@@ -1811,12 +1811,12 @@
       "website": "https://mgifford.github.io/o-hat-standalone/",
       "sitemap": "https://mgifford.github.io/o-hat-standalone/sitemap.xml",
       "status": "verified",
-      "httpStatus": 200,
+      "httpStatus": 304,
       "finalUrl": "https://mgifford.github.io/o-hat-standalone/sitemap.xml",
       "urls": 11,
       "hash": "130e77ae3899f7fa6e2e944376ea4ab1f6300e8d67a5c472359833667eabfbbd",
       "etag": "W/\"69e7b685-468\"",
-      "lastModified": "Tue, 21 Apr 2026 17:40:21 GMT",
+      "lastModified": null,
       "verifiedAt": "2026-12-05T18:44:02.059Z",
       "reason": null,
       "lastValid": {
@@ -1833,17 +1833,17 @@
       "status": "verified",
       "httpStatus": 200,
       "finalUrl": "https://mgifford.github.io/occ/sitemap.xml",
-      "urls": 13,
-      "hash": "95cb1a0ca9c320614644c409ceb0367d5fa8ebf493858d6a20103e08e535f906",
-      "etag": "W/\"6b14580e-3eb\"",
-      "lastModified": "Sat, 05 Dec 2026 18:29:34 GMT",
-      "verifiedAt": "2026-12-05T18:44:02.059Z",
+      "urls": 27,
+      "hash": "fa40f19963d5a78e9a12af72ae664e04a86f78b385c28497163596e332abd2fb",
+      "etag": "W/\"6b1469f2-8d0\"",
+      "lastModified": "Sat, 05 Dec 2026 19:45:54 GMT",
+      "verifiedAt": "2026-12-05T20:15:41.821Z",
       "reason": null,
       "lastValid": {
         "sitemap": "https://mgifford.github.io/occ/sitemap.xml",
-        "urls": 13,
-        "hash": "95cb1a0ca9c320614644c409ceb0367d5fa8ebf493858d6a20103e08e535f906",
-        "verifiedAt": "2026-12-05T18:44:02.059Z"
+        "urls": 27,
+        "hash": "fa40f19963d5a78e9a12af72ae664e04a86f78b385c28497163596e332abd2fb",
+        "verifiedAt": "2026-12-05T20:15:41.821Z"
       }
     },
     "mgifford/octicons": {
@@ -1869,16 +1869,16 @@
       "httpStatus": 200,
       "finalUrl": "https://mgifford.github.io/oln/sitemap.xml",
       "urls": 125,
-      "hash": "0e6203198e5f43d33b92c9280b4571ee500d3a6c41550e87698a88636cc100f7",
-      "etag": "W/\"6b1459b3-3e4f\"",
-      "lastModified": "Sat, 05 Dec 2026 18:36:35 GMT",
-      "verifiedAt": "2026-12-05T18:44:02.059Z",
+      "hash": "1c0c395d843b224b840e45dc61ebba45962967a1611f893a0de3d4050f7b1242",
+      "etag": "W/\"6b1460cb-3e4f\"",
+      "lastModified": "Sat, 05 Dec 2026 19:06:51 GMT",
+      "verifiedAt": "2026-12-05T20:15:41.821Z",
       "reason": null,
       "lastValid": {
         "sitemap": "https://mgifford.github.io/oln/sitemap.xml",
         "urls": 125,
-        "hash": "0e6203198e5f43d33b92c9280b4571ee500d3a6c41550e87698a88636cc100f7",
-        "verifiedAt": "2026-12-05T18:44:02.059Z"
+        "hash": "1c0c395d843b224b840e45dc61ebba45962967a1611f893a0de3d4050f7b1242",
+        "verifiedAt": "2026-12-05T20:15:41.821Z"
       }
     },
     "mgifford/ontario-home-energy-futures": {
