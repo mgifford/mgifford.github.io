@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T18:11:35.300Z",
-  "sourceGeneratedAt": "2026-12-05T18:11:35.300Z",
+  "generatedAt": "2026-12-05T19:09:56.645Z",
+  "sourceGeneratedAt": "2026-12-05T19:09:56.645Z",
   "owner": "mgifford",
   "sortingDefaults": {
     "public": "created",
@@ -27,11 +27,11 @@
     "withCopilotInstructions": 43
   },
   "freshness": {
-    "repoSnapshotGeneratedAt": "2026-12-05T18:11:35.300Z",
-    "changesGeneratedAt": "2026-12-05T18:11:35.300Z",
+    "repoSnapshotGeneratedAt": "2026-12-05T19:09:56.645Z",
+    "changesGeneratedAt": "2026-12-05T19:09:56.645Z",
     "screenshotsGeneratedAt": "2026-12-05T18:13:03.057Z",
     "activityGeneratedAt": "2026-12-05T18:11:50.302Z",
-    "repoCountDelta": 4
+    "repoCountDelta": 0
   },
   "activity": {
     "available": true,
@@ -246,396 +246,68 @@
     ]
   },
   "changes": {
-    "generatedAt": "2026-12-05T18:11:35.300Z",
+    "generatedAt": "2026-12-05T19:09:56.645Z",
     "owner": "mgifford",
     "counts": {
-      "previous": 350,
+      "previous": 354,
       "current": 354,
-      "added": 4,
+      "added": 0,
       "deleted": 0,
       "archivedNow": 0,
       "unarchivedNow": 0,
-      "updated": 46
+      "updated": 6
     },
-    "added": [
-      "mgifford/occ",
-      "mgifford/oln",
-      "mgifford/svg-review",
-      "mgifford/weekly-dispatch"
-    ],
+    "added": [],
     "deleted": [],
     "archivedNow": [],
     "unarchivedNow": [],
     "updated": [
       {
-        "fullName": "mgifford/a11y-svg",
-        "previousUpdatedAt": "2026-11-09T23:05:26Z",
-        "updatedAt": "2026-11-09T23:05:26Z",
-        "previousPushedAt": "2026-11-20T17:48:14Z",
-        "pushedAt": "2026-11-27T17:44:47Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/accessibility-skills",
-        "previousUpdatedAt": "2026-11-13T22:07:27Z",
-        "updatedAt": "2026-12-04T16:38:52Z",
-        "previousPushedAt": "2026-11-12T07:53:11Z",
-        "pushedAt": "2026-11-12T07:53:11Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/ACCESSIBILITY.md",
-        "previousUpdatedAt": "2026-11-16T16:04:17Z",
-        "updatedAt": "2026-11-28T17:57:51Z",
-        "previousPushedAt": "2026-11-15T21:00:37Z",
-        "pushedAt": "2026-12-01T16:11:33Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/aedesproject-uif",
-        "previousUpdatedAt": "2026-11-09T16:57:47Z",
-        "updatedAt": "2026-11-09T16:57:47Z",
-        "previousPushedAt": "2026-11-23T16:50:31Z",
-        "pushedAt": "2026-12-02T04:13:05Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/AirScript",
-        "previousUpdatedAt": "2026-10-30T10:55:59Z",
-        "updatedAt": "2026-10-30T10:55:59Z",
-        "previousPushedAt": "2026-11-15T22:04:13Z",
-        "pushedAt": "2026-12-01T08:20:46Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/blocknote-diff-lab",
-        "previousUpdatedAt": "2026-11-23T17:52:16Z",
-        "updatedAt": "2026-11-23T17:52:16Z",
-        "previousPushedAt": "2026-11-23T18:04:57Z",
-        "pushedAt": "2026-11-26T00:41:20Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/Containers-Hamlet",
-        "previousUpdatedAt": "2026-11-23T00:00:40Z",
-        "updatedAt": "2026-11-23T00:00:40Z",
-        "previousPushedAt": "2026-11-23T17:48:15Z",
-        "pushedAt": "2026-11-24T14:22:18Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/contrast-plus",
-        "previousUpdatedAt": "2026-11-02T18:09:38Z",
-        "updatedAt": "2026-11-02T18:09:38Z",
-        "previousPushedAt": "2026-11-16T12:37:49Z",
-        "pushedAt": "2026-12-02T06:45:18Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/daily-cap",
-        "previousUpdatedAt": "2026-11-11T03:58:47Z",
-        "updatedAt": "2026-11-11T03:58:47Z",
-        "previousPushedAt": "2026-11-18T04:25:49Z",
-        "pushedAt": "2026-12-02T18:26:30Z",
-        "changes": []
-      },
-      {
         "fullName": "mgifford/daily-dap",
         "previousUpdatedAt": "2026-11-09T20:29:04Z",
         "updatedAt": "2026-11-09T20:29:04Z",
-        "previousPushedAt": "2026-11-23T10:20:50Z",
-        "pushedAt": "2026-12-04T18:33:49Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/design-system-lab",
-        "previousUpdatedAt": "2026-11-23T17:00:50Z",
-        "updatedAt": "2026-11-24T14:42:10Z",
-        "previousPushedAt": "2026-11-20T20:32:53Z",
-        "pushedAt": "2026-11-24T00:31:16Z",
-        "changes": [
-          "Description changed",
-          "Topics changed"
-        ]
-      },
-      {
-        "fullName": "mgifford/DiDay",
-        "previousUpdatedAt": "2026-11-03T20:26:57Z",
-        "updatedAt": "2026-11-03T20:26:57Z",
-        "previousPushedAt": "2026-11-15T02:26:37Z",
-        "pushedAt": "2026-12-01T19:23:06Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/dot-gov-scans",
-        "previousUpdatedAt": "2026-11-12T14:46:02Z",
-        "updatedAt": "2026-11-12T14:46:02Z",
-        "previousPushedAt": "2026-11-23T15:57:25Z",
-        "pushedAt": "2026-12-05T14:19:34Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/dpg-dpi-govstack-map",
-        "previousUpdatedAt": "2026-11-13T07:40:17Z",
-        "updatedAt": "2026-11-25T09:35:57Z",
-        "previousPushedAt": "2026-11-13T07:39:37Z",
-        "pushedAt": "2026-12-01T19:01:03Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/drupal-core",
-        "previousUpdatedAt": "2026-11-02T18:27:55Z",
-        "updatedAt": "2026-11-02T18:27:55Z",
-        "previousPushedAt": "2026-11-23T17:21:18Z",
-        "pushedAt": "2026-11-30T16:22:28Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/drupal-core-lab",
-        "previousUpdatedAt": "2026-11-19T21:25:14Z",
-        "updatedAt": "2026-11-24T15:22:10Z",
-        "previousPushedAt": "2026-11-23T15:38:28Z",
-        "pushedAt": "2026-12-05T12:38:30Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/drupal-open-dash",
-        "previousUpdatedAt": "2026-11-08T03:41:48Z",
-        "updatedAt": "2026-11-08T03:41:48Z",
-        "previousPushedAt": "2026-11-22T04:23:08Z",
-        "pushedAt": "2026-12-01T08:12:41Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/edu-scans",
-        "previousUpdatedAt": "2026-11-12T14:45:08Z",
-        "updatedAt": "2026-11-12T14:45:08Z",
-        "previousPushedAt": "2026-11-23T15:57:16Z",
-        "pushedAt": "2026-12-05T14:20:25Z",
+        "previousPushedAt": "2026-12-04T18:33:49Z",
+        "pushedAt": "2026-12-05T18:34:30Z",
         "changes": []
       },
       {
         "fullName": "mgifford/eu-plus-government-scans",
-        "previousUpdatedAt": "2026-11-13T07:40:18Z",
+        "previousUpdatedAt": "2026-11-25T09:29:25Z",
         "updatedAt": "2026-11-25T09:29:25Z",
-        "previousPushedAt": "2026-11-23T09:44:29Z",
-        "pushedAt": "2026-12-05T13:51:33Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/FASTER",
-        "previousUpdatedAt": "2026-11-19T19:35:15Z",
-        "updatedAt": "2026-11-19T19:35:15Z",
-        "previousPushedAt": "2026-11-20T11:03:30Z",
-        "pushedAt": "2026-11-30T19:27:43Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/Find-Overlays",
-        "previousUpdatedAt": "2026-11-09T23:52:05Z",
-        "updatedAt": "2026-11-09T23:52:05Z",
-        "previousPushedAt": "2026-11-23T16:13:26Z",
-        "pushedAt": "2026-11-30T17:10:28Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/firefox-energy-scanner",
-        "previousUpdatedAt": "2026-11-08T02:39:19Z",
-        "updatedAt": "2026-12-04T16:38:09Z",
-        "previousPushedAt": "2026-11-19T10:25:58Z",
-        "pushedAt": "2026-11-19T10:25:58Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/FOSDEM-website",
-        "previousUpdatedAt": "2026-09-30T06:33:34Z",
-        "updatedAt": "2026-09-30T06:33:34Z",
-        "previousPushedAt": "2026-11-23T15:20:13Z",
-        "pushedAt": "2026-12-05T13:43:44Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/gh-open-dash",
-        "previousUpdatedAt": "2026-10-30T10:45:43Z",
-        "updatedAt": "2026-10-30T10:45:43Z",
-        "previousPushedAt": "2026-10-30T10:45:39Z",
-        "pushedAt": "2026-11-23T21:01:43Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/gh-summary",
-        "previousUpdatedAt": "2026-10-31T04:56:25Z",
-        "updatedAt": "2026-10-31T04:56:25Z",
-        "previousPushedAt": "2026-11-15T05:37:08Z",
-        "pushedAt": "2026-11-30T07:25:03Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/inclusive-design-personas",
-        "previousUpdatedAt": "2026-05-28T12:53:15Z",
-        "updatedAt": "2026-11-24T03:51:35Z",
-        "previousPushedAt": "2026-05-28T12:53:11Z",
-        "pushedAt": "2026-05-28T12:53:11Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/medicare_monthly_enrollment_dashboard",
-        "previousUpdatedAt": "2026-09-04T15:39:27Z",
-        "updatedAt": "2026-09-04T15:39:27Z",
-        "previousPushedAt": "2026-11-01T03:09:12Z",
-        "pushedAt": "2026-12-01T12:58:14Z",
+        "previousPushedAt": "2026-12-05T13:51:33Z",
+        "pushedAt": "2026-12-05T18:55:27Z",
         "changes": []
       },
       {
         "fullName": "mgifford/mgifford.github.io",
-        "previousUpdatedAt": "2026-11-09T16:27:42Z",
+        "previousUpdatedAt": "2026-11-23T21:49:14Z",
         "updatedAt": "2026-11-23T21:49:14Z",
-        "previousPushedAt": "2026-11-16T15:52:38Z",
-        "pushedAt": "2026-12-05T17:59:55Z",
+        "previousPushedAt": "2026-12-05T17:59:55Z",
+        "pushedAt": "2026-12-05T19:09:27Z",
         "changes": []
       },
       {
-        "fullName": "mgifford/open-scans",
-        "previousUpdatedAt": "2026-11-12T11:01:26Z",
-        "updatedAt": "2026-11-28T17:58:00Z",
-        "previousPushedAt": "2026-11-23T17:31:10Z",
-        "pushedAt": "2026-12-05T12:32:52Z",
+        "fullName": "mgifford/occ",
+        "previousUpdatedAt": "2026-12-04T01:10:36Z",
+        "updatedAt": "2026-12-04T01:10:36Z",
+        "previousPushedAt": "2026-12-05T16:37:19Z",
+        "pushedAt": "2026-12-05T19:06:47Z",
         "changes": []
       },
       {
-        "fullName": "mgifford/open-susty-scans",
-        "previousUpdatedAt": "2026-11-13T07:40:20Z",
-        "updatedAt": "2026-11-25T09:30:51Z",
-        "previousPushedAt": "2026-11-15T22:00:51Z",
-        "pushedAt": "2026-11-15T22:00:51Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/openacr-release-evidence",
-        "previousUpdatedAt": "2026-11-13T14:35:56Z",
-        "updatedAt": "2026-11-13T14:35:56Z",
-        "previousPushedAt": "2026-11-18T15:38:10Z",
-        "pushedAt": "2026-12-05T03:26:58Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/ParaCharts",
-        "previousUpdatedAt": "2026-11-01T16:00:45Z",
-        "updatedAt": "2026-11-01T16:00:45Z",
-        "previousPushedAt": "2026-11-01T16:00:41Z",
-        "pushedAt": "2026-12-02T06:52:50Z",
+        "fullName": "mgifford/oln",
+        "previousUpdatedAt": "2026-11-30T01:53:51Z",
+        "updatedAt": "2026-11-30T01:53:51Z",
+        "previousPushedAt": "2026-12-05T18:08:32Z",
+        "pushedAt": "2026-12-05T19:06:31Z",
         "changes": []
       },
       {
         "fullName": "mgifford/pdf-crawler",
-        "previousUpdatedAt": "2026-11-06T17:27:43Z",
+        "previousUpdatedAt": "2026-12-04T16:39:40Z",
         "updatedAt": "2026-12-04T16:39:40Z",
-        "previousPushedAt": "2026-11-21T00:06:20Z",
-        "pushedAt": "2026-12-05T17:39:23Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/record-a-goose-sighting",
-        "previousUpdatedAt": "2026-11-20T02:48:31Z",
-        "updatedAt": "2026-11-20T02:48:31Z",
-        "previousPushedAt": "2026-11-20T13:43:01Z",
-        "pushedAt": "2026-11-28T06:21:40Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/sunclipse",
-        "previousUpdatedAt": "2026-09-13T15:18:28Z",
-        "updatedAt": "2026-09-13T15:18:28Z",
-        "previousPushedAt": "2026-09-13T15:18:24Z",
-        "pushedAt": "2026-12-01T05:39:19Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/SUSTAINABILITY.md",
-        "previousUpdatedAt": "2026-11-02T19:30:20Z",
-        "updatedAt": "2026-11-02T19:30:20Z",
-        "previousPushedAt": "2026-11-02T19:30:18Z",
-        "pushedAt": "2026-12-02T00:40:53Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/top-task-finder",
-        "previousUpdatedAt": "2026-11-05T15:02:48Z",
-        "updatedAt": "2026-11-05T15:02:48Z",
-        "previousPushedAt": "2026-11-13T16:37:35Z",
-        "pushedAt": "2026-11-30T19:02:03Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/tune-my-repos",
-        "previousUpdatedAt": "2026-11-11T17:54:06Z",
-        "updatedAt": "2026-11-11T17:54:06Z",
-        "previousPushedAt": "2026-11-22T16:53:02Z",
-        "pushedAt": "2026-12-05T17:44:52Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/ui-palette-generator",
-        "previousUpdatedAt": "2026-09-30T16:31:54Z",
-        "updatedAt": "2026-11-24T08:27:49Z",
-        "previousPushedAt": "2026-04-17T13:16:06Z",
-        "pushedAt": "2026-04-17T13:16:06Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/vital-core",
-        "previousUpdatedAt": "2026-11-12T08:55:57Z",
-        "updatedAt": "2026-11-12T08:55:57Z",
-        "previousPushedAt": "2026-11-20T15:51:49Z",
-        "pushedAt": "2026-11-30T14:05:50Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/vital-core-data",
-        "previousUpdatedAt": "2026-11-12T11:40:57Z",
-        "updatedAt": "2026-11-12T11:40:57Z",
-        "previousPushedAt": "2026-11-23T17:38:23Z",
-        "pushedAt": "2026-12-04T21:12:35Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/vital-core-nsf",
-        "previousUpdatedAt": "2026-11-05T18:17:42Z",
-        "updatedAt": "2026-11-05T18:17:42Z",
-        "previousPushedAt": "2026-11-15T01:55:28Z",
-        "pushedAt": "2026-11-27T13:06:31Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/vital-core-nsf-data",
-        "previousUpdatedAt": "2026-11-12T11:02:24Z",
-        "updatedAt": "2026-11-12T11:02:24Z",
-        "previousPushedAt": "2026-11-23T16:40:38Z",
-        "pushedAt": "2026-12-05T03:50:35Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/w3c-a11y-maturity-model",
-        "previousUpdatedAt": "2026-11-08T14:42:17Z",
-        "updatedAt": "2026-11-08T14:42:17Z",
-        "previousPushedAt": "2026-11-18T04:53:56Z",
-        "pushedAt": "2026-11-25T04:53:34Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/wcag-spine",
-        "previousUpdatedAt": "2026-11-12T10:14:00Z",
-        "updatedAt": "2026-11-12T10:14:00Z",
-        "previousPushedAt": "2026-11-23T10:15:11Z",
-        "pushedAt": "2026-12-05T10:07:29Z",
-        "changes": []
-      },
-      {
-        "fullName": "mgifford/year-in-review-cif",
-        "previousUpdatedAt": "2026-11-09T10:38:58Z",
-        "updatedAt": "2026-11-09T10:38:58Z",
-        "previousPushedAt": "2026-11-23T11:34:47Z",
-        "pushedAt": "2026-11-30T12:39:39Z",
+        "previousPushedAt": "2026-12-05T17:39:23Z",
+        "pushedAt": "2026-12-05T18:32:07Z",
         "changes": []
       }
     ]
@@ -677,12 +349,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -731,12 +403,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/ACCESSIBILITY.md.png",
       "hidden": false,
@@ -783,12 +455,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -835,12 +507,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/open-source-contracting.png",
       "hidden": false,
@@ -891,12 +563,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/a11y-contracting.png",
       "hidden": false,
@@ -937,12 +609,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -985,12 +657,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -1037,12 +709,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/open-scans.png",
       "hidden": false,
@@ -1092,12 +764,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/contrast-plus.png",
       "hidden": false,
@@ -1140,12 +812,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -1186,12 +858,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -1229,7 +901,7 @@
       "openIssues": 11,
       "createdAt": "2026-03-09T14:51:14Z",
       "updatedAt": "2026-12-04T16:39:40Z",
-      "pushedAt": "2026-12-05T17:39:23Z",
+      "pushedAt": "2026-12-05T18:32:07Z",
       "defaultBranch": "main",
       "readme": {
         "summary": "A free, zeroinfrastructure PDF accessibility scanner. Point it at any website, it will begin a process that might take an hour to crawl your site, discover most of the PDFs and then flag common accessibility issues. It then posts a public report of the discoveries. All through a GitHub issue. No servers to deploy, no a",
@@ -1237,12 +909,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/pdf-crawler.png",
       "hidden": false,
@@ -1287,12 +959,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -1340,12 +1012,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/content-first-wireframe.png",
       "hidden": false,
@@ -1386,12 +1058,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -1432,12 +1104,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -1478,12 +1150,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/drupal-core-lab.png",
       "hidden": false,
@@ -1531,12 +1203,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/ui-palette-generator.png",
       "hidden": false,
@@ -1581,12 +1253,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/Find-Overlays.png",
       "hidden": false,
@@ -1632,12 +1304,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/vital-core.png",
       "hidden": false,
@@ -1681,12 +1353,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/gh-summary.png",
       "hidden": false,
@@ -1727,12 +1399,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -1780,12 +1452,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/wcag-spine.png",
       "hidden": false,
@@ -1831,12 +1503,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/top-task-finder.png",
       "hidden": false,
@@ -1877,12 +1549,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/wai-yaml-ld.png",
       "hidden": false,
@@ -1926,12 +1598,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/sam_gov_md.png",
       "hidden": false,
@@ -1977,12 +1649,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/o-hat-scanner.png",
       "hidden": false,
@@ -2023,12 +1695,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -2077,12 +1749,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -2127,12 +1799,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/EchoLocate.png",
       "hidden": false,
@@ -2179,12 +1851,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/accessible-buildings.png",
       "hidden": false,
@@ -2230,12 +1902,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/unosw.plus.png",
       "hidden": false,
@@ -2283,12 +1955,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/markdown-slides-editor.png",
       "hidden": false,
@@ -2331,12 +2003,12 @@
           "README is very short"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -2377,12 +2049,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -2423,12 +2095,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/inclusive-design-personas.png",
       "hidden": false,
@@ -2477,12 +2149,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/airtime2.png",
       "hidden": false,
@@ -2529,12 +2201,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/a11y-maps.png",
       "hidden": false,
@@ -2577,12 +2249,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/neighbourhood-solar.png",
       "hidden": false,
@@ -2630,12 +2302,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/risky-weather.png",
       "hidden": false,
@@ -2681,12 +2353,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/timezone-helper.png",
       "hidden": false,
@@ -2732,12 +2404,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/design-system-scan.png",
       "hidden": false,
@@ -2782,12 +2454,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -2830,12 +2502,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/holmes.png",
       "hidden": false,
@@ -2876,12 +2548,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -2922,12 +2594,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -2968,12 +2640,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -3014,12 +2686,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -3062,12 +2734,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/firefox-energy-scanner.png",
       "hidden": false,
@@ -3107,7 +2779,7 @@
       "openIssues": 10,
       "createdAt": "2026-02-26T08:06:35Z",
       "updatedAt": "2026-11-25T09:29:25Z",
-      "pushedAt": "2026-12-05T13:51:33Z",
+      "pushedAt": "2026-12-05T18:55:27Z",
       "defaultBranch": "main",
       "readme": {
         "summary": "Opensource research and comparative monitoring of government websites across Europe and selected other countries.",
@@ -3117,12 +2789,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/eu-plus-government-scans.png",
       "hidden": false,
@@ -3163,12 +2835,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/record-a-goose-sighting.png",
       "hidden": false,
@@ -3218,12 +2890,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/We4Authors.png",
       "hidden": false,
@@ -3264,12 +2936,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/openacr-release-evidence.png",
       "hidden": false,
@@ -3310,12 +2982,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/dot-gov-scans.png",
       "hidden": false,
@@ -3356,12 +3028,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -3409,12 +3081,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/tune-my-repos.png",
       "hidden": false,
@@ -3460,12 +3132,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/a11y-svg.png",
       "hidden": false,
@@ -3505,7 +3177,7 @@
       "openIssues": 3,
       "createdAt": "2026-02-21T16:39:19Z",
       "updatedAt": "2026-11-09T20:29:04Z",
-      "pushedAt": "2026-12-04T18:33:49Z",
+      "pushedAt": "2026-12-05T18:34:30Z",
       "defaultBranch": "main",
       "readme": {
         "summary": "Daily DAP benchmarks the quality and accessibility of the most visited U.S. government pages. It prioritizes hightraffic pages because regressions on those pages affect the most people seeking public services.",
@@ -3513,12 +3185,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -3562,12 +3234,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/ox.ca.png",
       "hidden": false,
@@ -3614,12 +3286,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/SUSTAINABILITY.md.png",
       "hidden": false,
@@ -3666,12 +3338,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/whisper-slides.png",
       "hidden": false,
@@ -3716,12 +3388,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/AirScript.png",
       "hidden": false,
@@ -3767,12 +3439,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/wsg-mooc.png",
       "hidden": false,
@@ -3813,12 +3485,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/bellwether.png",
       "hidden": false,
@@ -3859,12 +3531,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -3909,12 +3581,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -3957,12 +3629,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -4008,12 +3680,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/inclusive-emergency-readiness.png",
       "hidden": false,
@@ -4060,12 +3732,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/open-site-review.png",
       "hidden": false,
@@ -4106,12 +3778,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/accessibility-tools.png",
       "hidden": false,
@@ -4152,12 +3824,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -4198,12 +3870,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/Hex-Bicup-Rotor.png",
       "hidden": false,
@@ -4251,12 +3923,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/apca-wcag2.png",
       "hidden": false,
@@ -4297,12 +3969,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/awesome-copilot.png",
       "hidden": false,
@@ -4345,12 +4017,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/ckeditor5.png",
       "hidden": false,
@@ -4391,12 +4063,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -4445,12 +4117,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/STYLES.md.png",
       "hidden": false,
@@ -4491,12 +4163,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -4537,12 +4209,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/axe-core.png",
       "hidden": false,
@@ -4583,12 +4255,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -4629,12 +4301,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -4677,12 +4349,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -4725,12 +4397,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -4771,12 +4443,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -4820,12 +4492,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -4866,12 +4538,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/a11ywatch.png",
       "hidden": false,
@@ -4912,12 +4584,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -4962,12 +4634,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/w3c-tpac-template.png",
       "hidden": false,
@@ -5008,12 +4680,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -5054,12 +4726,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/print-css-bookmarklet.png",
       "hidden": false,
@@ -5100,12 +4772,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -5148,12 +4820,12 @@
           "README is very short"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -5194,12 +4866,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/a11y-style-guide.png",
       "hidden": false,
@@ -5240,12 +4912,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/openlayers.png",
       "hidden": false,
@@ -5288,12 +4960,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -5336,12 +5008,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -5384,12 +5056,12 @@
           "README unavailable"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -5430,12 +5102,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -5478,12 +5150,12 @@
           "No README returned"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -5524,12 +5196,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -5572,12 +5244,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -5618,12 +5290,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -5666,12 +5338,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/html5demos.png",
       "hidden": false,
@@ -5704,7 +5376,7 @@
       "openIssues": 0,
       "createdAt": "2026-12-04T01:07:38Z",
       "updatedAt": "2026-12-04T01:10:36Z",
-      "pushedAt": "2026-12-05T16:37:19Z",
+      "pushedAt": "2026-12-05T19:06:47Z",
       "defaultBranch": "main",
       "readme": {
         "summary": "Discussion draft v0.3. Independent concept for personcentred, federated digital health infrastructure. Not an official initiative of any referenced organization. No certification, endorsement or live clinical service is claimed.",
@@ -5712,12 +5384,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -5758,12 +5430,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -5796,7 +5468,7 @@
       "openIssues": 4,
       "createdAt": "2026-11-29T03:08:19Z",
       "updatedAt": "2026-11-30T01:53:51Z",
-      "pushedAt": "2026-12-05T18:08:32Z",
+      "pushedAt": "2026-12-05T19:06:31Z",
       "defaultBranch": "main",
       "readme": {
         "summary": "People increasingly work alongside artificial intelligence. Different people use different AI models, tools, instructions and working environments. Others choose not to use AI at all.",
@@ -5804,12 +5476,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -5857,12 +5529,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/dpg-dpi-govstack-map.png",
       "hidden": false,
@@ -5908,12 +5580,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/open-susty-scans.png",
       "hidden": false,
@@ -5954,12 +5626,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6002,12 +5674,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6040,7 +5712,7 @@
       "openIssues": 1,
       "createdAt": "2014-06-19T16:13:54Z",
       "updatedAt": "2026-11-23T21:49:14Z",
-      "pushedAt": "2026-12-05T17:59:55Z",
+      "pushedAt": "2026-12-05T19:09:27Z",
       "defaultBranch": "master",
       "readme": {
         "summary": "Project Atlas: OpenSource Work, Activity, and Knowledge",
@@ -6050,12 +5722,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6098,12 +5770,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6146,12 +5818,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6203,12 +5875,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6251,12 +5923,12 @@
           "README is very short"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6297,12 +5969,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6345,12 +6017,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/medblocks-ui.png",
       "hidden": false,
@@ -6391,12 +6063,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6437,12 +6109,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6483,12 +6155,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6532,12 +6204,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6578,12 +6250,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6631,12 +6303,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6680,12 +6352,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6726,12 +6398,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6774,12 +6446,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6820,12 +6492,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6873,12 +6545,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6919,12 +6591,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6967,12 +6639,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7013,12 +6685,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7066,12 +6738,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7112,12 +6784,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7163,12 +6835,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7212,12 +6884,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7258,12 +6930,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7304,12 +6976,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7350,12 +7022,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7396,12 +7068,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7446,12 +7118,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7498,12 +7170,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7549,12 +7221,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7595,12 +7267,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7644,12 +7316,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7692,12 +7364,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7738,12 +7410,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7784,12 +7456,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7830,12 +7502,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7876,12 +7548,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7926,12 +7598,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7977,12 +7649,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8026,12 +7698,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8074,12 +7746,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8120,12 +7792,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8169,12 +7841,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8215,12 +7887,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8261,12 +7933,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8307,12 +7979,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8359,12 +8031,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8405,12 +8077,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8451,12 +8123,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8497,12 +8169,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8543,12 +8215,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8589,12 +8261,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8638,12 +8310,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8684,12 +8356,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8732,12 +8404,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8778,12 +8450,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8824,12 +8496,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8872,12 +8544,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8918,12 +8590,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8964,12 +8636,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9010,12 +8682,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9058,12 +8730,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9106,12 +8778,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9152,12 +8824,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9198,12 +8870,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9244,12 +8916,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9290,12 +8962,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9336,12 +9008,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9382,12 +9054,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9430,12 +9102,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/uswds-site.png",
       "hidden": false,
@@ -9476,12 +9148,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/FerroEHR.png",
       "hidden": false,
@@ -9522,12 +9194,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/uswds.png",
       "hidden": false,
@@ -9568,12 +9240,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9617,12 +9289,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9663,12 +9335,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9709,12 +9381,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9755,12 +9427,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9801,12 +9473,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9849,12 +9521,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/ditap-1-pager.png",
       "hidden": false,
@@ -9895,12 +9567,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9943,12 +9615,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/sunclipse.png",
       "hidden": false,
@@ -9989,12 +9661,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/uswds-sandbox.png",
       "hidden": false,
@@ -10035,12 +9707,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/medicare_monthly_enrollment_dashboard.png",
       "hidden": false,
@@ -10081,12 +9753,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/federal-contracting-skills.png",
       "hidden": false,
@@ -10127,12 +9799,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/ontario-home-energy-futures.png",
       "hidden": false,
@@ -10173,12 +9845,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/docs-inclusive-learning.png",
       "hidden": false,
@@ -10219,12 +9891,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -10265,12 +9937,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/xgov-opensource-repo-scraper.png",
       "hidden": false,
@@ -10311,12 +9983,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/wsg-webmcp-experiment.png",
       "hidden": false,
@@ -10359,12 +10031,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -10408,12 +10080,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -10454,12 +10126,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/daily-nsf.png",
       "hidden": false,
@@ -10502,12 +10174,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/digital-canada-ca.png",
       "hidden": false,
@@ -10548,12 +10220,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -10594,12 +10266,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/web.dev.png",
       "hidden": false,
@@ -10642,12 +10314,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/octicons.png",
       "hidden": false,
@@ -10688,12 +10360,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/accessibility-manual.png",
       "hidden": false,
@@ -10740,12 +10412,12 @@
           "README unavailable"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/Drupal-docs.png",
       "hidden": false,
@@ -10788,12 +10460,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/publiccode-editor.png",
       "hidden": false,
@@ -10834,12 +10506,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -10886,12 +10558,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/a11y-mermaid-studio.png",
       "hidden": false,
@@ -10932,12 +10604,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/opendesign.guide.png",
       "hidden": false,
@@ -10978,12 +10650,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/TheA11yMachine.png",
       "hidden": false,
@@ -11026,12 +10698,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -11072,12 +10744,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/susty-house.png",
       "hidden": false,
@@ -11120,12 +10792,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/drupal-diff.png",
       "hidden": false,
@@ -11172,12 +10844,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/o-hat-standalone.png",
       "hidden": false,
@@ -11221,12 +10893,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/DigitalPolicies.png",
       "hidden": false,
@@ -11267,12 +10939,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -11313,12 +10985,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -11361,12 +11033,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/astro.png",
       "hidden": false,
@@ -11407,12 +11079,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -11455,12 +11127,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -11501,12 +11173,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/accessibility-handbook.png",
       "hidden": false,
@@ -11549,12 +11221,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -11595,12 +11267,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/connect.png",
       "hidden": false,
@@ -11643,12 +11315,12 @@
           "README is very short"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -11689,12 +11361,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -11735,12 +11407,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -11781,12 +11453,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -11827,12 +11499,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/badging.png",
       "hidden": false,
@@ -11878,12 +11550,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/CKEditor5-A11yFirst.png",
       "hidden": false,
@@ -11924,12 +11596,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/rockstar.png",
       "hidden": false,
@@ -11973,12 +11645,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -12021,12 +11693,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/cribbage-grid.png",
       "hidden": false,
@@ -12067,12 +11739,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/codenames-game.png",
       "hidden": false,
@@ -12115,12 +11787,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -12164,12 +11836,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -12212,12 +11884,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/TraceA11y.png",
       "hidden": false,
@@ -12258,12 +11930,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -12306,12 +11978,12 @@
           "README is very short"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -12352,12 +12024,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -12400,12 +12072,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -12448,12 +12120,12 @@
           "README is very short"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -12494,12 +12166,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/primero.png",
       "hidden": false,
@@ -12547,12 +12219,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "src/assets/screenshots/python-acr.png",
       "hidden": false,
@@ -12593,12 +12265,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -12641,12 +12313,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -12687,12 +12359,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -12733,12 +12405,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -12779,12 +12451,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -12827,12 +12499,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -12873,12 +12545,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -12919,12 +12591,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -12965,12 +12637,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13011,12 +12683,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13059,12 +12731,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13108,12 +12780,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13154,12 +12826,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13202,12 +12874,12 @@
           "README is very short"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13248,12 +12920,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13296,12 +12968,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13342,12 +13014,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13390,12 +13062,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13436,12 +13108,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13482,12 +13154,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13528,12 +13200,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13577,12 +13249,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13623,12 +13295,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13673,12 +13345,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13721,12 +13393,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13767,12 +13439,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13813,12 +13485,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13859,12 +13531,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13905,12 +13577,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13951,12 +13623,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13997,12 +13669,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14043,12 +13715,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14089,12 +13761,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14137,12 +13809,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14186,12 +13858,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14235,12 +13907,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14284,12 +13956,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14332,12 +14004,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14380,12 +14052,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14426,12 +14098,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14472,12 +14144,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14518,12 +14190,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14564,12 +14236,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14610,12 +14282,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14658,12 +14330,12 @@
           "README is very short"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14704,12 +14376,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14750,12 +14422,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14796,12 +14468,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14845,12 +14517,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14893,12 +14565,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14942,12 +14614,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14988,12 +14660,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15037,12 +14709,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15083,12 +14755,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15129,12 +14801,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15178,12 +14850,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15224,12 +14896,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15270,12 +14942,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15316,12 +14988,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15362,12 +15034,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15411,12 +15083,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15459,12 +15131,12 @@
           "README unavailable"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15505,12 +15177,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15553,12 +15225,12 @@
           "README is very short"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15599,12 +15271,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15645,12 +15317,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15691,12 +15363,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15737,12 +15409,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15785,12 +15457,12 @@
           "README unavailable"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15834,12 +15506,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15880,12 +15552,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15926,12 +15598,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15974,12 +15646,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16022,12 +15694,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16071,12 +15743,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16117,12 +15789,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16163,12 +15835,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16209,12 +15881,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16258,12 +15930,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16304,12 +15976,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16350,12 +16022,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16396,12 +16068,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16442,12 +16114,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16488,12 +16160,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16534,12 +16206,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16582,12 +16254,12 @@
           "README unavailable"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16628,12 +16300,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16674,12 +16346,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16722,12 +16394,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16768,12 +16440,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16814,12 +16486,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16860,12 +16532,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16908,12 +16580,12 @@
           "README is very short"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16954,12 +16626,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17000,12 +16672,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17048,12 +16720,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17094,12 +16766,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17140,12 +16812,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17186,12 +16858,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17232,12 +16904,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17278,12 +16950,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17324,12 +16996,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17370,12 +17042,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17416,12 +17088,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17462,12 +17134,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17508,12 +17180,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-05T18:11:35.300Z"
+        "scannedAt": "2026-12-05T19:09:56.645Z"
       },
       "screenshot": "",
       "hidden": false,
