@@ -1,0 +1,64 @@
+{
+  "name": "oln-mcp",
+  "serverInfo": {
+    "name": "oln",
+    "version": "0.7.0"
+  },
+  "description": "Read-only MCP access to approved public records, sources and relationships in this OLN node.",
+  "url": "https://mgifford.github.io/oln/",
+  "transport": {
+    "type": "streamable-http",
+    "url": "https://oln-mcp.mike-gifford.workers.dev/mcp"
+  },
+  "capabilities": {
+    "tools": true,
+    "resources": true,
+    "prompts": false
+  },
+  "tools": [
+    {
+      "name": "search_records",
+      "description": "Search approved public records by text and optional topic."
+    },
+    {
+      "name": "get_record",
+      "description": "Get one approved public record by id."
+    },
+    {
+      "name": "list_topics",
+      "description": "List topics with the number of approved records in each."
+    },
+    {
+      "name": "list_sources",
+      "description": "List unique sources, optionally filtered by text (default 20, at most 100; read oln://sources.json for the whole catalogue)."
+    },
+    {
+      "name": "get_source",
+      "description": "Get one source and the records that cite it."
+    },
+    {
+      "name": "get_manifest",
+      "description": "Get the federation manifest for this node."
+    },
+    {
+      "name": "get_neighbors",
+      "description": "List graph neighbors of a record (default 20, at most 100)."
+    },
+    {
+      "name": "find_paths",
+      "description": "Find simple paths between two records (default 3 paths of up to 4 hops; at most 10 paths of 6 hops). The search stops after a fixed amount of work, so a long or crowded path may not be found."
+    },
+    {
+      "name": "find_shared_sources",
+      "description": "List sources a record shares with other records."
+    },
+    {
+      "name": "get_graph_metrics",
+      "description": "Get graph counts and the content fingerprint."
+    }
+  ],
+  "authentication": {
+    "type": "none",
+    "description": "No authentication. The server is read-only and has no write tools."
+  }
+}
