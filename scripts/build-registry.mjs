@@ -231,20 +231,6 @@ export function buildLlmsTxt(registry, data, { olnEndpoint = "https://oln-mcp.mi
     lines.push(`- ${markdownText(theme)}: ${count} project${count === 1 ? "" : "s"}`);
   }
 
-  lines.push("", "## Featured projects", "");
-  const featured = (data.repos || [])
-    .filter((repo) => repo.featured && !repo.archived)
-    .sort((a, b) => (a.manualSortRank ?? Infinity) - (b.manualSortRank ?? Infinity) || a.name.localeCompare(b.name))
-    .slice(0, 15);
-
-  for (const repo of featured) {
-    const url = liveUrlFor(repo, data.owner || "mgifford") || repo.url;
-    const description = clip(repo.cardSummary || repo.summary || repo.description, 180);
-    lines.push(`- [${markdownText(repo.cardTitle || repo.name)}](${url}): ${markdownText(description)} Source: ${repo.url}`);
-  }
-
-  if (!featured.length) lines.push("- No featured projects are configured.");
-
   lines.push(
     "",
     "## Limitations",
