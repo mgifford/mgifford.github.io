@@ -38,6 +38,7 @@ The site has three goals:
   - scripts/build-discovery-report.mjs (discovery dashboard)
   - scripts/build-mcp-directory.mjs (static /mcp/ directory)
   - scripts/audit-discovery.mjs (conditional sitemap audit)
+  - scripts/stage-pages-artifact.mjs (public Pages artifact allowlist)
   - scripts/capture-pages-screenshots.mjs
 - Discovery design and metadata
   - docs/discovery/ (architecture, workflows, baseline audit, decisions)
@@ -65,6 +66,7 @@ The site has three goals:
   - mcp/index.html and .well-known/mcp-servers.json
   - data/generated/discovery/state.json
 - Automation
+  - .github/workflows/pages.yml
   - .github/workflows/discovery-daily.yml
   - .github/workflows/discovery-weekly.yml
   - .github/workflows/weekly-sync.yml
