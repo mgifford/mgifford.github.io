@@ -41,6 +41,15 @@ jobs:
           LINK_AUDIT_MAX_LINKS: "3"
         run: npm run audit:links -- --all
 
+      - name: Ingest all project.json declarations
+        run: npm run project:ingest -- --all
+
+      - name: Rebuild registry and catalogue with declared metadata
+        run: |
+          npm run build:registry
+          npm run build:catalog
+          SKIP_REPORTS=1 npm run build:pages
+
       - name: Rebuild sitemap and discovery report
         run: |
           npm run build:sitemap

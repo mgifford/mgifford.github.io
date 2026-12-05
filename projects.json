@@ -8,6 +8,7 @@
     "archived": 116,
     "withWebsite": 210,
     "withGitHubPages": 143,
+    "projectDeclared": 0,
     "themes": 5
   },
   "byTheme": {
@@ -20,7 +21,7 @@
   "limitations": [
     "Project records are derived from the curated GitHub repository snapshot; website URLs are not HTTP-verified in this build.",
     "A project status of unknown means no verified maturity metadata has been declared; it is not an inactivity judgement.",
-    "Optional project.json declarations have not yet been adopted; editorial descriptions are marked only by their source data.",
+    "Optional project.json declarations are used when present and validated; GitHub/editorial fallbacks otherwise.",
     "Private repositories, notifications and authenticated-only data are excluded."
   ],
   "projects": [
