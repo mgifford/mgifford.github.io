@@ -26,6 +26,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Update from master
+        run: git pull --rebase origin master
+
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
@@ -60,5 +63,6 @@ jobs:
           else
             git add data/generated/discovery sitemap.xml atlas-sitemap.xml discovery
             git commit -m "chore: daily discovery refresh"
+            git pull --rebase origin master
             git push
           fi
