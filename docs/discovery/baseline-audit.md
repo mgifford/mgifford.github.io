@@ -15,7 +15,6 @@ crawled for this baseline; their status is `not-tested`.
 | Repositories with an explicit homepage | 199 | `repos[].homepage` |
 | Repositories with any live site (Pages or homepage) | 206 | derived |
 | Repositories with a screenshot | 98 | `repos[].screenshot` |
-| Featured projects | 15 | `summary.featured` |
 | Themes | 5 | `data/themes` |
 | Repositories with no description | 29 | `repos[].description` |
 | READMEs flagged for attention | 41 | `summary.readmeNeedsAttention` |
@@ -37,7 +36,7 @@ crawled for this baseline; their status is `not-tested`.
 | Root sitemap covers project websites | **partial** | 2 of 206 declared live sites registered (OLN, OCC); others unverified |
 | Project sitemap discovery | **partial** | Explicit verified registry; no automatic discovery/validation yet |
 | `projects.json` / `projects.jsonld` | **pass (unverified URLs)** | 350 registry records, 206 website links marked `unverified`; JSON-LD covers the 60 visible cards |
-| `llms.txt` | **pass** | Compact index linking to the catalogue, registry, activity and 15 featured projects |
+| `llms.txt` | **pass** | Compact index linking to the catalogue, registry, activity and discovery views |
 | Project metadata convention | **draft** | Schema v0.1.0 and example added; no repository has adopted it yet |
 | Structured data (JSON-LD) | **partial** | Embedded `CollectionPage` + a 60-card graph matching visible content; no per-project HTML pages yet |
 | MCP discovery document present | **pass** | `/.well-known/mcp.json` describes the OLN read-only server |

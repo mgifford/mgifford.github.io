@@ -150,11 +150,9 @@ The catalogue does not rely on repository popularity alone to determine which pr
 
 The file [`data/curation.yml`](data/curation.yml) controls editorial choices, including:
 
-- Featured projects.
 - Project themes.
 - Display titles.
 - Short descriptions.
-- Featured-project narratives.
 - Manual ordering.
 - Public visibility.
 - Screenshot overrides.
@@ -411,7 +409,7 @@ Useful improvements include:
 
 - Correcting project descriptions.
 - Improving the organization of project themes.
-- Identifying important work that should be featured.
+- Identifying important work for inclusion in the catalogue.
 - Fixing broken links.
 - Improving accessibility and performance.
 - Correcting outdated project status information.

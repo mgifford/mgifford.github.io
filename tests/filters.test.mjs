@@ -433,28 +433,30 @@ test("applyPublicScope caps to curatedMax in curated mode", () => {
   assert.equal(result.length, 60);
 });
 
-test("applyPublicScope pins featured repos first when sortBy is 'stars'", () => {
+test("applyPublicScope does not pin or reorder featured repos", () => {
   const repos = [
     makeRepoForScope("non-featured-a"),
-    makeRepoForScope("non-featured-b"),
     makeRepoForScope("featured-one", { featured: true }),
-    makeRepoForScope("featured-two", { featured: true })
-  ];
-  const result = applyPublicScope(repos, { ownerMode: false, publicScope: "curated", sortBy: "stars", curatedMax: 60 });
-  assert.ok(result[0].featured, "First repo should be featured");
-  assert.ok(result[1].featured, "Second repo should be featured");
-});
-
-test("applyPublicScope pins featured repos first when sortBy is 'created'", () => {
-  const repos = [
-    makeRepoForScope("non-featured-a"),
     makeRepoForScope("non-featured-b"),
-    makeRepoForScope("featured-one", { featured: true }),
     makeRepoForScope("featured-two", { featured: true })
   ];
   const result = applyPublicScope(repos, { ownerMode: false, publicScope: "curated", sortBy: "created", curatedMax: 60 });
-  assert.ok(result[0].featured, "First repo should be featured with sort=created");
-  assert.ok(result[1].featured, "Second repo should be featured with sort=created");
+  assert.deepEqual(
+    result.map((repo) => repo.name),
+    ["non-featured-a", "featured-one", "non-featured-b", "featured-two"]
+  );
+});
+
+test("keeps featured repos in the curated cap without moving them to the front", () => {
+  const repos = [
+    makeRepoForScope("first"),
+    makeRepoForScope("second"),
+    makeRepoForScope("featured-old", { featured: true })
+  ];
+  const result = applyPublicScope(repos, { ownerMode: false, publicScope: "curated", sortBy: "created", curatedMax: 2 });
+  assert.equal(result.length, 2);
+  assert.ok(result.some((repo) => repo.name === "featured-old"));
+  assert.equal(result[0].name, "first");
 });
 
 test("applyPublicScope does NOT pin featured repos for ?sort=updated", () => {
