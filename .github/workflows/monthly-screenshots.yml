@@ -28,6 +28,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Update from master
+        run: git pull --rebase origin master
+
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
@@ -69,6 +72,7 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add src/assets/screenshots data/generated/screenshots.json data/site-data.json index.html projects.json projects.jsonld llms.txt discovery
             git commit -m "chore: ${{ github.event.inputs.bootstrap == 'true' && 'bootstrap' || 'monthly' }} screenshot refresh"
+            git pull --rebase origin master
             git push
           else
             echo "No meaningful screenshot changes to commit"
