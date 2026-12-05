@@ -81,6 +81,22 @@ full incremental path:
 - Pages deployment: https://github.com/mgifford/mgifford.github.io/actions/runs/47558021957
 - Live non-public check after deploy: `/tests/accessibility.test.mjs` → 404
 
+## Link and canonical audit evidence
+
+- Daily run: https://github.com/mgifford/mgifford.github.io/actions/runs/47561562084
+- Commit: `431f525`
+- Pages deployment: https://github.com/mgifford/mgifford.github.io/actions/runs/47561643141
+- Live state: https://mgifford.github.io/data/generated/discovery/links.json (200)
+- Result: 22 sites checked, 5 pass, 11 warning, 1 fail, 5 unable to verify, 0 broken same-origin links.
+
+The failing record is `mgifford/accessibility-handbook`: its declared homepage
+`https://cds-accessibility-handbook.herokuapp.com/` returns 404. Most warnings
+are missing canonical links. No broken same-origin links were found in the
+checked sample.
+
+This is a bounded sample: only the homepage and a small number of same-origin
+links are checked. It is not a full-site crawl.
+
 ## Scheduled discovery evidence
 
 Both discovery workflows were dispatched on `master` after the sitemap-scope and
