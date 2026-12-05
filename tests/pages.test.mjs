@@ -130,11 +130,14 @@ test("workstreams.html lists configured workstreams with in-page anchors", async
   assert.match(html, /not inferred from repository topics/);
 });
 
-test("reports.html contains deterministic reports and links to Markdown sources", async () => {
+test("reports.html contains pay-period reports and links to Markdown sources", async () => {
   const html = await readFile(join(ROOT_DIR, "reports.html"), "utf8");
   assert.match(html, /Deterministic reports/);
-  assert.match(html, /reports\/activity\/latest-week\.md/);
-  assert.match(html, /reports\/activity\/latest-month\.md/);
+  assert.match(html, /Current pay period/);
+  assert.match(html, /Previous pay period/);
+  assert.match(html, /Preliminary edition|Final edition/);
+  assert.match(html, /reports\/activity\/current-pay-period\.md/);
+  assert.match(html, /reports\/activity\/previous-pay-period\.md/);
 });
 
 test("sitemap index references the Atlas urlset and verified project sitemaps", async () => {
@@ -149,10 +152,11 @@ test("sitemap index references the Atlas urlset and verified project sitemaps", 
   }
 });
 
-test("activity reports include evidence and coverage limitations", async () => {
-  for (const report of ["latest-week.md", "latest-month.md"]) {
+test("pay-period reports include edition, evidence and coverage limitations", async () => {
+  for (const report of ["current-pay-period.md", "previous-pay-period.md"]) {
     const markdown = await readFile(join(ROOT_DIR, "reports/activity", report), "utf8");
     assert.match(markdown, /## Summary/);
+    assert.match(markdown, /Edition: (Preliminary|Final)/);
     assert.match(markdown, /## Completed and merged work/);
     assert.match(markdown, /## Coverage and limitations/);
     assert.match(markdown, /Public event feed|public event/i);

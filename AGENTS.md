@@ -57,11 +57,12 @@ The site has three goals:
   - projects.json, projects.jsonld, llms.txt
   - index.html catalogue region (between the `catalogue:start` / `catalogue:end` markers)
   - reports/changes-latest.md
-  - reports/activity/latest-week.md, latest-month.md
+  - reports/activity/current-pay-period.md, previous-pay-period.md
   - sitemap.xml (index) and atlas-sitemap.xml
   - discovery/index.html and discovery/latest.json
 - Automation
   - .github/workflows/weekly-sync.yml
+  - .github/workflows/semi-monthly-reports.yml
   - .github/workflows/monthly-screenshots.yml
   - .github/workflows/validate.yml
 
@@ -94,6 +95,8 @@ The site has three goals:
 
 4. Keep workflows lightweight.
 - Weekly job: repository sync, bounded activity collection, data and static-page builds.
+- Semi-monthly report job: refresh data and publish pay-period editions on the 1st,
+  14th, 15th and last day of the month in America/Toronto.
 - Monthly job: screenshot refresh and site-data rebuild.
 - Activity collection has a hard request budget and a 20-minute workflow timeout.
 - Avoid adding AI-dependent cron jobs unless explicitly requested.
