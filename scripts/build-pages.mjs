@@ -605,51 +605,58 @@ ${filterForm("contributions", { showWorkstream: true, showCategory: true, showRe
     timeZone
   });
 
+  const skipReports = process.env.SKIP_REPORTS === "1";
   const outputs = {
     [PAGE_FILES.activity]: activityPage,
     [PAGE_FILES.contributions]: contributionsPage,
     [PAGE_FILES.workstreams]: workstreamsPage,
-    [PAGE_FILES.reports]: reportsPage
+    ...(skipReports ? {} : { [PAGE_FILES.reports]: reportsPage })
   };
 
   for (const [file, contents] of Object.entries(outputs)) {
     await writeFileEnsured(file, contents);
   }
 
-  await writeFileEnsured(
-    "reports/activity/current-pay-period.md",
-    currentReport
-      ? buildReportMarkdown({
-          title: `Project Atlas pay-period report: ${currentPeriod.label}`,
-          range: currentReport.range,
-          period: currentReport.period,
-          contributions: currentReport.contributions,
-          coverage,
-          timeZone,
-          generatedAt,
-          edition: currentReport.edition,
-          editionNote: currentReport.editionNote
-        })
-      : `# Current pay period\n\nThe current pay period (${currentPeriod.label}) is in progress. The preliminary edition publishes on ${
-          currentPeriod.half === "first" ? "the 14th" : "the last day of the month"
-        }.\n`
-  );
-  await writeFileEnsured(
-    "reports/activity/previous-pay-period.md",
-    buildReportMarkdown({
-      title: `Project Atlas pay-period report: ${previousPeriod.label}`,
-      range: previousReport.range,
-      period: previousReport.period,
-      contributions: previousReport.contributions,
-      coverage,
-      timeZone,
-      generatedAt,
-      edition: "final",
-      editionNote: previousReport.editionNote
-    })
-  );
+  if (!skipReports) {
+    await writeFileEnsured(
+      "reports/activity/current-pay-period.md",
+      currentReport
+        ? buildReportMarkdown({
+            title: `Project Atlas pay-period report: ${currentPeriod.label}`,
+            range: currentReport.range,
+            period: currentReport.period,
+            contributions: currentReport.contributions,
+            coverage,
+            timeZone,
+            generatedAt,
+            edition: currentReport.edition,
+            editionNote: currentReport.editionNote
+          })
+        : `# Current pay period\n\nThe current pay period (${currentPeriod.label}) is in progress. The preliminary edition publishes on ${
+            currentPeriod.half === "first" ? "the 14th" : "the last day of the month"
+          }.\n`
+    );
+    await writeFileEnsured(
+      "reports/activity/previous-pay-period.md",
+      buildReportMarkdown({
+        title: `Project Atlas pay-period report: ${previousPeriod.label}`,
+        range: previousReport.range,
+        period: previousReport.period,
+        contributions: previousReport.contributions,
+        coverage,
+        timeZone,
+        generatedAt,
+        edition: "final",
+        editionNote: previousReport.editionNote
+      })
+    );
+  }
 
-  console.log(`Wrote ${Object.keys(outputs).length} static pages and ${reports.length} pay-period reports.`);
+  console.log(
+    skipReports
+      ? `Wrote ${Object.keys(outputs).length} static pages; pay-period reports left unchanged.`
+      : `Wrote ${Object.keys(outputs).length} static pages and ${reports.length} pay-period reports.`
+  );
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {

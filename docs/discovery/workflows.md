@@ -2,8 +2,10 @@
 
 Status: partially implemented. The daily/weekly sitemap audit and shared publish
 lock exist in `.github/workflows/discovery-daily.yml` and
-`discovery-weekly.yml`; live API/MCP/accessibility checks and project.json
-ingestion remain future work.
+`discovery-weekly.yml`. The daily job also performs a one-request ETag check of
+the most-recently-updated repository page and runs the existing `sync-repos`
+pipeline only when metadata changed. Live API/MCP/accessibility checks and
+project.json ingestion remain future work.
 
 ## Design constraints
 
