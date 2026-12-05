@@ -65,10 +65,18 @@ async function fetchDeclaration(repo, prior, fetchImpl = fetch) {
 
 export async function runProjectMetadataIngestion(data, prior = {}, { maxProjects = DEFAULT_MAX, fetchImpl = fetch, now = new Date() } = {}) {
   const repos = (data.repos || []).slice().sort((a, b) => a.fullName.localeCompare(b.fullName));
-  const start = Number.isInteger(prior.cursor) && prior.cursor < repos.length ? prior.cursor : 0;
-  const count = maxProjects === 0 ? repos.length : Math.min(maxProjects, repos.length);
-  const selected = Array.from({ length: count }, (_, i) => repos[(start + i) % repos.length]);
   const projects = { ...(prior.projects || {}) };
+  const adopted = repos.filter((repo) => projects[repo.fullName]?.status === "valid");
+  const discovery = repos.filter((repo) => projects[repo.fullName]?.status !== "valid");
+  const start = Number.isInteger(prior.cursor) && prior.cursor < discovery.length ? prior.cursor : 0;
+  const limit = maxProjects === 0 ? repos.length : Math.max(0, maxProjects);
+  const selectedAdopted = maxProjects === 0 ? adopted : adopted.slice(0, limit);
+  const remaining = Math.max(0, limit - selectedAdopted.length);
+  const selectedDiscovery = maxProjects === 0
+    ? discovery
+    : Array.from({ length: Math.min(remaining, discovery.length) }, (_, i) => discovery[(start + i) % discovery.length]);
+  const selected = maxProjects === 0 ? [...adopted, ...discovery] : [...selectedAdopted, ...selectedDiscovery];
+  const nextCursor = discovery.length && maxProjects !== 0 ? (start + selectedDiscovery.length) % discovery.length : 0;
 
   for (let i = 0; i < selected.length; i += 5) {
     await Promise.all(
@@ -117,7 +125,7 @@ export async function runProjectMetadataIngestion(data, prior = {}, { maxProject
   const values = Object.values(ordered);
   return {
     schemaVersion: 1,
-    cursor: repos.length ? (start + count) % repos.length : 0,
+    cursor: nextCursor,
     summary: {
       valid: values.filter((entry) => entry.status === "valid").length,
       invalid: values.filter((entry) => entry.status === "invalid").length,

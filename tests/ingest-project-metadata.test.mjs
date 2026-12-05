@@ -99,3 +99,33 @@ test("rotates the selected project set", async () => {
   assert.equal(Object.keys(result.projects).length, 1);
   assert.equal(result.cursor, 1);
 });
+
+test("adopted declarations are rechecked before new discovery", async () => {
+  const second = { ...REPO, id: 43, fullName: "mgifford/second", name: "second" };
+  const data = { owner: "mgifford", repos: [REPO, second] };
+  const prior = {
+    cursor: 0,
+    projects: {
+      [second.fullName]: {
+        status: "valid",
+        etag: '"v2"',
+        hash: "def",
+        verifiedAt: "2026-12-05T00:00:00Z",
+        data: declaration({
+          id: "https://mgifford.github.io/projects.json#repo-43",
+          repository: { url: "https://github.com/mgifford/second", id: 43, fullName: "mgifford/second" }
+        })
+      }
+    }
+  };
+  let requested = "";
+  const result = await runProjectMetadataIngestion(data, prior, {
+    maxProjects: 1,
+    fetchImpl: async (url) => {
+      requested = url;
+      return response(304);
+    }
+  });
+  assert.match(requested, /mgifford\/second\/main\/project\.json/);
+  assert.equal(result.projects[second.fullName].status, "valid");
+});
