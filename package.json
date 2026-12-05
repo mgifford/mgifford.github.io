@@ -9,15 +9,20 @@
     "sync:repos": "node scripts/sync-repos.mjs",
     "sync:activity": "node scripts/collect-activity.mjs",
     "build:data": "node scripts/build-site-data.mjs",
+    "build:catalog": "node scripts/build-catalog.mjs",
     "build:pages": "node scripts/build-pages.mjs",
-    "build:all": "npm run build:data && npm run build:pages",
+    "build:all": "npm run build:data && npm run build:registry && npm run build:catalog && npm run build:pages && npm run build:sitemap && npm run build:discovery",
     "validate:data": "node scripts/validate-generated-data.mjs",
     "validate:curation": "node scripts/validate-curation.mjs",
     "sync:all": "npm run sync:repos && npm run sync:activity && npm run build:all",
     "screenshot:pages": "node scripts/capture-pages-screenshots.mjs",
     "start": "node scripts/serve.mjs",
     "test": "node --test",
-    "test:a11y": "node --test tests/accessibility.test.mjs"
+    "test:a11y": "node --test tests/accessibility.test.mjs",
+    "build:registry": "node scripts/build-registry.mjs",
+    "build:sitemap": "node scripts/build-sitemap.mjs",
+    "validate:metadata": "node scripts/validate-project-metadata.mjs",
+    "build:discovery": "node scripts/build-discovery-report.mjs"
   },
   "engines": {
     "node": ">=22"

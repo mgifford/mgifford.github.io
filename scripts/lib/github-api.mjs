@@ -340,9 +340,17 @@ export function appendPerPage(url, perPage) {
 
 /** True when the failure reason indicates data could not be collected. */
 export function isAvailabilityFailure(reason) {
+  if (!reason) return false;
+  // The client emits these reasons for transient network and server failures.
+  // They must count as availability failures, otherwise a 500 or connection
+  // reset is published as "ok" with zero records.
+  if (String(reason).startsWith("network-error:")) return true;
+  if (String(reason).startsWith("error:")) return true;
+  if (/^http-5\d\d$/.test(String(reason))) return true;
   return [
     "no-token",
     "budget-exhausted",
+    "retry-exhausted",
     "rate-limit",
     "rate-limit-exceeded",
     "unauthorized",

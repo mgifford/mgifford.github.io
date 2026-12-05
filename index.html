@@ -12,6 +12,18 @@
   <meta property="og:description"
     content="Open-source research and tools for accessibility, digital government, sustainability, and open standards." />
   <meta property="og:url" content="https://mgifford.github.io/" />
+  <link rel="alternate" type="application/ld+json" href="projects.jsonld" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "@id": "https://mgifford.github.io/#catalogue",
+      "name": "Project Atlas project catalogue",
+      "url": "https://mgifford.github.io/",
+      "description": "A curated catalogue of public open-source projects, research and demonstrations, with links to source repositories and published websites.",
+      "mainEntity": { "@id": "https://mgifford.github.io/projects.jsonld#project-list" }
+    }
+  </script>
     <script>
       (function () {
         const storageKey = "mgiffordRepoCatalogTheme";
@@ -24,6 +36,7 @@
     <link rel="stylesheet" href="src/styles.css" />
   </head>
   <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
     <header class="hero">
       <div class="hero__glow"></div>
       <div class="hero__inner">
@@ -35,6 +48,7 @@
               <li><a href="contributions.html">My Contributions</a></li>
               <li><a href="workstreams.html">Workstreams</a></li>
               <li><a href="reports.html">Reports</a></li>
+            <li><a href="discovery/">Discovery</a></li>
             </ul>
           </nav>
           <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Toggle light and dark mode">
@@ -53,17 +67,18 @@
           A curated, living table of contents for active and noteworthy work across GitHub.
           <a href="activity.html">See which projects were updated this week</a>.
         </p>
-        <div class="hero__actions" hidden>
-          <button id="enable-owner" class="btn btn--primary" type="button" disabled aria-disabled="true">Owner Mode Requires OAuth</button>
-          <button id="clear-owner" class="btn btn--ghost" hidden>Disable Owner Mode</button>
-        </div>
-        <p id="owner-badge" class="owner-badge" hidden>Owner mode active</p>
-        <section id="story-stats" class="story" aria-label="Catalog summary"></section>
+        <section id="story-stats" class="story" aria-label="Catalog summary">
+          <!-- stats:start -->
+<article class="story__card"><strong>350</strong><span>Repositories tracked</span></article>
+<article class="story__card"><strong>15</strong><span>Featured projects</span></article>
+<article class="story__card"><strong>5</strong><span>Curated themes</span></article>
+<!-- stats:end -->
+        </section>
       </div>
     </header>
 
-    <main>
-      <section class="controls" aria-label="Catalog controls">
+    <main id="main">
+      <section class="controls" aria-label="Catalog controls" hidden>
         <label>
           Search
           <input id="search" type="search" placeholder="Find repo, language, or theme" />
@@ -109,53 +124,848 @@
         </label>
       </section>
 
-      <section id="owner-access" class="owner-access" aria-label="Owner access" hidden>
-        <h2>Owner Access</h2>
-        <p class="owner-access__hint">
-          Owner mode is disabled in the public site until GitHub OAuth is wired up. The <strong>MGIFFORD_TOKEN</strong> repository secret is for Actions only and cannot be exposed to the browser.
-        </p>
-        <p class="owner-access__hint owner-access__hint--strong">
-          Acceptable paths:
-        </p>
-        <ul class="owner-access__list">
-          <li>GitHub OAuth with a server-side token exchange.</li>
-          <li>Build-time owner reporting inside GitHub Actions, without exposing private signals in the published site.</li>
-        </ul>
-        <button id="owner-connect" class="btn btn--primary" type="button" disabled aria-disabled="true">OAuth Not Configured</button>
-      </section>
-
-      <section id="owner-panel" class="owner" hidden>
-        <h2>Owner Snapshot</h2>
-        <p class="owner__hint">
-          Future owner-only GitHub signals will appear here after OAuth or a server-side owner data pipeline is added. This section never appears in public mode.
-        </p>
-        <section class="impact" aria-label="Today impact dashboard">
-          <div class="impact__head">
-            <h3>Today&rsquo;s Most Impactful Actions</h3>
-            <div class="impact__buttons">
-              <button id="impact-open-top" class="btn btn--primary" type="button">Open Top 10</button>
-              <button id="impact-refresh" class="btn btn--ghost" type="button">Refresh</button>
-            </div>
-          </div>
-          <p class="impact__hint">
-            Prioritized items where action in GitHub can unblock progress quickly.
-          </p>
-          <div id="impact-list" class="impact__list"></div>
-          <div class="impact__pager">
-            <button id="impact-prev" class="btn btn--ghost" type="button">Previous</button>
-            <span id="impact-page-label" aria-live="polite"></span>
-            <button id="impact-next" class="btn btn--ghost" type="button">Next</button>
-          </div>
-        </section>
-        <div id="owner-metrics" class="owner__metrics"></div>
-      </section>
-
       <section id="featured-row" class="featured-row" aria-label="Featured project narratives" hidden></section>
 
-      <section class="summary" id="summary"></section>
-      <section class="grid" id="repo-grid"></section>
+      <section class="summary" id="summary">
+        <!-- summary:start -->
+<p>60 of 234 projects shown in the curated view. The interactive filters offer the complete public inventory. 350 public repositories in the catalogue · 15 featured · 116 archived.</p>
+<!-- summary:end -->
+      </section>
+      <section class="grid" id="repo-grid" aria-labelledby="catalogue-heading">
+        <h2 id="catalogue-heading" class="visually-hidden">Project catalogue</h2>
+        <!-- catalogue:start -->
+<article class="card" data-project="vital-core">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/vital-core/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for vital-core">
+      <img class="card__image" src="src/assets/screenshots/vital-core.png" alt="Screenshot of vital-core" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/vital-core" target="_blank" rel="noreferrer noopener">vital-core<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Opensource, continuous website quality monitoring for accessibility, performance, sustainability, and the public interest.</p>
+    <p class="card__meta">JavaScript · Accessibility · 5 stars · 5 watchers</p>
+    <p class="card__flags">Featured · Has AGENTS.md · Has Copilot instructions</p>
+    <p class="card__links"><a href="https://mgifford.github.io/vital-core/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/vital-core" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/vital-core/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="EchoLocate">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/EchoLocate/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for EchoLocate">
+      <img class="card__image" src="src/assets/screenshots/EchoLocate.png" alt="Screenshot of EchoLocate" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/EchoLocate" target="_blank" rel="noreferrer noopener">EchoLocate<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Live, inbrowser captioning with local transcripts and simulated speaker grouping.</p>
+    <p class="card__meta">JavaScript · AI and Automation · 3 stars · 3 watchers</p>
+    <p class="card__flags">Featured · Has AGENTS.md · Has Copilot instructions</p>
+    <p class="card__links"><a href="https://mgifford.github.io/EchoLocate/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/EchoLocate" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/EchoLocate/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="accessibility-skills">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://github.com/mgifford/accessibility-skills" target="_blank" rel="noreferrer noopener" aria-label="Open the source repository for accessibility-skills">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for accessibility-skills" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/accessibility-skills" target="_blank" rel="noreferrer noopener">accessibility-skills<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">AI agent skills derived from examples/ best practice guides. Each skill distills a full example into agentactionable rules. The examples/ file is always the canonical source of truth.</p>
+    <p class="card__meta">JavaScript · Accessibility · 61 stars · 61 watchers</p>
+    <p class="card__flags">Featured · Has AGENTS.md</p>
+    <p class="card__links"><a href="https://github.com/mgifford/accessibility-skills" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/accessibility-skills/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="pdf-crawler">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/pdf-crawler/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for pdf-crawler">
+      <img class="card__image" src="src/assets/screenshots/pdf-crawler.png" alt="Screenshot of pdf-crawler" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/pdf-crawler" target="_blank" rel="noreferrer noopener">pdf-crawler<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">A free, zeroinfrastructure PDF accessibility scanner. Point it at any website, it will begin a process that might take an hour to crawl your site, discover most of the PDFs and then flag common accessibility issues. It then posts a public report of the discoveries. All through a GitHub issue. No servers to deploy, no a</p>
+    <p class="card__meta">Python · Accessibility · 7 stars · 7 watchers</p>
+    <p class="card__flags">Featured · AI disclosure · Has AGENTS.md · Has Copilot instructions</p>
+    <p class="card__links"><a href="https://mgifford.github.io/pdf-crawler/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/pdf-crawler" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/pdf-crawler/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="daily-dap">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/daily-dap/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for daily-dap">
+      <img class="card__image" src="src/assets/screenshots/daily-dap.png" alt="Screenshot of daily-dap" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/daily-dap" target="_blank" rel="noreferrer noopener">daily-dap<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Daily DAP benchmarks the quality and accessibility of the most visited U.S. government pages. It prioritizes hightraffic pages because regressions on those pages affect the most people seeking public services.</p>
+    <p class="card__meta">JavaScript · Civic Tech · 1 stars · 1 watchers</p>
+    <p class="card__flags">Featured · AI disclosure · Has AGENTS.md · Has Copilot instructions</p>
+    <p class="card__links"><a href="https://mgifford.github.io/daily-dap/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/daily-dap" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/daily-dap/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="open-scans">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/open-scans" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for open-scans">
+      <img class="card__image" src="src/assets/screenshots/open-scans.png" alt="Screenshot of open-scans" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/open-scans" target="_blank" rel="noreferrer noopener">open-scans<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Opensource accessibility testing and performance investigation, with transparent evidence and comparisons across multiple testing tools.</p>
+    <p class="card__meta">HTML · Accessibility · 11 stars · 11 watchers</p>
+    <p class="card__flags">Featured · Has AGENTS.md · Has Copilot instructions</p>
+    <p class="card__links"><a href="https://mgifford.github.io/open-scans" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/open-scans" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/open-scans/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="ACCESSIBILITY.md">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/ACCESSIBILITY.md" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for ACCESSIBILITY.md">
+      <img class="card__image" src="src/assets/screenshots/ACCESSIBILITY.md.png" alt="Screenshot of ACCESSIBILITY.md" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/ACCESSIBILITY.md" target="_blank" rel="noreferrer noopener">ACCESSIBILITY.md<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">The open standard for project accessibility transparency, governance, and AIassisted inclusion.</p>
+    <p class="card__meta">CSS · Accessibility · 84 stars · 84 watchers</p>
+    <p class="card__flags">Featured · AI disclosure · Has AGENTS.md · Has Copilot instructions</p>
+    <p class="card__links"><a href="https://mgifford.github.io/ACCESSIBILITY.md" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/ACCESSIBILITY.md" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/ACCESSIBILITY.md/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="content-first-wireframe">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/content-first-wireframe/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for content-first-wireframe">
+      <img class="card__image" src="src/assets/screenshots/content-first-wireframe.png" alt="Screenshot of content-first-wireframe" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/content-first-wireframe" target="_blank" rel="noreferrer noopener">content-first-wireframe<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">A textbased wireframing tool that prioritizes semantic structure and accessibility from the start. Built with a contentfirst approach using a Domain Specific Language (DSL) that enables screen reader users and nondesigners to participate in the design process.</p>
+    <p class="card__meta">JavaScript · Accessibility · 7 stars · 7 watchers</p>
+    <p class="card__flags">Featured · Has AGENTS.md</p>
+    <p class="card__links"><a href="https://mgifford.github.io/content-first-wireframe/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/content-first-wireframe" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/content-first-wireframe/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="contrast-plus">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/contrast-plus/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for contrast-plus">
+      <img class="card__image" src="src/assets/screenshots/contrast-plus.png" alt="Screenshot of contrast-plus" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/contrast-plus" target="_blank" rel="noreferrer noopener">contrast-plus<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">A practical contrast checker that reports both: WCAG 2.x contrast ratio (the compliance metric used today in most policies) APCA Lc (Accessible Perceptual Contrast Algorithm, a perceptual readability metric)</p>
+    <p class="card__meta">JavaScript · Accessibility · 11 stars · 11 watchers</p>
+    <p class="card__flags">Featured · AI disclosure · Has AGENTS.md · Has Copilot instructions</p>
+    <p class="card__links"><a href="https://mgifford.github.io/contrast-plus/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/contrast-plus" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/contrast-plus/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="airtime2">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/airtime2/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for airtime2">
+      <img class="card__image" src="src/assets/screenshots/airtime2.png" alt="Screenshot of airtime2" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/airtime2" target="_blank" rel="noreferrer noopener">airtime2<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Privacyfocused meeting participation analyzer for Zoom and Microsoft Teams transcripts.</p>
+    <p class="card__meta">JavaScript · AI and Automation · 2 stars · 2 watchers</p>
+    <p class="card__flags">Featured · AI disclosure · Has AGENTS.md</p>
+    <p class="card__links"><a href="https://mgifford.github.io/airtime2/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/airtime2" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/airtime2/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="Personas">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://github.com/mgifford/Personas" target="_blank" rel="noreferrer noopener" aria-label="Open the source repository for Personas">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for Personas" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/Personas" target="_blank" rel="noreferrer noopener">Personas<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Personas are an imaginary but reliable and realistic representations of your key audience. These should reflect what your user research and web analytics tells you about your audience.</p>
+    <p class="card__meta">Unknown · Accessibility · 15 stars · 15 watchers</p>
+    <p class="card__flags">Featured</p>
+    <p class="card__links"><a href="https://github.com/mgifford/Personas" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/Personas/blob/master/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="Drupal-Accessibility-Quicksheet">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://github.com/mgifford/Drupal-Accessibility-Quicksheet" target="_blank" rel="noreferrer noopener" aria-label="Open the source repository for Drupal-Accessibility-Quicksheet">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for Drupal-Accessibility-Quicksheet" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/Drupal-Accessibility-Quicksheet" target="_blank" rel="noreferrer noopener">Drupal-Accessibility-Quicksheet<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Maintained by Mike Gifford, Drupal 8 Core Accessibility Maintainer</p>
+    <p class="card__meta">Unknown · General · 11 stars · 11 watchers</p>
+    <p class="card__flags">Featured</p>
+    <p class="card__links"><a href="https://github.com/mgifford/Drupal-Accessibility-Quicksheet" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/Drupal-Accessibility-Quicksheet/blob/master/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="a11y-courses">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://github.com/mgifford/a11y-courses" target="_blank" rel="noreferrer noopener" aria-label="Open the source repository for a11y-courses">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for a11y-courses" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/a11y-courses" target="_blank" rel="noreferrer noopener">a11y-courses<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Accessibility Courses Courses, webinars, educational videos, and more, offered in web accessibility.</p>
+    <p class="card__meta">Unknown · Accessibility · 347 stars · 347 watchers</p>
+    <p class="card__flags">Featured</p>
+    <p class="card__links"><a href="https://github.com/mgifford/a11y-courses" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/a11y-courses/blob/master/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="a11y-contracting">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/a11y-contracting/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for a11y-contracting">
+      <img class="card__image" src="src/assets/screenshots/a11y-contracting.png" alt="Screenshot of a11y-contracting" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/a11y-contracting" target="_blank" rel="noreferrer noopener">a11y-contracting<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Accessibility Contracting Best Practices Building Accessibility Best Practices into Contracting</p>
+    <p class="card__meta">Unknown · Accessibility · 49 stars · 49 watchers</p>
+    <p class="card__flags">Featured</p>
+    <p class="card__links"><a href="https://mgifford.github.io/a11y-contracting/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/a11y-contracting" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/a11y-contracting/blob/master/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="open-source-contracting">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/open-source-contracting/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for open-source-contracting">
+      <img class="card__image" src="src/assets/screenshots/open-source-contracting.png" alt="Screenshot of open-source-contracting" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/open-source-contracting" target="_blank" rel="noreferrer noopener">open-source-contracting<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Problem: Many institutions use open source software. Unfortunately, the procurement process usually restricts collaboration and participation. By adding these elements to boilerplate contracts we hope to encourage better practices. Supporting more effective engagement will allow us to build / maintain the code better.</p>
+    <p class="card__meta">Unknown · General · 55 stars · 55 watchers</p>
+    <p class="card__flags">Featured</p>
+    <p class="card__links"><a href="https://mgifford.github.io/open-source-contracting/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/open-source-contracting" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/open-source-contracting/blob/master/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="mgifford.github.io">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="http://mgifford.github.io/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for Repo Catalog and Maintenance Dashboard">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for Repo Catalog and Maintenance Dashboard" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/mgifford.github.io" target="_blank" rel="noreferrer noopener">Repo Catalog and Maintenance Dashboard<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Curated table of contents and maintenance dashboard for repositories.</p>
+    <p class="card__meta">JavaScript · Web Platform · 0 stars · 0 watchers</p>
+    <p class="card__flags">Has AGENTS.md · Has Copilot instructions</p>
+    <p class="card__links"><a href="http://mgifford.github.io/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/mgifford.github.io" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/mgifford.github.io/blob/master/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="blocknote-diff-lab">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/blocknote-diff-lab/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for blocknote-diff-lab">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for blocknote-diff-lab" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/blocknote-diff-lab" target="_blank" rel="noreferrer noopener">blocknote-diff-lab<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">BlockNote Accessibility Diff Lab (starter kit)</p>
+    <p class="card__meta">JavaScript · General · 0 stars · 0 watchers</p>
+    <p class="card__links"><a href="https://mgifford.github.io/blocknote-diff-lab/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/blocknote-diff-lab" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/blocknote-diff-lab/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="design-system-lab">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/design-system-lab/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for design-system-lab">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for design-system-lab" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/design-system-lab" target="_blank" rel="noreferrer noopener">design-system-lab<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">An independent, MITlicensed laboratory for testing proposed improvements and new components against a stable USWDS release, with reproducible evidence and humanreviewed decisions.</p>
+    <p class="card__meta">JavaScript · General · 0 stars · 0 watchers</p>
+    <p class="card__flags">AI disclosure · Has AGENTS.md</p>
+    <p class="card__links"><a href="https://mgifford.github.io/design-system-lab/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/design-system-lab" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/design-system-lab/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="FASTER">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/FASTER/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for FASTER">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for FASTER" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/FASTER" target="_blank" rel="noreferrer noopener">FASTER<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Framework for Accessible, Secure, Traceable, Evidencebased Review</p>
+    <p class="card__meta">JavaScript · Accessibility · 0 stars · 0 watchers</p>
+    <p class="card__flags">Has AGENTS.md</p>
+    <p class="card__links"><a href="https://mgifford.github.io/FASTER/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/FASTER" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/FASTER/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="Containers-Hamlet">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/Containers-Hamlet/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for Containers-Hamlet">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for Containers-Hamlet" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/Containers-Hamlet" target="_blank" rel="noreferrer noopener">Containers-Hamlet<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Six individual woodland retreats that happen to share a community.</p>
+    <p class="card__meta">HTML · General · 0 stars · 0 watchers</p>
+    <p class="card__links"><a href="https://mgifford.github.io/Containers-Hamlet/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/Containers-Hamlet" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/Containers-Hamlet/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="WCAG_by_Role">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/WCAG_by_Role/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for WCAG_by_Role">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for WCAG_by_Role" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/WCAG_by_Role" target="_blank" rel="noreferrer noopener">WCAG_by_Role<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">An independent, static, rolefiltered view of WCAG 2.2 and W3C Accessibility Roles and Responsibilities Mapping (ARRM). Built for GitHub Pages using Python&#39;s standard library and browsernative HTML, CSS and JavaScript.</p>
+    <p class="card__meta">Python · General · 0 stars · 0 watchers</p>
+    <p class="card__flags">Has AGENTS.md</p>
+    <p class="card__links"><a href="https://mgifford.github.io/WCAG_by_Role/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/WCAG_by_Role" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/WCAG_by_Role/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="open-market-research-mcp">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/open-market-research-mcp/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for open-market-research-mcp">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for open-market-research-mcp" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/open-market-research-mcp" target="_blank" rel="noreferrer noopener">open-market-research-mcp<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">An opensource, evidencefirst market research companion for digital government acquisition and the DITAP curriculum.</p>
+    <p class="card__meta">JavaScript · General · 0 stars · 0 watchers</p>
+    <p class="card__flags">Has AGENTS.md</p>
+    <p class="card__links"><a href="https://mgifford.github.io/open-market-research-mcp/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/open-market-research-mcp" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/open-market-research-mcp/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="openacr-release-evidence">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/openacr-release-evidence/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for openacr-release-evidence">
+      <img class="card__image" src="src/assets/screenshots/openacr-release-evidence.png" alt="Screenshot of openacr-release-evidence" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/openacr-release-evidence" target="_blank" rel="noreferrer noopener">openacr-release-evidence<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">A releasescoped, sourcetraceable accessibility evidence pipeline for Drupal Core, Drupal CMS and LocalGov Drupal. This does not certify accessibility or automatically determine conformance. It collects public issue evidence, classifies releasespecific applicability, and produces a draft evidence report and optional inc</p>
+    <p class="card__meta">HTML · General · 1 stars · 1 watchers</p>
+    <p class="card__flags">Has AGENTS.md</p>
+    <p class="card__links"><a href="https://mgifford.github.io/openacr-release-evidence/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/openacr-release-evidence" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/openacr-release-evidence/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="mena-policy-observatory">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/mena-policy-observatory/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for mena-policy-observatory">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for mena-policy-observatory" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/mena-policy-observatory" target="_blank" rel="noreferrer noopener">mena-policy-observatory<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Trilingual (English/French/Arabic), GitHub Pagesready static research catalogue.</p>
+    <p class="card__meta">Python · General · 0 stars · 0 watchers</p>
+    <p class="card__flags">Has AGENTS.md</p>
+    <p class="card__links"><a href="https://mgifford.github.io/mena-policy-observatory/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/mena-policy-observatory" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/mena-policy-observatory/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="vital-core-nsf-data">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://github.com/mgifford/vital-core-nsf-data" target="_blank" rel="noreferrer noopener" aria-label="Open the source repository for vital-core-nsf-data">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for vital-core-nsf-data" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/vital-core-nsf-data" target="_blank" rel="noreferrer noopener">vital-core-nsf-data<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">vitalcorensfdata NSF Data</p>
+    <p class="card__meta">Unknown · General · 0 stars · 0 watchers</p>
+    <p class="card__flags">README needs update</p>
+    <p class="card__links"><a href="https://github.com/mgifford/vital-core-nsf-data" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/vital-core-nsf-data/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="vital-core-nsf">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/vital-core-nsf/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for vital-core-nsf">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for vital-core-nsf" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/vital-core-nsf" target="_blank" rel="noreferrer noopener">vital-core-nsf<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">An open source website quality engine. It crawls 5–20 domains slowly and politely across each week, scans thousands of pages per domain with axecore and Siteimprove Alfa (the open source engine behind Siteimprove&#39;s commercial checker), measures page weight, estimated energy costs, image inventory, and technology stack,</p>
+    <p class="card__meta">JavaScript · General · 0 stars · 0 watchers</p>
+    <p class="card__flags">Has AGENTS.md · Has Copilot instructions</p>
+    <p class="card__links"><a href="https://mgifford.github.io/vital-core-nsf/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/vital-core-nsf" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/vital-core-nsf/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="permutations">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/permutations/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for permutations">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for permutations" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/permutations" target="_blank" rel="noreferrer noopener">permutations<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">A service can report 99 % accessibility and still fail a quarter of the people who try to use it. This repository exists to show that this is arithmetic, not opinion — and to teach the arithmetic to people who were never shown it.</p>
+    <p class="card__meta">HTML · General · 0 stars · 0 watchers</p>
+    <p class="card__flags">Has AGENTS.md</p>
+    <p class="card__links"><a href="https://mgifford.github.io/permutations/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/permutations" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/permutations/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="pdf-alt-fixer">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/pdf-alt-fixer/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for pdf-alt-fixer">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for pdf-alt-fixer" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/pdf-alt-fixer" target="_blank" rel="noreferrer noopener">pdf-alt-fixer<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Browser + Actions companion to pdfcrawler. Separate repo by design: the crawler finds ImageAltTextTest failures, this tool drafts fixes.</p>
+    <p class="card__meta">JavaScript · Accessibility · 0 stars · 0 watchers</p>
+    <p class="card__links"><a href="https://mgifford.github.io/pdf-alt-fixer/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/pdf-alt-fixer" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/pdf-alt-fixer/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="pdf_alt_text">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://github.com/mgifford/pdf_alt_text" target="_blank" rel="noreferrer noopener" aria-label="Open the source repository for pdf_alt_text">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for pdf_alt_text" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/pdf_alt_text" target="_blank" rel="noreferrer noopener">pdf_alt_text<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">This module integrates the PDF AltText Generator into Drupal 10 &amp; 11. It automatically extracts images and surrounding context from PDF media entities and provides accessible alttexts generated by a Vision LLM (such as Qwen3.827B, Qwen2.5VL, or Gemma4) in compliance with WCAG 2.1 (Success Criterion 1.1.1) and PDF/UA1 (</p>
+    <p class="card__meta">PHP · Accessibility · 1 stars · 1 watchers</p>
+    <p class="card__links"><a href="https://github.com/mgifford/pdf_alt_text" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/pdf_alt_text/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="vital-core-data">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://github.com/mgifford/vital-core-data" target="_blank" rel="noreferrer noopener" aria-label="Open the source repository for vital-core-data">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for vital-core-data" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/vital-core-data" target="_blank" rel="noreferrer noopener">vital-core-data<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">This repository stores scan results and historical evidence generated by VITAL Scans.</p>
+    <p class="card__meta">Unknown · General · 1 stars · 1 watchers</p>
+    <p class="card__links"><a href="https://github.com/mgifford/vital-core-data" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/vital-core-data/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="alfa-integrations">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://github.com/mgifford/alfa-integrations" target="_blank" rel="noreferrer noopener" aria-label="Open the source repository for alfa-integrations">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for alfa-integrations" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/alfa-integrations" target="_blank" rel="noreferrer noopener">alfa-integrations<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">This repository contains integrations of Siteimprove&#39;s [Alfa accessibility checker][alfa] with various external tools, notably:</p>
+    <p class="card__meta">TypeScript · General · 0 stars · 0 watchers</p>
+    <p class="card__flags">Fork</p>
+    <p class="card__links"><a href="https://github.com/mgifford/alfa-integrations" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/alfa-integrations/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="EchoDeMontolieu">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/EchoDeMontolieu/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for EchoDeMontolieu">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for EchoDeMontolieu" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/EchoDeMontolieu" target="_blank" rel="noreferrer noopener">EchoDeMontolieu<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">A community project that helps people find out what is happening in the village of Montolieu (Aude, Occitanie, France), known as the Village du Livre et des Arts. It points to the pages of the Mairie and other local sites and does not replace them. When information lives somewhere else, the aim is to send you there.</p>
+    <p class="card__meta">Python · General · 0 stars · 0 watchers</p>
+    <p class="card__flags">AI disclosure</p>
+    <p class="card__links"><a href="https://mgifford.github.io/EchoDeMontolieu/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/EchoDeMontolieu" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/EchoDeMontolieu/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="drupal-core-lab">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/drupal-core-lab/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for drupal-core-lab">
+      <img class="card__image" src="src/assets/screenshots/drupal-core-lab.png" alt="Screenshot of drupal-core-lab" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/drupal-core-lab" target="_blank" rel="noreferrer noopener">drupal-core-lab<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">A reproducible testing environment for investigating Drupal Core issues, evaluating proposed fixes, and collecting evidence for the Drupal community.</p>
+    <p class="card__meta">HTML · General · 5 stars · 5 watchers</p>
+    <p class="card__flags">Has AGENTS.md</p>
+    <p class="card__links"><a href="https://mgifford.github.io/drupal-core-lab/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/drupal-core-lab" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/drupal-core-lab/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="speedlify2">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://www.speedlify.dev/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for speedlify2">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for speedlify2" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/speedlify2" target="_blank" rel="noreferrer noopener">speedlify2<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Measure web performance across a list of sites and compare the results over time. Lighthouse for lab data, the Chrome UX Report for realuser field data, appendonly JSON logs for history, and a static Build Awesome site for output.</p>
+    <p class="card__meta">JavaScript · General · 0 stars · 0 watchers</p>
+    <p class="card__flags">Fork</p>
+    <p class="card__links"><a href="https://www.speedlify.dev/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/speedlify2" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/speedlify2/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="FOSDEM-website">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/FOSDEM-website/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for FOSDEM-website">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for FOSDEM-website" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/FOSDEM-website" target="_blank" rel="noreferrer noopener">FOSDEM-website<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Hugo static site for fosdem.org: the edition announcement, news, and the standing pages.</p>
+    <p class="card__meta">HTML · General · 0 stars · 0 watchers</p>
+    <p class="card__flags">Has AGENTS.md</p>
+    <p class="card__links"><a href="https://mgifford.github.io/FOSDEM-website/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/FOSDEM-website" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/FOSDEM-website/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="DiDay">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://diday.ca/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for DiDay">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for DiDay" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/DiDay" target="_blank" rel="noreferrer noopener">DiDay<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Digital Independence Day / Journée de l&#39;indépendance numérique</p>
+    <p class="card__meta">JavaScript · General · 0 stars · 0 watchers</p>
+    <p class="card__flags">README needs update</p>
+    <p class="card__links"><a href="https://diday.ca/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/DiDay" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/DiDay/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="FerroEHR">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/FerroEHR/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for FerroEHR">
+      <img class="card__image" src="src/assets/screenshots/FerroEHR.png" alt="Screenshot of FerroEHR" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/FerroEHR" target="_blank" rel="noreferrer noopener">FerroEHR<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">A pureRust openEHR® Clinical Data Repository. Every conformance claim is measured.</p>
+    <p class="card__meta">Rust · General · 0 stars · 0 watchers</p>
+    <p class="card__flags">Fork · Has AGENTS.md</p>
+    <p class="card__links"><a href="https://mgifford.github.io/FerroEHR/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/FerroEHR" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/FerroEHR/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="whisper-web">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/whisper-web/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for whisper-web">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for whisper-web" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/whisper-web" target="_blank" rel="noreferrer noopener">whisper-web<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">This is a web application that allows you to transcribe sound and video files to text completely locally in your web browser.</p>
+    <p class="card__meta">TypeScript · General · 0 stars · 0 watchers</p>
+    <p class="card__flags">Fork</p>
+    <p class="card__links"><a href="https://mgifford.github.io/whisper-web/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/whisper-web" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/whisper-web/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="SOW-PWS-Builder">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://github.com/mgifford/SOW-PWS-Builder" target="_blank" rel="noreferrer noopener" aria-label="Open the source repository for SOW-PWS-Builder">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for SOW-PWS-Builder" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/SOW-PWS-Builder" target="_blank" rel="noreferrer noopener">SOW-PWS-Builder<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">A free, selfcontained browser tool that walks a program office through scope decisions and assembles a contractfileready Statement of Work or Performance Work Statement — aware of the Revolutionary FAR Overhaul (RFO) and Executive Order 14402.</p>
+    <p class="card__meta">Unknown · General · 0 stars · 0 watchers</p>
+    <p class="card__flags">Fork</p>
+    <p class="card__links"><a href="https://github.com/mgifford/SOW-PWS-Builder" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/SOW-PWS-Builder/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="audio-news">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://github.com/mgifford/audio-news" target="_blank" rel="noreferrer noopener" aria-label="Open the source repository for audio-news">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for audio-news" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/audio-news" target="_blank" rel="noreferrer noopener">audio-news<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">A solutionsoriented audio reader: it turns public RSS feeds into short, spoken, actionoriented news segments. Each story is reframed with the Solutions Journalism Network (SJN) fourpillar framework — into a solutions arc or a crisisandmutualaid arc — and read aloud through the browser&#39;s own speech synthesis.</p>
+    <p class="card__meta">Python · General · 0 stars · 0 watchers</p>
+    <p class="card__links"><a href="https://github.com/mgifford/audio-news" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/audio-news/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="sunclipse">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/sunclipse/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for sunclipse">
+      <img class="card__image" src="src/assets/screenshots/sunclipse.png" alt="Screenshot of sunclipse" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/sunclipse" target="_blank" rel="noreferrer noopener">sunclipse<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Predicting brilliant sunsights and sunclipses.</p>
+    <p class="card__meta">HTML · General · 0 stars · 0 watchers</p>
+    <p class="card__links"><a href="https://mgifford.github.io/sunclipse/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/sunclipse" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/sunclipse/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="medicare_monthly_enrollment_dashboard">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/medicare_monthly_enrollment_dashboard/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for medicare_monthly_enrollment_dashboard">
+      <img class="card__image" src="src/assets/screenshots/medicare_monthly_enrollment_dashboard.png" alt="Screenshot of medicare_monthly_enrollment_dashboard" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/medicare_monthly_enrollment_dashboard" target="_blank" rel="noreferrer noopener">medicare_monthly_enrollment_dashboard<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Medicare Monthly Enrollment Dashboard An opensource, clientside reimplementation of CMS&#39;s Medicare Monthly Enrollment Dashboard, built with HTML/CSS/JS and deployable as a static site.</p>
+    <p class="card__meta">JavaScript · General · 0 stars · 0 watchers</p>
+    <p class="card__flags">Fork</p>
+    <p class="card__links"><a href="https://mgifford.github.io/medicare_monthly_enrollment_dashboard/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/medicare_monthly_enrollment_dashboard" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/medicare_monthly_enrollment_dashboard/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="year-in-review-cif">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/year-in-review-cif/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for year-in-review-cif">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for year-in-review-cif" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/year-in-review-cif" target="_blank" rel="noreferrer noopener">year-in-review-cif<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Yearinreview CIF This repository generates a datavisualization of the work completed by the 2026 Summer Cohort of the CodingItFoward Fellows at the CMS Open Source Program Office (OSPO).</p>
+    <p class="card__meta">Nunjucks · General · 0 stars · 0 watchers</p>
+    <p class="card__flags">Fork</p>
+    <p class="card__links"><a href="https://mgifford.github.io/year-in-review-cif/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/year-in-review-cif" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/year-in-review-cif/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="open-accessibility-workbench">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/open-accessibility-workbench/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for open-accessibility-workbench">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for open-accessibility-workbench" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/open-accessibility-workbench" target="_blank" rel="noreferrer noopener">open-accessibility-workbench<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Turn a wall of accessibility findings into a small, roleaware set of explainable remediation tasks, then give each person the evidence, context, guidance, and validation they need to take the next useful action.</p>
+    <p class="card__meta">JavaScript · General · 0 stars · 0 watchers</p>
+    <p class="card__links"><a href="https://mgifford.github.io/open-accessibility-workbench/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/open-accessibility-workbench" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/open-accessibility-workbench/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="open-data-guide">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/open-data-guide/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for open-data-guide">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for open-data-guide" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/open-data-guide" target="_blank" rel="noreferrer noopener">open-data-guide<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Open Data Guide is a localfirst research workspace for helping nonspecialists explore public datasets. Paste a direct CSV, JSON, or Parquet URL, or a dataset page from a public data catalog or data repository. The application retrieves catalog metadata, lets the user save dataset markers and bounded analysis history in</p>
+    <p class="card__meta">JavaScript · General · 0 stars · 0 watchers</p>
+    <p class="card__flags">Has AGENTS.md</p>
+    <p class="card__links"><a href="https://mgifford.github.io/open-data-guide/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/open-data-guide" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/open-data-guide/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="accessibility-sandbox">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/accessibility-sandbox/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for accessibility-sandbox">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for accessibility-sandbox" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/accessibility-sandbox" target="_blank" rel="noreferrer noopener">accessibility-sandbox<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Small, testable web accessibility experiments:</p>
+    <p class="card__meta">HTML · Accessibility · 0 stars · 0 watchers</p>
+    <p class="card__links"><a href="https://mgifford.github.io/accessibility-sandbox/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/accessibility-sandbox" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/accessibility-sandbox/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="firefox-energy-scanner">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/firefox-energy-scanner/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for firefox-energy-scanner">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for firefox-energy-scanner" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/firefox-energy-scanner" target="_blank" rel="noreferrer noopener">firefox-energy-scanner<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Measure observed clientside browser energy and modelled CO2e for websites and authenticated application interfaces, using Playwright, Firefox, and CO2.js.</p>
+    <p class="card__meta">TypeScript · General · 0 stars · 0 watchers</p>
+    <p class="card__links"><a href="https://mgifford.github.io/firefox-energy-scanner/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/firefox-energy-scanner" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/firefox-energy-scanner/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="ontario-home-energy-futures">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/ontario-home-energy-futures/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for ontario-home-energy-futures">
+      <img class="card__image" src="src/assets/screenshots/ontario-home-energy-futures.png" alt="Screenshot of ontario-home-energy-futures" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/ontario-home-energy-futures" target="_blank" rel="noreferrer noopener">ontario-home-energy-futures<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Ontario Home Energy Futures is a free, opensource planning tool that helps Ontario households explore how electricity rates, changing consumption, solar installation costs, financing, net metering, and neighbourhood grouppurchase discounts could affect their energy costs over the next 10–30 years.</p>
+    <p class="card__meta">Python · General · 0 stars · 0 watchers</p>
+    <p class="card__links"><a href="https://mgifford.github.io/ontario-home-energy-futures/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/ontario-home-energy-futures" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/ontario-home-energy-futures/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="upstream-first">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://github.com/mgifford/upstream-first" target="_blank" rel="noreferrer noopener" aria-label="Open the source repository for upstream-first">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for upstream-first" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/upstream-first" target="_blank" rel="noreferrer noopener">upstream-first<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Upstream First is a set of agent skills for placing changes in the right opensource project and preparing contributions that maintainers can review, accept, and sustain.</p>
+    <p class="card__meta">Python · General · 0 stars · 0 watchers</p>
+    <p class="card__links"><a href="https://github.com/mgifford/upstream-first" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/upstream-first/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="ContractingHQ">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://github.com/mgifford/ContractingHQ" target="_blank" rel="noreferrer noopener" aria-label="Open the source repository for ContractingHQ">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for ContractingHQ" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/ContractingHQ" target="_blank" rel="noreferrer noopener">ContractingHQ<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">ContractingHQ | KTHQ — The OneStop Resource for Contracting Officers</p>
+    <p class="card__meta">Unknown · General · 0 stars · 0 watchers</p>
+    <p class="card__flags">Fork</p>
+    <p class="card__links"><a href="https://github.com/mgifford/ContractingHQ" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/ContractingHQ/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="generated_content_a11y">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://github.com/mgifford/generated_content_a11y" target="_blank" rel="noreferrer noopener" aria-label="Open the source repository for generated_content_a11y">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for generated_content_a11y" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/generated_content_a11y" target="_blank" rel="noreferrer noopener">generated_content_a11y<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">A Drupal module that turns generatedcontent into an accessibility testing sandbox: it generates realistic content (articles, pages, comments, media, taxonomy, a field zoo) and can seed intentional, catalogued accessibility bugs into that content so you can measure whether your automated accessibility tooling actually c</p>
+    <p class="card__meta">PHP · Accessibility · 0 stars · 0 watchers</p>
+    <p class="card__links"><a href="https://github.com/mgifford/generated_content_a11y" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/generated_content_a11y/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="uswds-sandbox">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/uswds-sandbox/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for uswds-sandbox">
+      <img class="card__image" src="src/assets/screenshots/uswds-sandbox.png" alt="Screenshot of uswds-sandbox" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/uswds-sandbox" target="_blank" rel="noreferrer noopener">uswds-sandbox<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">A comprehensive demonstration site for the U.S. Web Design System (USWDS) with working examples of every component, complete page templates, and design patterns for common government website tasks.</p>
+    <p class="card__meta">JavaScript · General · 0 stars · 0 watchers</p>
+    <p class="card__flags">Fork</p>
+    <p class="card__links"><a href="https://mgifford.github.io/uswds-sandbox/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/uswds-sandbox" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/uswds-sandbox/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="bellwether">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/bellwether/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for bellwether">
+      <img class="card__image" src="src/assets/screenshots/bellwether.png" alt="Screenshot of bellwether" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/bellwether" target="_blank" rel="noreferrer noopener">bellwether<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">A localfirst evaluation report and evidence tool for the W3C Web Sustainability Guidelines (WSG), conceptually parallel to the WCAGEM Report Tool and aligned with the STAR evaluation methodology.</p>
+    <p class="card__meta">JavaScript · General · 1 stars · 1 watchers</p>
+    <p class="card__flags">Has AGENTS.md</p>
+    <p class="card__links"><a href="https://mgifford.github.io/bellwether/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/bellwether" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/bellwether/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="publiccode-editor">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/publiccode-editor/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for publiccode-editor">
+      <img class="card__image" src="src/assets/screenshots/publiccode-editor.png" alt="Screenshot of publiccode-editor" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/publiccode-editor" target="_blank" rel="noreferrer noopener">publiccode-editor<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">A web editor to generate and validate publiccode.yml files</p>
+    <p class="card__meta">TypeScript · General · 0 stars · 0 watchers</p>
+    <p class="card__flags">Fork</p>
+    <p class="card__links"><a href="https://mgifford.github.io/publiccode-editor/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/publiccode-editor" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/publiccode-editor/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="un-web-tv-downloader">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://github.com/mgifford/un-web-tv-downloader" target="_blank" rel="noreferrer noopener" aria-label="Open the source repository for un-web-tv-downloader">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for un-web-tv-downloader" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/un-web-tv-downloader" target="_blank" rel="noreferrer noopener">un-web-tv-downloader<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">A Python script that fetches download links from media.un.org / webtv.un.org.</p>
+    <p class="card__meta">Python · General · 0 stars · 0 watchers</p>
+    <p class="card__flags">Fork</p>
+    <p class="card__links"><a href="https://github.com/mgifford/un-web-tv-downloader" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/un-web-tv-downloader/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="neighbourhood-solar">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/neighbourhood-solar/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for neighbourhood-solar">
+      <img class="card__image" src="src/assets/screenshots/neighbourhood-solar.png" alt="Screenshot of neighbourhood-solar" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/neighbourhood-solar" target="_blank" rel="noreferrer noopener">neighbourhood-solar<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Residentled. Vendorneutral. No commission. Fork for your street.</p>
+    <p class="card__meta">HTML · General · 2 stars · 2 watchers</p>
+    <p class="card__links"><a href="https://mgifford.github.io/neighbourhood-solar/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/neighbourhood-solar" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/neighbourhood-solar/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="awesome-webmcp">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://github.com/mgifford/awesome-webmcp" target="_blank" rel="noreferrer noopener" aria-label="Open the source repository for awesome-webmcp">
+      <img class="card__image" src="src/assets/placeholder.svg" alt="Placeholder image for awesome-webmcp" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/awesome-webmcp" target="_blank" rel="noreferrer noopener">awesome-webmcp<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">A curated list of awesome things related to the WebMCP proposal.</p>
+    <p class="card__meta">Unknown · General · 0 stars · 0 watchers</p>
+    <p class="card__flags">Fork</p>
+    <p class="card__links"><a href="https://github.com/mgifford/awesome-webmcp" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/awesome-webmcp/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="wsg-webmcp-experiment">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/wsg-webmcp-experiment/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for wsg-webmcp-experiment">
+      <img class="card__image" src="src/assets/screenshots/wsg-webmcp-experiment.png" alt="Screenshot of wsg-webmcp-experiment" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/wsg-webmcp-experiment" target="_blank" rel="noreferrer noopener">wsg-webmcp-experiment<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">Experimental browserbased prototype for exposing the W3C Web Sustainability Guidelines as structured WebMCP tools.</p>
+    <p class="card__meta">JavaScript · General · 0 stars · 0 watchers</p>
+    <p class="card__flags">Has AGENTS.md</p>
+    <p class="card__links"><a href="https://mgifford.github.io/wsg-webmcp-experiment/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/wsg-webmcp-experiment" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/wsg-webmcp-experiment/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="susty-house">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/susty-house/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for susty-house">
+      <img class="card__image" src="src/assets/screenshots/susty-house.png" alt="Screenshot of susty-house" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/susty-house" target="_blank" rel="noreferrer noopener">susty-house<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">A progressive web application for assessing and improving the sustainability of your home. Inspired by the WCAGEM structured evaluation methodology, it guides homeowners and professionals through a roombyroom sustainability review with scored categories, capacity filtered recommendations, and exportable reports.</p>
+    <p class="card__meta">JavaScript · General · 0 stars · 0 watchers</p>
+    <p class="card__links"><a href="https://mgifford.github.io/susty-house/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/susty-house" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/susty-house/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<article class="card" data-project="drupal-diff">
+  <div class="card__image-wrap">
+    <a class="card__image-link" href="https://mgifford.github.io/drupal-diff/" target="_blank" rel="noreferrer noopener" aria-label="Open the published website for drupal-diff">
+      <img class="card__image" src="src/assets/screenshots/drupal-diff.png" alt="Screenshot of drupal-diff" loading="lazy" decoding="async" />
+    </a>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title"><a class="card__title-link" href="https://github.com/mgifford/drupal-diff" target="_blank" rel="noreferrer noopener">drupal-diff<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+    <p class="card__desc">This repository provides a reproducible workflow to compare:</p>
+    <p class="card__meta">HTML · General · 0 stars · 0 watchers</p>
+    <p class="card__links"><a href="https://mgifford.github.io/drupal-diff/" target="_blank" rel="noreferrer noopener">Published site<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/drupal-diff" target="_blank" rel="noreferrer noopener">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="https://github.com/mgifford/drupal-diff/blob/main/README.md" target="_blank" rel="noreferrer noopener">README<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</article>
+<!-- catalogue:end -->
+      </section>
 
-      <footer id="freshness" class="freshness" aria-live="polite"></footer>
+      <footer id="freshness" class="freshness" aria-live="polite">
+        <!-- freshness:start -->
+<p class="muted">Data freshness: repository snapshot 23 November 2026, 13:15 · screenshots 1 December 2026, 23:53 · activity 23 November 2026, 15:14 · repository delta +2.</p>
+<!-- freshness:end -->
+      </footer>
     </main>
 
     <template id="repo-card-template">

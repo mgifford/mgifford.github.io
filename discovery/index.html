@@ -1,0 +1,1176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Discovery audit | Project Atlas</title>
+  <meta name="description" content="A local, evidence-based audit of project catalogue coverage, registry records, sitemap registration and known discovery gaps." />
+  <link rel="canonical" href="https://mgifford.github.io/discovery/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Discovery audit | Project Atlas" />
+  <meta property="og:description" content="A local, evidence-based audit of project catalogue coverage, registry records, sitemap registration and known discovery gaps." />
+  <meta property="og:url" content="https://mgifford.github.io/discovery/" />
+  <meta name="color-scheme" content="light dark" />
+  <script>
+  (function () {
+    const storageKey = "mgiffordRepoCatalogTheme";
+    const savedTheme = window.localStorage.getItem(storageKey);
+    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    const theme = savedTheme || (prefersDark ? "dark" : "light");
+    document.documentElement.setAttribute("data-theme", theme);
+  })();
+</script>
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-brand" href="index.html">Project Atlas <span class="site-brand__sub">by Mike Gifford</span></a>
+    <nav aria-label="Main">
+      <ul class="site-nav">
+        <li><a href="index.html">Projects</a></li>
+        <li><a href="activity.html">Recent Activity</a></li>
+        <li><a href="contributions.html">My Contributions</a></li>
+        <li><a href="workstreams.html">Workstreams</a></li>
+        <li><a href="reports.html">Reports</a></li>
+        <li><a href="discovery/" aria-current="page">Discovery</a></li>
+      </ul>
+    </nav>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+  <svg aria-hidden="true" class="theme-icon sun-icon" viewBox="0 0 24 24" width="20" height="20">
+    <circle cx="12" cy="12" r="4.25" fill="currentColor"></circle>
+    <path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path>
+  </svg>
+  <svg aria-hidden="true" class="theme-icon moon-icon" viewBox="0 0 24 24" width="20" height="20">
+    <path fill="currentColor" d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"></path>
+  </svg>
+</button>
+  </div>
+</header>
+  <main id="main" class="atlas-main">
+    <div class="atlas-intro">
+      <p class="eyebrow">Project Atlas</p>
+      <h1>Discovery audit</h1>
+      <p class="lede">What is discoverable, what is missing, and what has not been checked. This report separates local evidence from external checks that have not run.</p>
+    </div>
+
+    <div id="atlas-results" data-view="discovery">
+<section class="atlas-section" aria-labelledby="discovery-summary-heading">
+  <h2 id="discovery-summary-heading">Summary</h2>
+  <dl class="discovery-summary">
+    <div><dt>Projects checked</dt><dd>350</dd></div>
+    <div><dt>Declared websites</dt><dd>206</dd></div>
+    <div><dt>Registered sitemaps</dt><dd>2</dd></div>
+    <div><dt>Description warnings</dt><dd>11</dd></div>
+    <div><dt>Project records passing</dt><dd>136</dd></div>
+    <div><dt>Project records with warnings</dt><dd>214</dd></div>
+  </dl>
+  <p class="muted">Snapshot: 23 November 2026, 13:15. This is a local audit, not a ranking or a conformance claim.</p>
+</section>
+<section class="atlas-section" aria-labelledby="discovery-site-checks-heading">
+  <h2 id="discovery-site-checks-heading">Site and infrastructure checks</h2>
+  <div class="table-wrap">
+    <table class="data-table">
+      <caption>Discovery checks and their evidence.</caption>
+      <thead><tr><th scope="col">Check</th><th scope="col">Result</th><th scope="col">Evidence</th></tr></thead>
+      <tbody>
+<tr><th scope="row">Catalogue content is present in initial HTML</th><td><span class="discovery-status discovery-status--pass">Pass</span></td><td>61 project cards in index.html.</td></tr>
+<tr><th scope="row">Machine-readable project registry</th><td><span class="discovery-status discovery-status--pass">Pass</span></td><td>350 project records in projects.json.</td></tr>
+<tr><th scope="row">JSON-LD catalogue graph</th><td><span class="discovery-status discovery-status--pass">Pass</span></td><td>projects.jsonld is generated for the visible catalogue cards.</td></tr>
+<tr><th scope="row">Domain sitemap index</th><td><span class="discovery-status discovery-status--pass">Pass</span></td><td>sitemap.xml is a sitemap index with atlas-sitemap.xml.</td></tr>
+<tr><th scope="row">Verified project sitemaps</th><td><span class="discovery-status discovery-status--warning">Warning</span></td><td>2 verified project sitemaps registered; 0 of 206 catalogue websites are covered.</td></tr>
+<tr><th scope="row">Adopted project.json metadata</th><td><span class="discovery-status discovery-status--warning">Warning</span></td><td>No repository has been ingested yet; the schema and validator are available.</td></tr>
+<tr><th scope="row">Live website status and canonical URLs</th><td><span class="discovery-status discovery-status--not-tested">Not tested</span></td><td>No bounded live audit has run.</td></tr>
+<tr><th scope="row">MCP endpoint connectivity</th><td><span class="discovery-status discovery-status--not-tested">Not tested</span></td><td>Only the existing OLN discovery document is published; no federated check has run.</td></tr>
+<tr><th scope="row">Accessibility of linked project sites</th><td><span class="discovery-status discovery-status--not-tested">Not tested</span></td><td>Automated Atlas page checks are not a conformance claim for external sites.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+<section class="atlas-section" aria-labelledby="discovery-projects-heading">
+  <h2 id="discovery-projects-heading">Projects needing attention</h2>
+  <p>214 projects have a warning or failure. Showing the first 150. The complete machine-readable record is in <a href="latest.json">latest.json</a>.</p>
+  <div class="table-wrap">
+    <table class="data-table">
+      <caption>Projects with warnings or failures, alphabetical. Status meanings are listed below.</caption>
+      <thead><tr><th scope="col">Project</th><th scope="col">Description</th><th scope="col">Website</th><th scope="col">Sitemap</th><th scope="col">First recommendation</th></tr></thead>
+      <tbody>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/18f.gsa.gov" target="_blank" rel="noreferrer noopener">mgifford/18f.gsa.gov<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/a11y-contracting" target="_blank" rel="noreferrer noopener">mgifford/a11y-contracting<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/a11y-maps" target="_blank" rel="noreferrer noopener">mgifford/a11y-maps<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/a11y-mermaid-studio" target="_blank" rel="noreferrer noopener">mgifford/a11y-mermaid-studio<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/a11y-style-guide" target="_blank" rel="noreferrer noopener">mgifford/a11y-style-guide<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/a11y-svg" target="_blank" rel="noreferrer noopener">mgifford/a11y-svg<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/a11y.reviews" target="_blank" rel="noreferrer noopener">mgifford/a11y.reviews<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/a11yproject.com" target="_blank" rel="noreferrer noopener">mgifford/a11yproject.com<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/a11ywatch" target="_blank" rel="noreferrer noopener">mgifford/a11ywatch<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/aar" target="_blank" rel="noreferrer noopener">mgifford/aar<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/accessibility" target="_blank" rel="noreferrer noopener">mgifford/accessibility<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/accessibility-1" target="_blank" rel="noreferrer noopener">mgifford/accessibility-1<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/accessibility-for-teams" target="_blank" rel="noreferrer noopener">mgifford/accessibility-for-teams<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/accessibility-handbook" target="_blank" rel="noreferrer noopener">mgifford/accessibility-handbook<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/accessibility-manual" target="_blank" rel="noreferrer noopener">mgifford/accessibility-manual<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/accessibility-sandbox" target="_blank" rel="noreferrer noopener">mgifford/accessibility-sandbox<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/accessibility-tools" target="_blank" rel="noreferrer noopener">mgifford/accessibility-tools<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/ACCESSIBILITY.md" target="_blank" rel="noreferrer noopener">mgifford/ACCESSIBILITY.md<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/accessible-buildings" target="_blank" rel="noreferrer noopener">mgifford/accessible-buildings<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/aedesproject-uif" target="_blank" rel="noreferrer noopener">mgifford/aedesproject-uif<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/aegisdemo" target="_blank" rel="noreferrer noopener">mgifford/aegisdemo<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td><span class="discovery-status discovery-status--not-applicable">Not applicable</span></td>
+  <td><span class="discovery-status discovery-status--not-applicable">Not applicable</span></td>
+  <td>Add a concise, factual description of at least 40 characters to the GitHub description or an adopted project.json.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/ai-browser-test" target="_blank" rel="noreferrer noopener">mgifford/ai-browser-test<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/AirScript" target="_blank" rel="noreferrer noopener">mgifford/AirScript<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/airtime2" target="_blank" rel="noreferrer noopener">mgifford/airtime2<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/alt-text-scan" target="_blank" rel="noreferrer noopener">mgifford/alt-text-scan<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/apca-wcag2" target="_blank" rel="noreferrer noopener">mgifford/apca-wcag2<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/arrm-checklist" target="_blank" rel="noreferrer noopener">mgifford/arrm-checklist<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Add a concise, factual description of at least 40 characters to the GitHub description or an adopted project.json.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/astro" target="_blank" rel="noreferrer noopener">mgifford/astro<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/awesome-copilot" target="_blank" rel="noreferrer noopener">mgifford/awesome-copilot<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/axe-core" target="_blank" rel="noreferrer noopener">mgifford/axe-core<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/badging" target="_blank" rel="noreferrer noopener">mgifford/badging<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/baselinealignment" target="_blank" rel="noreferrer noopener">mgifford/baselinealignment<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/bbc-a11y" target="_blank" rel="noreferrer noopener">mgifford/bbc-a11y<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/bellwether" target="_blank" rel="noreferrer noopener">mgifford/bellwether<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/blocknote-diff-lab" target="_blank" rel="noreferrer noopener">mgifford/blocknote-diff-lab<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/caart" target="_blank" rel="noreferrer noopener">mgifford/caart<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/civicactions-a11ysite" target="_blank" rel="noreferrer noopener">mgifford/civicactions-a11ysite<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/civictech.club" target="_blank" rel="noreferrer noopener">mgifford/civictech.club<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/ckan" target="_blank" rel="noreferrer noopener">mgifford/ckan<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/ckeditor5" target="_blank" rel="noreferrer noopener">mgifford/ckeditor5<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/CKEditor5-A11yFirst" target="_blank" rel="noreferrer noopener">mgifford/CKEditor5-A11yFirst<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/codenames-game" target="_blank" rel="noreferrer noopener">mgifford/codenames-game<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/connect" target="_blank" rel="noreferrer noopener">mgifford/connect<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/Containers-Hamlet" target="_blank" rel="noreferrer noopener">mgifford/Containers-Hamlet<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/content-first-wireframe" target="_blank" rel="noreferrer noopener">mgifford/content-first-wireframe<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/content-guide" target="_blank" rel="noreferrer noopener">mgifford/content-guide<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/contrast-plus" target="_blank" rel="noreferrer noopener">mgifford/contrast-plus<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/cribbage-grid" target="_blank" rel="noreferrer noopener">mgifford/cribbage-grid<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/daily-cap" target="_blank" rel="noreferrer noopener">mgifford/daily-cap<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/daily-dap" target="_blank" rel="noreferrer noopener">mgifford/daily-dap<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/daily-hhs" target="_blank" rel="noreferrer noopener">mgifford/daily-hhs<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/daily-nsf" target="_blank" rel="noreferrer noopener">mgifford/daily-nsf<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/design-system-lab" target="_blank" rel="noreferrer noopener">mgifford/design-system-lab<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/design-system-scan" target="_blank" rel="noreferrer noopener">mgifford/design-system-scan<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/devops-base" target="_blank" rel="noreferrer noopener">mgifford/devops-base<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td><span class="discovery-status discovery-status--not-applicable">Not applicable</span></td>
+  <td><span class="discovery-status discovery-status--not-applicable">Not applicable</span></td>
+  <td>Add a concise, factual description of at least 40 characters to the GitHub description or an adopted project.json.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/DiDay" target="_blank" rel="noreferrer noopener">mgifford/DiDay<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/digital-canada-ca" target="_blank" rel="noreferrer noopener">mgifford/digital-canada-ca<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/digital-playbook-guide-numerique" target="_blank" rel="noreferrer noopener">mgifford/digital-playbook-guide-numerique<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/Digital-Service-Standard" target="_blank" rel="noreferrer noopener">mgifford/Digital-Service-Standard<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/digitalbuyingguide.org" target="_blank" rel="noreferrer noopener">mgifford/digitalbuyingguide.org<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/digitalgov.gov" target="_blank" rel="noreferrer noopener">mgifford/digitalgov.gov<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/DigitalPolicies" target="_blank" rel="noreferrer noopener">mgifford/DigitalPolicies<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/digitalservicescoalition.org" target="_blank" rel="noreferrer noopener">mgifford/digitalservicescoalition.org<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/ditap-1-pager" target="_blank" rel="noreferrer noopener">mgifford/ditap-1-pager<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/ditap-curriculum-update" target="_blank" rel="noreferrer noopener">mgifford/ditap-curriculum-update<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/docs-inclusive-learning" target="_blank" rel="noreferrer noopener">mgifford/docs-inclusive-learning<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/dot-gov-scans" target="_blank" rel="noreferrer noopener">mgifford/dot-gov-scans<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/dpg-dpi-govstack-map" target="_blank" rel="noreferrer noopener">mgifford/dpg-dpi-govstack-map<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/dpg-resources" target="_blank" rel="noreferrer noopener">mgifford/dpg-resources<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/Drupal-CLF-2.0-Theme" target="_blank" rel="noreferrer noopener">mgifford/Drupal-CLF-2.0-Theme<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/drupal-core" target="_blank" rel="noreferrer noopener">mgifford/drupal-core<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/drupal-core-lab" target="_blank" rel="noreferrer noopener">mgifford/drupal-core-lab<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/drupal-diff" target="_blank" rel="noreferrer noopener">mgifford/drupal-diff<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/Drupal-docs" target="_blank" rel="noreferrer noopener">mgifford/Drupal-docs<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/drupal-etherpad" target="_blank" rel="noreferrer noopener">mgifford/drupal-etherpad<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td><span class="discovery-status discovery-status--not-applicable">Not applicable</span></td>
+  <td><span class="discovery-status discovery-status--not-applicable">Not applicable</span></td>
+  <td>Add a concise, factual description of at least 40 characters to the GitHub description or an adopted project.json.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/drupal-open-dash" target="_blank" rel="noreferrer noopener">mgifford/drupal-open-dash<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/EchoDeMontolieu" target="_blank" rel="noreferrer noopener">mgifford/EchoDeMontolieu<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/EchoLocate" target="_blank" rel="noreferrer noopener">mgifford/EchoLocate<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/edu-scans" target="_blank" rel="noreferrer noopener">mgifford/edu-scans<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/EHRCON25-Barcelona" target="_blank" rel="noreferrer noopener">mgifford/EHRCON25-Barcelona<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/Elementary" target="_blank" rel="noreferrer noopener">mgifford/Elementary<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/empathy-prompts" target="_blank" rel="noreferrer noopener">mgifford/empathy-prompts<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/eu-plus-government-scans" target="_blank" rel="noreferrer noopener">mgifford/eu-plus-government-scans<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/fast" target="_blank" rel="noreferrer noopener">mgifford/fast<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/FASTER" target="_blank" rel="noreferrer noopener">mgifford/FASTER<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/federal-contracting-skills" target="_blank" rel="noreferrer noopener">mgifford/federal-contracting-skills<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/FerroEHR" target="_blank" rel="noreferrer noopener">mgifford/FerroEHR<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/Find-Overlays" target="_blank" rel="noreferrer noopener">mgifford/Find-Overlays<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/firefox-energy-scanner" target="_blank" rel="noreferrer noopener">mgifford/firefox-energy-scanner<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/Food-FWD50-Ottawa" target="_blank" rel="noreferrer noopener">mgifford/Food-FWD50-Ottawa<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/Food-W3C-Kobe" target="_blank" rel="noreferrer noopener">mgifford/Food-W3C-Kobe<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/FOSDEM-website" target="_blank" rel="noreferrer noopener">mgifford/FOSDEM-website<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/foss4gov" target="_blank" rel="noreferrer noopener">mgifford/foss4gov<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/gh-open-dash" target="_blank" rel="noreferrer noopener">mgifford/gh-open-dash<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/gh-summary" target="_blank" rel="noreferrer noopener">mgifford/gh-summary<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/gifsack-or-wolford" target="_blank" rel="noreferrer noopener">mgifford/gifsack-or-wolford<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/goteo" target="_blank" rel="noreferrer noopener">mgifford/goteo<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/government.github.com" target="_blank" rel="noreferrer noopener">mgifford/government.github.com<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/handbook" target="_blank" rel="noreferrer noopener">mgifford/handbook<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/Hex-Bicup-Rotor" target="_blank" rel="noreferrer noopener">mgifford/Hex-Bicup-Rotor<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/holmes" target="_blank" rel="noreferrer noopener">mgifford/holmes<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/html2html" target="_blank" rel="noreferrer noopener">mgifford/html2html<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/html2sign-language" target="_blank" rel="noreferrer noopener">mgifford/html2sign-language<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/html5demos" target="_blank" rel="noreferrer noopener">mgifford/html5demos<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/inclusive-design-personas" target="_blank" rel="noreferrer noopener">mgifford/inclusive-design-personas<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/inclusive-emergency-readiness" target="_blank" rel="noreferrer noopener">mgifford/inclusive-emergency-readiness<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/kj-liatest" target="_blank" rel="noreferrer noopener">mgifford/kj-liatest<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td><span class="discovery-status discovery-status--not-applicable">Not applicable</span></td>
+  <td><span class="discovery-status discovery-status--not-applicable">Not applicable</span></td>
+  <td>Add a concise, factual description of at least 40 characters to the GitHub description or an adopted project.json.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/latest-news" target="_blank" rel="noreferrer noopener">mgifford/latest-news<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/learn-github-game" target="_blank" rel="noreferrer noopener">mgifford/learn-github-game<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/markdown-slides-editor" target="_blank" rel="noreferrer noopener">mgifford/markdown-slides-editor<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/medblocks-ui" target="_blank" rel="noreferrer noopener">mgifford/medblocks-ui<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/medicare_monthly_enrollment_dashboard" target="_blank" rel="noreferrer noopener">mgifford/medicare_monthly_enrollment_dashboard<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/mena-policy-observatory" target="_blank" rel="noreferrer noopener">mgifford/mena-policy-observatory<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/mermaid-graphs" target="_blank" rel="noreferrer noopener">mgifford/mermaid-graphs<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td><span class="discovery-status discovery-status--not-applicable">Not applicable</span></td>
+  <td><span class="discovery-status discovery-status--not-applicable">Not applicable</span></td>
+  <td>Add a concise, factual description of at least 40 characters to the GitHub description or an adopted project.json.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/methods" target="_blank" rel="noreferrer noopener">mgifford/methods<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/mgifford.github.io" target="_blank" rel="noreferrer noopener">mgifford/mgifford.github.io<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/minima" target="_blank" rel="noreferrer noopener">mgifford/minima<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/minimal" target="_blank" rel="noreferrer noopener">mgifford/minimal<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/mongo" target="_blank" rel="noreferrer noopener">mgifford/mongo<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/neighbourhood-solar" target="_blank" rel="noreferrer noopener">mgifford/neighbourhood-solar<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/o-hat-scanner" target="_blank" rel="noreferrer noopener">mgifford/o-hat-scanner<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/o-hat-standalone" target="_blank" rel="noreferrer noopener">mgifford/o-hat-standalone<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/octicons" target="_blank" rel="noreferrer noopener">mgifford/octicons<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/ontario-home-energy-futures" target="_blank" rel="noreferrer noopener">mgifford/ontario-home-energy-futures<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/open-accessibility-workbench" target="_blank" rel="noreferrer noopener">mgifford/open-accessibility-workbench<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/open-data-guide" target="_blank" rel="noreferrer noopener">mgifford/open-data-guide<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/open-gsa-redesign" target="_blank" rel="noreferrer noopener">mgifford/open-gsa-redesign<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/open-market-research-mcp" target="_blank" rel="noreferrer noopener">mgifford/open-market-research-mcp<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/open-scans" target="_blank" rel="noreferrer noopener">mgifford/open-scans<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/open-site-review" target="_blank" rel="noreferrer noopener">mgifford/open-site-review<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/open-source-contracting" target="_blank" rel="noreferrer noopener">mgifford/open-source-contracting<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/open-source-policy" target="_blank" rel="noreferrer noopener">mgifford/open-source-policy<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/open-susty-scans" target="_blank" rel="noreferrer noopener">mgifford/open-susty-scans<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/openacr-release-evidence" target="_blank" rel="noreferrer noopener">mgifford/openacr-release-evidence<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/openapi-reference" target="_blank" rel="noreferrer noopener">mgifford/openapi-reference<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/opendesign.guide" target="_blank" rel="noreferrer noopener">mgifford/opendesign.guide<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/openlayers" target="_blank" rel="noreferrer noopener">mgifford/openlayers<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/openpracticelibrary" target="_blank" rel="noreferrer noopener">mgifford/openpracticelibrary<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/OpenWealth" target="_blank" rel="noreferrer noopener">mgifford/OpenWealth<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/Opquast" target="_blank" rel="noreferrer noopener">mgifford/Opquast<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td><span class="discovery-status discovery-status--not-applicable">Not applicable</span></td>
+  <td><span class="discovery-status discovery-status--not-applicable">Not applicable</span></td>
+  <td>Add a concise, factual description of at least 40 characters to the GitHub description or an adopted project.json.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/ore-ero" target="_blank" rel="noreferrer noopener">mgifford/ore-ero<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/oss-campaign" target="_blank" rel="noreferrer noopener">mgifford/oss-campaign<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/ox.ca" target="_blank" rel="noreferrer noopener">mgifford/ox.ca<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/ParaCharts" target="_blank" rel="noreferrer noopener">mgifford/ParaCharts<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/pdf-alt-fixer" target="_blank" rel="noreferrer noopener">mgifford/pdf-alt-fixer<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/pdf-crawler" target="_blank" rel="noreferrer noopener">mgifford/pdf-crawler<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/perception" target="_blank" rel="noreferrer noopener">mgifford/perception<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/permutations" target="_blank" rel="noreferrer noopener">mgifford/permutations<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/playbook-boston-ottawa" target="_blank" rel="noreferrer noopener">mgifford/playbook-boston-ottawa<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="https://github.com/mgifford/primero" target="_blank" rel="noreferrer noopener">mgifford/primero<span class="visually-hidden"> (opens in a new tab)</span></a></th>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--pass">Pass</span></td>
+  <td><span class="discovery-status discovery-status--warning">Warning</span></td>
+  <td>Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml.</td>
+</tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+<section class="atlas-section" aria-labelledby="discovery-method-heading">
+  <h2 id="discovery-method-heading">Method and limitations</h2>
+  <p>Local, deterministic checks over the curated repository snapshot, projects.json and the explicit sitemap registry. No external URL, MCP or accessibility audit is claimed.</p>
+  <h3>Status meanings</h3>
+  <ul>
+    <li><strong>Pass</strong>: supported by local evidence.</li>
+    <li><strong>Warning</strong>: an actionable gap, not a failure of the project.</li>
+    <li><strong>Fail</strong>: the local evidence is missing or invalid.</li>
+    <li><strong>Not applicable</strong>: the check does not apply.</li>
+    <li><strong>Not tested</strong>: no bounded check has run.</li>
+    <li><strong>Unable to verify</strong>: a check ran but the result is inconclusive.</li>
+  </ul>
+  <h3>Known limitations</h3>
+  <ul><li>Website links are declarations from the repository snapshot and are not HTTP-verified.</li><li>A missing sitemap is a warning only; not every project needs one.</li><li>project.json adoption, live URL checks, MCP checks and external accessibility checks are not implemented.</li><li>No aggregate SEO/AEO score is calculated.</li></ul>
+</section>
+    </div>
+  </main>
+  <footer class="site-footer">
+  <p>Project Atlas is a static catalogue of public GitHub work. Activity is collected from public GitHub data; private repositories and authenticated-only signals are never published.</p>
+  <p class="muted">Activity data generated 23 November 2026, 13:15 · Reporting time zone: America/Toronto · <a href="https://github.com/mgifford/mgifford.github.io">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+</footer>
+  <script type="module" src="src/activity-app.js"></script>
+</body>
+</html>

@@ -241,7 +241,7 @@ Potential checks include:
 - Outdated project status information.
 - Missing structured data where it would add value.
 
-**These project-level SEO and AI-search checks are proposed improvements. They are not yet implemented as a complete auditing system.**
+**These project-level SEO and AI-search checks are proposed improvements. They are not yet implemented as a complete auditing system.** The Phase 1 baseline, proposed registry, metadata convention and workflow design are documented under [Federated discovery architecture](docs/discovery/architecture.md).
 
 Not every repository needs to be indexed independently. Data-only repositories, archived experiments, duplicated content, and internal tooling may require different treatment.
 
@@ -438,6 +438,12 @@ Changes to project descriptions should remain factual and traceable to the corre
 - [Data provenance and limitations](docs/data-provenance.md).
 - [Implementation plan](docs/implementation-plan.md).
 - [Change summary](docs/change-summary.md).
+- [Federated discovery architecture](docs/discovery/architecture.md).
+- [Project registry](projects.json), [JSON-LD graph](projects.jsonld), [llms.txt](llms.txt).
+- [Project metadata convention](docs/discovery/project-metadata.md) and [JSON Schema](schema/project.schema.json).
+- [Discovery workflow design](docs/discovery/workflows.md).
+- [Baseline discovery audit](docs/discovery/baseline-audit.md).
+- [Discovery decisions and lessons](docs/discovery/decisions.md).
 - [GitHub Actions](.github/workflows/).
 
 ## License

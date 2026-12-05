@@ -137,10 +137,15 @@ test("reports.html contains deterministic reports and links to Markdown sources"
   assert.match(html, /reports\/activity\/latest-month\.md/);
 });
 
-test("sitemap.xml lists every public page", async () => {
-  const sitemap = await readFile(join(ROOT_DIR, "sitemap.xml"), "utf8");
+test("sitemap index references the Atlas urlset and verified project sitemaps", async () => {
+  const index = await readFile(join(ROOT_DIR, "sitemap.xml"), "utf8");
+  const atlas = await readFile(join(ROOT_DIR, "atlas-sitemap.xml"), "utf8");
+
+  assert.match(index, /<sitemapindex /);
+  assert.match(index, /atlas-sitemap\.xml/);
+  assert.match(index, /https:\/\/mgifford\.github\.io\/oln\/sitemap\.xml/);
   for (const loc of ["https://mgifford.github.io/", "activity.html", "contributions.html", "workstreams.html", "reports.html"]) {
-    assert.ok(sitemap.includes(loc), `sitemap missing ${loc}`);
+    assert.ok(atlas.includes(loc), `Atlas sitemap missing ${loc}`);
   }
 });
 
@@ -281,6 +286,44 @@ test("every project table anchor has a matching timeline", async () => {
     // Projects without a rendered timeline must link to GitHub instead.
     const githubLinks = await page.locator('#atlas-results table.data-table tbody th a[href^="https://github.com/"]').count();
     assert.ok(githubLinks >= 0);
+  });
+});
+
+test("catalogue escapes untrusted descriptions from site data", async () => {
+  const data = JSON.parse(await readFile(join(ROOT_DIR, "data/site-data.json"), "utf8"));
+  const featured = data.repos.find((repo) => repo.featured) || data.repos[0];
+  const payload = '<img src=x onerror="window.__xss=1">';
+  featured.featuredNarrative = payload;
+  featured.cardSummary = payload;
+
+  await withPage({}, async (page) => {
+    await page.route("**/data/site-data.json", (route) =>
+      route.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify(data) })
+    );
+    await page.goto(`${baseUrl}/index.html`, { waitUntil: "networkidle" });
+    await page.waitForFunction(() => !document.querySelector(".controls").hidden);
+    await page.waitForTimeout(100);
+
+    assert.equal(await page.evaluate(() => window.__xss), undefined, "description payload must not execute");
+    assert.equal(await page.locator("#repo-grid .card").count(), 60);
+  });
+});
+
+test("catalogue survives blocked localStorage", async () => {
+  await withPage({}, async (page) => {
+    await page.addInitScript(() => {
+      Storage.prototype.getItem = () => {
+        throw new Error("storage blocked");
+      };
+      Storage.prototype.setItem = () => {
+        throw new Error("storage blocked");
+      };
+    });
+    await page.goto(`${baseUrl}/index.html`, { waitUntil: "networkidle" });
+    await page.waitForFunction(() => !document.querySelector(".controls").hidden);
+
+    assert.equal(await page.locator("#repo-grid .card").count(), 60);
+    assert.match(await page.locator("#summary").innerText(), /shown of/);
   });
 });
 

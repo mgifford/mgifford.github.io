@@ -42,8 +42,11 @@ jobs:
           FORCE_SCREENSHOT_REFRESH: ${{ (github.event.inputs.force_refresh == 'true' || github.event.inputs.bootstrap == 'true') && 'true' || 'false' }}
         run: npm run screenshot:pages
 
-      - name: Rebuild site data
-        run: npm run build:data
+      - name: Rebuild site data and static catalogue
+        run: |
+          npm run build:data
+          npm run build:registry
+          npm run build:catalog
 
       - name: Validate generated data and curation
         run: |
@@ -53,14 +56,14 @@ jobs:
       - name: Commit updates
         run: |
           screenshots_changed=false
-          if ! git diff --quiet -- data/generated/screenshots.json src/assets/screenshots; then
+          if ! git diff --quiet -- data/generated/screenshots.json data/site-data.json index.html projects.json projects.jsonld llms.txt discovery sitemap.xml atlas-sitemap.xml src/assets/screenshots; then
             screenshots_changed=true
           fi
 
           if [[ "$screenshots_changed" == "true" ]]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add src/assets/screenshots data/generated/screenshots.json data/site-data.json
+            git add src/assets/screenshots data/generated/screenshots.json data/site-data.json index.html projects.json projects.jsonld llms.txt discovery
             git commit -m "chore: ${{ github.event.inputs.bootstrap == 'true' && 'bootstrap' || 'monthly' }} screenshot refresh"
             git push
           else

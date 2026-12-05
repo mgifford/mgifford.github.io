@@ -17,6 +17,7 @@ import {
   resolveFiltersRange
 } from "./activity-filters.mjs";
 import { labelForCategory } from "./render.mjs";
+import { formatLocalDateTime } from "./time.mjs";
 import { renderActivityView, renderContributionsView } from "./views.mjs";
 
 const DATA_PATH = "data/activity-data.json";
@@ -204,7 +205,12 @@ async function ensureEventsForRange(range) {
 async function render() {
   if (!data || !results) return;
   const token = ++renderToken;
-  const options = { now: new Date(), timeZone: data.timezone, workstreams: data.workstreams || [] };
+  // Relative ranges must end at the data window, not at wall-clock time.
+  // Otherwise a stale snapshot silently renders as "0 events" and replaces the
+  // useful static HTML. The status line discloses the snapshot end.
+  const snapshotEnd = data.window?.end ? new Date(data.window.end) : null;
+  const now = snapshotEnd && !Number.isNaN(snapshotEnd.getTime()) ? snapshotEnd : new Date();
+  const options = { now, timeZone: data.timezone, workstreams: data.workstreams || [] };
   const range = resolveFiltersRange(filters, { now: options.now, timeZone: options.timeZone });
 
   if (range.startMs < new Date(data.window?.start || 0).getTime()) {
@@ -241,7 +247,8 @@ async function render() {
         ? events.filter((event) => isUserEvent(event, data.identity) && !event.automated)
         : events;
     const label = view === "contributions" ? "attributable contributions" : "events";
-    setStatus(`Showing ${attributable.length} ${label}. ${range.summary}.${automationNote}`);
+    const snapshotNote = snapshotEnd ? ` Data window ends ${formatLocalDateTime(snapshotEnd, data.timezone)}.` : "";
+    setStatus(`Showing ${attributable.length} ${label}. ${range.summary}.${automationNote}${snapshotNote}`);
   } catch (error) {
     console.error(error);
     setStatus("The interactive view could not be updated. The static snapshot remains available.");

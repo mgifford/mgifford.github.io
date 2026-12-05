@@ -8,6 +8,12 @@ const FILES = {
   changes: "data/generated/changes.json",
   screenshots: "data/generated/screenshots.json",
   siteData: "data/site-data.json",
+  registry: "projects.json",
+  registryJsonLd: "projects.jsonld",
+  llmsTxt: "llms.txt",
+  sitemap: "sitemap.xml",
+  atlasSitemap: "atlas-sitemap.xml",
+  discovery: "discovery/latest.json",
   activityIndex: "data/generated/activity/repository-index.json",
   contributions: "data/generated/activity/personal-contributions.json",
   activityData: "data/activity-data.json",
@@ -153,6 +159,108 @@ function validateEvent(event, label) {
   }
 }
 
+
+function validateRegistryJson(data) {
+  ensureString(data.schemaVersion, "registry.schemaVersion");
+  ensureString(data.canonical, "registry.canonical");
+  ensureString(data.owner, "registry.owner");
+  ensureString(data.sourceSnapshotAt, "registry.sourceSnapshotAt");
+  ensureArray(data.projects, "registry.projects");
+  ensureNumber(data.counts?.projects, "registry.counts.projects");
+  if (data.counts.projects !== data.projects.length) {
+    fail(`registry.counts.projects (${data.counts.projects}) does not match projects length (${data.projects.length})`);
+  }
+
+  const ids = new Set();
+  for (const [index, project] of data.projects.entries()) {
+    ensureString(project.id, `registry.projects[${index}].id`);
+    if (!/^https:\/\/mgifford\.github\.io\/projects\.json#repo-\d+$/.test(project.id)) {
+      fail(`Invalid stable project id at registry.projects[${index}]: ${project.id}`);
+    }
+    if (ids.has(project.id)) fail(`Duplicate project id in registry: ${project.id}`);
+    ids.add(project.id);
+    ensureString(project.name, `registry.projects[${index}].name`);
+    ensureString(project.description, `registry.projects[${index}].description`);
+    if (project.description.length > 300) fail(`Project description exceeds 300 characters: ${project.id}`);
+    if (!["experimental", "active", "maintained", "dormant", "archived", "historical", "unknown"].includes(project.status)) {
+      fail(`Invalid project status at ${project.id}: ${project.status}`);
+    }
+    if (!Number.isInteger(project.repository?.id)) fail(`Missing numeric repository id at ${project.id}`);
+    if (!String(project.repository?.url || "").startsWith("https://github.com/")) {
+      fail(`Project repository URL must be GitHub at ${project.id}`);
+    }
+    if (project.website && !/^https?:\/\//.test(String(project.website.url || ""))) {
+      fail(`Project website must be HTTP(S) at ${project.id}`);
+    }
+    if (!["github-verified", "project-declared", "editorial", "website-extracted", "inferred"].includes(project.metadata?.provenance)) {
+      fail(`Invalid provenance at ${project.id}: ${project.metadata?.provenance}`);
+    }
+    ensureString(project.metadata?.verifiedAt, `registry.projects[${index}].metadata.verifiedAt`);
+  }
+}
+
+function validateRegistryJsonLd(data) {
+  if (data["@context"] !== "https://schema.org") fail("projects.jsonld must use the schema.org context");
+  ensureArray(data["@graph"], "registryJsonLd.@graph");
+  if (!data["@graph"].some((node) => node["@type"] === "ItemList")) fail("projects.jsonld is missing an ItemList");
+}
+
+function validateLlmsTxt(text) {
+  ensureString(text, "llmsTxt");
+  if (text.length > 200 * 1024) fail("llms.txt exceeds the 200 KB budget");
+  if (!text.startsWith("# Project Atlas")) fail("llms.txt must start with the project title");
+  if (!text.includes("https://mgifford.github.io/projects.json")) fail("llms.txt must link to projects.json");
+  if (/<script/i.test(text)) fail("llms.txt contains a script element");
+}
+
+
+function validateSitemapIndex(text) {
+  ensureString(text, "sitemap");
+  if (!text.includes("<sitemapindex ") || !text.includes("</sitemapindex>")) {
+    fail("sitemap.xml must be a sitemap index");
+  }
+  const locs = [...text.matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/g)].map((match) => match[1]);
+  if (!locs.length) fail("sitemap.xml contains no child sitemaps");
+  for (const loc of locs) {
+    if (!loc.startsWith("https://mgifford.github.io/")) fail(`Sitemap child is outside the domain scope: ${loc}`);
+  }
+  if (!locs.includes("https://mgifford.github.io/atlas-sitemap.xml")) {
+    fail("sitemap.xml must reference atlas-sitemap.xml");
+  }
+}
+
+function validateAtlasSitemap(text) {
+  ensureString(text, "atlasSitemap");
+  if (!text.includes("<urlset ") || !text.includes("</urlset>")) fail("atlas-sitemap.xml must be a urlset");
+  const locs = [...text.matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/g)].map((match) => match[1]);
+  for (const loc of locs) {
+    if (!loc.startsWith("https://mgifford.github.io/")) fail(`Atlas sitemap URL is outside the domain scope: ${loc}`);
+  }
+  if (locs.length < 5) fail("atlas-sitemap.xml is missing public pages");
+  if (/<lastmod>/.test(text)) fail("atlas-sitemap.xml must not invent lastmod values");
+}
+
+
+function validateDiscoveryJson(data) {
+  ensureString(data.schemaVersion, "discovery.schemaVersion");
+  ensureString(data.sourceSnapshotAt, "discovery.sourceSnapshotAt");
+  ensureArray(data.projects, "discovery.projects");
+  ensureNumber(data.summary?.projects, "discovery.summary.projects");
+  if (data.summary.projects !== data.projects.length) {
+    fail(`discovery.summary.projects (${data.summary.projects}) does not match projects length (${data.projects.length})`);
+  }
+  const statuses = new Set(["pass", "warning", "fail", "not-applicable", "not-tested", "unable-to-verify"]);
+  for (const [index, project] of data.projects.entries()) {
+    ensureString(project.repository, `discovery.projects[${index}].repository`);
+    if (!statuses.has(project.overall)) fail(`Invalid discovery overall status at ${index}`);
+    if (!project.checks || typeof project.checks !== "object") fail(`Missing discovery checks at ${index}`);
+    for (const [id, check] of Object.entries(project.checks)) {
+      if (!statuses.has(check.status)) fail(`Invalid discovery status at ${index}.${id}`);
+    }
+  }
+  if ("score" in data.summary) fail("Discovery report must not publish an aggregate score");
+}
+
 function validateActivityCoverage(data, label) {
   if (!data.coverage || typeof data.coverage !== "object") fail(`Expected ${label}.coverage object`);
   ensureArray(data.coverage.sources, `${label}.coverage.sources`);
@@ -257,11 +365,23 @@ async function main() {
   const changes = await readJson(FILES.changes);
   const screenshots = await readJson(FILES.screenshots);
   const siteData = await readJson(FILES.siteData);
+  const registry = await readJson(FILES.registry);
+  const registryJsonLd = await readJson(FILES.registryJsonLd);
+  const llmsTxt = await readFile(FILES.llmsTxt, "utf8");
+  const sitemap = await readFile(FILES.sitemap, "utf8");
+  const atlasSitemap = await readFile(FILES.atlasSitemap, "utf8");
+  const discovery = await readJson(FILES.discovery);
 
   validateReposJson(repos);
   validateChangesJson(changes);
   validateScreenshotsJson(screenshots);
   validateSiteDataJson(siteData);
+  validateRegistryJson(registry);
+  validateRegistryJsonLd(registryJsonLd);
+  validateLlmsTxt(llmsTxt);
+  validateSitemapIndex(sitemap);
+  validateAtlasSitemap(atlasSitemap);
+  validateDiscoveryJson(discovery);
 
   const activityIndex = await readJson(FILES.activityIndex);
   const contributions = await readJson(FILES.contributions);
@@ -279,6 +399,9 @@ async function main() {
   ensureSizeBudget(FILES.activityExtended, 8 * 1024 * 1024);
   ensureSizeBudget(FILES.contributions, 2 * 1024 * 1024);
   ensureSizeBudget(FILES.activityIndex, 2 * 1024 * 1024);
+  ensureSizeBudget(FILES.registry, 4 * 1024 * 1024);
+  ensureSizeBudget(FILES.registryJsonLd, 4 * 1024 * 1024);
+  ensureSizeBudget(FILES.discovery, 4 * 1024 * 1024);
 
   console.log(
     `Generated data schema checks passed (${activityData.events.length} recent + ${activityExtended.events.length} older events, ${

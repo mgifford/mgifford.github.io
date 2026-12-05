@@ -80,18 +80,22 @@ jobs:
         run: npm run build:all
 
       - name: Summarize run
+        # Reporting must never block publication of otherwise validated data.
+        continue-on-error: true
         run: |
           node -e "
             const fs=require('fs');
-            const a=JSON.parse(fs.readFileSync('data/generated/activity/recent.json','utf8'));
-            const c=a.coverage;
+            const a=JSON.parse(fs.readFileSync('data/activity-data.json','utf8'));
+            const c=a.coverage || {};
+            const s=a.summary || {};
             const lines=[
               '### Activity collection',
               '',
-              '- Events retained: ' + a.counts.events + ' (' + a.counts.human + ' human, ' + a.counts.automated + ' automated)',
-              '- Projects with activity: ' + a.counts.repositories,
+              '- Events retained: ' + (s.events ?? a.events.length) + ' (' + (s.human ?? 'n/a') + ' human, ' + (s.automated ?? 'n/a') + ' automated)',
+              '- Recent browser events: ' + a.events.length,
+              '- Projects with activity: ' + (s.repositories ?? 'n/a'),
               '- API requests: ' + (c.requests?.used ?? 'n/a') + ' / ' + (c.requests?.budgetMax ?? 'n/a'),
-              '- Incomplete sources: ' + (c.sources.filter(s=>s.status!=='ok').map(s=>s.id+':'+s.status).join(', ') || 'none')
+              '- Incomplete sources: ' + ((c.sources || []).filter(src=>src.status!=='ok').map(src=>src.id+':'+src.status).join(', ') || 'none')
             ];
             fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, lines.join('\n')+'\n');
           "
@@ -104,10 +108,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          if git diff --quiet -- data reports activity.html contributions.html workstreams.html sitemap.xml; then
+          if git diff --quiet -- data reports index.html discovery projects.json projects.jsonld llms.txt activity.html contributions.html workstreams.html reports.html sitemap.xml atlas-sitemap.xml src/assets/screenshots; then
             echo "No generated changes to commit"
           else
-            git add data reports activity.html contributions.html workstreams.html sitemap.xml
+            git add data reports index.html discovery projects.json projects.jsonld llms.txt activity.html contributions.html workstreams.html reports.html sitemap.xml atlas-sitemap.xml src/assets/screenshots
             git commit -m "chore: weekly activity and catalogue sync"
             git push
           fi
