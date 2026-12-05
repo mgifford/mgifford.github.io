@@ -31,7 +31,7 @@ Three principles drive the design:
 | Personal work | none | Actor-attributed contributions, including external repositories |
 | Automation | heuristic title filter in owner mode only | Actor + message + title classification with reasons |
 | Grouping | one theme per project | Configurable workstreams; many-to-many |
-| Reports | repository add/delete/archive only | Weekly + monthly activity, completed/in-progress/discussion split |
+| Reports | repository add/delete/archive only | Semi-monthly pay-period activity, completed/in-progress/discussion split |
 | Rendering | client-only cards | Static activity HTML + progressive filtering |
 | Workflow commit rule | add/delete/archive counts only | any generated diff, including metadata and pushes |
 | Tests | 131 | 333, including DST, bots, dedupe, pagination, no-JS, axe |
@@ -65,7 +65,8 @@ scripts/collect-activity.mjs       bounded collection + coverage disclosure
 scripts/build-site-data.mjs    catalogue + activity summary → data/site-data.json
 scripts/build-pages.mjs        static activity.html, contributions.html,
                                workstreams.html, reports.html, sitemap.xml,
-                               reports/activity/latest-week.md, latest-month.md
+                               reports/activity/current-pay-period.md,
+                               previous-pay-period.md
         │
         ▼
 src/views.mjs + src/render.mjs   one rendering implementation for static and browser
@@ -147,7 +148,7 @@ Design choices that keep this bounded:
 | 3 | Normalized activity index with dedupe, attribution, automation | Complete |
 | 4 | My Contributions, including external repositories | Complete |
 | 5 | Workstreams and project timelines | Complete |
-| 6 | Deterministic weekly/monthly reports | Complete |
+| 6 | Deterministic semi-monthly pay-period reports | Complete |
 | 7 | Optional AI summaries over verified evidence | Deferred (deliberately) |
 
 See `docs/implementation-plan.md` for the prioritized backlog.

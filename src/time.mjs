@@ -171,7 +171,54 @@ export function startOfZonedDay(value, timeZone = DEFAULT_TIME_ZONE) {
 
 /** Last millisecond of the local day containing `value`. */
 export function endOfZonedDay(value, timeZone = DEFAULT_TIME_ZONE) {
-  return new Date(startOfZonedDay(value, timeZone).getTime() + MS_PER_DAY - 1);
+  const { year, month, day } = getZonedParts(value, timeZone);
+  // Move to the next local calendar date in UTC, then convert that midnight
+  // back to the zone. This avoids 24-hour arithmetic across DST transitions.
+  const next = new Date(Date.UTC(year, month - 1, day + 1));
+  return new Date(
+    zonedDateTimeToUtc(
+      { year: next.getUTCFullYear(), month: next.getUTCMonth() + 1, day: next.getUTCDate() },
+      timeZone
+    ).getTime() - 1
+  );
+}
+
+function pad2(value) {
+  return String(value).padStart(2, "0");
+}
+
+/**
+ * Resolves the semi-monthly pay period containing `value`.
+ * Period one is the 1st-15th; period two is the 16th-last day.
+ * Boundaries are local midnights in the reporting time zone.
+ */
+export function resolveSemiMonthlyPeriod(value, timeZone = DEFAULT_TIME_ZONE) {
+  const parts = getZonedParts(value, timeZone);
+  const firstHalf = parts.day <= 15;
+  const startDay = firstHalf ? 1 : 16;
+  const lastDay = new Date(Date.UTC(parts.year, parts.month, 0)).getUTCDate();
+  const endDay = firstHalf ? 15 : lastDay;
+  const start = zonedDateTimeToUtc({ year: parts.year, month: parts.month, day: startDay }, timeZone);
+  const end = endOfZonedDay(zonedDateTimeToUtc({ year: parts.year, month: parts.month, day: endDay }, timeZone), timeZone);
+  const id = `${parts.year}-${pad2(parts.month)}-${firstHalf ? "01-15" : "16-end"}`;
+  const monthName = new Intl.DateTimeFormat("en-GB", { month: "long", year: "numeric", timeZone }).format(start);
+  return {
+    id,
+    year: parts.year,
+    month: parts.month,
+    half: firstHalf ? "first" : "second",
+    start: start.toISOString(),
+    end: end.toISOString(),
+    startMs: start.getTime(),
+    endMs: end.getTime(),
+    label: `${firstHalf ? "1–15" : `16–${lastDay}`} ${monthName}`
+  };
+}
+
+/** Resolves the pay period immediately before the one containing `value`. */
+export function previousSemiMonthlyPeriod(value, timeZone = DEFAULT_TIME_ZONE) {
+  const current = resolveSemiMonthlyPeriod(value, timeZone);
+  return resolveSemiMonthlyPeriod(new Date(current.startMs - 1), timeZone);
 }
 
 /**
@@ -327,7 +374,7 @@ export function resolveDateRange(preset, options = {}) {
         return resolveDateRange("last_7_days", { now, timeZone });
       }
       startMs = from.getTime();
-      endMs = toStart.getTime() + MS_PER_DAY - 1;
+      endMs = endOfZonedDay(toStart, timeZone).getTime();
       if (endMs < startMs) {
         [startMs, endMs] = [endMs, startMs];
       }

@@ -6,6 +6,7 @@ import {
   RANGE_PRESETS,
   formatAge,
   formatLocalDateKey,
+  endOfZonedDay,
   formatLocalDateTime,
   getTimeZoneOffsetMs,
   getZonedParts,
@@ -13,8 +14,10 @@ import {
   isWithinRange,
   normalizePreset,
   parseRangeFromUrl,
+  previousSemiMonthlyPeriod,
   rangeToSearchParams,
   resolveDateRange,
+  resolveSemiMonthlyPeriod,
   startOfZonedDay,
   startOfZonedWeek,
   zonedDateTimeToUtc
@@ -137,6 +140,27 @@ test("startOfZonedWeek returns the previous Monday on a Sunday", () => {
   assert.equal(monday.toISOString(), "2026-11-16T05:00:00.000Z");
 });
 
+
+test("semi-monthly periods use the 1st-15th and 16th-last-day boundaries", () => {
+  const first = resolveSemiMonthlyPeriod("2026-11-14T15:00:00Z", TZ);
+  assert.equal(first.start, "2026-11-01T04:00:00.000Z");
+  assert.equal(first.end, "2026-11-16T04:59:59.999Z");
+
+  const second = resolveSemiMonthlyPeriod("2026-11-30T15:00:00Z", TZ);
+  assert.equal(second.start, "2026-11-16T05:00:00.000Z");
+  assert.equal(second.end, "2026-12-01T04:59:59.999Z");
+
+  const previous = previousSemiMonthlyPeriod("2026-12-01T15:00:00Z", TZ);
+  assert.equal(previous.start, "2026-11-16T05:00:00.000Z");
+  assert.equal(previous.end, "2026-12-01T04:59:59.999Z");
+});
+
+test("semi-monthly period end respects DST", () => {
+  const march = resolveSemiMonthlyPeriod("2026-03-14T15:00:00Z", TZ);
+  assert.equal(march.end, "2026-03-16T03:59:59.999Z");
+  assert.equal(endOfZonedDay("2026-03-08T12:00:00Z", TZ).toISOString(), "2026-03-09T03:59:59.999Z");
+  assert.equal(endOfZonedDay("2026-11-01T12:00:00Z", TZ).toISOString(), "2026-11-02T04:59:59.999Z");
+});
 test("last week is the preceding Monday through Sunday, not a rolling 7 days", () => {
   const range = resolveDateRange("last_week", { now: MONDAY_AFTERNOON, timeZone: TZ });
   assert.equal(range.start, "2026-11-16T05:00:00.000Z");

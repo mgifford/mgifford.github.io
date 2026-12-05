@@ -15,7 +15,7 @@
 | `scripts/lib/github-api.mjs` | bounded request client: budget, retries, pagination, ETag cache, typed failures |
 | `scripts/lib/activity-mappers.mjs` | GitHub payload → normalized events, candidate selection, metadata diffing, pruning |
 | `scripts/collect-activity.mjs` | collection orchestration and coverage reporting |
-| `scripts/build-pages.mjs` | static pages, sitemap, weekly/monthly Markdown reports |
+| `scripts/build-pages.mjs` | static pages and semi-monthly pay-period Markdown reports |
 | `data/workstreams.yml` | timezone, collection limits, identities, seven workstreams, limitations |
 
 ### Activity data (new)
