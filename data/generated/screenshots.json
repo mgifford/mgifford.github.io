@@ -1,18 +1,8 @@
 {
-  "generatedAt": "2026-12-02T04:53:25.929Z",
+  "generatedAt": "2026-12-05T18:13:03.057Z",
   "mode": "changed-only",
-  "maxCaptures": 40,
+  "maxCaptures": 20,
   "captures": [
-    {
-      "repo": "ACCESSIBILITY.md",
-      "url": "https://mgifford.github.io/ACCESSIBILITY.md",
-      "path": "src/assets/screenshots/ACCESSIBILITY.md.png",
-      "ok": true,
-      "repoPushedAt": "2026-11-15T21:00:37Z",
-      "capturedAt": "2026-11-16T15:52:30.322Z",
-      "skipped": true,
-      "skipReason": "Unchanged since last capture"
-    },
     {
       "repo": "open-source-contracting",
       "url": "https://mgifford.github.io/open-source-contracting/",
@@ -34,36 +24,6 @@
       "skipReason": "Unchanged since last capture"
     },
     {
-      "repo": "open-scans",
-      "url": "https://mgifford.github.io/open-scans",
-      "path": "src/assets/screenshots/open-scans.png",
-      "ok": true,
-      "repoPushedAt": "2026-11-23T17:31:10Z",
-      "capturedAt": "2026-11-23T18:15:54.638Z",
-      "skipped": true,
-      "skipReason": "Unchanged since last capture"
-    },
-    {
-      "repo": "contrast-plus",
-      "url": "https://mgifford.github.io/contrast-plus/",
-      "path": "src/assets/screenshots/contrast-plus.png",
-      "ok": true,
-      "repoPushedAt": "2026-11-16T12:37:49Z",
-      "capturedAt": "2026-11-16T15:52:31.208Z",
-      "skipped": true,
-      "skipReason": "Unchanged since last capture"
-    },
-    {
-      "repo": "pdf-crawler",
-      "url": "https://mgifford.github.io/pdf-crawler/",
-      "path": "src/assets/screenshots/pdf-crawler.png",
-      "ok": true,
-      "repoPushedAt": "2026-11-21T00:06:20Z",
-      "capturedAt": "2026-11-23T18:15:54.851Z",
-      "skipped": true,
-      "skipReason": "Unchanged since last capture"
-    },
-    {
       "repo": "content-first-wireframe",
       "url": "https://mgifford.github.io/content-first-wireframe/",
       "path": "src/assets/screenshots/content-first-wireframe.png",
@@ -74,72 +34,12 @@
       "skipReason": "Unchanged since last capture"
     },
     {
-      "repo": "Find-Overlays",
-      "url": "https://mgifford.github.io/Find-Overlays/",
-      "path": "src/assets/screenshots/Find-Overlays.png",
-      "ok": true,
-      "repoPushedAt": "2026-11-23T16:13:26Z",
-      "capturedAt": "2026-11-23T18:15:55.173Z",
-      "skipped": true,
-      "skipReason": "Unchanged since last capture"
-    },
-    {
-      "repo": "drupal-core-lab",
-      "url": "https://mgifford.github.io/drupal-core-lab/",
-      "path": "src/assets/screenshots/drupal-core-lab.png",
-      "ok": true,
-      "repoPushedAt": "2026-11-23T15:38:28Z",
-      "capturedAt": "2026-11-23T18:15:55.544Z",
-      "skipped": true,
-      "skipReason": "Unchanged since last capture"
-    },
-    {
-      "repo": "vital-core",
-      "url": "https://mgifford.github.io/vital-core/",
-      "path": "src/assets/screenshots/vital-core.png",
-      "ok": true,
-      "repoPushedAt": "2026-11-20T15:51:49Z",
-      "capturedAt": "2026-11-23T18:15:55.901Z",
-      "skipped": true,
-      "skipReason": "Unchanged since last capture"
-    },
-    {
-      "repo": "gh-summary",
-      "url": "https://mgifford.github.io/gh-summary/",
-      "path": "src/assets/screenshots/gh-summary.png",
-      "ok": true,
-      "repoPushedAt": "2026-11-15T05:37:08Z",
-      "capturedAt": "2026-11-16T15:52:32.194Z",
-      "skipped": true,
-      "skipReason": "Unchanged since last capture"
-    },
-    {
       "repo": "ui-palette-generator",
       "url": "https://mgifford.github.io/ui-palette-generator/",
       "path": "src/assets/screenshots/ui-palette-generator.png",
       "ok": true,
       "repoPushedAt": "2026-04-17T13:16:06Z",
       "capturedAt": "2026-07-06T07:53:07.250Z",
-      "skipped": true,
-      "skipReason": "Unchanged since last capture"
-    },
-    {
-      "repo": "wcag-spine",
-      "url": "https://mgifford.github.io/wcag-spine/",
-      "path": "src/assets/screenshots/wcag-spine.png",
-      "ok": true,
-      "repoPushedAt": "2026-11-23T10:15:11Z",
-      "capturedAt": "2026-11-23T18:15:56.202Z",
-      "skipped": true,
-      "skipReason": "Unchanged since last capture"
-    },
-    {
-      "repo": "top-task-finder",
-      "url": "https://mgifford.github.io/top-task-finder/",
-      "path": "src/assets/screenshots/top-task-finder.png",
-      "ok": true,
-      "repoPushedAt": "2026-11-13T16:37:35Z",
-      "capturedAt": "2026-11-16T15:52:32.735Z",
       "skipped": true,
       "skipReason": "Unchanged since last capture"
     },
@@ -214,12 +114,12 @@
       "skipReason": "Unchanged since last capture"
     },
     {
-      "repo": "eu-plus-government-scans",
-      "url": "https://mgifford.github.io/eu-plus-government-scans/",
-      "path": "src/assets/screenshots/eu-plus-government-scans.png",
+      "repo": "inclusive-design-personas",
+      "url": "https://mgifford.github.io/inclusive-design-personas/",
+      "path": "src/assets/screenshots/inclusive-design-personas.png",
       "ok": true,
-      "repoPushedAt": "2026-11-23T09:44:29Z",
-      "capturedAt": "2026-11-23T18:15:56.775Z",
+      "repoPushedAt": "2026-05-28T12:53:11Z",
+      "capturedAt": "2026-06-01T08:13:19.920Z",
       "skipped": true,
       "skipReason": "Unchanged since last capture"
     },
@@ -294,82 +194,12 @@
       "skipReason": "Unchanged since last capture"
     },
     {
-      "repo": "record-a-goose-sighting",
-      "url": "https://mgifford.github.io/record-a-goose-sighting/",
-      "path": "src/assets/screenshots/record-a-goose-sighting.png",
-      "ok": true,
-      "repoPushedAt": "2026-11-20T13:43:01Z",
-      "capturedAt": "2026-11-23T18:15:57.091Z",
-      "skipped": true,
-      "skipReason": "Unchanged since last capture"
-    },
-    {
       "repo": "We4Authors",
       "url": "https://mgifford.github.io/We4Authors/",
       "path": "src/assets/screenshots/We4Authors.png",
       "ok": true,
       "repoPushedAt": "2026-01-20T22:00:52Z",
       "capturedAt": "2026-11-16T15:52:34.162Z",
-      "skipped": true,
-      "skipReason": "Unchanged since last capture"
-    },
-    {
-      "repo": "openacr-release-evidence",
-      "url": "https://mgifford.github.io/openacr-release-evidence/",
-      "path": "src/assets/screenshots/openacr-release-evidence.png",
-      "ok": true,
-      "repoPushedAt": "2026-11-18T15:38:10Z",
-      "capturedAt": "2026-11-23T18:15:57.375Z",
-      "skipped": true,
-      "skipReason": "Unchanged since last capture"
-    },
-    {
-      "repo": "open-susty-scans",
-      "url": "https://mgifford.github.io/open-susty-scans/",
-      "path": "src/assets/screenshots/open-susty-scans.png",
-      "ok": true,
-      "repoPushedAt": "2026-11-15T22:00:51Z",
-      "capturedAt": "2026-11-16T15:52:34.888Z",
-      "skipped": true,
-      "skipReason": "Unchanged since last capture"
-    },
-    {
-      "repo": "dpg-dpi-govstack-map",
-      "url": "https://mgifford.github.io/dpg-dpi-govstack-map/",
-      "path": "src/assets/screenshots/dpg-dpi-govstack-map.png",
-      "ok": true,
-      "repoPushedAt": "2026-11-13T07:39:37Z",
-      "capturedAt": "2026-11-16T15:52:35.179Z",
-      "skipped": true,
-      "skipReason": "Unchanged since last capture"
-    },
-    {
-      "repo": "dot-gov-scans",
-      "url": "https://mgifford.github.io/dot-gov-scans/",
-      "path": "src/assets/screenshots/dot-gov-scans.png",
-      "ok": true,
-      "repoPushedAt": "2026-11-23T15:57:25Z",
-      "capturedAt": "2026-11-23T18:15:57.988Z",
-      "skipped": true,
-      "skipReason": "Unchanged since last capture"
-    },
-    {
-      "repo": "tune-my-repos",
-      "url": "https://mgifford.github.io/tune-my-repos/",
-      "path": "src/assets/screenshots/tune-my-repos.png",
-      "ok": true,
-      "repoPushedAt": "2026-11-22T16:53:02Z",
-      "capturedAt": "2026-11-23T18:15:58.268Z",
-      "skipped": true,
-      "skipReason": "Unchanged since last capture"
-    },
-    {
-      "repo": "a11y-svg",
-      "url": "https://mgifford.github.io/a11y-svg/",
-      "path": "src/assets/screenshots/a11y-svg.png",
-      "ok": true,
-      "repoPushedAt": "2026-11-20T17:48:14Z",
-      "capturedAt": "2026-11-23T18:15:59.037Z",
       "skipped": true,
       "skipReason": "Unchanged since last capture"
     },
@@ -384,32 +214,12 @@
       "skipReason": "Unchanged since last capture"
     },
     {
-      "repo": "SUSTAINABILITY.md",
-      "url": "https://mgifford.github.io/SUSTAINABILITY.md",
-      "path": "src/assets/screenshots/SUSTAINABILITY.md.png",
-      "ok": true,
-      "repoPushedAt": "2026-11-02T19:30:18Z",
-      "capturedAt": "2026-11-09T16:27:33.505Z",
-      "skipped": true,
-      "skipReason": "Unchanged since last capture"
-    },
-    {
       "repo": "whisper-slides",
       "url": "https://mgifford.github.io/whisper-slides/",
       "path": "src/assets/screenshots/whisper-slides.png",
       "ok": true,
       "repoPushedAt": "2026-11-02T18:10:14Z",
       "capturedAt": "2026-11-09T16:27:34.721Z",
-      "skipped": true,
-      "skipReason": "Unchanged since last capture"
-    },
-    {
-      "repo": "AirScript",
-      "url": "https://mgifford.github.io/AirScript/",
-      "path": "src/assets/screenshots/AirScript.png",
-      "ok": true,
-      "repoPushedAt": "2026-11-15T22:04:13Z",
-      "capturedAt": "2026-11-23T18:15:59.556Z",
       "skipped": true,
       "skipReason": "Unchanged since last capture"
     },
@@ -514,22 +324,23 @@
       "skipReason": "Unchanged since last capture"
     },
     {
-      "repo": "inclusive-design-personas",
-      "url": "https://mgifford.github.io/inclusive-design-personas/",
-      "path": "src/assets/screenshots/inclusive-design-personas.png",
-      "ok": true,
-      "repoPushedAt": "2026-05-28T12:53:11Z",
-      "capturedAt": "2026-06-01T08:13:19.920Z",
-      "skipped": true,
-      "skipReason": "Unchanged since last capture"
-    },
-    {
       "repo": "axe-core",
       "url": "https://www.deque.com/axe/",
       "path": "src/assets/screenshots/axe-core.png",
       "ok": true,
       "repoPushedAt": "2026-04-12T19:42:33Z",
       "capturedAt": "2026-04-13T07:04:23.453Z",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "accessibility",
+      "url": "https://pages.18f.gov/accessibility/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-04-06T16:16:10Z",
+      "capturedAt": "2026-12-02T04:53:15.294Z",
+      "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://pages.18f.gov/accessibility/\nCall log:\n  - navigating to \"https://pages.18f.gov/accessibility/\", waiting until \"domcontentloaded\"\n",
       "skipped": true,
       "skipReason": "Unchanged since last capture"
     },
@@ -564,6 +375,17 @@
       "skipReason": "Unchanged since last capture"
     },
     {
+      "repo": "a11y.reviews",
+      "url": "https://a11y.reviews",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2020-03-11T21:42:13Z",
+      "capturedAt": "2026-12-02T04:53:15.814Z",
+      "error": "page.goto: Navigation to \"https://a11y.reviews/\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"https://a11y.reviews/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
       "repo": "a11y-style-guide",
       "url": "http://a11y-style-guide.com/style-guide",
       "path": "src/assets/screenshots/a11y-style-guide.png",
@@ -584,6 +406,17 @@
       "skipReason": "Unchanged since last capture"
     },
     {
+      "repo": "Drupal-CLF-2.0-Theme",
+      "url": "http://clf.openconcept.ca",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2009-08-19T00:34:11Z",
+      "capturedAt": "2026-12-02T04:53:15.988Z",
+      "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at http://clf.openconcept.ca/\nCall log:\n  - navigating to \"http://clf.openconcept.ca/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
       "repo": "html5demos",
       "url": "http://html5demos.com",
       "path": "src/assets/screenshots/html5demos.png",
@@ -594,12 +427,417 @@
       "skipReason": "Unchanged since last capture"
     },
     {
+      "repo": "dpg-dpi-govstack-map",
+      "url": "https://mgifford.github.io/dpg-dpi-govstack-map/",
+      "path": "src/assets/screenshots/dpg-dpi-govstack-map.png",
+      "ok": true,
+      "repoPushedAt": "2026-11-13T07:39:37Z",
+      "capturedAt": "2026-11-16T15:52:35.179Z",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "open-susty-scans",
+      "url": "https://mgifford.github.io/open-susty-scans/",
+      "path": "src/assets/screenshots/open-susty-scans.png",
+      "ok": true,
+      "repoPushedAt": "2026-11-15T22:00:51Z",
+      "capturedAt": "2026-11-16T15:52:34.888Z",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "design-system-lab",
+      "url": "https://mgifford.github.io/design-system-lab/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-11-20T20:32:53Z",
+      "capturedAt": "2026-12-02T04:53:16.497Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/design-system-lab/\" is interrupted by another navigation to \"https://mgifford.github.io/blocknote-diff-lab/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/design-system-lab/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "mgifford.github.io",
+      "url": "http://mgifford.github.io/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-11-16T15:52:38Z",
+      "capturedAt": "2026-12-02T04:53:19.622Z",
+      "error": "page.goto: Navigation to \"http://mgifford.github.io/\" is interrupted by another navigation to \"https://mgifford.github.io/aedesproject-uif/\"\nCall log:\n  - navigating to \"http://mgifford.github.io/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "blocknote-diff-lab",
+      "url": "https://mgifford.github.io/blocknote-diff-lab/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-11-23T18:04:57Z",
+      "capturedAt": "2026-12-02T04:53:16.258Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/blocknote-diff-lab/\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/blocknote-diff-lab/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "Containers-Hamlet",
+      "url": "https://mgifford.github.io/Containers-Hamlet/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-11-23T17:48:15Z",
+      "capturedAt": "2026-12-02T04:53:16.763Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/Containers-Hamlet/\" is interrupted by another navigation to \"https://mgifford.github.io/design-system-lab/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/Containers-Hamlet/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "FASTER",
+      "url": "https://mgifford.github.io/FASTER/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-11-20T11:03:30Z",
+      "capturedAt": "2026-12-02T04:53:17.029Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/FASTER/\" is interrupted by another navigation to \"https://mgifford.github.io/Containers-Hamlet/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/FASTER/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "fast",
+      "url": "https://w3c.github.io/fast/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2025-11-07T21:16:44Z",
+      "capturedAt": "2026-12-02T04:53:17.283Z",
+      "error": "page.goto: Navigation to \"https://w3c.github.io/fast/\" is interrupted by another navigation to \"https://mgifford.github.io/FASTER/\"\nCall log:\n  - navigating to \"https://w3c.github.io/fast/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "speedlify2",
+      "url": "https://www.speedlify.dev/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-11-19T09:42:57Z",
+      "capturedAt": "2026-12-02T04:53:17.604Z",
+      "error": "page.goto: Navigation to \"https://www.speedlify.dev/\" is interrupted by another navigation to \"https://w3c.github.io/fast/\"\nCall log:\n  - navigating to \"https://www.speedlify.dev/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
       "repo": "medblocks-ui",
       "url": "https://www.npmjs.com/package/medblocks-ui",
       "path": "src/assets/screenshots/medblocks-ui.png",
       "ok": true,
       "repoPushedAt": "2026-09-22T09:33:43Z",
       "capturedAt": "2026-10-01T14:43:08.101Z",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "open-market-research-mcp",
+      "url": "https://mgifford.github.io/open-market-research-mcp/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-11-13T21:07:21Z",
+      "capturedAt": "2026-12-02T04:53:17.860Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/open-market-research-mcp/\" is interrupted by another navigation to \"https://www.speedlify.dev/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/open-market-research-mcp/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "WCAG_by_Role",
+      "url": "https://mgifford.github.io/WCAG_by_Role/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-11-15T02:33:08Z",
+      "capturedAt": "2026-12-02T04:53:18.111Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/WCAG_by_Role/\" is interrupted by another navigation to \"https://mgifford.github.io/open-market-research-mcp/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/WCAG_by_Role/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "edu-scans",
+      "url": "https://mgifford.github.io/edu-scans/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-11-23T15:57:16Z",
+      "capturedAt": "2026-12-02T04:53:18.375Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/edu-scans/\" is interrupted by another navigation to \"https://mgifford.github.io/WCAG_by_Role/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/edu-scans/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "html2sign-language",
+      "url": "https://mgifford.github.io/html2sign-language/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-11-11T23:29:50Z",
+      "capturedAt": "2026-12-02T04:53:18.648Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/html2sign-language/\" is interrupted by another navigation to \"https://mgifford.github.io/edu-scans/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/html2sign-language/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "daily-cap",
+      "url": "https://mgifford.github.io/daily-cap/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-11-18T04:25:49Z",
+      "capturedAt": "2026-12-02T04:53:19.009Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/daily-cap/\" is interrupted by another navigation to \"https://mgifford.github.io/html2sign-language/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/daily-cap/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "mena-policy-observatory",
+      "url": "https://mgifford.github.io/mena-policy-observatory/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-11-10T19:17:16Z",
+      "capturedAt": "2026-12-02T04:53:19.270Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/mena-policy-observatory/\" is interrupted by another navigation to \"https://mgifford.github.io/daily-cap/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/mena-policy-observatory/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "aedesproject-uif",
+      "url": "https://mgifford.github.io/aedesproject-uif/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-11-23T16:50:31Z",
+      "capturedAt": "2026-12-02T04:53:19.529Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/aedesproject-uif/\" is interrupted by another navigation to \"https://mgifford.github.io/mena-policy-observatory/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/aedesproject-uif/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "year-in-review-cif",
+      "url": "https://mgifford.github.io/year-in-review-cif/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-11-23T11:34:47Z",
+      "capturedAt": "2026-12-02T04:53:19.892Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/year-in-review-cif/\" is interrupted by another navigation to \"http://mgifford.github.io/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/year-in-review-cif/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "w3c-a11y-maturity-model",
+      "url": "https://mgifford.github.io/w3c-a11y-maturity-model/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-11-18T04:53:56Z",
+      "capturedAt": "2026-12-02T04:53:20.149Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/w3c-a11y-maturity-model/\" is interrupted by another navigation to \"https://mgifford.github.io/year-in-review-cif/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/w3c-a11y-maturity-model/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "drupal-open-dash",
+      "url": "https://mgifford.github.io/drupal-open-dash/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-11-22T04:23:08Z",
+      "capturedAt": "2026-12-02T04:53:20.413Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/drupal-open-dash/\" is interrupted by another navigation to \"https://mgifford.github.io/w3c-a11y-maturity-model/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/drupal-open-dash/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "vital-core-nsf",
+      "url": "https://mgifford.github.io/vital-core-nsf/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-11-15T01:55:28Z",
+      "capturedAt": "2026-12-02T04:53:20.933Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/vital-core-nsf/\" is interrupted by another navigation to \"https://mgifford.github.io/firefox-energy-scanner/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/vital-core-nsf/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "DiDay",
+      "url": "https://diday.ca/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-11-15T02:26:37Z",
+      "capturedAt": "2026-12-02T04:53:21.378Z",
+      "error": "page.goto: Navigation to \"https://diday.ca/\" is interrupted by another navigation to \"https://mgifford.github.io/vital-core-nsf/\"\nCall log:\n  - navigating to \"https://diday.ca/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "smart-cookbook",
+      "url": "https://mgifford.github.io/smart-cookbook/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-11-23T14:47:33Z",
+      "capturedAt": "2026-12-02T04:53:21.730Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/smart-cookbook/\" is interrupted by another navigation to \"https://diday.ca/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/smart-cookbook/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "openapi-reference",
+      "url": "https://mgifford.github.io/openapi-reference/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-11-02T19:29:58Z",
+      "capturedAt": "2026-12-02T04:53:21.984Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/openapi-reference/\" is interrupted by another navigation to \"https://mgifford.github.io/smart-cookbook/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/openapi-reference/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "drupal-core",
+      "url": "https://mgifford.github.io/drupal-core/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-11-23T17:21:18Z",
+      "capturedAt": "2026-12-02T04:53:22.245Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/drupal-core/\" is interrupted by another navigation to \"https://mgifford.github.io/openapi-reference/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/drupal-core/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "daily-hhs",
+      "url": "https://mgifford.github.io/daily-hhs/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-11-02T18:11:10Z",
+      "capturedAt": "2026-12-02T04:53:22.571Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/daily-hhs/\" is interrupted by another navigation to \"https://mgifford.github.io/drupal-core/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/daily-hhs/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "OpenWealth",
+      "url": "https://mgifford.github.io/OpenWealth/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-11-02T18:11:01Z",
+      "capturedAt": "2026-12-02T04:53:22.841Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/OpenWealth/\" is interrupted by another navigation to \"https://mgifford.github.io/daily-hhs/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/OpenWealth/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "accessibility-sandbox",
+      "url": "https://mgifford.github.io/accessibility-sandbox/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-11-02T18:10:25Z",
+      "capturedAt": "2026-12-02T04:53:23.102Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/accessibility-sandbox/\" is interrupted by another navigation to \"https://mgifford.github.io/OpenWealth/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/accessibility-sandbox/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "ParaCharts",
+      "url": "https://mgifford.github.io/ParaCharts/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-11-01T16:00:41Z",
+      "capturedAt": "2026-12-02T04:53:23.364Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/ParaCharts/\" is interrupted by another navigation to \"https://mgifford.github.io/accessibility-sandbox/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/ParaCharts/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "alt-text-scan",
+      "url": "https://mgifford.github.io/alt-text-scan/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-11-01T09:00:37Z",
+      "capturedAt": "2026-12-02T04:53:23.629Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/alt-text-scan/\" is interrupted by another navigation to \"https://mgifford.github.io/ParaCharts/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/alt-text-scan/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "perception",
+      "url": "https://mgifford.github.io/perception/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-11-10T22:14:45Z",
+      "capturedAt": "2026-12-02T04:53:23.886Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/perception/\" is interrupted by another navigation to \"https://mgifford.github.io/alt-text-scan/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/perception/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "openpracticelibrary",
+      "url": "https://openpracticelibrary.com/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-10-30T11:03:26Z",
+      "capturedAt": "2026-12-02T04:53:24.184Z",
+      "error": "page.goto: Navigation to \"https://openpracticelibrary.com/\" is interrupted by another navigation to \"https://mgifford.github.io/perception/\"\nCall log:\n  - navigating to \"https://openpracticelibrary.com/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "ai-browser-test",
+      "url": "https://mgifford.github.io/ai-browser-test/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-10-30T10:46:17Z",
+      "capturedAt": "2026-12-02T04:53:24.546Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/ai-browser-test/\" is interrupted by another navigation to \"https://openpracticelibrary.com/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/ai-browser-test/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "gh-open-dash",
+      "url": "https://mgifford.github.io/gh-open-dash/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-10-30T10:45:39Z",
+      "capturedAt": "2026-12-02T04:53:24.813Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/gh-open-dash/\" is interrupted by another navigation to \"https://mgifford.github.io/ai-browser-test/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/gh-open-dash/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "open-data-guide",
+      "url": "https://mgifford.github.io/open-data-guide/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-10-23T21:41:57Z",
+      "capturedAt": "2026-12-02T04:53:25.073Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/open-data-guide/\" is interrupted by another navigation to \"https://mgifford.github.io/gh-open-dash/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/open-data-guide/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "open-accessibility-workbench",
+      "url": "https://mgifford.github.io/open-accessibility-workbench/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-10-23T21:39:12Z",
+      "capturedAt": "2026-12-02T04:53:25.369Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/open-accessibility-workbench/\" is interrupted by another navigation to \"https://mgifford.github.io/open-data-guide/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/open-accessibility-workbench/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "permutations",
+      "url": "https://mgifford.github.io/permutations/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-10-20T20:15:03Z",
+      "capturedAt": "2026-12-02T04:53:25.641Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/permutations/\" is interrupted by another navigation to \"https://mgifford.github.io/open-accessibility-workbench/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/permutations/\", waiting until \"domcontentloaded\"\n",
+      "skipped": true,
+      "skipReason": "Unchanged since last capture"
+    },
+    {
+      "repo": "pdf-alt-fixer",
+      "url": "https://mgifford.github.io/pdf-alt-fixer/",
+      "path": "",
+      "ok": false,
+      "repoPushedAt": "2026-10-15T21:47:18Z",
+      "capturedAt": "2026-12-02T04:53:25.902Z",
+      "error": "page.goto: Navigation to \"https://mgifford.github.io/pdf-alt-fixer/\" is interrupted by another navigation to \"https://mgifford.github.io/permutations/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/pdf-alt-fixer/\", waiting until \"domcontentloaded\"\n",
       "skipped": true,
       "skipReason": "Unchanged since last capture"
     },
@@ -1282,363 +1520,165 @@
       "skipReason": "Unchanged since last capture"
     },
     {
-      "repo": "daily-dap",
-      "url": "https://mgifford.github.io/daily-dap/",
-      "path": "src/assets/screenshots/daily-dap.png",
+      "repo": "ACCESSIBILITY.md",
+      "url": "https://mgifford.github.io/ACCESSIBILITY.md",
+      "path": "src/assets/screenshots/ACCESSIBILITY.md.png",
       "ok": true,
-      "repoPushedAt": "2026-11-23T10:20:50Z",
-      "capturedAt": "2026-12-02T04:53:15.194Z"
+      "repoPushedAt": "2026-12-01T16:11:33Z",
+      "capturedAt": "2026-12-05T18:12:59.463Z"
     },
     {
-      "repo": "accessibility",
-      "url": "https://pages.18f.gov/accessibility/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-04-06T16:16:10Z",
-      "capturedAt": "2026-12-02T04:53:15.294Z",
-      "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://pages.18f.gov/accessibility/\nCall log:\n  - navigating to \"https://pages.18f.gov/accessibility/\", waiting until \"domcontentloaded\"\n"
+      "repo": "open-scans",
+      "url": "https://mgifford.github.io/open-scans",
+      "path": "src/assets/screenshots/open-scans.png",
+      "ok": true,
+      "repoPushedAt": "2026-12-05T12:32:52Z",
+      "capturedAt": "2026-12-05T18:12:59.637Z"
     },
     {
-      "repo": "a11y.reviews",
-      "url": "https://a11y.reviews",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2020-03-11T21:42:13Z",
-      "capturedAt": "2026-12-02T04:53:15.814Z",
-      "error": "page.goto: Navigation to \"https://a11y.reviews/\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"https://a11y.reviews/\", waiting until \"domcontentloaded\"\n"
+      "repo": "contrast-plus",
+      "url": "https://mgifford.github.io/contrast-plus/",
+      "path": "src/assets/screenshots/contrast-plus.png",
+      "ok": true,
+      "repoPushedAt": "2026-12-02T06:45:18Z",
+      "capturedAt": "2026-12-05T18:12:59.869Z"
     },
     {
-      "repo": "Drupal-CLF-2.0-Theme",
-      "url": "http://clf.openconcept.ca",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2009-08-19T00:34:11Z",
-      "capturedAt": "2026-12-02T04:53:15.988Z",
-      "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at http://clf.openconcept.ca/\nCall log:\n  - navigating to \"http://clf.openconcept.ca/\", waiting until \"domcontentloaded\"\n"
+      "repo": "pdf-crawler",
+      "url": "https://mgifford.github.io/pdf-crawler/",
+      "path": "src/assets/screenshots/pdf-crawler.png",
+      "ok": true,
+      "repoPushedAt": "2026-12-05T17:39:23Z",
+      "capturedAt": "2026-12-05T18:12:59.991Z"
     },
     {
-      "repo": "blocknote-diff-lab",
-      "url": "https://mgifford.github.io/blocknote-diff-lab/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-11-23T18:04:57Z",
-      "capturedAt": "2026-12-02T04:53:16.258Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/blocknote-diff-lab/\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/blocknote-diff-lab/\", waiting until \"domcontentloaded\"\n"
+      "repo": "drupal-core-lab",
+      "url": "https://mgifford.github.io/drupal-core-lab/",
+      "path": "src/assets/screenshots/drupal-core-lab.png",
+      "ok": true,
+      "repoPushedAt": "2026-12-05T12:38:30Z",
+      "capturedAt": "2026-12-05T18:13:00.175Z"
     },
     {
-      "repo": "design-system-lab",
-      "url": "https://mgifford.github.io/design-system-lab/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-11-20T20:32:53Z",
-      "capturedAt": "2026-12-02T04:53:16.497Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/design-system-lab/\" is interrupted by another navigation to \"https://mgifford.github.io/blocknote-diff-lab/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/design-system-lab/\", waiting until \"domcontentloaded\"\n"
+      "repo": "Find-Overlays",
+      "url": "https://mgifford.github.io/Find-Overlays/",
+      "path": "src/assets/screenshots/Find-Overlays.png",
+      "ok": true,
+      "repoPushedAt": "2026-11-30T17:10:28Z",
+      "capturedAt": "2026-12-05T18:13:00.322Z"
     },
     {
-      "repo": "Containers-Hamlet",
-      "url": "https://mgifford.github.io/Containers-Hamlet/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-11-23T17:48:15Z",
-      "capturedAt": "2026-12-02T04:53:16.763Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/Containers-Hamlet/\" is interrupted by another navigation to \"https://mgifford.github.io/design-system-lab/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/Containers-Hamlet/\", waiting until \"domcontentloaded\"\n"
+      "repo": "vital-core",
+      "url": "https://mgifford.github.io/vital-core/",
+      "path": "src/assets/screenshots/vital-core.png",
+      "ok": true,
+      "repoPushedAt": "2026-11-30T14:05:50Z",
+      "capturedAt": "2026-12-05T18:13:00.501Z"
     },
     {
-      "repo": "FASTER",
-      "url": "https://mgifford.github.io/FASTER/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-11-20T11:03:30Z",
-      "capturedAt": "2026-12-02T04:53:17.029Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/FASTER/\" is interrupted by another navigation to \"https://mgifford.github.io/Containers-Hamlet/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/FASTER/\", waiting until \"domcontentloaded\"\n"
+      "repo": "gh-summary",
+      "url": "https://mgifford.github.io/gh-summary/",
+      "path": "src/assets/screenshots/gh-summary.png",
+      "ok": true,
+      "repoPushedAt": "2026-11-30T07:25:03Z",
+      "capturedAt": "2026-12-05T18:13:00.683Z"
     },
     {
-      "repo": "fast",
-      "url": "https://w3c.github.io/fast/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2025-11-07T21:16:44Z",
-      "capturedAt": "2026-12-02T04:53:17.283Z",
-      "error": "page.goto: Navigation to \"https://w3c.github.io/fast/\" is interrupted by another navigation to \"https://mgifford.github.io/FASTER/\"\nCall log:\n  - navigating to \"https://w3c.github.io/fast/\", waiting until \"domcontentloaded\"\n"
+      "repo": "wcag-spine",
+      "url": "https://mgifford.github.io/wcag-spine/",
+      "path": "src/assets/screenshots/wcag-spine.png",
+      "ok": true,
+      "repoPushedAt": "2026-12-05T10:07:29Z",
+      "capturedAt": "2026-12-05T18:13:00.836Z"
     },
     {
-      "repo": "speedlify2",
-      "url": "https://www.speedlify.dev/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-11-19T09:42:57Z",
-      "capturedAt": "2026-12-02T04:53:17.604Z",
-      "error": "page.goto: Navigation to \"https://www.speedlify.dev/\" is interrupted by another navigation to \"https://w3c.github.io/fast/\"\nCall log:\n  - navigating to \"https://www.speedlify.dev/\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "repo": "open-market-research-mcp",
-      "url": "https://mgifford.github.io/open-market-research-mcp/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-11-13T21:07:21Z",
-      "capturedAt": "2026-12-02T04:53:17.860Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/open-market-research-mcp/\" is interrupted by another navigation to \"https://www.speedlify.dev/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/open-market-research-mcp/\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "repo": "WCAG_by_Role",
-      "url": "https://mgifford.github.io/WCAG_by_Role/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-11-15T02:33:08Z",
-      "capturedAt": "2026-12-02T04:53:18.111Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/WCAG_by_Role/\" is interrupted by another navigation to \"https://mgifford.github.io/open-market-research-mcp/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/WCAG_by_Role/\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "repo": "edu-scans",
-      "url": "https://mgifford.github.io/edu-scans/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-11-23T15:57:16Z",
-      "capturedAt": "2026-12-02T04:53:18.375Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/edu-scans/\" is interrupted by another navigation to \"https://mgifford.github.io/WCAG_by_Role/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/edu-scans/\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "repo": "html2sign-language",
-      "url": "https://mgifford.github.io/html2sign-language/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-11-11T23:29:50Z",
-      "capturedAt": "2026-12-02T04:53:18.648Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/html2sign-language/\" is interrupted by another navigation to \"https://mgifford.github.io/edu-scans/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/html2sign-language/\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "repo": "daily-cap",
-      "url": "https://mgifford.github.io/daily-cap/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-11-18T04:25:49Z",
-      "capturedAt": "2026-12-02T04:53:19.009Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/daily-cap/\" is interrupted by another navigation to \"https://mgifford.github.io/html2sign-language/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/daily-cap/\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "repo": "mena-policy-observatory",
-      "url": "https://mgifford.github.io/mena-policy-observatory/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-11-10T19:17:16Z",
-      "capturedAt": "2026-12-02T04:53:19.270Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/mena-policy-observatory/\" is interrupted by another navigation to \"https://mgifford.github.io/daily-cap/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/mena-policy-observatory/\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "repo": "aedesproject-uif",
-      "url": "https://mgifford.github.io/aedesproject-uif/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-11-23T16:50:31Z",
-      "capturedAt": "2026-12-02T04:53:19.529Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/aedesproject-uif/\" is interrupted by another navigation to \"https://mgifford.github.io/mena-policy-observatory/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/aedesproject-uif/\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "repo": "mgifford.github.io",
-      "url": "http://mgifford.github.io/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-11-16T15:52:38Z",
-      "capturedAt": "2026-12-02T04:53:19.622Z",
-      "error": "page.goto: Navigation to \"http://mgifford.github.io/\" is interrupted by another navigation to \"https://mgifford.github.io/aedesproject-uif/\"\nCall log:\n  - navigating to \"http://mgifford.github.io/\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "repo": "year-in-review-cif",
-      "url": "https://mgifford.github.io/year-in-review-cif/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-11-23T11:34:47Z",
-      "capturedAt": "2026-12-02T04:53:19.892Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/year-in-review-cif/\" is interrupted by another navigation to \"http://mgifford.github.io/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/year-in-review-cif/\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "repo": "w3c-a11y-maturity-model",
-      "url": "https://mgifford.github.io/w3c-a11y-maturity-model/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-11-18T04:53:56Z",
-      "capturedAt": "2026-12-02T04:53:20.149Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/w3c-a11y-maturity-model/\" is interrupted by another navigation to \"https://mgifford.github.io/year-in-review-cif/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/w3c-a11y-maturity-model/\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "repo": "drupal-open-dash",
-      "url": "https://mgifford.github.io/drupal-open-dash/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-11-22T04:23:08Z",
-      "capturedAt": "2026-12-02T04:53:20.413Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/drupal-open-dash/\" is interrupted by another navigation to \"https://mgifford.github.io/w3c-a11y-maturity-model/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/drupal-open-dash/\", waiting until \"domcontentloaded\"\n"
+      "repo": "top-task-finder",
+      "url": "https://mgifford.github.io/top-task-finder/",
+      "path": "src/assets/screenshots/top-task-finder.png",
+      "ok": true,
+      "repoPushedAt": "2026-11-30T19:02:03Z",
+      "capturedAt": "2026-12-05T18:13:01.052Z"
     },
     {
       "repo": "firefox-energy-scanner",
       "url": "https://mgifford.github.io/firefox-energy-scanner/",
-      "path": "",
-      "ok": false,
+      "path": "src/assets/screenshots/firefox-energy-scanner.png",
+      "ok": true,
       "repoPushedAt": "2026-11-19T10:25:58Z",
-      "capturedAt": "2026-12-02T04:53:20.684Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/firefox-energy-scanner/\" is interrupted by another navigation to \"https://mgifford.github.io/drupal-open-dash/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/firefox-energy-scanner/\", waiting until \"domcontentloaded\"\n"
+      "capturedAt": "2026-12-05T18:13:01.206Z"
     },
     {
-      "repo": "vital-core-nsf",
-      "url": "https://mgifford.github.io/vital-core-nsf/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-11-15T01:55:28Z",
-      "capturedAt": "2026-12-02T04:53:20.933Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/vital-core-nsf/\" is interrupted by another navigation to \"https://mgifford.github.io/firefox-energy-scanner/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/vital-core-nsf/\", waiting until \"domcontentloaded\"\n"
+      "repo": "eu-plus-government-scans",
+      "url": "https://mgifford.github.io/eu-plus-government-scans/",
+      "path": "src/assets/screenshots/eu-plus-government-scans.png",
+      "ok": true,
+      "repoPushedAt": "2026-12-05T13:51:33Z",
+      "capturedAt": "2026-12-05T18:13:01.442Z"
     },
     {
-      "repo": "DiDay",
-      "url": "https://diday.ca/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-11-15T02:26:37Z",
-      "capturedAt": "2026-12-02T04:53:21.378Z",
-      "error": "page.goto: Navigation to \"https://diday.ca/\" is interrupted by another navigation to \"https://mgifford.github.io/vital-core-nsf/\"\nCall log:\n  - navigating to \"https://diday.ca/\", waiting until \"domcontentloaded\"\n"
+      "repo": "record-a-goose-sighting",
+      "url": "https://mgifford.github.io/record-a-goose-sighting/",
+      "path": "src/assets/screenshots/record-a-goose-sighting.png",
+      "ok": true,
+      "repoPushedAt": "2026-11-28T06:21:40Z",
+      "capturedAt": "2026-12-05T18:13:01.606Z"
     },
     {
-      "repo": "smart-cookbook",
-      "url": "https://mgifford.github.io/smart-cookbook/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-11-23T14:47:33Z",
-      "capturedAt": "2026-12-02T04:53:21.730Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/smart-cookbook/\" is interrupted by another navigation to \"https://diday.ca/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/smart-cookbook/\", waiting until \"domcontentloaded\"\n"
+      "repo": "openacr-release-evidence",
+      "url": "https://mgifford.github.io/openacr-release-evidence/",
+      "path": "src/assets/screenshots/openacr-release-evidence.png",
+      "ok": true,
+      "repoPushedAt": "2026-12-05T03:26:58Z",
+      "capturedAt": "2026-12-05T18:13:01.740Z"
     },
     {
-      "repo": "openapi-reference",
-      "url": "https://mgifford.github.io/openapi-reference/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-11-02T19:29:58Z",
-      "capturedAt": "2026-12-02T04:53:21.984Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/openapi-reference/\" is interrupted by another navigation to \"https://mgifford.github.io/smart-cookbook/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/openapi-reference/\", waiting until \"domcontentloaded\"\n"
+      "repo": "dot-gov-scans",
+      "url": "https://mgifford.github.io/dot-gov-scans/",
+      "path": "src/assets/screenshots/dot-gov-scans.png",
+      "ok": true,
+      "repoPushedAt": "2026-12-05T14:19:34Z",
+      "capturedAt": "2026-12-05T18:13:01.884Z"
     },
     {
-      "repo": "drupal-core",
-      "url": "https://mgifford.github.io/drupal-core/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-11-23T17:21:18Z",
-      "capturedAt": "2026-12-02T04:53:22.245Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/drupal-core/\" is interrupted by another navigation to \"https://mgifford.github.io/openapi-reference/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/drupal-core/\", waiting until \"domcontentloaded\"\n"
+      "repo": "tune-my-repos",
+      "url": "https://mgifford.github.io/tune-my-repos/",
+      "path": "src/assets/screenshots/tune-my-repos.png",
+      "ok": true,
+      "repoPushedAt": "2026-12-05T17:44:52Z",
+      "capturedAt": "2026-12-05T18:13:02.019Z"
     },
     {
-      "repo": "daily-hhs",
-      "url": "https://mgifford.github.io/daily-hhs/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-11-02T18:11:10Z",
-      "capturedAt": "2026-12-02T04:53:22.571Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/daily-hhs/\" is interrupted by another navigation to \"https://mgifford.github.io/drupal-core/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/daily-hhs/\", waiting until \"domcontentloaded\"\n"
+      "repo": "a11y-svg",
+      "url": "https://mgifford.github.io/a11y-svg/",
+      "path": "src/assets/screenshots/a11y-svg.png",
+      "ok": true,
+      "repoPushedAt": "2026-11-27T17:44:47Z",
+      "capturedAt": "2026-12-05T18:13:02.308Z"
     },
     {
-      "repo": "OpenWealth",
-      "url": "https://mgifford.github.io/OpenWealth/",
+      "repo": "daily-dap",
+      "url": "https://mgifford.github.io/daily-dap/",
       "path": "",
       "ok": false,
-      "repoPushedAt": "2026-11-02T18:11:01Z",
-      "capturedAt": "2026-12-02T04:53:22.841Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/OpenWealth/\" is interrupted by another navigation to \"https://mgifford.github.io/daily-hhs/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/OpenWealth/\", waiting until \"domcontentloaded\"\n"
+      "repoPushedAt": "2026-12-04T18:33:49Z",
+      "capturedAt": "2026-12-05T18:13:02.605Z",
+      "error": "page.screenshot: Protocol error (Page.captureScreenshot): Unable to capture screenshot\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n"
     },
     {
-      "repo": "accessibility-sandbox",
-      "url": "https://mgifford.github.io/accessibility-sandbox/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-11-02T18:10:25Z",
-      "capturedAt": "2026-12-02T04:53:23.102Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/accessibility-sandbox/\" is interrupted by another navigation to \"https://mgifford.github.io/OpenWealth/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/accessibility-sandbox/\", waiting until \"domcontentloaded\"\n"
+      "repo": "SUSTAINABILITY.md",
+      "url": "https://mgifford.github.io/SUSTAINABILITY.md",
+      "path": "src/assets/screenshots/SUSTAINABILITY.md.png",
+      "ok": true,
+      "repoPushedAt": "2026-12-02T00:40:53Z",
+      "capturedAt": "2026-12-05T18:13:02.842Z"
     },
     {
-      "repo": "ParaCharts",
-      "url": "https://mgifford.github.io/ParaCharts/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-11-01T16:00:41Z",
-      "capturedAt": "2026-12-02T04:53:23.364Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/ParaCharts/\" is interrupted by another navigation to \"https://mgifford.github.io/accessibility-sandbox/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/ParaCharts/\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "repo": "alt-text-scan",
-      "url": "https://mgifford.github.io/alt-text-scan/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-11-01T09:00:37Z",
-      "capturedAt": "2026-12-02T04:53:23.629Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/alt-text-scan/\" is interrupted by another navigation to \"https://mgifford.github.io/ParaCharts/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/alt-text-scan/\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "repo": "perception",
-      "url": "https://mgifford.github.io/perception/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-11-10T22:14:45Z",
-      "capturedAt": "2026-12-02T04:53:23.886Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/perception/\" is interrupted by another navigation to \"https://mgifford.github.io/alt-text-scan/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/perception/\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "repo": "openpracticelibrary",
-      "url": "https://openpracticelibrary.com/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-10-30T11:03:26Z",
-      "capturedAt": "2026-12-02T04:53:24.184Z",
-      "error": "page.goto: Navigation to \"https://openpracticelibrary.com/\" is interrupted by another navigation to \"https://mgifford.github.io/perception/\"\nCall log:\n  - navigating to \"https://openpracticelibrary.com/\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "repo": "ai-browser-test",
-      "url": "https://mgifford.github.io/ai-browser-test/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-10-30T10:46:17Z",
-      "capturedAt": "2026-12-02T04:53:24.546Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/ai-browser-test/\" is interrupted by another navigation to \"https://openpracticelibrary.com/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/ai-browser-test/\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "repo": "gh-open-dash",
-      "url": "https://mgifford.github.io/gh-open-dash/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-10-30T10:45:39Z",
-      "capturedAt": "2026-12-02T04:53:24.813Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/gh-open-dash/\" is interrupted by another navigation to \"https://mgifford.github.io/ai-browser-test/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/gh-open-dash/\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "repo": "open-data-guide",
-      "url": "https://mgifford.github.io/open-data-guide/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-10-23T21:41:57Z",
-      "capturedAt": "2026-12-02T04:53:25.073Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/open-data-guide/\" is interrupted by another navigation to \"https://mgifford.github.io/gh-open-dash/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/open-data-guide/\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "repo": "open-accessibility-workbench",
-      "url": "https://mgifford.github.io/open-accessibility-workbench/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-10-23T21:39:12Z",
-      "capturedAt": "2026-12-02T04:53:25.369Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/open-accessibility-workbench/\" is interrupted by another navigation to \"https://mgifford.github.io/open-data-guide/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/open-accessibility-workbench/\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "repo": "permutations",
-      "url": "https://mgifford.github.io/permutations/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-10-20T20:15:03Z",
-      "capturedAt": "2026-12-02T04:53:25.641Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/permutations/\" is interrupted by another navigation to \"https://mgifford.github.io/open-accessibility-workbench/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/permutations/\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "repo": "pdf-alt-fixer",
-      "url": "https://mgifford.github.io/pdf-alt-fixer/",
-      "path": "",
-      "ok": false,
-      "repoPushedAt": "2026-10-15T21:47:18Z",
-      "capturedAt": "2026-12-02T04:53:25.902Z",
-      "error": "page.goto: Navigation to \"https://mgifford.github.io/pdf-alt-fixer/\" is interrupted by another navigation to \"https://mgifford.github.io/permutations/\"\nCall log:\n  - navigating to \"https://mgifford.github.io/pdf-alt-fixer/\", waiting until \"domcontentloaded\"\n"
+      "repo": "AirScript",
+      "url": "https://mgifford.github.io/AirScript/",
+      "path": "src/assets/screenshots/AirScript.png",
+      "ok": true,
+      "repoPushedAt": "2026-12-01T08:20:46Z",
+      "capturedAt": "2026-12-05T18:13:03.031Z"
     }
   ]
 }
