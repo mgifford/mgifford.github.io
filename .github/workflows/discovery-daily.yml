@@ -72,6 +72,20 @@ jobs:
             npm run audit:links
           fi
 
+      - name: Ingest project.json declarations
+        run: |
+          if [ "${{ github.event.inputs.full }}" = "true" ]; then
+            npm run project:ingest -- --all
+          else
+            npm run project:ingest
+          fi
+
+      - name: Rebuild registry and catalogue with declared metadata
+        run: |
+          npm run build:registry
+          npm run build:catalog
+          SKIP_REPORTS=1 npm run build:pages
+
       - name: Rebuild sitemap and discovery report
         run: |
           npm run build:sitemap

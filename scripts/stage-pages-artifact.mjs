@@ -29,6 +29,7 @@ const PUBLIC_PATHS = [
   "docs",
   "schema",
   ".well-known",
+  "project.json",
   "projects.json",
   "projects.jsonld",
   "llms.txt",
@@ -36,6 +37,7 @@ const PUBLIC_PATHS = [
   "atlas-sitemap.xml",
   "robots.txt",
   "README.md",
+  "AGENTS.md",
   "ACCESSIBILITY.md",
   "SUSTAINABILITY.md",
   "LICENSE"

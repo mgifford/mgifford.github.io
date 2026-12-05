@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "0.1.0",
+  "id": "https://mgifford.github.io/projects.json#repo-21006958",
+  "name": "Project Atlas",
+  "alternateNames": ["Repository Atlas"],
+  "description": "A static, evidence-backed catalogue of public projects with activity, discovery metadata and machine-readable indexes.",
+  "purpose": "Project Atlas publishes a curated portfolio and maintenance view while exposing deterministic registries, sitemaps, discovery audits and MCP discovery documents.",
+  "audiences": ["Project maintainers", "Researchers", "Accessibility practitioners"],
+  "website": {
+    "url": "https://mgifford.github.io/",
+    "canonical": "https://mgifford.github.io/",
+    "label": "Project Atlas",
+    "status": "unverified"
+  },
+  "repository": {
+    "url": "https://github.com/mgifford/mgifford.github.io",
+    "id": 21006958,
+    "fullName": "mgifford/mgifford.github.io",
+    "defaultBranch": "master"
+  },
+  "documentation": {
+    "url": "https://mgifford.github.io/docs/discovery/architecture.md",
+    "label": "Discovery architecture",
+    "status": "unverified"
+  },
+  "sitemap": {
+    "url": "https://mgifford.github.io/sitemap.xml",
+    "status": "unverified"
+  },
+  "llmsTxt": {
+    "url": "https://mgifford.github.io/llms.txt",
+    "status": "unverified"
+  },
+  "topics": ["accessibility", "catalogue", "discovery", "github-pages", "open-source"],
+  "themes": ["Discovery", "Accessibility"],
+  "license": {
+    "url": "https://github.com/mgifford/mgifford.github.io/blob/master/LICENSE"
+  },
+  "status": "active",
+  "governance": {
+    "url": "https://mgifford.github.io/AGENTS.md",
+    "status": "unverified"
+  },
+  "accessibility": {
+    "statement": {
+      "url": "https://mgifford.github.io/ACCESSIBILITY.md",
+      "status": "unverified"
+    },
+    "conformanceClaimed": false,
+    "notes": "Automated axe checks and manual review are documented in ACCESSIBILITY.md; no conformance claim is made."
+  },
+  "sustainability": {
+    "statement": {
+      "url": "https://mgifford.github.io/SUSTAINABILITY.md",
+      "status": "unverified"
+    }
+  },
+  "methodology": {
+    "summary": "Generated from public GitHub metadata and deterministic local builds. Website, link and sitemap checks are bounded samples and never imply endorsement.",
+    "url": "https://mgifford.github.io/docs/discovery/architecture.md"
+  },
+  "limitations": [
+    "External project sites are audited as bounded samples, not full-site crawls.",
+    "No search ranking, AI citation or MCP client support is claimed.",
+    "Owner mode is disabled in the public deployment."
+  ],
+  "metadata": {
+    "provenance": "project-declared",
+    "verifiedAt": "2026-12-05T21:00:00Z"
+  }
+}

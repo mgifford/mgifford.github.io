@@ -40,6 +40,7 @@ The site has three goals:
   - scripts/audit-discovery.mjs (conditional sitemap audit)
   - scripts/audit-links.mjs (canonical, redirect and broken-link audit)
   - scripts/check-repo-changes.mjs (daily metadata change trigger)
+  - scripts/ingest-project-metadata.mjs (bounded project.json ingestion)
   - scripts/stage-pages-artifact.mjs (public Pages artifact allowlist)
   - scripts/capture-pages-screenshots.mjs
 - Discovery design and metadata
@@ -59,6 +60,7 @@ The site has three goals:
   - data/activity-data.json (recent browser payload + coverage)
   - data/activity-extended.json (older events)
   - data/site-data.json
+  - project.json (Atlas declaration)
   - projects.json, projects.jsonld, llms.txt
   - index.html catalogue region (between the `catalogue:start` / `catalogue:end` markers)
   - reports/changes-latest.md
@@ -68,6 +70,7 @@ The site has three goals:
   - mcp/index.html and .well-known/mcp-servers.json
   - data/generated/discovery/state.json
   - data/generated/discovery/links.json
+  - data/generated/discovery/project-metadata.json
   - data/generated/discovery/repo-head.json
 - Automation
   - .github/workflows/pages.yml
