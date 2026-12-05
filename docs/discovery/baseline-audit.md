@@ -55,7 +55,7 @@ crawled for this baseline; their status is `not-tested`.
 | Stale-data behaviour | **fixed in Phase 1** | Browser ranges now end at `data.window.end` and disclose the snapshot end |
 | Merge attribution | **fail** | 1,100 merged PR events credit the author, not the merger |
 | Partial-source disclosure | **fail** | Some release/workflow failures can be reported as `ok` |
-| Automated tests | **pass** | 359/359 pass after anchoring ranges to the snapshot |
+| Automated tests | **pass** | 364/364 pass after anchoring ranges to the snapshot |
 
 ## Reproduction
 

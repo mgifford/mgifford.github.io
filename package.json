@@ -20,7 +20,8 @@
     "test": "node --test",
     "test:a11y": "node --test tests/accessibility.test.mjs",
     "build:registry": "node scripts/build-registry.mjs",
-    "build:sitemap": "node scripts/build-sitemap.mjs"
+    "build:sitemap": "node scripts/build-sitemap.mjs",
+    "validate:metadata": "node scripts/validate-project-metadata.mjs"
   },
   "engines": {
     "node": ">=22"

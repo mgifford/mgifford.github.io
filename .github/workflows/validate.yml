@@ -41,6 +41,9 @@ jobs:
       - name: Validate curation references
         run: npm run validate:curation
 
+      - name: Validate project metadata convention
+        run: npm run validate:metadata
+
       - name: Run tests
         run: npm test
 

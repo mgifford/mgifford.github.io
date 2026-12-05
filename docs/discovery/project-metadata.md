@@ -106,7 +106,7 @@ conceptual relationship must not be rendered as a technical integration.
 1. Copy `project.json` from the example in
    [`schema/examples/project.json`](../../schema/examples/project.json).
 2. Keep only fields the project can support with evidence.
-3. Validate with `npm run validate:metadata -- path/to/project.json` (planned).
+3. Validate with `npm run validate:metadata -- path/to/project.json`.
 4. Publish `sitemap.xml` and, optionally, `llms.txt`.
 5. Add the repository to Project Atlas curation if it is not already in the
    configured owner account.

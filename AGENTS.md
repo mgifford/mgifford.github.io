@@ -39,6 +39,7 @@ The site has three goals:
 - Discovery design and metadata
   - docs/discovery/ (architecture, workflows, baseline audit, decisions)
   - schema/project.schema.json (optional project.json convention)
+  - scripts/validate-project-metadata.mjs (local adoption validator)
 - Curation and configuration: YAML
   - data/curation.yml
   - data/workstreams.yml (timezone, collection scope, identities, workstreams)
