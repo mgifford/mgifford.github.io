@@ -26,7 +26,8 @@ const ATLAS_PAGES = [
   { loc: `${SITE_URL}/contributions.html`, priority: "0.8" },
   { loc: `${SITE_URL}/workstreams.html`, priority: "0.7" },
   { loc: `${SITE_URL}/reports.html`, priority: "0.6" },
-  { loc: `${SITE_URL}/discovery/`, priority: "0.5" }
+  { loc: `${SITE_URL}/discovery/`, priority: "0.5" },
+  { loc: `${SITE_URL}/mcp/`, priority: "0.5" }
 ];
 
 function escapeXml(value) {
