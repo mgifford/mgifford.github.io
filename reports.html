@@ -4,11 +4,11 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Reports | Project Atlas</title>
-  <meta name="description" content="Deterministic weekly and monthly activity reports for Mike Gifford&#39;s open-source projects, with source links and explicit coverage limitations." />
+  <meta name="description" content="Deterministic semi-monthly pay-period activity reports for Mike Gifford&#39;s open-source projects, with source links and explicit coverage limitations." />
   <link rel="canonical" href="https://mgifford.github.io/reports.html" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Reports | Project Atlas" />
-  <meta property="og:description" content="Deterministic weekly and monthly activity reports for Mike Gifford&#39;s open-source projects, with source links and explicit coverage limitations." />
+  <meta property="og:description" content="Deterministic semi-monthly pay-period activity reports for Mike Gifford&#39;s open-source projects, with source links and explicit coverage limitations." />
   <meta property="og:url" content="https://mgifford.github.io/reports.html" />
   <meta name="color-scheme" content="light dark" />
   <script>
@@ -21,6 +21,20 @@
   })();
 </script>
   <link rel="stylesheet" href="src/styles.css" />
+<!-- Project visual identity -->
+<meta property="og:site_name" content="Project Atlas">
+<link rel="icon" href="https://mgifford.github.io/brand/favicon.ico" sizes="any">
+<link rel="icon" href="https://mgifford.github.io/brand/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="https://mgifford.github.io/brand/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="https://mgifford.github.io/brand/apple-touch-icon.png" sizes="180x180">
+<meta property="og:image" content="https://mgifford.github.io/brand/social.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Project Atlas. Discover projects. Follow the evidence. Understand the connections.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mgifford.github.io/brand/social.png">
+<meta name="twitter:image:alt" content="Project Atlas. Discover projects. Follow the evidence. Understand the connections.">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -35,6 +49,7 @@
         <li><a href="workstreams.html">Workstreams</a></li>
         <li><a href="reports.html" aria-current="page">Reports</a></li>
         <li><a href="discovery/">Discovery</a></li>
+        <li><a href="mcp/">MCP</a></li>
       </ul>
     </nav>
     <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
@@ -52,42 +67,20 @@
     <div class="atlas-intro">
       <p class="eyebrow">Project Atlas</p>
       <h1>Reports</h1>
-      <p class="lede">Deterministic summaries built from the same activity evidence as the dashboard. No model-generated claims, no invented next steps.</p>
+      <p class="lede">Deterministic pay-period summaries built from the same activity evidence as the dashboard. Preliminary editions publish on the 14th and last day; final editions publish on the 15th and 1st.</p>
     </div>
 
     <div id="atlas-results" data-view="reports">
 <section class="atlas-section" aria-labelledby="reports-intro-heading">
   <h2 id="reports-intro-heading">Deterministic reports</h2>
-  <p>Reports are generated from the same activity records as the dashboard. They contain no AI-generated summaries and no inferred next steps. A weekly report covers the last completed Monday-to-Sunday period; a monthly report covers a rolling 30 days.</p>
+  <p>Reports are generated from the same activity records as the dashboard. They contain no AI-generated summaries and no inferred next steps. Pay periods are the 1st–15th and 16th–last day in the reporting time zone. Preliminary editions publish on the 14th and the last day; final editions publish on the 15th and the 1st.</p>
 </section>
-<section class="atlas-section" aria-labelledby="report-week-heading">
-  <h2 id="report-week-heading">Latest completed week</h2>
-  <p class="range-summary"><strong>Last week</strong>: 16 November 2026, 00:00 – 22 November 2026, 23:59 (America/Toronto) <span class="muted">(calendar-aligned range)</span></p>
-  <p><strong>1055</strong> human events, <strong>326</strong> automated events, across <strong>34</strong> projects. <strong>130</strong> completed and merged items.</p>
-  <h3>Completed and merged</h3>
-  <ul class="activity-list">
-    <li class="activity-item"><p class="activity-item__meta">22 November 2026, 20:04</p><p class="activity-item__title"><a href="https://github.com/mgifford/Containers-Hamlet/pull/20" target="_blank" rel="noreferrer noopener">Phase 3: single-storey residences and interior spatial model<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/Containers-Hamlet · mgifford</p></li>
-    <li class="activity-item"><p class="activity-item__meta">22 November 2026, 18:49</p><p class="activity-item__title"><a href="https://github.com/mgifford/Containers-Hamlet/pull/19" target="_blank" rel="noreferrer noopener">Add reproducible architectural illustration pipeline<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/Containers-Hamlet · mgifford</p></li>
-    <li class="activity-item"><p class="activity-item__meta">22 November 2026, 18:18</p><p class="activity-item__title"><a href="https://github.com/mgifford/Containers-Hamlet/pull/18" target="_blank" rel="noreferrer noopener">Add Cabin A electrical, PV and battery architecture<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/Containers-Hamlet · mgifford</p></li>
-    <li class="activity-item"><p class="activity-item__meta">22 November 2026, 18:06</p><p class="activity-item__title"><a href="https://github.com/mgifford/Containers-Hamlet/pull/17" target="_blank" rel="noreferrer noopener">Add Cabin A ventilation and wood-heat design studies<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/Containers-Hamlet · mgifford</p></li>
-    <li class="activity-item"><p class="activity-item__meta">22 November 2026, 18:00</p><p class="activity-item__title"><a href="https://github.com/mgifford/Containers-Hamlet/pull/16" target="_blank" rel="noreferrer noopener">Phase 2: architectural diversity, stacked containers and integrated Design Lab<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/Containers-Hamlet · mgifford</p></li>
-    <li class="activity-item"><p class="activity-item__meta">20 November 2026, 15:32</p><p class="activity-item__title"><a href="https://github.com/mgifford/design-system-lab/pull/5" target="_blank" rel="noreferrer noopener">Refactor comparisons onto a shared content model<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/design-system-lab · mgifford</p></li>
-    <li class="activity-item"><p class="activity-item__meta">20 November 2026, 14:37</p><p class="activity-item__title"><a href="https://github.com/mgifford/drupal-core-lab/pull/92" target="_blank" rel="noreferrer noopener">Add a CSS build service: .pcss.css to .css with core&#39;s own build:css<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/drupal-core-lab · mgifford</p></li>
-    <li class="activity-item"><p class="activity-item__meta">20 November 2026, 14:35</p><p class="activity-item__title"><a href="https://github.com/mgifford/drupal-core-lab/pull/91" target="_blank" rel="noreferrer noopener">3637163: correct the run READMEs (titled as the navigation toggle)<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/drupal-core-lab · mgifford</p></li>
-    <li class="activity-item"><p class="activity-item__meta">20 November 2026, 14:29</p><p class="activity-item__title"><a href="https://github.com/mgifford/design-system-lab/pull/4" target="_blank" rel="noreferrer noopener">Integrate licensed OGDS Elements hybrid into the landing comparison<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/design-system-lab · mgifford</p></li>
-    <li class="activity-item"><p class="activity-item__meta">20 November 2026, 14:27</p><p class="activity-item__title"><a href="https://github.com/mgifford/open-scans/pull/429" target="_blank" rel="noreferrer noopener">fix(report): continuous history across family renames and visible native warnings<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/open-scans · mgifford</p></li>
-    <li class="activity-item"><p class="activity-item__meta">20 November 2026, 13:23</p><p class="activity-item__title"><a href="https://github.com/mgifford/open-scans/pull/428" target="_blank" rel="noreferrer noopener">feat(engine): add Sa11y as a headless scanning engine<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/open-scans · mgifford</p></li>
-    <li class="activity-item"><p class="activity-item__meta">20 November 2026, 12:11</p><p class="activity-item__title"><a href="https://github.com/mgifford/design-system-lab/pull/3" target="_blank" rel="noreferrer noopener">Add landing-page comparison demo with concept stand-in<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/design-system-lab · mgifford</p></li>
-    <li class="activity-item"><p class="activity-item__meta">20 November 2026, 11:37</p><p class="activity-item__title"><a href="https://github.com/mgifford/design-system-lab/pull/2" target="_blank" rel="noreferrer noopener">Simplify experiment decisions to one human decision log<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/design-system-lab · mgifford</p></li>
-    <li class="activity-item"><p class="activity-item__meta">20 November 2026, 11:37</p><p class="activity-item__title"><a href="https://github.com/mgifford/open-scans/pull/427" target="_blank" rel="noreferrer noopener">fix(correlation): compare engines per ACT rule, not per union of ids<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/open-scans · mgifford</p></li>
-    <li class="activity-item"><p class="activity-item__meta">20 November 2026, 11:29</p><p class="activity-item__title"><a href="https://github.com/mgifford/open-scans/pull/426" target="_blank" rel="noreferrer noopener">fix(report): remove QualWeb from Markdown table and execution summary<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/open-scans · mgifford</p></li>
-  </ul>
-  <p><a href="reports/activity/latest-week.md">Read the full report in Markdown</a> · <a href="https://github.com/mgifford/mgifford.github.io/blob/master/reports/activity/latest-week.md">View the report source on GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></p>
-</section>
-<section class="atlas-section" aria-labelledby="report-month-heading">
-  <h2 id="report-month-heading">Rolling 30 days</h2>
-  <p class="range-summary"><strong>Last 30 days</strong>: 24 October 2026, 16:14 – 23 November 2026, 15:14 (America/Toronto) <span class="muted">(720-hour rolling window)</span></p>
-  <p><strong>3408</strong> human events, <strong>1135</strong> automated events, across <strong>79</strong> projects. <strong>547</strong> completed and merged items.</p>
+
+<section class="atlas-section" aria-labelledby="report-current-pay-period-heading">
+  <h2 id="report-current-pay-period-heading">Current pay period: 16–30 November 2026</h2>
+  <p class="range-summary"><strong>16–30 November 2026</strong>: 16 November 2026, 00:00 – 23 November 2026, 23:59 (America/Toronto) <span class="muted">(calendar-aligned range)</span></p>
+  <p class="muted"><strong>Preliminary edition</strong> — Covers activity collected through 23 November 2026. The final edition publishes after the period closes.</p>
+  <p><strong>1241</strong> human events, <strong>354</strong> automated events, across <strong>35</strong> projects. <strong>161</strong> completed and merged items.</p>
   <h3>Completed and merged</h3>
   <ul class="activity-list">
     <li class="activity-item"><p class="activity-item__meta">23 November 2026, 15:08</p><p class="activity-item__title"><a href="https://github.com/mgifford/design-system-lab/pull/7" target="_blank" rel="noreferrer noopener">Add fixture performance evidence and budget checks<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/design-system-lab · mgifford</p></li>
@@ -106,13 +99,38 @@
     <li class="activity-item"><p class="activity-item__meta">23 November 2026, 11:56</p><p class="activity-item__title"><a href="https://github.com/mgifford/open-scans/pull/431" target="_blank" rel="noreferrer noopener">feat(registry): make report-derived ACT mappings reproducible<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/open-scans · mgifford</p></li>
     <li class="activity-item"><p class="activity-item__meta">23 November 2026, 11:52</p><p class="activity-item__title"><a href="https://github.com/mgifford/Containers-Hamlet/pull/26" target="_blank" rel="noreferrer noopener">Pattern Language Phase 3: baseline-preserving scenario comparison<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/Containers-Hamlet · mgifford</p></li>
   </ul>
-  <p><a href="reports/activity/latest-month.md">Read the full report in Markdown</a> · <a href="https://github.com/mgifford/mgifford.github.io/blob/master/reports/activity/latest-month.md">View the report source on GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  <p><a href="reports/activity/current-pay-period.md">Read the full report in Markdown</a> · <a href="https://github.com/mgifford/mgifford.github.io/blob/master/reports/activity/current-pay-period.md">View the report source on GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+</section>
+<section class="atlas-section" aria-labelledby="report-previous-pay-period-heading">
+  <h2 id="report-previous-pay-period-heading">Previous pay period: 1–15 November 2026</h2>
+  <p class="range-summary"><strong>1–15 November 2026</strong>: 1 November 2026, 00:00 – 15 November 2026, 23:59 (America/Toronto) <span class="muted">(calendar-aligned range)</span></p>
+  <p class="muted"><strong>Final edition</strong> — Final edition for the preceding pay period.</p>
+  <p><strong>1948</strong> human events, <strong>584</strong> automated events, across <strong>62</strong> projects. <strong>338</strong> completed and merged items.</p>
+  <h3>Completed and merged</h3>
+  <ul class="activity-list">
+    <li class="activity-item"><p class="activity-item__meta">15 November 2026, 21:26</p><p class="activity-item__title"><a href="https://github.com/mgifford/tune-my-repos/pull/126" target="_blank" rel="noreferrer noopener">Correct the stated cause of cancelled Dependabot Pilot runs<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/tune-my-repos · mgifford</p></li>
+    <li class="activity-item"><p class="activity-item__meta">15 November 2026, 21:25</p><p class="activity-item__title"><a href="https://github.com/mgifford/tune-my-repos/pull/128" target="_blank" rel="noreferrer noopener">Leave already-mergeable Dependabot PRs for a person instead of failing<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/tune-my-repos · mgifford</p></li>
+    <li class="activity-item"><p class="activity-item__meta">15 November 2026, 21:01</p><p class="activity-item__title"><a href="https://github.com/mgifford/Containers-Hamlet/pull/8" target="_blank" rel="noreferrer noopener">Split the landing page into map and model pages<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/Containers-Hamlet · mgifford</p></li>
+    <li class="activity-item"><p class="activity-item__meta">15 November 2026, 20:48</p><p class="activity-item__title"><a href="https://github.com/mgifford/Containers-Hamlet/pull/7" target="_blank" rel="noreferrer noopener">Two-storey study and landing-page split<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/Containers-Hamlet · mgifford</p></li>
+    <li class="activity-item"><p class="activity-item__meta">15 November 2026, 20:39</p><p class="activity-item__title"><a href="https://github.com/mgifford/Containers-Hamlet/pull/6" target="_blank" rel="noreferrer noopener">Direct plan manipulation, fire resilience and descriptive home URLs<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/Containers-Hamlet · mgifford</p></li>
+    <li class="activity-item"><p class="activity-item__meta">15 November 2026, 20:38</p><p class="activity-item__title"><a href="https://github.com/mgifford/a11y-svg/pull/63" target="_blank" rel="noreferrer noopener">Leave already-mergeable Dependabot PRs for a person instead of failing<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/a11y-svg · mgifford</p></li>
+    <li class="activity-item"><p class="activity-item__meta">15 November 2026, 20:15</p><p class="activity-item__title"><a href="https://github.com/mgifford/tune-my-repos/pull/125" target="_blank" rel="noreferrer noopener">Record the AGENTS.md version in the rollup; add an ecosystem enum<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/tune-my-repos · mgifford</p></li>
+    <li class="activity-item"><p class="activity-item__meta">15 November 2026, 20:13</p><p class="activity-item__title"><a href="https://github.com/mgifford/tune-my-repos/pull/124" target="_blank" rel="noreferrer noopener">Validate rollup files before upload and publish; enforce more schema keywords<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/tune-my-repos · mgifford</p></li>
+    <li class="activity-item"><p class="activity-item__meta">15 November 2026, 20:12</p><p class="activity-item__title"><a href="https://github.com/mgifford/tune-my-repos/pull/123" target="_blank" rel="noreferrer noopener">Infer a Dependabot PR&#39;s ecosystem from its language label<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/tune-my-repos · mgifford</p></li>
+    <li class="activity-item"><p class="activity-item__meta">15 November 2026, 20:11</p><p class="activity-item__title"><a href="https://github.com/mgifford/Containers-Hamlet/pull/5" target="_blank" rel="noreferrer noopener">Shareable homes, all-home Look inside and direct plan manipulation<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/Containers-Hamlet · mgifford</p></li>
+    <li class="activity-item"><p class="activity-item__meta">15 November 2026, 19:33</p><p class="activity-item__title"><a href="https://github.com/mgifford/tune-my-repos/pull/122" target="_blank" rel="noreferrer noopener">Stop counting Dependabot Pilot jobs as CI in the rollup<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/tune-my-repos · mgifford</p></li>
+    <li class="activity-item"><p class="activity-item__meta">15 November 2026, 19:32</p><p class="activity-item__title"><a href="https://github.com/mgifford/Containers-Hamlet/pull/4" target="_blank" rel="noreferrer noopener">Phase 1.3 extension: 15-acre green lodge, patterns, solar and foundations<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/Containers-Hamlet · mgifford</p></li>
+    <li class="activity-item"><p class="activity-item__meta">15 November 2026, 11:15</p><p class="activity-item__title"><a href="https://github.com/mgifford/FOSDEM-website/pull/12" target="_blank" rel="noreferrer noopener">a11y: add SkipTo skip-link menu (2027 site)<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/FOSDEM-website · mgifford</p></li>
+    <li class="activity-item"><p class="activity-item__meta">15 November 2026, 11:15</p><p class="activity-item__title"><a href="https://github.com/mgifford/Containers-Hamlet/pull/3" target="_blank" rel="noreferrer noopener">Phase 1.3 extension: five-view galleries, thermal comfort and common lodge<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/Containers-Hamlet · mgifford</p></li>
+    <li class="activity-item"><p class="activity-item__meta">15 November 2026, 08:20</p><p class="activity-item__title"><a href="https://github.com/mgifford/Containers-Hamlet/pull/2" target="_blank" rel="noreferrer noopener">Phase 1.3: Container Home Design Studio<span class="visually-hidden"> (opens in a new tab)</span></a></p><p class="activity-item__context">mgifford/Containers-Hamlet · mgifford</p></li>
+  </ul>
+  <p><a href="reports/activity/previous-pay-period.md">Read the full report in Markdown</a> · <a href="https://github.com/mgifford/mgifford.github.io/blob/master/reports/activity/previous-pay-period.md">View the report source on GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></p>
 </section>
     </div>
   </main>
   <footer class="site-footer">
   <p>Project Atlas is a static catalogue of public GitHub work. Activity is collected from public GitHub data; private repositories and authenticated-only signals are never published.</p>
-  <p class="muted">Activity data generated 23 November 2026, 15:14 · Reporting time zone: America/Toronto · <a href="https://github.com/mgifford/mgifford.github.io">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  <p class="muted">Activity data generated 23 November 2026, 15:14 · Reporting time zone: America/Toronto · <a href="mcp/">MCP servers<span class="visually-hidden"> (static directory)</span></a> · <a href="https://github.com/mgifford/mgifford.github.io">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a></p>
 </footer>
   <script type="module" src="src/activity-app.js"></script>
 </body>

@@ -17,34 +17,6 @@
   },
   "tools": [
     {
-      "name": "search_records",
-      "description": "Search approved public records by text and optional topic."
-    },
-    {
-      "name": "get_record",
-      "description": "Get one approved public record by id."
-    },
-    {
-      "name": "list_topics",
-      "description": "List topics with the number of approved records in each."
-    },
-    {
-      "name": "list_sources",
-      "description": "List unique sources, optionally filtered by text (default 20, at most 100; read oln://sources.json for the whole catalogue)."
-    },
-    {
-      "name": "get_source",
-      "description": "Get one source and the records that cite it."
-    },
-    {
-      "name": "get_manifest",
-      "description": "Get the federation manifest for this node."
-    },
-    {
-      "name": "get_neighbors",
-      "description": "List graph neighbors of a record (default 20, at most 100)."
-    },
-    {
       "name": "find_paths",
       "description": "Find simple paths between two records (default 3 paths of up to 4 hops; at most 10 paths of 6 hops). The search stops after a fixed amount of work, so a long or crowded path may not be found."
     },
@@ -55,6 +27,42 @@
     {
       "name": "get_graph_metrics",
       "description": "Get graph counts and the content fingerprint."
+    },
+    {
+      "name": "get_manifest",
+      "description": "Get the node identity, record and source counts, licences, snapshot id, endpoints and published file paths from the federation manifest."
+    },
+    {
+      "name": "get_neighbors",
+      "description": "List graph neighbors of a record (default 20, at most 100)."
+    },
+    {
+      "name": "get_record",
+      "description": "Get one approved public record by id. The result includes the record fields, its canonical public URL, a citation object and the current snapshot id."
+    },
+    {
+      "name": "get_source",
+      "description": "Get one source and the records that cite it."
+    },
+    {
+      "name": "list_records",
+      "description": "Browse approved public records with structured filters (type, topic, verification, question status) and pagination. Use this instead of search_records when you want a complete or filtered list rather than a text match."
+    },
+    {
+      "name": "list_sources",
+      "description": "List unique sources, optionally filtered by text (default 20, at most 100; read oln://sources.json for the whole catalogue)."
+    },
+    {
+      "name": "list_topics",
+      "description": "List topics with human labels, descriptions, record counts and canonical topic URLs."
+    },
+    {
+      "name": "recent_changes",
+      "description": "List the approved records whose updated_at or captured_at date is newest. Use it to see what changed since a date or to find recent work; dates are ISO YYYY-MM-DD."
+    },
+    {
+      "name": "search_records",
+      "description": "Search approved public records by text and optional filters. The query is split into terms and every term must match; results are ranked by title, summary, topic and notes. Use list_records to browse without a query."
     }
   ],
   "authentication": {

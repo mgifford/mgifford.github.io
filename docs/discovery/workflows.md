@@ -1,7 +1,9 @@
 # Continuous discovery workflows
 
-Status: design for Phases 3–4. Phase 1 only changes the existing weekly,
-monthly and validation workflows so the static catalogue can publish.
+Status: partially implemented. The daily/weekly sitemap audit and shared publish
+lock exist in `.github/workflows/discovery-daily.yml` and
+`discovery-weekly.yml`; live API/MCP/accessibility checks and project.json
+ingestion remain future work.
 
 ## Design constraints
 

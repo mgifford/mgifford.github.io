@@ -41,7 +41,8 @@ GitHub API
 - `/` catalogue, `/activity.html`, `/contributions.html`, `/workstreams.html`,
   `/reports.html`
 - `/sitemap.xml` (5 URLs, all Atlas pages)
-- `/.well-known/mcp.json` (OLN MCP discovery document)
+- `/.well-known/mcp.json` (OLN MCP discovery document, unchanged)
+- `/mcp/` static directory and `/.well-known/mcp-servers.json` (OLN + OCC links)
 - `/robots.txt` (domain-level, points at the sitemap)
 - `/reports/activity/latest-{week,month}.md`
 
@@ -96,7 +97,7 @@ explicit project metadata; it must not call GitHub independently.
 10. Releases and workflow failures can be recorded as `status: "ok"` because
     some failure reasons are not classified as availability failures.
 11. Merged pull requests are attributed to the PR author, not the merger.
-12. There is no daily incremental refresh and no content fingerprinting.
+12. Daily and weekly discovery workflows now exist; the daily job audits a bounded rotating subset and the weekly job audits all declared websites. Conditional HTTP, content hashes and a shared publish lock are implemented. Repository metadata still refreshes on the weekly sync.
 
 ### Security, accessibility, sustainability
 
@@ -195,8 +196,8 @@ Where a reliable content date is unavailable, omit `lastmod`.
 
 ### Phase 3 — continuous maintenance
 
-- Daily incremental workflow (conditional requests, hashes, affected rebuilds).
-- Weekly reconciliation workflow and discovery reports.
+- Daily incremental workflow (conditional requests, hashes, affected rebuilds). Implemented for sitemap/URL discovery; repository metadata remains weekly.
+- Weekly reconciliation workflow. Initial implementation complete; live URL/accessibility checks remain future work.
 - Sitemap index and project sitemap validation.
 - Failure recovery and stale-record policy.
 - Optional IndexNow/Search Console configuration.
@@ -249,7 +250,7 @@ Where a reliable content date is unavailable, omit `lastmod`.
 
 16. Typed relationship graph and accessible HTML.
 17. OLN cross-reference layer.
-18. MCP service registry and optional read-only Atlas MCP.
+18. ~~MCP service directory~~; optional read-only Atlas MCP remains future work.
 19. AEO evaluation fixtures and repository recommendation reports.
 20. Reusable adoption package for other GitHub users/organizations.
 

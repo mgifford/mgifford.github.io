@@ -1,0 +1,15 @@
+{
+  "note": "Directory of MCP server cards on this domain. Each card is authoritative; this file is not an MCP transport.",
+  "servers": [
+    {
+      "name": "OLN",
+      "card": "https://mgifford.github.io/.well-known/mcp.json",
+      "endpoint": "https://oln-mcp.mike-gifford.workers.dev/mcp"
+    },
+    {
+      "name": "OCC Knowledge",
+      "card": "https://mgifford.github.io/occ/.well-known/mcp.json",
+      "endpoint": "https://occ-mcp.mike-gifford.workers.dev/mcp"
+    }
+  ]
+}

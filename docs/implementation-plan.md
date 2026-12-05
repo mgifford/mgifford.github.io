@@ -9,7 +9,7 @@
 | 3 | Normalized activity index — commits, PRs, issues, comments, releases, workflows, dedupe, attribution, automation | Complete |
 | 4 | My Contributions, including repositories outside the account | Complete |
 | 5 | Workstreams and project timelines | Complete |
-| 6 | Deterministic weekly/monthly reports | Complete |
+| 6 | Deterministic semi-monthly pay-period reports | Complete |
 | 7 | Optional AI summaries over verified evidence | Deferred by design |
 
 ## 2. Acceptance tests

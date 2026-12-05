@@ -1,0 +1,105 @@
+name: Semi-Monthly Pay-Period Reports
+
+on:
+  schedule:
+    # 23:15 UTC is late afternoon in America/Toronto. Runs on the publication
+    # days (1st, 14th, 15th) and on 28-31 so the check job can identify the
+    # actual last day of the month in the reporting time zone.
+    - cron: "15 23 1,14,15,28-31 * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Generate and validate without committing"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atlas-publish
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      report_day: ${{ steps.date.outputs.report_day }}
+    steps:
+      - name: Is this a report day in America/Toronto?
+        id: date
+        run: |
+          today=$(TZ=America/Toronto date +%d)
+          tomorrow=$(TZ=America/Toronto date -d tomorrow +%d)
+          if [ "$today" = "01" ] || [ "$today" = "14" ] || [ "$today" = "15" ] || [ "$tomorrow" = "01" ]; then
+            echo "report_day=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "report_day=false" >> "$GITHUB_OUTPUT"
+          fi
+
+  reports:
+    needs: check
+    if: ${{ github.event_name == 'workflow_dispatch' || needs.check.outputs.report_day == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Restore API conditional-request cache
+        uses: actions/cache@v4
+        with:
+          path: .cache/github
+          key: reports-cache-${{ github.run_id }}
+          restore-keys: |
+            reports-cache-
+
+      - name: Sync repository metadata
+        env:
+          GH_OWNER: mgifford
+          GH_TOKEN: ${{ secrets.MGIFFORD_TOKEN || secrets.GITHUB_TOKEN }}
+        run: npm run sync:repos
+
+      - name: Collect bounded activity
+        env:
+          GH_TOKEN: ${{ secrets.MGIFFORD_TOKEN || secrets.GITHUB_TOKEN }}
+          ACTIVITY_CACHE_DIR: .cache/github
+          # Four report runs per month share the account quota with the weekly
+          # sync. Fail partial rather than exhausting the hourly allowance.
+          ACTIVITY_MAX_REQUESTS: "600"
+        run: npm run sync:activity
+
+      - name: Build reports, catalogue and discovery artifacts
+        run: |
+          # Report periods follow the run date even when the collector found no
+          # new events and preserved the previous activity snapshot.
+          ACTIVITY_NOW=$(date -u +%Y-%m-%dT%H:%M:%SZ) npm run build:all
+
+      - name: Validate generated data, curation and metadata
+        run: |
+          npm run validate:data
+          npm run validate:curation
+          npm run validate:metadata
+
+      - name: Commit generated updates
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if git diff --quiet -- data reports index.html projects.json projects.jsonld llms.txt activity.html contributions.html workstreams.html reports.html sitemap.xml atlas-sitemap.xml discovery src/assets/screenshots; then
+            echo "No generated changes to commit"
+          else
+            git add data reports index.html projects.json projects.jsonld llms.txt activity.html contributions.html workstreams.html reports.html sitemap.xml atlas-sitemap.xml discovery src/assets/screenshots
+            git commit -m "chore: semi-monthly pay-period report"
+            git push
+          fi

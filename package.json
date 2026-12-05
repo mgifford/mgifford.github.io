@@ -11,7 +11,7 @@
     "build:data": "node scripts/build-site-data.mjs",
     "build:catalog": "node scripts/build-catalog.mjs",
     "build:pages": "node scripts/build-pages.mjs",
-    "build:all": "npm run build:data && npm run build:registry && npm run build:catalog && npm run build:pages && npm run build:sitemap && npm run build:discovery",
+    "build:all": "npm run build:data && npm run build:registry && npm run build:catalog && npm run build:pages && npm run build:mcp && npm run build:sitemap && npm run build:discovery",
     "validate:data": "node scripts/validate-generated-data.mjs",
     "validate:curation": "node scripts/validate-curation.mjs",
     "sync:all": "npm run sync:repos && npm run sync:activity && npm run build:all",
@@ -22,7 +22,9 @@
     "build:registry": "node scripts/build-registry.mjs",
     "build:sitemap": "node scripts/build-sitemap.mjs",
     "validate:metadata": "node scripts/validate-project-metadata.mjs",
-    "build:discovery": "node scripts/build-discovery-report.mjs"
+    "build:discovery": "node scripts/build-discovery-report.mjs",
+    "build:mcp": "node scripts/build-mcp-directory.mjs",
+    "discovery:audit": "node scripts/audit-discovery.mjs"
   },
   "engines": {
     "node": ">=22"

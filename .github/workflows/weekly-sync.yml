@@ -14,7 +14,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: weekly-sync
+  group: atlas-publish
   cancel-in-progress: false
 
 jobs:
@@ -108,10 +108,13 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          if git diff --quiet -- data reports index.html discovery projects.json projects.jsonld llms.txt activity.html contributions.html workstreams.html reports.html sitemap.xml atlas-sitemap.xml src/assets/screenshots; then
+          # Reports publish on the semi-monthly schedule, not on every weekly
+          # data refresh. Commit the sync report, MCP directory and dashboard
+          # artifacts only.
+          if git diff --quiet -- data reports/changes-latest.md index.html discovery mcp projects.json projects.jsonld llms.txt activity.html contributions.html workstreams.html sitemap.xml atlas-sitemap.xml src/assets/screenshots; then
             echo "No generated changes to commit"
           else
-            git add data reports index.html discovery projects.json projects.jsonld llms.txt activity.html contributions.html workstreams.html reports.html sitemap.xml atlas-sitemap.xml src/assets/screenshots
+            git add data reports/changes-latest.md index.html discovery mcp projects.json projects.jsonld llms.txt activity.html contributions.html workstreams.html sitemap.xml atlas-sitemap.xml src/assets/screenshots
             git commit -m "chore: weekly activity and catalogue sync"
             git push
           fi

@@ -198,7 +198,7 @@ export function buildJsonLd(registry, { includeIds = null } = {}) {
 }
 
 /** Generates the domain-level llms.txt index. Links, not duplicated docs. */
-export function buildLlmsTxt(registry, data) {
+export function buildLlmsTxt(registry, data, { olnEndpoint = "https://oln-mcp.mike-gifford.workers.dev/mcp" } = {}) {
   const lines = [
     "# Project Atlas",
     "",
@@ -214,6 +214,14 @@ export function buildLlmsTxt(registry, data) {
     `- [Workstreams](${SITE_URL}/workstreams.html)`,
     `- [Activity reports](${SITE_URL}/reports.html)`,
     `- [Discovery audit](${SITE_URL}/discovery/)`,
+    `- [MCP server directory](${SITE_URL}/mcp/)`,
+    "",
+    "## MCP servers",
+    "",
+    `- [OLN MCP card](${SITE_URL}/.well-known/mcp.json) — endpoint ${olnEndpoint}`,
+    `- [OCC Knowledge MCP card](${SITE_URL}/occ/.well-known/mcp.json) — endpoint https://occ-mcp.mike-gifford.workers.dev/mcp`,
+    "",
+    "OLN and OCC are separate, independently governed servers. OCC is an independent discussion draft, not an OLN component. The linked cards are authoritative; this list is not an MCP transport.",
     "",
     "## Themes",
     ""
@@ -241,9 +249,12 @@ export async function buildRegistryFiles({ input = INPUT } = {}) {
   const data = JSON.parse(await readFile(input, "utf8"));
   const registry = buildRegistry(data);
   const visibleIds = new Set(selectCatalogueRepos(data).visible.map((repo) => projectId(repo)));
+  const olnCard = JSON.parse(await readFile(".well-known/mcp.json", "utf8"));
+  const olnEndpoint = olnCard?.transport?.url;
+  if (!olnEndpoint) throw new Error("OLN MCP card is missing transport.url");
   const json = `${JSON.stringify(registry, null, 2)}\n`;
   const jsonld = `${JSON.stringify(buildJsonLd(registry, { includeIds: visibleIds }), null, 2)}\n`;
-  const llms = buildLlmsTxt(registry, data);
+  const llms = buildLlmsTxt(registry, data, { olnEndpoint });
 
   await writeFile(OUTPUT_JSON, json, "utf8");
   await writeFile(OUTPUT_JSONLD, jsonld, "utf8");

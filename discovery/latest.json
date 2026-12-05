@@ -1,26 +1,26 @@
 {
   "schemaVersion": "0.1.0",
-  "sourceSnapshotAt": "2026-11-23T18:15:11.144Z",
+  "sourceSnapshotAt": "2026-12-05T18:11:35.300Z",
   "methodology": "Local, deterministic checks over the curated repository snapshot, projects.json and the explicit sitemap registry. No external URL, MCP or accessibility audit is claimed.",
   "summary": {
-    "projects": 350,
-    "withWebsite": 206,
+    "projects": 354,
+    "withWebsite": 210,
     "registeredSitemaps": 2,
     "descriptionWarnings": 11,
     "projectStatus": {
-      "pass": 136,
-      "warning": 214,
+      "pass": 138,
+      "warning": 216,
       "fail": 0,
       "not-applicable": 0,
       "not-tested": 0,
       "unable-to-verify": 0
     },
     "checkStatus": {
-      "pass": 895,
-      "warning": 217,
+      "pass": 909,
+      "warning": 219,
       "fail": 0,
       "not-applicable": 288,
-      "not-tested": 350,
+      "not-tested": 354,
       "unable-to-verify": 0
     }
   },
@@ -35,7 +35,7 @@
       "id": "registry",
       "label": "Machine-readable project registry",
       "status": "pass",
-      "evidence": "350 project records in projects.json."
+      "evidence": "354 project records in projects.json."
     },
     {
       "id": "jsonld",
@@ -53,7 +53,7 @@
       "id": "project_sitemaps",
       "label": "Verified project sitemaps",
       "status": "warning",
-      "evidence": "2 verified project sitemaps registered; 0 of 206 catalogue websites are covered."
+      "evidence": "2 verified project sitemaps registered; 2 of 210 catalogue websites are covered."
     },
     {
       "id": "project_metadata",
@@ -6392,6 +6392,36 @@
       ]
     },
     {
+      "repository": "mgifford/occ",
+      "url": "https://github.com/mgifford/occ",
+      "id": "https://mgifford.github.io/projects.json#repo-1482863238",
+      "website": "https://mgifford.github.io/occ/",
+      "overall": "pass",
+      "checks": {
+        "source": {
+          "status": "pass",
+          "evidence": "https://github.com/mgifford/occ"
+        },
+        "description": {
+          "status": "pass",
+          "evidence": "Catalogue description is present."
+        },
+        "website": {
+          "status": "pass",
+          "evidence": "https://mgifford.github.io/occ/"
+        },
+        "sitemap": {
+          "status": "pass",
+          "evidence": "Registered in data/discovery/sitemaps.yml."
+        },
+        "projectMetadata": {
+          "status": "not-tested",
+          "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        }
+      },
+      "recommendations": []
+    },
+    {
       "repository": "mgifford/octicons",
       "url": "https://github.com/mgifford/octicons",
       "id": "https://mgifford.github.io/projects.json#repo-358630436",
@@ -6422,6 +6452,36 @@
       "recommendations": [
         "Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml."
       ]
+    },
+    {
+      "repository": "mgifford/oln",
+      "url": "https://github.com/mgifford/oln",
+      "id": "https://mgifford.github.io/projects.json#repo-1476208292",
+      "website": "https://mgifford.github.io/oln/",
+      "overall": "pass",
+      "checks": {
+        "source": {
+          "status": "pass",
+          "evidence": "https://github.com/mgifford/oln"
+        },
+        "description": {
+          "status": "pass",
+          "evidence": "Catalogue description is present."
+        },
+        "website": {
+          "status": "pass",
+          "evidence": "https://mgifford.github.io/oln/"
+        },
+        "sitemap": {
+          "status": "pass",
+          "evidence": "Registered in data/discovery/sitemaps.yml."
+        },
+        "projectMetadata": {
+          "status": "not-tested",
+          "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        }
+      },
+      "recommendations": []
     },
     {
       "repository": "mgifford/ontario-home-energy-futures",
@@ -9210,6 +9270,38 @@
       ]
     },
     {
+      "repository": "mgifford/svg-review",
+      "url": "https://github.com/mgifford/svg-review",
+      "id": "https://mgifford.github.io/projects.json#repo-1470971202",
+      "website": "https://mgifford.github.io/svg-review/",
+      "overall": "warning",
+      "checks": {
+        "source": {
+          "status": "pass",
+          "evidence": "https://github.com/mgifford/svg-review"
+        },
+        "description": {
+          "status": "pass",
+          "evidence": "Catalogue description is present."
+        },
+        "website": {
+          "status": "pass",
+          "evidence": "https://mgifford.github.io/svg-review/"
+        },
+        "sitemap": {
+          "status": "warning",
+          "evidence": "No verified sitemap is registered."
+        },
+        "projectMetadata": {
+          "status": "not-tested",
+          "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        }
+      },
+      "recommendations": [
+        "Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml."
+      ]
+    },
+    {
       "repository": "mgifford/T-ENTacle",
       "url": "https://github.com/mgifford/T-ENTacle",
       "id": "https://mgifford.github.io/projects.json#repo-332331895",
@@ -10906,6 +10998,38 @@
       },
       "recommendations": [
         "If this project has a public website, declare it and add it to the catalogue; otherwise no action is required."
+      ]
+    },
+    {
+      "repository": "mgifford/weekly-dispatch",
+      "url": "https://github.com/mgifford/weekly-dispatch",
+      "id": "https://mgifford.github.io/projects.json#repo-1478327079",
+      "website": "https://mgifford.github.io/weekly-dispatch/",
+      "overall": "warning",
+      "checks": {
+        "source": {
+          "status": "pass",
+          "evidence": "https://github.com/mgifford/weekly-dispatch"
+        },
+        "description": {
+          "status": "pass",
+          "evidence": "Catalogue description is present."
+        },
+        "website": {
+          "status": "pass",
+          "evidence": "https://mgifford.github.io/weekly-dispatch/"
+        },
+        "sitemap": {
+          "status": "warning",
+          "evidence": "No verified sitemap is registered."
+        },
+        "projectMetadata": {
+          "status": "not-tested",
+          "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        }
+      },
+      "recommendations": [
+        "Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml."
       ]
     },
     {

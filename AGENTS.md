@@ -36,6 +36,8 @@ The site has three goals:
   - scripts/build-pages.mjs
   - scripts/build-sitemap.mjs (sitemap index + Atlas urlset)
   - scripts/build-discovery-report.mjs (discovery dashboard)
+  - scripts/build-mcp-directory.mjs (static /mcp/ directory)
+  - scripts/audit-discovery.mjs (conditional sitemap audit)
   - scripts/capture-pages-screenshots.mjs
 - Discovery design and metadata
   - docs/discovery/ (architecture, workflows, baseline audit, decisions)
@@ -57,11 +59,16 @@ The site has three goals:
   - projects.json, projects.jsonld, llms.txt
   - index.html catalogue region (between the `catalogue:start` / `catalogue:end` markers)
   - reports/changes-latest.md
-  - reports/activity/latest-week.md, latest-month.md
+  - reports/activity/current-pay-period.md, previous-pay-period.md
   - sitemap.xml (index) and atlas-sitemap.xml
   - discovery/index.html and discovery/latest.json
+  - mcp/index.html and .well-known/mcp-servers.json
+  - data/generated/discovery/state.json
 - Automation
+  - .github/workflows/discovery-daily.yml
+  - .github/workflows/discovery-weekly.yml
   - .github/workflows/weekly-sync.yml
+  - .github/workflows/semi-monthly-reports.yml
   - .github/workflows/monthly-screenshots.yml
   - .github/workflows/validate.yml
 
@@ -94,6 +101,8 @@ The site has three goals:
 
 4. Keep workflows lightweight.
 - Weekly job: repository sync, bounded activity collection, data and static-page builds.
+- Semi-monthly report job: refresh data and publish pay-period editions on the 1st,
+  14th, 15th and last day of the month in America/Toronto.
 - Monthly job: screenshot refresh and site-data rebuild.
 - Activity collection has a hard request budget and a 20-minute workflow timeout.
 - Avoid adding AI-dependent cron jobs unless explicitly requested.
@@ -169,7 +178,9 @@ npm run build:registry
 npm run build:catalog
 npm run build:pages
 npm run build:sitemap
+npm run build:mcp
 npm run build:discovery
+npm run discovery:audit
 ```
 
 Rebuild merged frontend data and static pages:

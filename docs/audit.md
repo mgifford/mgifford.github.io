@@ -125,7 +125,7 @@ Workstreams
   - configured workstream cards
   - per-workstream recent activity and configured repositories
 Reports
-  - last completed week and rolling 30 days
+  - current and previous semi-monthly pay periods, preliminary/final editions
   - completed/merged evidence, in-progress work, discussions, automation
   - links to Markdown reports
 ```

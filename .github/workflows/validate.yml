@@ -33,7 +33,10 @@ jobs:
 
       - name: Check generated artifacts are current
         run: |
-          git diff --exit-code -- index.html discovery projects.json projects.jsonld llms.txt activity.html contributions.html workstreams.html reports.html sitemap.xml atlas-sitemap.xml reports data/site-data.json
+          # Report editions publish on the semi-monthly schedule, so weekly data
+          # refreshes intentionally leave reports.html and reports/activity
+          # unchanged. Validate the other generated artifacts here.
+          git diff --exit-code -- index.html mcp discovery projects.json projects.jsonld llms.txt activity.html contributions.html workstreams.html sitemap.xml atlas-sitemap.xml data/site-data.json
 
       - name: Validate generated data schema
         run: npm run validate:data

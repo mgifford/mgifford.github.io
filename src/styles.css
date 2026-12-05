@@ -1359,3 +1359,20 @@ select:focus-visible,
   font-weight: 600;
   white-space: nowrap;
 }
+
+/* MCP directory */
+.mcp-command {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--bg-alt);
+  color: var(--text);
+  font-size: 0.85rem;
+}
+
+.mcp-command code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

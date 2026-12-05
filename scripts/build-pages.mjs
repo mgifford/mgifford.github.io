@@ -8,7 +8,7 @@
  *
  * Outputs:
  *   activity.html, contributions.html, workstreams.html, reports.html
- *   reports/activity/latest-week.md, latest-month.md
+ *   reports/activity/current-pay-period.md, previous-pay-period.md
  *
  * The domain sitemap is owned by scripts/build-sitemap.mjs.
  */
@@ -29,7 +29,16 @@ import {
   renderSavedQuestions
 } from "../src/render.mjs";
 import { renderActivityView, renderContributionsView, renderWorkstreamsView } from "../src/views.mjs";
-import { formatLocalDateTime, resolveDateRange } from "../src/time.mjs";
+import {
+  endOfZonedDay,
+  formatLocalDate,
+  formatLocalDateTime,
+  getZonedParts,
+  previousSemiMonthlyPeriod,
+  resolveDateRange,
+  resolveSemiMonthlyPeriod,
+  startOfZonedDay
+} from "../src/time.mjs";
 
 const SITE_URL = "https://mgifford.github.io";
 const DEFAULT_TIME_ZONE = "America/Toronto";
@@ -52,7 +61,8 @@ const NAV = [
   { id: "contributions", label: "My Contributions", href: "contributions.html" },
   { id: "workstreams", label: "Workstreams", href: "workstreams.html" },
   { id: "reports", label: "Reports", href: "reports.html" },
-  { id: "discovery", label: "Discovery", href: "discovery/" }
+  { id: "discovery", label: "Discovery", href: "discovery/" },
+  { id: "mcp", label: "MCP", href: "mcp/" }
 ];
 
 async function readJson(path, fallback) {
@@ -118,7 +128,7 @@ ${items}
 function siteFooter(generatedAt, timeZone) {
   return `<footer class="site-footer">
   <p>Project Atlas is a static catalogue of public GitHub work. Activity is collected from public GitHub data; private repositories and authenticated-only signals are never published.</p>
-  <p class="muted">Activity data generated ${escapeHtml(generatedAt ? formatLocalDateTime(generatedAt, timeZone) : "not yet generated")} · Reporting time zone: ${escapeHtml(timeZone)} · <a href="https://github.com/mgifford/mgifford.github.io">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  <p class="muted">Activity data generated ${escapeHtml(generatedAt ? formatLocalDateTime(generatedAt, timeZone) : "not yet generated")} · Reporting time zone: ${escapeHtml(timeZone)} · <a href="mcp/">MCP servers<span class="visually-hidden"> (static directory)</span></a> · <a href="https://github.com/mgifford/mgifford.github.io">Source repository<span class="visually-hidden"> (opens in a new tab)</span></a></p>
 </footer>`;
 }
 
@@ -139,6 +149,20 @@ export function pageShell({ pageId, title, description, h1, lede, tools = "", bo
   <meta name="color-scheme" content="light dark" />
   ${THEME_SCRIPT}
   <link rel="stylesheet" href="src/styles.css" />
+<!-- Project visual identity -->
+<meta property="og:site_name" content="Project Atlas">
+<link rel="icon" href="https://mgifford.github.io/brand/favicon.ico" sizes="any">
+<link rel="icon" href="https://mgifford.github.io/brand/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="https://mgifford.github.io/brand/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="https://mgifford.github.io/brand/apple-touch-icon.png" sizes="180x180">
+<meta property="og:image" content="https://mgifford.github.io/brand/social.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Project Atlas. Discover projects. Follow the evidence. Understand the connections.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mgifford.github.io/brand/social.png">
+<meta name="twitter:image:alt" content="Project Atlas. Discover projects. Follow the evidence. Understand the connections.">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -248,13 +272,15 @@ function savedQuestionsSection() {
 </section>`;
 }
 
-export function buildReportMarkdown({ title, range, period, contributions, coverage, timeZone, generatedAt }) {
+export function buildReportMarkdown({ title, range, period, contributions, coverage, timeZone, generatedAt, edition = null, editionNote = "" }) {
   const lines = [
     `# ${title}`,
     "",
     `Generated: ${generatedAt}`,
+    ...(edition ? [`Edition: ${edition === "preliminary" ? "Preliminary" : "Final"}`] : []),
     `Range: ${range.summary}`,
     `Time zone: ${timeZone}`,
+    ...(editionNote ? ["", editionNote] : []),
     "",
     "## Summary",
     "",
@@ -327,12 +353,13 @@ export function buildReportMarkdown({ title, range, period, contributions, cover
   return lines.join("\n");
 }
 
-function reportsView({ reports, timeZone }) {
+function reportsView({ reports, timeZone, inProgress = null }) {
   const sections = reports
     .map(
       (report) => `<section class="atlas-section" aria-labelledby="report-${escapeAttribute(report.id)}-heading">
   <h2 id="report-${escapeAttribute(report.id)}-heading">${escapeHtml(report.title)}</h2>
   ${renderRangeSummary(report.range)}
+  <p class="muted"><strong>${report.edition === "preliminary" ? "Preliminary edition" : "Final edition"}</strong>${report.editionNote ? ` — ${escapeHtml(report.editionNote)}` : ""}</p>
   <p><strong>${report.period.summary.human}</strong> human events, <strong>${report.period.summary.automated}</strong> automated events, across <strong>${report.period.projects.length}</strong> projects. <strong>${report.period.completedWork.length}</strong> completed and merged items.</p>
   ${
     report.period.completedWork.length
@@ -355,8 +382,12 @@ ${report.period.completedWork
 
   return `<section class="atlas-section" aria-labelledby="reports-intro-heading">
   <h2 id="reports-intro-heading">Deterministic reports</h2>
-  <p>Reports are generated from the same activity records as the dashboard. They contain no AI-generated summaries and no inferred next steps. A weekly report covers the last completed Monday-to-Sunday period; a monthly report covers a rolling 30 days.</p>
+  <p>Reports are generated from the same activity records as the dashboard. They contain no AI-generated summaries and no inferred next steps. Pay periods are the 1st–15th and 16th–last day in the reporting time zone. Preliminary editions publish on the 14th and the last day; final editions publish on the 15th and the 1st.</p>
 </section>
+${inProgress ? `<section class="atlas-section" aria-labelledby="report-current-heading">
+  <h2 id="report-current-heading">Current pay period</h2>
+  <p>${escapeHtml(inProgress.message)}</p>
+</section>` : ""}
 ${sections}`;
 }
 
@@ -469,21 +500,38 @@ ${filterForm("contributions", { showWorkstream: true, showCategory: true, showRe
     timeZone
   });
 
-  const weekRange = resolveDateRange("last_week", { now, timeZone });
-  const monthRange = resolveDateRange("last_30_days", { now, timeZone });
-  const inRange = (range) =>
-    events.filter((event) => {
+  const local = getZonedParts(now, timeZone);
+  const lastDayOfMonth = new Date(Date.UTC(local.year, local.month, 0)).getUTCDate();
+  const todayStart = startOfZonedDay(now, timeZone);
+  const yesterdayEnd = endOfZonedDay(new Date(todayStart.getTime() - 1), timeZone);
+  const currentPeriod = resolveSemiMonthlyPeriod(now, timeZone);
+  const previousPeriod = previousSemiMonthlyPeriod(now, timeZone);
+
+  const makeRange = (startMs, endMs, label) => ({
+    preset: "custom",
+    timeZone,
+    start: new Date(startMs).toISOString(),
+    end: new Date(endMs).toISOString(),
+    startMs,
+    endMs,
+    label,
+    summary: `${formatLocalDateTime(startMs, timeZone)} – ${formatLocalDateTime(endMs, timeZone)} (${timeZone})`,
+    rolling: false,
+    days: Math.floor((endMs - startMs) / 86_400_000) + 1
+  });
+
+  const buildModel = (id, title, range, edition, editionNote, markdownPath, githubPath) => {
+    const scoped = events.filter((event) => {
       const time = new Date(event.timestamp).getTime();
       return time >= range.startMs && time <= range.endMs;
     });
-
-  const buildModel = (id, title, range, markdownPath, githubPath) => {
-    const scoped = inRange(range);
     const contributionItems = getUserContributions(events, identity.login, range, { aliases: identity.aliases });
     return {
       id,
       title,
       range,
+      edition,
+      editionNote,
       period: summarizePeriodFor(scoped),
       contributions: {
         user: identity.login,
@@ -498,30 +546,61 @@ ${filterForm("contributions", { showWorkstream: true, showCategory: true, showRe
     };
   };
 
-  const weekModel = buildModel(
-    "week",
-    "Latest completed week",
-    weekRange,
-    "reports/activity/latest-week.md",
-    "https://github.com/mgifford/mgifford.github.io/blob/master/reports/activity/latest-week.md"
+  // The current period is not reported on its first day: there is no completed
+  // day yet. On the 14th it is preliminary and includes the 14th; on the last
+  // day it is preliminary through the penultimate day. On the 15th it is final.
+  let currentReport = null;
+  let inProgress = null;
+  if (local.day === 1 || local.day === 16) {
+    inProgress = {
+      message: `The current pay period (${currentPeriod.label}) is in progress. The preliminary edition publishes on ${
+        currentPeriod.half === "first" ? "the 14th" : "the last day of the month"
+      }.`
+    };
+  } else {
+    const isFinal = local.day === 15;
+    const endMs = isFinal
+      ? currentPeriod.endMs
+      : local.day === lastDayOfMonth
+        ? yesterdayEnd.getTime()
+        : endOfZonedDay(now, timeZone).getTime();
+    const edition = isFinal ? "final" : "preliminary";
+    const through = formatLocalDate(endMs, timeZone);
+    const editionNote = isFinal
+      ? "Final edition for this pay period."
+      : `Covers activity collected through ${through}. The final edition publishes after the period closes.`;
+    currentReport = buildModel(
+      "current-pay-period",
+      `Current pay period: ${currentPeriod.label}`,
+      makeRange(currentPeriod.startMs, endMs, currentPeriod.label),
+      edition,
+      editionNote,
+      "reports/activity/current-pay-period.md",
+      "https://github.com/mgifford/mgifford.github.io/blob/master/reports/activity/current-pay-period.md"
+    );
+  }
+
+  const previousReport = buildModel(
+    "previous-pay-period",
+    `Previous pay period: ${previousPeriod.label}`,
+    makeRange(previousPeriod.startMs, previousPeriod.endMs, previousPeriod.label),
+    "final",
+    "Final edition for the preceding pay period.",
+    "reports/activity/previous-pay-period.md",
+    "https://github.com/mgifford/mgifford.github.io/blob/master/reports/activity/previous-pay-period.md"
   );
-  const monthModel = buildModel(
-    "month",
-    "Rolling 30 days",
-    monthRange,
-    "reports/activity/latest-month.md",
-    "https://github.com/mgifford/mgifford.github.io/blob/master/reports/activity/latest-month.md"
-  );
+
+  const reports = [currentReport, previousReport].filter(Boolean);
 
   const reportsPage = pageShell({
     pageId: "reports",
     title: "Reports | Project Atlas",
     description:
-      "Deterministic weekly and monthly activity reports for Mike Gifford's open-source projects, with source links and explicit coverage limitations.",
+      "Deterministic semi-monthly pay-period activity reports for Mike Gifford's open-source projects, with source links and explicit coverage limitations.",
     h1: "Reports",
     lede:
-      "Deterministic summaries built from the same activity evidence as the dashboard. No model-generated claims, no invented next steps.",
-    body: reportsView({ reports: [weekModel, monthModel], timeZone }),
+      "Deterministic pay-period summaries built from the same activity evidence as the dashboard. Preliminary editions publish on the 14th and last day; final editions publish on the 15th and 1st.",
+    body: reportsView({ reports, timeZone, inProgress }),
     generatedAt,
     timeZone
   });
@@ -538,31 +617,39 @@ ${filterForm("contributions", { showWorkstream: true, showCategory: true, showRe
   }
 
   await writeFileEnsured(
-    "reports/activity/latest-week.md",
-    buildReportMarkdown({
-      title: "Project Atlas weekly activity report",
-      range: weekRange,
-      period: weekModel.period,
-      contributions: weekModel.contributions,
-      coverage,
-      timeZone,
-      generatedAt
-    })
+    "reports/activity/current-pay-period.md",
+    currentReport
+      ? buildReportMarkdown({
+          title: `Project Atlas pay-period report: ${currentPeriod.label}`,
+          range: currentReport.range,
+          period: currentReport.period,
+          contributions: currentReport.contributions,
+          coverage,
+          timeZone,
+          generatedAt,
+          edition: currentReport.edition,
+          editionNote: currentReport.editionNote
+        })
+      : `# Current pay period\n\nThe current pay period (${currentPeriod.label}) is in progress. The preliminary edition publishes on ${
+          currentPeriod.half === "first" ? "the 14th" : "the last day of the month"
+        }.\n`
   );
   await writeFileEnsured(
-    "reports/activity/latest-month.md",
+    "reports/activity/previous-pay-period.md",
     buildReportMarkdown({
-      title: "Project Atlas monthly activity report",
-      range: monthRange,
-      period: monthModel.period,
-      contributions: monthModel.contributions,
+      title: `Project Atlas pay-period report: ${previousPeriod.label}`,
+      range: previousReport.range,
+      period: previousReport.period,
+      contributions: previousReport.contributions,
       coverage,
       timeZone,
-      generatedAt
+      generatedAt,
+      edition: "final",
+      editionNote: previousReport.editionNote
     })
   );
 
-  console.log(`Wrote ${Object.keys(outputs).length} static pages and 2 activity reports.`);
+  console.log(`Wrote ${Object.keys(outputs).length} static pages and ${reports.length} pay-period reports.`);
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {

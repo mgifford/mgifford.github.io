@@ -11,6 +11,7 @@
  * build has no evidence of page modification dates.
  */
 
+import { existsSync } from "node:fs";
 import { readFile, writeFile } from "node:fs/promises";
 import yaml from "js-yaml";
 
@@ -26,7 +27,8 @@ const ATLAS_PAGES = [
   { loc: `${SITE_URL}/contributions.html`, priority: "0.8" },
   { loc: `${SITE_URL}/workstreams.html`, priority: "0.7" },
   { loc: `${SITE_URL}/reports.html`, priority: "0.6" },
-  { loc: `${SITE_URL}/discovery/`, priority: "0.5" }
+  { loc: `${SITE_URL}/discovery/`, priority: "0.5" },
+  { loc: `${SITE_URL}/mcp/`, priority: "0.5" }
 ];
 
 function escapeXml(value) {
@@ -102,9 +104,28 @@ export function buildSitemapIndex(projectSitemaps = []) {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rows.join("\n")}\n</sitemapindex>\n`;
 }
 
-export async function buildSitemaps({ configPath = CONFIG_PATH } = {}) {
+export async function buildSitemaps({ configPath = CONFIG_PATH, auditPath = "data/generated/discovery/state.json" } = {}) {
   const config = yaml.load(await readFile(configPath, "utf8")) || {};
-  const projects = selectProjectSitemaps(config);
+  let discovered = [];
+  if (existsSync(auditPath)) {
+    const audit = JSON.parse(await readFile(auditPath, "utf8"));
+    discovered = Object.values(audit.projects || {})
+      .filter((project) => project.status === "verified" && project.sitemap)
+      // Keep external discoveries in the audit state for reporting, but do not
+      // put off-domain URLs in this domain's sitemap index.
+      .filter((project) => project.sitemap.startsWith("https://mgifford.github.io/"))
+      .map((project) => ({
+        project: project.repository,
+        sitemap: project.sitemap,
+        kind: "urlset",
+        status: "verified",
+        verifiedAt: project.lastValid?.verifiedAt || project.verifiedAt || null
+      }));
+  }
+  const projects = selectProjectSitemaps({
+    ...config,
+    projects: [...(config.projects || []), ...discovered]
+  });
   const atlas = buildAtlasSitemap();
   const root = buildSitemapIndex(projects);
 
