@@ -48,6 +48,20 @@ export function buildMcpPage({ olnEndpoint, olnCard = `${SITE_URL}/.well-known/m
   <meta property="og:url" content="${SITE_URL}/mcp/" />
   <meta name="color-scheme" content="light dark" />
   <link rel="stylesheet" href="/src/styles.css" />
+<!-- Project visual identity -->
+<meta property="og:site_name" content="Project Atlas">
+<link rel="icon" href="https://mgifford.github.io/brand/favicon.ico" sizes="any">
+<link rel="icon" href="https://mgifford.github.io/brand/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="https://mgifford.github.io/brand/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="https://mgifford.github.io/brand/apple-touch-icon.png" sizes="180x180">
+<meta property="og:image" content="https://mgifford.github.io/brand/social.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Project Atlas. Discover projects. Follow the evidence. Understand the connections.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mgifford.github.io/brand/social.png">
+<meta name="twitter:image:alt" content="Project Atlas. Discover projects. Follow the evidence. Understand the connections.">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
