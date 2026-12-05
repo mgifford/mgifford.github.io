@@ -96,7 +96,7 @@
 <tr><th scope="row">Domain sitemap index</th><td><span class="discovery-status discovery-status--pass">Pass</span></td><td>sitemap.xml is a sitemap index with atlas-sitemap.xml.</td></tr>
 <tr><th scope="row">Verified project sitemaps</th><td><span class="discovery-status discovery-status--warning">Warning</span></td><td>2 verified project sitemaps registered; 2 of 210 catalogue websites are covered.</td></tr>
 <tr><th scope="row">Adopted project.json metadata</th><td><span class="discovery-status discovery-status--warning">Warning</span></td><td>No repository has been ingested yet; the schema and validator are available.</td></tr>
-<tr><th scope="row">Live website status and canonical URLs</th><td><span class="discovery-status discovery-status--not-tested">Not tested</span></td><td>No bounded live audit has run.</td></tr>
+<tr><th scope="row">Live homepage, redirect and canonical checks</th><td><span class="discovery-status discovery-status--warning">Warning</span></td><td>2 checked: 1 pass, 0 warning, 0 fail, 1 unable to verify; 0 broken links.</td></tr>
 <tr><th scope="row">MCP endpoint connectivity</th><td><span class="discovery-status discovery-status--not-tested">Not tested</span></td><td>Only the existing OLN discovery document is published; no federated check has run.</td></tr>
 <tr><th scope="row">Accessibility of linked project sites</th><td><span class="discovery-status discovery-status--not-tested">Not tested</span></td><td>Automated Atlas page checks are not a conformance claim for external sites.</td></tr>
       </tbody>
@@ -1178,7 +1178,7 @@
     <li><strong>Unable to verify</strong>: a check ran but the result is inconclusive.</li>
   </ul>
   <h3>Known limitations</h3>
-  <ul><li>Website links are declarations from the repository snapshot and are not HTTP-verified.</li><li>A missing sitemap is a warning only; not every project needs one.</li><li>project.json adoption, live URL checks, MCP checks and external accessibility checks are not implemented.</li><li>No aggregate SEO/AEO score is calculated.</li></ul>
+  <ul><li>Website links are declarations from the repository snapshot; homepage and same-origin link checks are a bounded sample, not full-site validation.</li><li>A missing sitemap is a warning only; not every project needs one.</li><li>project.json adoption, MCP checks and external accessibility checks are not implemented.</li><li>No aggregate SEO/AEO score is calculated.</li></ul>
 </section>
     </div>
   </main>

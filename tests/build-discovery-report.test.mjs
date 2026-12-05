@@ -77,6 +77,18 @@ test("live checks remain not tested and no aggregate score is produced", () => {
   assert.equal(report.projects[0].checks.projectMetadata.status, "not-tested");
 });
 
+test("link audit results are reflected as project and site checks", () => {
+  const linkState = {
+    summary: { checked: 1, pass: 0, warning: 0, fail: 1, unableToVerify: 0, brokenLinks: 1 },
+    projects: {
+      "mgifford/example": { overall: "fail", homepage: { status: 200 }, canonical: { status: "pass" }, links: [] }
+    }
+  };
+  const report = buildDiscoveryReport(data(), registry(), { projects: [] }, { catalogueCards: 1, linkState });
+  assert.equal(report.projects[0].checks.homepageLinks.status, "fail");
+  assert.equal(report.siteChecks.find((check) => check.id === "external_urls").status, "fail");
+});
+
 test("report and HTML are deterministic and accessible", () => {
   const report = buildDiscoveryReport(data(), registry(), { projects: [] }, { catalogueCards: 1 });
   assert.deepEqual(report, buildDiscoveryReport(data(), registry(), { projects: [] }, { catalogueCards: 1 }));

@@ -316,8 +316,8 @@ The project is a static website with a Node.js data pipeline.
 | `.github/workflows/weekly-sync.yml` | Scheduled repository and activity updates |
 | `.github/workflows/semi-monthly-reports.yml` | Pay-period reports on the 1st, 14th, 15th and last day |
 | `.github/workflows/pages.yml` | Explicit Actions artifact deployment to GitHub Pages |
-| `.github/workflows/discovery-daily.yml` | Conditional repo-metadata check + bounded sitemap audit |
-| `.github/workflows/discovery-weekly.yml` | Full sitemap reconciliation |
+| `.github/workflows/discovery-daily.yml` | Conditional repo-metadata check, bounded sitemap and link audits |
+| `.github/workflows/discovery-weekly.yml` | Full sitemap and bounded link reconciliation |
 | `.github/workflows/monthly-screenshots.yml` | Scheduled screenshot updates |
 
 Generated datasets should normally be updated through their build scripts rather than edited manually.
