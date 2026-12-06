@@ -9,19 +9,19 @@
     "descriptionWarnings": 11,
     "projectStatus": {
       "pass": 138,
-      "warning": 211,
-      "fail": 5,
+      "warning": 199,
+      "fail": 17,
       "not-applicable": 0,
       "not-tested": 0,
       "unable-to-verify": 0
     },
     "checkStatus": {
-      "pass": 919,
-      "warning": 239,
-      "fail": 5,
+      "pass": 965,
+      "warning": 334,
+      "fail": 17,
       "not-applicable": 288,
       "not-tested": 354,
-      "unable-to-verify": 7
+      "unable-to-verify": 22
     }
   },
   "siteChecks": [
@@ -65,7 +65,7 @@
       "id": "external_urls",
       "label": "Live homepage, redirect and canonical checks",
       "status": "fail",
-      "evidence": "42 checked: 10 pass, 20 warning, 5 fail, 7 unable to verify; 11 broken links."
+      "evidence": "210 checked: 56 pass, 115 warning, 17 fail, 22 unable to verify; 15 broken links."
     },
     {
       "id": "mcp",
@@ -750,7 +750,7 @@
         },
         "homepageLinks": {
           "status": "unable-to-verify",
-          "evidence": "fetch failed"
+          "evidence": "The operation was aborted due to timeout"
         }
       },
       "recommendations": [
@@ -2404,7 +2404,7 @@
       "url": "https://github.com/mgifford/civicactions-a11ysite",
       "id": "https://mgifford.github.io/projects.json#repo-1110624736",
       "website": "https://mgifford.github.io/civicactions-a11ysite/",
-      "overall": "fail",
+      "overall": "warning",
       "checks": {
         "source": {
           "status": "pass",
@@ -2427,7 +2427,7 @@
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
         },
         "homepageLinks": {
-          "status": "fail",
+          "status": "warning",
           "evidence": "missing"
         }
       },
@@ -2709,6 +2709,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -2741,6 +2745,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "cross-origin"
         }
       },
       "recommendations": [
@@ -2773,6 +2781,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "unable-to-verify",
+          "evidence": "fetch failed"
         }
       },
       "recommendations": [
@@ -2837,6 +2849,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -2933,6 +2949,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -3093,6 +3113,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -3125,6 +3149,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -3157,6 +3185,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -3189,6 +3221,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -3253,6 +3289,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -3285,6 +3325,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -3350,6 +3394,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -3414,6 +3462,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -3425,7 +3477,7 @@
       "url": "https://github.com/mgifford/digital-playbook-guide-numerique",
       "id": "https://mgifford.github.io/projects.json#repo-138036799",
       "website": "https://canada-ca.github.io/digital-playbook-guide-numerique/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -3446,6 +3498,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "fail",
+          "evidence": "homepage missing"
         }
       },
       "recommendations": [
@@ -3478,6 +3534,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "unable-to-verify",
+          "evidence": "fetch failed"
         }
       },
       "recommendations": [
@@ -3542,6 +3602,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -3574,6 +3638,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -3606,6 +3674,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -3638,6 +3710,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -3702,6 +3778,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -3734,6 +3814,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -3766,6 +3850,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -3862,6 +3950,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -3894,6 +3986,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -3926,6 +4022,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "cross-origin"
         }
       },
       "recommendations": [
@@ -4022,6 +4122,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "unable-to-verify",
+          "evidence": "fetch failed"
         }
       },
       "recommendations": [
@@ -4086,6 +4190,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -4118,6 +4226,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -4150,6 +4262,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -4182,6 +4298,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -4247,6 +4367,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -4343,6 +4467,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -4375,6 +4503,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -4407,6 +4539,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -4439,6 +4575,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -4503,6 +4643,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -4535,6 +4679,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -4567,6 +4715,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -4599,6 +4751,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -4631,6 +4787,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -4663,6 +4823,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -4695,6 +4859,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "cross-origin"
         }
       },
       "recommendations": [
@@ -4791,6 +4959,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -4887,6 +5059,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -4919,6 +5095,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -4951,6 +5131,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -4983,6 +5167,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -4994,7 +5182,7 @@
       "url": "https://github.com/mgifford/foss4gov",
       "id": "https://mgifford.github.io/projects.json#repo-1058360520",
       "website": "https://mgifford.github.io/foss4gov/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -5015,6 +5203,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "fail",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -5111,6 +5303,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -5143,6 +5339,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -5175,6 +5375,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "unable-to-verify",
+          "evidence": "fetch failed"
         }
       },
       "recommendations": [
@@ -5303,6 +5507,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "unable-to-verify",
+          "evidence": "See data/generated/discovery/links.json."
         }
       },
       "recommendations": [
@@ -5399,6 +5607,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "cross-origin"
         }
       },
       "recommendations": [
@@ -5495,6 +5707,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "unable-to-verify",
+          "evidence": "fetch failed"
         }
       },
       "recommendations": [
@@ -5559,6 +5775,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -5570,7 +5790,7 @@
       "url": "https://github.com/mgifford/holmes",
       "id": "https://mgifford.github.io/projects.json#repo-1842601",
       "website": "http://red-root.com/sandbox/holmes/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -5591,6 +5811,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "fail",
+          "evidence": "homepage missing"
         }
       },
       "recommendations": [
@@ -5623,6 +5847,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -5655,6 +5883,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -5687,6 +5919,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "unable-to-verify",
+          "evidence": "See data/generated/discovery/links.json."
         }
       },
       "recommendations": [
@@ -5751,6 +5987,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -5783,6 +6023,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -5944,6 +6188,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -5976,6 +6224,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -6040,6 +6292,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -6104,6 +6360,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "unable-to-verify",
+          "evidence": "See data/generated/discovery/links.json."
         }
       },
       "recommendations": [
@@ -6136,6 +6396,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "mismatch"
         }
       },
       "recommendations": [
@@ -6168,6 +6432,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -6265,6 +6533,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "unable-to-verify",
+          "evidence": "fetch failed"
         }
       },
       "recommendations": [
@@ -6297,6 +6569,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "cross-origin"
         }
       },
       "recommendations": [
@@ -6329,6 +6605,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -6361,6 +6641,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -6393,6 +6677,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "unable-to-verify",
+          "evidence": "response exceeds size limit"
         }
       },
       "recommendations": [
@@ -6425,6 +6713,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "mismatch"
         }
       },
       "recommendations": [
@@ -6521,6 +6813,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -6553,6 +6849,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -6585,6 +6885,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": []
@@ -6615,6 +6919,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "unable-to-verify",
+          "evidence": "response exceeds size limit"
         }
       },
       "recommendations": [
@@ -6647,6 +6955,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": []
@@ -6677,6 +6989,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -6741,6 +7057,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -6773,6 +7093,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -6837,6 +7161,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -6869,6 +7197,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -6901,6 +7233,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -6933,6 +7269,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -6997,6 +7337,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -7061,6 +7405,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "unable-to-verify",
+          "evidence": "fetch failed"
         }
       },
       "recommendations": [
@@ -7093,6 +7441,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -7125,6 +7477,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -7136,7 +7492,7 @@
       "url": "https://github.com/mgifford/openapi-reference",
       "id": "https://mgifford.github.io/projects.json#repo-1137590355",
       "website": "https://mgifford.github.io/openapi-reference/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -7157,6 +7513,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "fail",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -7189,6 +7549,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -7221,6 +7585,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -7317,6 +7685,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "unable-to-verify",
+          "evidence": "response exceeds size limit"
         }
       },
       "recommendations": [
@@ -7349,6 +7721,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -7446,6 +7822,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -7542,6 +7922,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -7670,6 +8054,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -7734,6 +8122,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -7798,6 +8190,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -7830,6 +8226,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -7926,6 +8326,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -7958,6 +8362,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -8022,6 +8430,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -8054,6 +8466,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -8086,6 +8502,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -8118,6 +8538,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -8150,6 +8574,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -8182,6 +8610,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "See data/generated/discovery/links.json."
         }
       },
       "recommendations": [
@@ -8214,6 +8646,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -8246,6 +8682,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "cross-origin"
         }
       },
       "recommendations": [
@@ -8289,7 +8729,7 @@
       "url": "https://github.com/mgifford/python-acr",
       "id": "https://mgifford.github.io/projects.json#repo-1115432512",
       "website": "https://mgifford.github.io/python-acr/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -8310,6 +8750,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "fail",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -8406,6 +8850,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -8438,6 +8886,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -8598,6 +9050,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -8630,6 +9086,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -8694,6 +9154,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -8790,6 +9254,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "unable-to-verify",
+          "evidence": "fetch failed"
         }
       },
       "recommendations": [
@@ -8822,6 +9290,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -8854,6 +9326,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -9079,6 +9555,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -9090,7 +9570,7 @@
       "url": "https://github.com/mgifford/smart-cookbook",
       "id": "https://mgifford.github.io/projects.json#repo-1127926027",
       "website": "https://mgifford.github.io/smart-cookbook/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -9111,6 +9591,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "fail",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -9143,6 +9627,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -9207,6 +9695,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "unable-to-verify",
+          "evidence": "response exceeds size limit"
         }
       },
       "recommendations": [
@@ -9239,6 +9731,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -9271,6 +9767,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -9282,7 +9782,7 @@
       "url": "https://github.com/mgifford/STYLES.md",
       "id": "https://mgifford.github.io/projects.json#repo-1185127045",
       "website": "https://mgifford.github.io/STYLES.md",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -9303,6 +9803,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "fail",
+          "evidence": "cross-origin"
         }
       },
       "recommendations": [
@@ -9335,6 +9839,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -9399,6 +9907,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -9431,6 +9943,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -9463,6 +9979,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -9655,6 +10175,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -9751,6 +10275,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -9815,6 +10343,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -9847,6 +10379,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -9879,6 +10415,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -9911,6 +10451,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -9975,6 +10519,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -10039,6 +10587,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -10071,6 +10623,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -10135,6 +10691,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -10167,6 +10727,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -10210,7 +10774,7 @@
       "url": "https://github.com/mgifford/va.gov-team",
       "id": "https://mgifford.github.io/projects.json#repo-536145841",
       "website": "https://depo-platform-documentation.scrollhelp.site/index.html",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -10231,6 +10795,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "fail",
+          "evidence": "homepage missing"
         }
       },
       "recommendations": [
@@ -10327,6 +10895,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -10391,6 +10963,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -10488,6 +11064,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -10520,6 +11100,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -10552,6 +11136,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -10584,6 +11172,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -10616,6 +11208,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -10691,7 +11287,7 @@
       "url": "https://github.com/mgifford/wai-eval-tools",
       "id": "https://mgifford.github.io/projects.json#repo-445202574",
       "website": "http://w3c.github.io/wai-eval-tools/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -10712,6 +11308,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "fail",
+          "evidence": "cross-origin"
         }
       },
       "recommendations": [
@@ -10755,7 +11355,7 @@
       "url": "https://github.com/mgifford/wai-policies-prototype",
       "id": "https://mgifford.github.io/projects.json#repo-251616004",
       "website": "https://w3c.github.io/wai-policies-prototype/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -10776,6 +11376,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "fail",
+          "evidence": "homepage missing"
         }
       },
       "recommendations": [
@@ -10788,7 +11392,7 @@
       "url": "https://github.com/mgifford/wai-wcag-em-report-tool",
       "id": "https://mgifford.github.io/projects.json#repo-470143611",
       "website": "https://w3.org/WAI/eval/report-tool",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -10809,6 +11413,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "fail",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -10820,7 +11428,7 @@
       "url": "https://github.com/mgifford/wai-wcag-quickref",
       "id": "https://mgifford.github.io/projects.json#repo-353111645",
       "website": "https://wai-wcag-quickref.netlify.com",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -10841,6 +11449,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "fail",
+          "evidence": "homepage missing"
         }
       },
       "recommendations": [
@@ -10905,6 +11517,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -11001,6 +11617,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -11065,6 +11685,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -11097,6 +11721,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -11130,6 +11758,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [
@@ -11173,7 +11805,7 @@
       "url": "https://github.com/mgifford/weekly-dispatch",
       "id": "https://mgifford.github.io/projects.json#repo-1478327079",
       "website": "https://mgifford.github.io/weekly-dispatch/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -11194,6 +11826,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "fail",
+          "evidence": "homepage missing"
         }
       },
       "recommendations": [
@@ -11322,6 +11958,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -11354,6 +11994,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -11386,6 +12030,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -11418,6 +12066,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -11450,6 +12102,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -11482,6 +12138,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -11514,6 +12174,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -11546,6 +12210,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
@@ -11578,6 +12246,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "homepageLinks": {
+          "status": "warning",
+          "evidence": "missing"
         }
       },
       "recommendations": [
