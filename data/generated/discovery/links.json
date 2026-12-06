@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "cursor": 42,
+  "cursor": 62,
   "summary": {
     "checked": 210,
     "pass": 56,
-    "warning": 115,
-    "fail": 17,
+    "warning": 114,
+    "fail": 18,
     "unableToVerify": 22,
-    "brokenLinks": 15
+    "brokenLinks": 16
   },
   "projects": {
     "mgifford/18f.gsa.gov": {
@@ -1493,9 +1493,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/Containers-Hamlet/homes/"
+        },
+        {
+          "url": "https://mgifford.github.io/Containers-Hamlet/design-lab/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Containers-Hamlet/design-lab/"
+        },
+        {
+          "url": "https://mgifford.github.io/Containers-Hamlet/living/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Containers-Hamlet/living/"
+        },
+        {
+          "url": "https://mgifford.github.io/Containers-Hamlet/participate/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Containers-Hamlet/participate/"
+        },
+        {
+          "url": "https://mgifford.github.io/Containers-Hamlet/community/ownership/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Containers-Hamlet/community/ownership/"
+        },
+        {
+          "url": "https://mgifford.github.io/Containers-Hamlet/community/scenarios/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Containers-Hamlet/community/scenarios/"
+        },
+        {
+          "url": "https://mgifford.github.io/Containers-Hamlet/cabin-a/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Containers-Hamlet/cabin-a/"
+        },
+        {
+          "url": "https://mgifford.github.io/Containers-Hamlet/lodge/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Containers-Hamlet/lodge/"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-06T16:28:20.496Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -1626,9 +1668,15 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/daily-cap/reports/daily/2026-11-11/index.html"
+        },
+        {
+          "url": "https://mgifford.github.io/daily-cap/reports/archive/index.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/daily-cap/reports/archive/index.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-06T16:28:20.496Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -1766,9 +1814,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/design-system-lab/components.html"
+        },
+        {
+          "url": "https://mgifford.github.io/design-system-lab/experiments.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/design-system-lab/experiments.html"
+        },
+        {
+          "url": "https://mgifford.github.io/design-system-lab/demo.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/design-system-lab/demo.html"
+        },
+        {
+          "url": "https://mgifford.github.io/design-system-lab/ideas.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/design-system-lab/ideas.html"
+        },
+        {
+          "url": "https://mgifford.github.io/design-system-lab/evidence.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/design-system-lab/evidence.html"
+        },
+        {
+          "url": "https://mgifford.github.io/design-system-lab/guide.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/design-system-lab/guide.html"
+        },
+        {
+          "url": "https://mgifford.github.io/design-system-lab/compare.html?component=alert&experiment=dark-mode",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/design-system-lab/compare.html?component=alert&experiment=dark-mode"
+        },
+        {
+          "url": "https://mgifford.github.io/design-system-lab/experiment/dark-mode.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/design-system-lab/experiment/dark-mode.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-06T16:28:20.496Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -1810,9 +1900,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/design-system-scan/archives/"
+        },
+        {
+          "url": "https://mgifford.github.io/design-system-scan/systems/cms/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/design-system-scan/systems/cms/"
+        },
+        {
+          "url": "https://mgifford.github.io/design-system-scan/systems/gcds/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/design-system-scan/systems/gcds/"
+        },
+        {
+          "url": "https://mgifford.github.io/design-system-scan/systems/govuk/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/design-system-scan/systems/govuk/"
+        },
+        {
+          "url": "https://mgifford.github.io/design-system-scan/systems/kolibri/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/design-system-scan/systems/kolibri/"
+        },
+        {
+          "url": "https://mgifford.github.io/design-system-scan/systems/nlds/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/design-system-scan/systems/nlds/"
+        },
+        {
+          "url": "https://mgifford.github.io/design-system-scan/systems/uswds/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/design-system-scan/systems/uswds/"
+        },
+        {
+          "url": "https://mgifford.github.io/design-system-scan/systems/va/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/design-system-scan/systems/va/"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-06T16:28:20.496Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -1925,7 +2057,7 @@
     "mgifford/digitalbuyingguide.org": {
       "repository": "mgifford/digitalbuyingguide.org",
       "website": "https://mgifford.github.io/digitalbuyingguide.org/en/",
-      "overall": "warning",
+      "overall": "fail",
       "homepage": {
         "status": 200,
         "ok": true,
@@ -1958,9 +2090,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/digitalbuyingguide.org/en/guide/index.html"
+        },
+        {
+          "url": "https://mgifford.github.io/digitalbuyingguide.org/en/case-studies/index.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/digitalbuyingguide.org/en/case-studies/index.html"
+        },
+        {
+          "url": "https://mgifford.github.io/digitalbuyingguide.org/en/about/index.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/digitalbuyingguide.org/en/about/index.html"
+        },
+        {
+          "url": "https://mgifford.github.io/digitalbuyingguide.org/en/about/supporters/index.html",
+          "status": "fail",
+          "httpStatus": 404,
+          "finalUrl": "https://mgifford.github.io/digitalbuyingguide.org/en/about/supporters/index.html"
+        },
+        {
+          "url": "https://mgifford.github.io/digitalbuyingguide.org/en/case-studies/how-covid-19-has-accelerated-procurement-reform-ecuador/index.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/digitalbuyingguide.org/en/case-studies/how-covid-19-has-accelerated-procurement-reform-ecuador/index.html"
+        },
+        {
+          "url": "https://mgifford.github.io/digitalbuyingguide.org/en/case-studies/emergency-buying-colombias-digital-approach-to-covid-19/index.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/digitalbuyingguide.org/en/case-studies/emergency-buying-colombias-digital-approach-to-covid-19/index.html"
+        },
+        {
+          "url": "https://mgifford.github.io/digitalbuyingguide.org/en/case-studies/designing-cities-work-women-value-inclusive-design/index.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/digitalbuyingguide.org/en/case-studies/designing-cities-work-women-value-inclusive-design/index.html"
+        },
+        {
+          "url": "https://mgifford.github.io/digitalbuyingguide.org/en/guide/plan/index.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/digitalbuyingguide.org/en/guide/plan/index.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-06T16:28:20.496Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -2002,9 +2176,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://digital.gov/guides"
+        },
+        {
+          "url": "https://digital.gov/news",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://digital.gov/news"
+        },
+        {
+          "url": "https://digital.gov/events",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://digital.gov/events"
+        },
+        {
+          "url": "https://digital.gov/resources/an-introduction-to-accessibility",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://digital.gov/resources/an-introduction-to-accessibility"
+        },
+        {
+          "url": "https://digital.gov/guides/plain-language/writing",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://digital.gov/guides/plain-language/writing"
+        },
+        {
+          "url": "https://digital.gov/resources/how-develop-user-testing-participant-agreements",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://digital.gov/resources/how-develop-user-testing-participant-agreements"
+        },
+        {
+          "url": "https://digital.gov/resources/how-conduct-usability-test",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://digital.gov/resources/how-conduct-usability-test"
+        },
+        {
+          "url": "https://digital.gov/resources/an-introduction-to-domain-management",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://digital.gov/resources/an-introduction-to-domain-management"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-06T16:28:20.496Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -2046,9 +2262,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/DigitalPolicies/adoptions/"
+        },
+        {
+          "url": "https://mgifford.github.io/DigitalPolicies/tools/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/DigitalPolicies/tools/"
+        },
+        {
+          "url": "https://mgifford.github.io/DigitalPolicies/search/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/DigitalPolicies/search/"
+        },
+        {
+          "url": "https://mgifford.github.io/DigitalPolicies/domains/data-centers/full-model/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/DigitalPolicies/domains/data-centers/full-model/"
+        },
+        {
+          "url": "https://mgifford.github.io/DigitalPolicies/domains/right-to-repair/full-model/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/DigitalPolicies/domains/right-to-repair/full-model/"
+        },
+        {
+          "url": "https://mgifford.github.io/DigitalPolicies/domains/open-source-in-government/full-model/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/DigitalPolicies/domains/open-source-in-government/full-model/"
+        },
+        {
+          "url": "https://mgifford.github.io/DigitalPolicies/domains/ai-adoption/full-model/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/DigitalPolicies/domains/ai-adoption/full-model/"
+        },
+        {
+          "url": "https://mgifford.github.io/DigitalPolicies/domains/algorithmic-accountability/full-model/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/DigitalPolicies/domains/algorithmic-accountability/full-model/"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-06T16:28:20.496Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -2090,9 +2348,21 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://digitalservicescoalition.org/membership/"
+        },
+        {
+          "url": "https://digitalservicescoalition.org/careers/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://digitalservicescoalition.org/careers/"
+        },
+        {
+          "url": "https://digitalservicescoalition.org/contact/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://digitalservicescoalition.org/contact/"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-06T16:28:20.496Z",
       "robots": {
         "noindex": false,
         "nofollow": false

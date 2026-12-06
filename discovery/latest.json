@@ -1,6 +1,6 @@
 {
   "schemaVersion": "0.1.0",
-  "sourceSnapshotAt": "2026-12-05T20:15:30.057Z",
+  "sourceSnapshotAt": "2026-12-06T16:27:57.752Z",
   "methodology": "Local, deterministic checks over the curated repository snapshot, projects.json and the explicit sitemap registry. No external URL, MCP or accessibility audit is claimed.",
   "summary": {
     "projects": 354,
@@ -9,16 +9,16 @@
     "descriptionWarnings": 11,
     "projectStatus": {
       "pass": 138,
-      "warning": 199,
-      "fail": 17,
+      "warning": 198,
+      "fail": 18,
       "not-applicable": 0,
       "not-tested": 0,
       "unable-to-verify": 0
     },
     "checkStatus": {
       "pass": 965,
-      "warning": 334,
-      "fail": 17,
+      "warning": 333,
+      "fail": 18,
       "not-applicable": 288,
       "not-tested": 354,
       "unable-to-verify": 22
@@ -65,7 +65,7 @@
       "id": "external_urls",
       "label": "Live homepage, redirect and canonical checks",
       "status": "fail",
-      "evidence": "210 checked: 56 pass, 115 warning, 17 fail, 22 unable to verify; 15 broken links."
+      "evidence": "210 checked: 56 pass, 114 warning, 18 fail, 22 unable to verify; 16 broken links."
     },
     {
       "id": "mcp",
@@ -3581,7 +3581,7 @@
       "url": "https://github.com/mgifford/digitalbuyingguide.org",
       "id": "https://mgifford.github.io/projects.json#repo-1060252176",
       "website": "https://mgifford.github.io/digitalbuyingguide.org/en/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -3604,7 +3604,7 @@
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
         },
         "homepageLinks": {
-          "status": "warning",
+          "status": "fail",
           "evidence": "missing"
         }
       },
