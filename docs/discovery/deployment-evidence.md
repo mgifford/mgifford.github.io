@@ -103,6 +103,21 @@ second-day delay.
 - Live homepage card: **Project Atlas**, declared description, **Discovery** theme and `https://mgifford.github.io/`
 - Live registry: `projectDeclared: 1`, five recorded conflicts
 
+## External accessibility screening evidence
+
+- Daily run: https://github.com/mgifford/mgifford.github.io/actions/runs/47774566125
+- Commit: `d02463a`
+- Pages deployment: https://github.com/mgifford/mgifford.github.io/actions/runs/47774728319
+- Live state: https://mgifford.github.io/data/generated/discovery/accessibility.json (200)
+- Scope: public `https://mgifford.github.io` project sites only, axe-core WCAG 2.2 AA tags.
+- Result: 12 sites checked, 6 pass, 6 fail, 0 warning, 0 unable.
+- Most frequent rules: `color-contrast` (4 sites), `link-in-text-block` (2),
+  `label-content-name-mismatch` (2), `scrollable-region-focusable` (1),
+  `target-size` (1).
+
+This is an automated screening signal. It is not a conformance claim and does not
+replace manual keyboard, screen-reader or user testing.
+
 ## MCP endpoint audit evidence
 
 - Daily run: https://github.com/mgifford/mgifford.github.io/actions/runs/47770315666
