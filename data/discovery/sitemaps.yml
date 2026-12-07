@@ -19,3 +19,38 @@ projects:
     verifiedAt: "2026-12-05"
     status: verified
     note: Open Concept Catalogue architecture and assurance pages.
+
+  - project: mgifford/FerroEHR
+    sitemap: https://mgifford.github.io/FerroEHR/sitemap.xml
+    kind: urlset
+    verifiedAt: "2026-12-07"
+    status: verified
+    note: FerroEHR project pages.
+
+  - project: mgifford/government.github.com
+    sitemap: https://mgifford.github.io/government.github.com/sitemap.xml
+    kind: urlset
+    verifiedAt: "2026-12-07"
+    status: verified
+    note: Government GitHub Pages guidance.
+
+  - project: mgifford/medicare_monthly_enrollment_dashboard
+    sitemap: https://mgifford.github.io/medicare_monthly_enrollment_dashboard/sitemap.xml
+    kind: urlset
+    verifiedAt: "2026-12-07"
+    status: verified
+    note: Medicare enrollment dashboard.
+
+  - project: mgifford/sam_gov_md
+    sitemap: https://mgifford.github.io/sam_gov_md/sitemap.xml
+    kind: urlset
+    verifiedAt: "2026-12-07"
+    status: verified
+    note: SAM.gov markdown project.
+
+  - project: mgifford/wolford-or-gifsack
+    sitemap: https://mgifford.github.io/wolford-or-gifsack/sitemap.xml
+    kind: urlset
+    verifiedAt: "2026-12-07"
+    status: verified
+    note: Wolford or Gifsack project pages.

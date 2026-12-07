@@ -103,6 +103,18 @@ second-day delay.
 - Live homepage card: **Project Atlas**, declared description, **Discovery** theme and `https://mgifford.github.io/`
 - Live registry: `projectDeclared: 1`, five recorded conflicts
 
+## Child Pages estate and sitemap coverage
+
+The 2026-12-07 survey found 143 Pages sites: 139 on `mgifford.github.io` and four
+custom domains. Sixteen had a working sitemap; five verified same-host sitemaps were
+missing from the central index. They are now registered in
+`data/discovery/sitemaps.yml`, and `sitemap.xml` contains Atlas plus 12 project
+sitemaps.
+
+See [`pages-estate-survey.md`](pages-estate-survey.md) for the full inventory,
+custom-domain findings and the unresolved `ACCESSIBILITY.md` /
+`SUSTAINABILITY.md` path collision.
+
 ## External accessibility screening evidence
 
 - Daily run: https://github.com/mgifford/mgifford.github.io/actions/runs/47774566125
