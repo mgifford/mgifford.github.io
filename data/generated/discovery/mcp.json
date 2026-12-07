@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "summary": {
+    "checked": 2,
+    "pass": 2,
+    "warning": 0,
+    "fail": 0,
+    "drifted": 0
+  },
+  "servers": {
+    "OLN": {
+      "name": "OLN",
+      "cardUrl": "https://mgifford.github.io/.well-known/mcp.json",
+      "endpoint": "https://oln-mcp.mike-gifford.workers.dev/mcp",
+      "status": "pass",
+      "card": {
+        "name": "oln",
+        "version": "0.7.0",
+        "tools": [
+          "find_paths",
+          "find_shared_sources",
+          "get_graph_metrics",
+          "get_manifest",
+          "get_neighbors",
+          "get_record",
+          "get_source",
+          "list_records",
+          "list_sources",
+          "list_topics",
+          "recent_changes",
+          "search_records"
+        ]
+      },
+      "live": {
+        "name": "oln",
+        "version": "0.7.0",
+        "protocolVersion": "2024-11-05",
+        "capabilities": {
+          "tools": {},
+          "resources": {}
+        },
+        "tools": [
+          "find_paths",
+          "find_shared_sources",
+          "get_graph_metrics",
+          "get_manifest",
+          "get_neighbors",
+          "get_record",
+          "get_source",
+          "list_records",
+          "list_sources",
+          "list_topics",
+          "recent_changes",
+          "search_records"
+        ]
+      },
+      "drift": [],
+      "verifiedAt": "2026-12-07T07:12:07.695Z"
+    },
+    "OCC Knowledge": {
+      "name": "OCC Knowledge",
+      "cardUrl": "https://mgifford.github.io/occ/.well-known/mcp.json",
+      "endpoint": "https://occ-mcp.mike-gifford.workers.dev/mcp",
+      "status": "pass",
+      "card": {
+        "name": "occ-knowledge",
+        "version": "0.2.0",
+        "tools": [
+          "get_block",
+          "get_evidence",
+          "get_gap",
+          "get_health",
+          "get_journey",
+          "get_related",
+          "get_requirement",
+          "get_research",
+          "get_software",
+          "list_dpg",
+          "list_gaps",
+          "list_journeys",
+          "list_requirements",
+          "search"
+        ]
+      },
+      "live": {
+        "name": "occ-knowledge",
+        "version": "0.2.0",
+        "protocolVersion": "2025-06-18",
+        "capabilities": {
+          "tools": {
+            "listChanged": false
+          },
+          "resources": {
+            "subscribe": false,
+            "listChanged": false
+          }
+        },
+        "tools": [
+          "get_block",
+          "get_evidence",
+          "get_gap",
+          "get_health",
+          "get_journey",
+          "get_related",
+          "get_requirement",
+          "get_research",
+          "get_software",
+          "list_dpg",
+          "list_gaps",
+          "list_journeys",
+          "list_requirements",
+          "search"
+        ]
+      },
+      "drift": [],
+      "verifiedAt": "2026-12-07T07:12:07.695Z"
+    }
+  }
+}

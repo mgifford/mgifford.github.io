@@ -116,7 +116,7 @@ function countStatuses(checks) {
   return counts;
 }
 
-export function buildDiscoveryReport(data, registry, sitemapConfig, { catalogueCards = 0, linkState = null } = {}) {
+export function buildDiscoveryReport(data, registry, sitemapConfig, { catalogueCards = 0, linkState = null, mcpState = null } = {}) {
   const owner = data.owner || "mgifford";
   const registeredProjects = new Set(
     (sitemapConfig?.projects || []).filter((entry) => entry.status === "verified").map((entry) => entry.project)
@@ -204,8 +204,16 @@ export function buildDiscoveryReport(data, registry, sitemapConfig, { catalogueC
     {
       id: "mcp",
       label: "MCP endpoint connectivity",
-      status: "not-tested",
-      evidence: "Only the existing OLN discovery document is published; no federated check has run."
+      status: !mcpState
+        ? "not-tested"
+        : (mcpState.summary?.fail || 0) > 0
+          ? "fail"
+          : (mcpState.summary?.warning || 0) > 0
+            ? "warning"
+            : "pass",
+      evidence: mcpState
+        ? `${mcpState.summary?.checked || 0} endpoints checked: ${mcpState.summary?.pass || 0} pass, ${mcpState.summary?.warning || 0} warning, ${mcpState.summary?.fail || 0} unable to verify; ${mcpState.summary?.drifted || 0} drifted from card.`
+        : "No live MCP handshake has run."
     },
     {
       id: "accessibility",
@@ -345,10 +353,13 @@ export async function buildDiscoveryReportFiles() {
   const linkState = existsSync("data/generated/discovery/links.json")
     ? JSON.parse(await readFile("data/generated/discovery/links.json", "utf8"))
     : null;
+  const mcpState = existsSync("data/generated/discovery/mcp.json")
+    ? JSON.parse(await readFile("data/generated/discovery/mcp.json", "utf8"))
+    : null;
   const indexHtml = await readFile("index.html", "utf8");
   const catalogueCards = (indexHtml.match(/<article class="card"/g) || []).length;
   const timeZone = data.activity?.timezone || "America/Toronto";
-  const report = buildDiscoveryReport(data, registry, sitemapConfig, { catalogueCards, linkState });
+  const report = buildDiscoveryReport(data, registry, sitemapConfig, { catalogueCards, linkState, mcpState });
 
   await mkdir("discovery", { recursive: true });
   await writeFile(OUTPUT_JSON, `${JSON.stringify(report, null, 2)}\n`, "utf8");

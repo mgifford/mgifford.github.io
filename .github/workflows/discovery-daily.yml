@@ -82,6 +82,9 @@ jobs:
             npm run audit:links
           fi
 
+      - name: Audit MCP endpoints
+        run: npm run audit:mcp
+
       - name: Rebuild registry and catalogue with declared metadata
         run: |
           npm run build:registry

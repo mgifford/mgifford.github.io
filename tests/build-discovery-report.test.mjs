@@ -89,6 +89,17 @@ test("link audit results are reflected as project and site checks", () => {
   assert.equal(report.siteChecks.find((check) => check.id === "external_urls").status, "fail");
 });
 
+test("MCP audit results replace the not-tested placeholder", () => {
+  const mcpState = {
+    summary: { checked: 2, pass: 1, warning: 1, fail: 0, drifted: 1 },
+    servers: {}
+  };
+  const report = buildDiscoveryReport(data(), registry(), { projects: [] }, { catalogueCards: 1, mcpState });
+  const check = report.siteChecks.find((item) => item.id === "mcp");
+  assert.equal(check.status, "warning");
+  assert.match(check.evidence, /2 endpoints checked/);
+});
+
 test("report and HTML are deterministic and accessible", () => {
   const report = buildDiscoveryReport(data(), registry(), { projects: [] }, { catalogueCards: 1 });
   assert.deepEqual(report, buildDiscoveryReport(data(), registry(), { projects: [] }, { catalogueCards: 1 }));
