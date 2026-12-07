@@ -2,4 +2,7 @@
 User-agent: *
 Allow: /
 
+# OLN pages, records, topics, search, API and JSON files are crawlable.
+Allow: /oln/
+
 Sitemap: https://mgifford.github.io/sitemap.xml
