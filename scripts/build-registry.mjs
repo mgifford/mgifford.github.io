@@ -60,8 +60,54 @@ function markdownText(value) {
     .trim();
 }
 
+function applyDeclaration(record, repo, declared) {
+  const conflicts = [];
+  const note = (field, selected, other, reason) => {
+    if (selected && other && String(selected) !== String(other)) conflicts.push({ field, selected: String(selected), other: String(other), reason });
+  };
+  note("description", declared.description, record.description, "project.json takes precedence over the catalogue/GitHub description.");
+  record.name = declared.name;
+  record.description = declared.description;
+  if (declared.alternateNames?.length) record.alternateNames = declared.alternateNames;
+  for (const field of [
+    "purpose", "audiences", "standards", "license", "maintainers", "governance",
+    "accessibility", "sustainability", "methodology", "limitations", "research",
+    "datasets", "apis", "mcp", "relatedProjects", "contentModifiedAt", "releases"
+  ]) {
+    if (declared[field] !== undefined) record[field] = declared[field];
+  }
+  if (declared.website) {
+    note("website", declared.website.url, record.website?.url, "project.json declares the canonical project website.");
+    record.website = { ...declared.website, status: declared.website.status || "unverified" };
+  }
+  if (declared.documentation) record.documentation = { ...declared.documentation, status: declared.documentation.status || "unverified" };
+  if (declared.sitemap) record.sitemap = { ...declared.sitemap, status: declared.sitemap.status || "unverified" };
+  if (declared.llmsTxt) record.llmsTxt = { ...declared.llmsTxt, status: declared.llmsTxt.status || "unverified" };
+  if (declared.citation) record.citation = declared.citation;
+  if (declared.status) {
+    note("status", declared.status, record.status, "project.json declares the project maturity status.");
+    record.status = declared.status;
+  }
+  if (declared.themes?.length) {
+    note("themes", declared.themes.join(", "), record.themes.join(", "), "project.json declares project themes.");
+    record.themes = [...new Set(declared.themes)].sort();
+  }
+  if (declared.topics?.length) record.topics = normalizeTopics(declared.topics);
+  record.metadata = {
+    provenance: "project-declared",
+    verifiedAt: declared.metadata.verifiedAt
+  };
+  const priorConflicts = Array.isArray(repo.projectMetadata?.conflicts) ? repo.projectMetadata.conflicts : [];
+  const byField = new Map(priorConflicts.map((conflict) => [conflict.field, conflict]));
+  for (const conflict of conflicts) {
+    if (!byField.has(conflict.field)) byField.set(conflict.field, conflict);
+  }
+  if (byField.size) record.metadata.conflicts = [...byField.values()];
+  return record;
+}
+
 /** One project record in the registry. */
-export function buildProject(repo, { owner, snapshotAt }) {
+export function buildProject(repo, { owner, snapshotAt, declared = null }) {
   const website = liveUrlFor(repo, owner);
   const record = {
     schemaVersion: "0.1.0",
@@ -87,17 +133,24 @@ export function buildProject(repo, { owner, snapshotAt }) {
   if (website) record.website = { url: website, status: "unverified" };
   record.documentation = { url: readmeUrlFor(repo), status: "unverified" };
 
-  return record;
+  return declared ? applyDeclaration(record, repo, declared) : record;
 }
 
 /** Builds the canonical registry document. */
-export function buildRegistry(data) {
+export function buildRegistry(data, { projectMetadata = null } = {}) {
   const owner = data.owner || "mgifford";
   const snapshotAt = data.sourceGeneratedAt || data.freshness?.repoSnapshotGeneratedAt || data.generatedAt;
   if (!snapshotAt) throw new Error("Cannot build projects.json without a source snapshot timestamp.");
 
   const projects = (data.repos || [])
-    .map((repo) => buildProject(repo, { owner, snapshotAt }))
+    .map((repo) => {
+      const entry = projectMetadata?.projects?.[repo.fullName];
+      return buildProject(repo, {
+        owner,
+        snapshotAt,
+        declared: entry?.status === "valid" ? entry.data : null
+      });
+    })
     .sort((a, b) => a.repository.id - b.repository.id);
 
   const ids = new Set(projects.map((project) => project.id));
@@ -121,13 +174,14 @@ export function buildRegistry(data) {
       archived: projects.filter((project) => project.status === "archived").length,
       withWebsite: projects.filter((project) => project.website).length,
       withGitHubPages: (data.repos || []).filter((repo) => repo.hasPages).length,
+      projectDeclared: projects.filter((project) => project.metadata.provenance === "project-declared").length,
       themes: Object.keys(byTheme).length
     },
     byTheme,
     limitations: [
       "Project records are derived from the curated GitHub repository snapshot; website URLs are not HTTP-verified in this build.",
       "A project status of unknown means no verified maturity metadata has been declared; it is not an inactivity judgement.",
-      "Optional project.json declarations have not yet been adopted; editorial descriptions are marked only by their source data.",
+      "Optional project.json declarations are used when present and validated; GitHub/editorial fallbacks otherwise.",
       "Private repositories, notifications and authenticated-only data are excluded."
     ],
     projects
@@ -247,7 +301,13 @@ export function buildLlmsTxt(registry, data, { olnEndpoint = "https://oln-mcp.mi
 
 export async function buildRegistryFiles({ input = INPUT } = {}) {
   const data = JSON.parse(await readFile(input, "utf8"));
-  const registry = buildRegistry(data);
+  let projectMetadata = null;
+  try {
+    projectMetadata = JSON.parse(await readFile("data/generated/discovery/project-metadata.json", "utf8"));
+  } catch (error) {
+    if (error.code !== "ENOENT") throw error;
+  }
+  const registry = buildRegistry(data, { projectMetadata });
   const visibleIds = new Set(selectCatalogueRepos(data).visible.map((repo) => projectId(repo)));
   const olnCard = JSON.parse(await readFile(".well-known/mcp.json", "utf8"));
   const olnEndpoint = olnCard?.transport?.url;

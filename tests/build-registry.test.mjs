@@ -126,3 +126,25 @@ test("llms.txt no longer promotes a featured project block", () => {
   assert.doesNotMatch(llms, /## Featured projects/i);
   assert.doesNotMatch(llms, /<script/i);
 });
+
+test("a validated project.json takes precedence and records conflicts", () => {
+  const declared = {
+    name: "Declared name",
+    description: "A declared description that is longer than the GitHub fallback.",
+    website: { url: "https://declared.example/" },
+    status: "maintained",
+    themes: ["Standards"],
+    metadata: { provenance: "project-declared", verifiedAt: "2026-12-05T00:00:00Z" }
+  };
+  const registry = buildRegistry(fixture(), {
+    projectMetadata: { projects: { "mgifford/example": { status: "valid", data: declared } } }
+  });
+  const project = registry.projects[0];
+  assert.equal(project.name, "Declared name");
+  assert.equal(project.description, declared.description);
+  assert.equal(project.website.url, declared.website.url);
+  assert.equal(project.status, "maintained");
+  assert.equal(project.metadata.provenance, "project-declared");
+  assert.ok(project.metadata.conflicts.some((conflict) => conflict.field === "description"));
+  assert.ok(project.metadata.conflicts.some((conflict) => conflict.field === "website"));
+});

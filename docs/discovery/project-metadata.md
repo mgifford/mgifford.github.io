@@ -101,10 +101,29 @@ conceptual relationship must not be rendered as a technical integration.
 - Crawl time, workflow time, generation time and footer clocks are never used as
   `lastmod` or `contentModifiedAt`.
 
+## Automated ingestion
+
+The daily discovery workflow rechecks every adopted declaration first, then uses
+the remaining budget for a rotating subset of new repositories. The weekly workflow
+checks all repositories. The source is the
+repository's `raw.githubusercontent.com` URL for its default branch.
+
+- Valid declarations are stored in
+  `data/generated/discovery/project-metadata.json` with their content hash.
+- The immutable `repository.id` and `fullName` must match the GitHub snapshot;
+  mismatches are rejected as invalid.
+- ETags avoid re-downloading unchanged declarations.
+- 404s, malformed JSON, schema failures and transient failures never replace the
+  last valid declaration.
+- The registry merges valid declarations with `provenance: project-declared` and
+  records conflicts with GitHub/editorial values.
+- Project Atlas publishes its own root `project.json` as a working example.
+
 ## Adoption
 
 1. Copy `project.json` from the example in
-   [`schema/examples/project.json`](../../schema/examples/project.json).
+   [`schema/examples/project.json`](../../schema/examples/project.json) or the
+   Atlas root [`project.json`](../../project.json).
 2. Keep only fields the project can support with evidence.
 3. Validate with `npm run validate:metadata -- path/to/project.json`.
 4. Publish `sitemap.xml` and, optionally, `llms.txt`.
@@ -113,6 +132,18 @@ conceptual relationship must not be rendered as a technical integration.
 
 Projects without `project.json` continue to appear in the catalogue with
 GitHub-verified data and provenance `github-verified`.
+
+## Visible catalogue precedence
+
+`build-site-data` applies a validated declaration after editorial curation. This
+means the declared name, description, themes, topics and website control the
+visible catalogue, search metadata and site-data-derived views. Editorial
+`visibility`, featured state, sort rank and screenshots remain editorial because
+they govern presentation, not project identity. A `projectMetadata` object records
+the declaration's provenance, verification date and conflicts.
+
+The registry and JSON-LD read the same declaration state directly, so a rebuild
+does not depend on a second metadata source.
 
 ## Registry outputs
 

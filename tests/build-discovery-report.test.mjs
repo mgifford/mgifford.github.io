@@ -77,6 +77,41 @@ test("live checks remain not tested and no aggregate score is produced", () => {
   assert.equal(report.projects[0].checks.projectMetadata.status, "not-tested");
 });
 
+test("link audit results are reflected as project and site checks", () => {
+  const linkState = {
+    summary: { checked: 1, pass: 0, warning: 0, fail: 1, unableToVerify: 0, brokenLinks: 1 },
+    projects: {
+      "mgifford/example": { overall: "fail", homepage: { status: 200 }, canonical: { status: "pass" }, links: [] }
+    }
+  };
+  const report = buildDiscoveryReport(data(), registry(), { projects: [] }, { catalogueCards: 1, linkState });
+  assert.equal(report.projects[0].checks.homepageLinks.status, "fail");
+  assert.equal(report.siteChecks.find((check) => check.id === "external_urls").status, "fail");
+});
+
+test("MCP audit results replace the not-tested placeholder", () => {
+  const mcpState = {
+    summary: { checked: 2, pass: 1, warning: 1, fail: 0, drifted: 1 },
+    servers: {}
+  };
+  const report = buildDiscoveryReport(data(), registry(), { projects: [] }, { catalogueCards: 1, mcpState });
+  const check = report.siteChecks.find((item) => item.id === "mcp");
+  assert.equal(check.status, "warning");
+  assert.match(check.evidence, /2 endpoints checked/);
+});
+
+test("external accessibility results replace the not-tested placeholder", () => {
+  const a11yState = {
+    summary: { checked: 2, pass: 1, warning: 0, fail: 1, unableToVerify: 0 },
+    projects: { "mgifford/example": { status: "fail", summary: { total: 2 } } }
+  };
+  const report = buildDiscoveryReport(data(), registry(), { projects: [] }, { catalogueCards: 1, a11yState });
+  const check = report.siteChecks.find((item) => item.id === "accessibility");
+  assert.equal(check.status, "fail");
+  assert.equal(report.projects[0].checks.externalAccessibility.status, "fail");
+  assert.match(check.evidence, /2 Atlas-host sites screened/);
+});
+
 test("report and HTML are deterministic and accessible", () => {
   const report = buildDiscoveryReport(data(), registry(), { projects: [] }, { catalogueCards: 1 });
   assert.deepEqual(report, buildDiscoveryReport(data(), registry(), { projects: [] }, { catalogueCards: 1 }));

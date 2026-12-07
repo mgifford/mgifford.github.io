@@ -46,6 +46,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Update from master
+        run: git pull --rebase origin master
+
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
@@ -101,5 +104,6 @@ jobs:
           else
             git add data reports index.html projects.json projects.jsonld llms.txt activity.html contributions.html workstreams.html reports.html sitemap.xml atlas-sitemap.xml discovery src/assets/screenshots
             git commit -m "chore: semi-monthly pay-period report"
+            git pull --rebase origin master
             git push
           fi

@@ -1,0 +1,1870 @@
+{
+  "schemaVersion": 1,
+  "cursor": 76,
+  "summary": {
+    "valid": 1,
+    "invalid": 0,
+    "missing": 353,
+    "unavailable": 0
+  },
+  "projects": {
+    "mgifford/18f.gsa.gov": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/18f.gsa.gov/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/4Ds": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/4Ds/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/a11y": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/a11y/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/a11y-ai-training": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/a11y-ai-training/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/a11y-contracting": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/a11y-contracting/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/a11y-courses": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/a11y-courses/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/a11y-data-keywords": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/a11y-data-keywords/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/a11y-lists-of-lists": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/a11y-lists-of-lists/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/a11y-maps": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/a11y-maps/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/a11y-mermaid-studio": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/a11y-mermaid-studio/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/a11y-meta-skills": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/a11y-meta-skills/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/a11y-resources": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/a11y-resources/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/a11y-style-guide": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/a11y-style-guide/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/a11y-svg": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/a11y-svg/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/a11y-voting": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/a11y-voting/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/a11y.reviews": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/a11y.reviews/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/A11yFirst-CKEditor5-Plugin": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/A11yFirst-CKEditor5-Plugin/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/A11YPortal": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/A11YPortal/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/a11yproject.com": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/a11yproject.com/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/a11ywatch": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/a11ywatch/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/aar": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/aar/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/accessibility": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/accessibility/18f-pages/project.json",
+      "lastValid": null
+    },
+    "mgifford/accessibility-1": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/accessibility-1/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/accessibility-2": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/accessibility-2/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/accessibility-awesome-list": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/accessibility-awesome-list/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/accessibility-checker": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/accessibility-checker/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/accessibility-for-teams": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/accessibility-for-teams/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/accessibility-handbook": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/accessibility-handbook/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/accessibility-manual": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/accessibility-manual/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/Accessibility-Procurement-Pilot": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/Accessibility-Procurement-Pilot/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/accessibility-resources": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/accessibility-resources/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/Accessibility-Resources-1": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/Accessibility-Resources-1/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/accessibility-resources-2": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/accessibility-resources-2/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/accessibility-sandbox": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/accessibility-sandbox/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/accessibility-skills": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/accessibility-skills/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/Accessibility-Statement": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/Accessibility-Statement/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/accessibility-testing-tools": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/accessibility-testing-tools/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/accessibility-tools": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/accessibility-tools/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/ACCESSIBILITY.md": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/ACCESSIBILITY.md/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/accessible-buildings": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/accessible-buildings/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/accessible-inline-svg": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/accessible-inline-svg/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/ACRT": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/ACRT/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/aedesproject-uif": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/aedesproject-uif/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/aegisdemo": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/aegisdemo/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/ai-browser-test": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/ai-browser-test/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/AirScript": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/AirScript/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/airtime2": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/airtime2/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/alfa": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/alfa/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/alfa-integrations": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/alfa-integrations/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/alt-text-scan": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/alt-text-scan/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/apca-wcag2": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/apca-wcag2/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/arrm-checklist": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/arrm-checklist/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/astro": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/astro/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/audio-news": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/audio-news/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/awesome-a11y": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/awesome-a11y/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/awesome-climate-tech": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/awesome-climate-tech/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/awesome-copilot": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/awesome-copilot/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/awesome-webmcp": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/awesome-webmcp/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/axe-core": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/axe-core/develop/project.json",
+      "lastValid": null
+    },
+    "mgifford/badging": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/badging/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/baselinealignment": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/baselinealignment/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/bbc-a11y": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/bbc-a11y/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/bellwether": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/bellwether/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/blocknote-diff-lab": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/blocknote-diff-lab/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/caart": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/caart/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/captchaCrawler": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/captchaCrawler/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/checker-suite": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/checker-suite/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/chef-phpmyadmin": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/chef-phpmyadmin/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/civicactions-a11ysite": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/civicactions-a11ysite/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/civicactions-homesite": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/civicactions-homesite/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/civictech.club": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/civictech.club/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/ckan": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/ckan/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/ckeditor5": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/ckeditor5/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/CKEditor5-A11yFirst": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/CKEditor5-A11yFirst/a11yfirst-master/project.json",
+      "lastValid": null
+    },
+    "mgifford/codenames-game": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/codenames-game/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/connect": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/connect/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/Containers-Hamlet": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/Containers-Hamlet/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/content-first-wireframe": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/content-first-wireframe/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/content-guide": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/content-guide/18f-pages/project.json",
+      "lastValid": null
+    },
+    "mgifford/ContractingHQ": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/ContractingHQ/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/contrast-plus": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/contrast-plus/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/crawl-and-download": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/crawl-and-download/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/crest": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/crest/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/cribbage-grid": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/cribbage-grid/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/cupper": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/cupper/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/custom-metrics": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/custom-metrics/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/cwac": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/cwac/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/d5-charter": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/d5-charter/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/daily-cap": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/daily-cap/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/daily-dap": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/daily-dap/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/daily-hhs": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/daily-hhs/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/daily-nsf": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/daily-nsf/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/design-system": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/design-system/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/design-system-lab": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/design-system-lab/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/design-system-scan": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/design-system-scan/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/devops-base": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/devops-base/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/DiDay": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/DiDay/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/Digital-Accessibility-Bingo": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/Digital-Accessibility-Bingo/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/digital-canada-ca": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/digital-canada-ca/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/digital-playbook-guide-numerique": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/digital-playbook-guide-numerique/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/Digital-Service-Standard": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/Digital-Service-Standard/Collaborated-DSS/project.json",
+      "lastValid": null
+    },
+    "mgifford/Digital-Service-Standard-1": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/Digital-Service-Standard-1/develop/project.json",
+      "lastValid": null
+    },
+    "mgifford/digitalbuyingguide.org": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/digitalbuyingguide.org/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/digitalgov.gov": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/digitalgov.gov/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/DigitalPolicies": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/DigitalPolicies/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/digitalservicescoalition.org": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/digitalservicescoalition.org/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/disaster-relief": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/disaster-relief/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/ditap-1-pager": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/ditap-1-pager/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/ditap-curriculum-update": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/ditap-curriculum-update/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/docs-inclusive-learning": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/docs-inclusive-learning/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/domain-scan": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/domain-scan/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/DomainAccessibilityAudit": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/DomainAccessibilityAudit/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/dot-gov-scans": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/dot-gov-scans/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/dpg-dpi-govstack-map": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/dpg-dpi-govstack-map/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/dpg-resources": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/dpg-resources/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/DRAFT-Open_First_Whitepaper": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/DRAFT-Open_First_Whitepaper/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/Drupal-Accessibility-Quicksheet": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/Drupal-Accessibility-Quicksheet/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/Drupal-CLF-2.0-Theme": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/Drupal-CLF-2.0-Theme/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/drupal-cms": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/drupal-cms/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/drupal-core": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/drupal-core/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/drupal-core-lab": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/drupal-core-lab/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/drupal-diff": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/drupal-diff/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/Drupal-docs": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/Drupal-docs/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/drupal-etherpad": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/drupal-etherpad/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/drupal-open-dash": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/drupal-open-dash/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/drupal-security": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/drupal-security/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/DSCovery": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/DSCovery/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/EchoDeMontolieu": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/EchoDeMontolieu/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/EchoLocate": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/EchoLocate/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/edu-scans": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/edu-scans/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/EHRCON25-Barcelona": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/EHRCON25-Barcelona/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/eiii_crawler": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/eiii_crawler/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/Elementary": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/Elementary/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/empathy-prompts": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/empathy-prompts/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/eu-plus-government-scans": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/eu-plus-government-scans/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/fast": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/fast/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/FASTER": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/FASTER/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/federal-contracting-skills": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/federal-contracting-skills/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/FerroEHR": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/FerroEHR/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/filescan": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/filescan/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/filescan-server": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/filescan-server/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/Find-Overlays": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/Find-Overlays/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/find-publiccode.yml": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/find-publiccode.yml/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/firefox-container-homes-routes": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/firefox-container-homes-routes/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/firefox-energy-scanner": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/firefox-energy-scanner/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/Food-FWD50-Ottawa": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/Food-FWD50-Ottawa/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/Food-W3C-Kobe": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/Food-W3C-Kobe/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/FOSDEM-website": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/FOSDEM-website/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/foss4gov": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/foss4gov/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/gc-digital-talent": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/gc-digital-talent/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/generated_content_a11y": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/generated_content_a11y/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/gh-open-dash": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/gh-open-dash/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/gh-summary": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/gh-summary/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/gifsack-or-wolford": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/gifsack-or-wolford/gh-pages/project.json",
+      "lastValid": null
+    },
+    "mgifford/github-a11y-scanner": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/github-a11y-scanner/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/GitHub4All": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/GitHub4All/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/GoC-IT-Plan": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/GoC-IT-Plan/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/goteo": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/goteo/devel/project.json",
+      "lastValid": null
+    },
+    "mgifford/gov-tech-reading-list": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/gov-tech-reading-list/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/Government-of-Canada-Drupal": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/Government-of-Canada-Drupal/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/government.github.com": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/government.github.com/gh-pages/project.json",
+      "lastValid": null
+    },
+    "mgifford/govuk-accessibility-reports": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/govuk-accessibility-reports/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/greenspeed": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/greenspeed/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/handbook": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/handbook/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/helm-drupalwxt": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/helm-drupalwxt/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/Hex-Bicup-Rotor": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/Hex-Bicup-Rotor/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/holmes": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/holmes/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/html2html": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/html2html/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/html2sign-language": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/html2sign-language/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/html5demos": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/html5demos/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/inclusive-design-checklist": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/inclusive-design-checklist/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/inclusive-design-personas": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/inclusive-design-personas/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/inclusive-emergency-readiness": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/inclusive-emergency-readiness/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/iv-cbv-payroll": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/iv-cbv-payroll/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/jekyll-accessibility-template": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/jekyll-accessibility-template/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/keyboard-vibes": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/keyboard-vibes/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/kj-liatest": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/kj-liatest/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/latest-news": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/latest-news/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/learn-github-game": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/learn-github-game/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/lightcrawler": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/lightcrawler/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/markdown-slides-editor": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/markdown-slides-editor/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/meanMenu": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/meanMenu/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/medblocks-ui": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/medblocks-ui/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/medicare_monthly_enrollment_dashboard": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/medicare_monthly_enrollment_dashboard/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/mena-policy-observatory": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/mena-policy-observatory/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/mere-medical": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/mere-medical/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/mermaid-graphs": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/mermaid-graphs/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/methods": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/methods/staging/project.json",
+      "lastValid": null
+    },
+    "mgifford/mgifford.github.io": {
+      "status": "valid",
+      "url": "https://raw.githubusercontent.com/mgifford/mgifford.github.io/master/project.json",
+      "etag": "W/\"8ed567aed571812c5d6551607766e2fac86eef3de693238a71c08b7ddce0e330\"",
+      "hash": "f9b253d740144fe44c391d3a56b01d0b4bff0fbda2a52b7cb3575b194dbd4c24",
+      "data": {
+        "schemaVersion": "0.1.0",
+        "id": "https://mgifford.github.io/projects.json#repo-21006958",
+        "name": "Project Atlas",
+        "alternateNames": [
+          "Repository Atlas"
+        ],
+        "description": "A static, evidence-backed catalogue of public projects with activity, discovery metadata and machine-readable indexes.",
+        "purpose": "Project Atlas publishes a curated portfolio and maintenance view while exposing deterministic registries, sitemaps, discovery audits and MCP discovery documents.",
+        "audiences": [
+          "Project maintainers",
+          "Researchers",
+          "Accessibility practitioners"
+        ],
+        "website": {
+          "url": "https://mgifford.github.io/",
+          "canonical": "https://mgifford.github.io/",
+          "label": "Project Atlas",
+          "status": "unverified"
+        },
+        "repository": {
+          "url": "https://github.com/mgifford/mgifford.github.io",
+          "id": 21006958,
+          "fullName": "mgifford/mgifford.github.io",
+          "defaultBranch": "master"
+        },
+        "documentation": {
+          "url": "https://mgifford.github.io/docs/discovery/architecture.md",
+          "label": "Discovery architecture",
+          "status": "unverified"
+        },
+        "sitemap": {
+          "url": "https://mgifford.github.io/sitemap.xml",
+          "status": "unverified"
+        },
+        "llmsTxt": {
+          "url": "https://mgifford.github.io/llms.txt",
+          "status": "unverified"
+        },
+        "topics": [
+          "accessibility",
+          "catalogue",
+          "discovery",
+          "github-pages",
+          "open-source"
+        ],
+        "themes": [
+          "Discovery",
+          "Accessibility"
+        ],
+        "license": {
+          "url": "https://github.com/mgifford/mgifford.github.io/blob/master/LICENSE"
+        },
+        "status": "active",
+        "governance": {
+          "url": "https://mgifford.github.io/AGENTS.md",
+          "status": "unverified"
+        },
+        "accessibility": {
+          "statement": {
+            "url": "https://mgifford.github.io/ACCESSIBILITY.md",
+            "status": "unverified"
+          },
+          "conformanceClaimed": false,
+          "notes": "Automated axe checks and manual review are documented in ACCESSIBILITY.md; no conformance claim is made."
+        },
+        "sustainability": {
+          "statement": {
+            "url": "https://mgifford.github.io/SUSTAINABILITY.md",
+            "status": "unverified"
+          }
+        },
+        "methodology": {
+          "summary": "Generated from public GitHub metadata and deterministic local builds. Website, link and sitemap checks are bounded samples and never imply endorsement.",
+          "url": "https://mgifford.github.io/docs/discovery/architecture.md"
+        },
+        "limitations": [
+          "External project sites are audited as bounded samples, not full-site crawls.",
+          "No search ranking, AI citation or MCP client support is claimed.",
+          "Owner mode is disabled in the public deployment."
+        ],
+        "metadata": {
+          "provenance": "project-declared",
+          "verifiedAt": "2026-12-05T21:00:00Z"
+        }
+      },
+      "verifiedAt": "2026-12-05T20:08:39.351Z"
+    },
+    "mgifford/minima": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/minima/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/minimal": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/minimal/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/mongo": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/mongo/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/neighbourhood-solar": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/neighbourhood-solar/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/node-wcag-pdf": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/node-wcag-pdf/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/non-disclosure-agreements": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/non-disclosure-agreements/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/o-hat-scanner": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/o-hat-scanner/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/o-hat-standalone": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/o-hat-standalone/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/occ": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/occ/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/octicons": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/octicons/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/oln": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/oln/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/ontario-home-energy-futures": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/ontario-home-energy-futures/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/oobee": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/oobee/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/open-accessibility-workbench": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/open-accessibility-workbench/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/open-data-guide": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/open-data-guide/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/open-funding": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/open-funding/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/open-gsa-redesign": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/open-gsa-redesign/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/open-market-research-mcp": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/open-market-research-mcp/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/open-scans": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/open-scans/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/open-site-review": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/open-site-review/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/open-source-alternatives": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/open-source-alternatives/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/open-source-contracting": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/open-source-contracting/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/open-source-contribution-logiciel-libre": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/open-source-contribution-logiciel-libre/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/open-source-policy": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/open-source-policy/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/open-susty-scans": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/open-susty-scans/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/openacr-release-evidence": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/openacr-release-evidence/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/openapi-reference": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/openapi-reference/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/opendesign.guide": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/opendesign.guide/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/openlayers": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/openlayers/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/openparlgc-docs": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/openparlgc-docs/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/openpats": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/openpats/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/openpracticelibrary": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/openpracticelibrary/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/OpenWealth": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/OpenWealth/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/Opquast": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/Opquast/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/orderforms-standard_cart": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/orderforms-standard_cart/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/ore-ero": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/ore-ero/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/OS-Advisory_Conseil-SO": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/OS-Advisory_Conseil-SO/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/osm-rohingya-crisis": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/osm-rohingya-crisis/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/oss-campaign": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/oss-campaign/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/oss-procurement": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/oss-procurement/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/Ottawa-Business-Waste-Reduction": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/Ottawa-Business-Waste-Reduction/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/overlayfactsheet": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/overlayfactsheet/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/ox.ca": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/ox.ca/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/pappet": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/pappet/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/ParaCharts": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/ParaCharts/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/pdf_alt_text": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/pdf_alt_text/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/pdf-alt-fixer": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/pdf-alt-fixer/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/pdf-crawler": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/pdf-crawler/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/pdfwam": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/pdfwam/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/pen-archive": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/pen-archive/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/perception": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/perception/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/permutations": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/permutations/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/Personas": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/Personas/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/playbook-boston-ottawa": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/playbook-boston-ottawa/gh-pages/project.json",
+      "lastValid": null
+    },
+    "mgifford/primero": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/primero/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/print-css-bookmarklet": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/print-css-bookmarklet/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/procurement-ld": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/procurement-ld/procurement-mind-map-2026-v1-17571514656555226024/project.json",
+      "lastValid": null
+    },
+    "mgifford/project-open-data.github.io": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/project-open-data.github.io/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/public-sans": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/public-sans/develop/project.json",
+      "lastValid": null
+    },
+    "mgifford/publiccode-editor": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/publiccode-editor/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/publicgoods-website": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/publicgoods-website/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/purple-a11y-fork": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/purple-a11y-fork/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/python-acr": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/python-acr/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/python-gsheets": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/python-gsheets/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/reader-mode-testing": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/reader-mode-testing/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/READi": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/READi/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/record-a-goose-sighting": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/record-a-goose-sighting/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/recycling": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/recycling/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/research-ops-hackpack": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/research-ops-hackpack/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/RespTechWork-website": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/RespTechWork-website/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/rfcs": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/rfcs/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/risky-weather": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/risky-weather/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/rockstar": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/rockstar/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/sa11y": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/sa11y/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/sam_gov_md": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/sam_gov_md/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/section508-to-wcag2aa": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/section508-to-wcag2aa/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/Section508.gov": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/Section508.gov/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/select2": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/select2/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/show-suggester": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/show-suggester/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/silver": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/silver/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/simplA11yGenReport": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/simplA11yGenReport/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/simplA11yMonit": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/simplA11yMonit/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/simplA11yPDFCrawler": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/simplA11yPDFCrawler/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/Site-Inspector": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/Site-Inspector/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/sitemap-generator": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/sitemap-generator/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/skipto-landmarks-headings.github.io": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/skipto-landmarks-headings.github.io/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/slate": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/slate/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/smart-cookbook": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/smart-cookbook/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/SOO-Wizard": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/SOO-Wizard/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/SOW-PWS-Builder": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/SOW-PWS-Builder/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/speedlify2": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/speedlify2/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/standard": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/standard/develop/project.json",
+      "lastValid": null
+    },
+    "mgifford/strapi": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/strapi/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/STYLES.md": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/STYLES.md/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/sunclipse": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/sunclipse/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/sustainability-contracting": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/sustainability-contracting/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/SUSTAINABILITY.md": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/SUSTAINABILITY.md/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/susty-house": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/susty-house/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/svg-review": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/svg-review/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/T-ENTacle": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/T-ENTacle/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/tanaguru2020-engine": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/tanaguru2020-engine/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/techfar-hub": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/techfar-hub/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/templates-six": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/templates-six/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/testaro": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/testaro/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/TheA11yMachine": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/TheA11yMachine/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/thisiswcag-beta": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/thisiswcag-beta/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/Thursday-Ted-Talk-Tapas": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/Thursday-Ted-Talk-Tapas/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/timezone-helper": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/timezone-helper/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/top-people-to-follow-in-web-accessibility": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/top-people-to-follow-in-web-accessibility/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/top-task-finder": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/top-task-finder/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/TraceA11y": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/TraceA11y/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/tune-my-repos": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/tune-my-repos/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/ui-palette-generator": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/ui-palette-generator/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/un-web-tv-downloader": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/un-web-tv-downloader/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/unosw.plus": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/unosw.plus/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/upstream-first": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/upstream-first/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/User-Interface-Options-UIO-Bookmarklet": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/User-Interface-Options-UIO-Bookmarklet/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/uswds": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/uswds/develop/project.json",
+      "lastValid": null
+    },
+    "mgifford/uswds-proposals": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/uswds-proposals/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/uswds-sandbox": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/uswds-sandbox/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/uswds-site": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/uswds-site/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/uxchecklist.github.io": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/uxchecklist.github.io/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/va.gov-team": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/va.gov-team/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/vagrant-chef-dlamp": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/vagrant-chef-dlamp/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/virtual-presentation-checklist": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/virtual-presentation-checklist/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/vital-core": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/vital-core/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/vital-core-data": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/vital-core-data/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/vital-core-nsf": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/vital-core-nsf/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/vital-core-nsf-data": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/vital-core-nsf-data/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/vpat": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/vpat/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/w3c-a11y-maturity-model": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/w3c-a11y-maturity-model/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/w3c-tpac-arrm-breakout": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/w3c-tpac-arrm-breakout/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/w3c-tpac-susty-breakout": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/w3c-tpac-susty-breakout/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/w3c-tpac-template": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/w3c-tpac-template/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/wagtail": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/wagtail/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/wai-arrm": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/wai-arrm/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/wai-authoring-tools-list": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/wai-authoring-tools-list/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/wai-eval-tools": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/wai-eval-tools/gh-pages/project.json",
+      "lastValid": null
+    },
+    "mgifford/wai-linkedobjects": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/wai-linkedobjects/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/wai-policies-prototype": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/wai-policies-prototype/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/wai-wcag-em-report-tool": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/wai-wcag-em-report-tool/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/wai-wcag-quickref": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/wai-wcag-quickref/gh-pages/project.json",
+      "lastValid": null
+    },
+    "mgifford/wai-website-data": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/wai-website-data/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/wai-yaml-ld": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/wai-yaml-ld/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/wappalyzer": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/wappalyzer/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/wayback-extractor": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/wayback-extractor/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/WCAG_by_Role": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/WCAG_by_Role/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/wcag-as-json": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/wcag-as-json/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/wcag-spine": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/wcag-spine/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/We4Authors": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/We4Authors/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/web.dev": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/web.dev/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/website": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/website/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/weekly-dispatch": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/weekly-dispatch/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/wet-boew": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/wet-boew/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/wet-boew-drupal": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/wet-boew-drupal/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/wet-boew-wordpress": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/wet-boew-wordpress/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/whisper-slides": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/whisper-slides/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/whisper-web": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/whisper-web/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/wolford-or-gifsack": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/wolford-or-gifsack/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/wpds-ui-kit": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/wpds-ui-kit/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/wsg-mooc": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/wsg-mooc/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/wsg-priority": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/wsg-priority/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/wsg-webmcp-experiment": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/wsg-webmcp-experiment/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/xgov-opensource-repo-scraper": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/xgov-opensource-repo-scraper/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/year-in-review-cif": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/year-in-review-cif/main/project.json",
+      "lastValid": null
+    }
+  }
+}

@@ -38,6 +38,12 @@ The site has three goals:
   - scripts/build-discovery-report.mjs (discovery dashboard)
   - scripts/build-mcp-directory.mjs (static /mcp/ directory)
   - scripts/audit-discovery.mjs (conditional sitemap audit)
+  - scripts/audit-links.mjs (canonical, redirect and broken-link audit)
+  - scripts/check-repo-changes.mjs (daily metadata change trigger)
+  - scripts/ingest-project-metadata.mjs (bounded project.json ingestion)
+  - scripts/audit-mcp.mjs (read-only MCP endpoint audit)
+  - scripts/audit-external-a11y.mjs (bounded axe WCAG 2.2 AA screening)
+  - scripts/stage-pages-artifact.mjs (public Pages artifact allowlist)
   - scripts/capture-pages-screenshots.mjs
 - Discovery design and metadata
   - docs/discovery/ (architecture, workflows, baseline audit, decisions)
@@ -56,6 +62,7 @@ The site has three goals:
   - data/activity-data.json (recent browser payload + coverage)
   - data/activity-extended.json (older events)
   - data/site-data.json
+  - project.json (Atlas declaration)
   - projects.json, projects.jsonld, llms.txt
   - index.html catalogue region (between the `catalogue:start` / `catalogue:end` markers)
   - reports/changes-latest.md
@@ -64,7 +71,13 @@ The site has three goals:
   - discovery/index.html and discovery/latest.json
   - mcp/index.html and .well-known/mcp-servers.json
   - data/generated/discovery/state.json
+  - data/generated/discovery/links.json
+  - data/generated/discovery/project-metadata.json
+  - data/generated/discovery/mcp.json
+  - data/generated/discovery/accessibility.json
+  - data/generated/discovery/repo-head.json
 - Automation
+  - .github/workflows/pages.yml
   - .github/workflows/discovery-daily.yml
   - .github/workflows/discovery-weekly.yml
   - .github/workflows/weekly-sync.yml
@@ -238,6 +251,7 @@ Each repo record consumed by the frontend should include:
 - aiQuality: hasAgentsMd, hasCopilotInstructions, scannedAt
 - curation overlay: theme, featured flag, optional screenshot, optional highlight
 - presentation overrides when curated: cardTitle, cardSummary, featuredNarrative, manualSortRank, visibility
+- optional projectMetadata when a validated project.json is declared: provenance, verifiedAt, conflicts
 
 If this contract changes, update scripts and frontend together in the same change.
 

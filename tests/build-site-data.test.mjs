@@ -4,7 +4,7 @@ import { mkdtemp, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
-import { applyCuration, applyScreenshots, suggestFeaturedRepos, readJson, readYaml } from "../scripts/build-site-data.mjs";
+import { applyCuration, applyProjectDeclaration, applyScreenshots, suggestFeaturedRepos, readJson, readYaml } from "../scripts/build-site-data.mjs";
 
 test("applyScreenshots maps successful captures by repo name", () => {
   const repos = [
@@ -339,4 +339,47 @@ test("readYaml parses a valid YAML file", async (t) => {
   await writeFile(filePath, "featured:\n  - repo: test-repo\n", "utf8");
   const result = await readYaml(filePath);
   assert.deepEqual(result, { featured: [{ repo: "test-repo" }] });
+});
+
+test("a validated project.json overrides visible catalogue fields after curation", () => {
+  const curated = {
+    name: "example",
+    fullName: "mgifford/example",
+    cardTitle: "Curated title",
+    cardSummary: "Curated summary",
+    summary: "Curated summary",
+    theme: "Web Platform",
+    topics: ["web"],
+    homepage: "http://example.test/",
+    featured: true,
+    hidden: false,
+    visibility: "public",
+    screenshot: "src/assets/screenshots/example.png"
+  };
+  const declared = {
+    name: "Declared title",
+    description: "A declared description with enough detail to be useful.",
+    themes: ["Accessibility", "Discovery"],
+    topics: ["accessibility", "discovery"],
+    website: { url: "https://example.test/", canonical: "https://example.test/" },
+    status: "active",
+    metadata: { provenance: "project-declared", verifiedAt: "2026-12-05T00:00:00Z" }
+  };
+  const out = applyProjectDeclaration(curated, declared);
+
+  assert.equal(out.cardTitle, "Declared title");
+  assert.equal(out.cardSummary, declared.description);
+  assert.equal(out.summary, declared.description);
+  assert.equal(out.theme, "Accessibility");
+  assert.deepEqual(out.themes, ["Accessibility", "Discovery"]);
+  assert.deepEqual(out.topics, ["accessibility", "discovery"]);
+  assert.equal(out.homepage, "https://example.test/");
+  assert.equal(out.website.url, "https://example.test/");
+  assert.equal(out.declaredStatus, "active");
+  assert.equal(out.featured, true);
+  assert.equal(out.hidden, false);
+  assert.equal(out.screenshot, "src/assets/screenshots/example.png");
+  assert.equal(out.projectMetadata.provenance, "project-declared");
+  assert.ok(out.projectMetadata.conflicts.some((conflict) => conflict.field === "description"));
+  assert.ok(out.projectMetadata.conflicts.some((conflict) => conflict.field === "website"));
 });

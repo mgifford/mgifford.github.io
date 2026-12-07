@@ -453,15 +453,21 @@
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://mgifford.github.io/projects.json#repo-21006958",
-      "name": "mgifford.github.io",
-      "description": "Curated table of contents and maintenance dashboard for repositories.",
+      "name": "Project Atlas",
+      "description": "A static, evidence-backed catalogue of public projects with activity, discovery metadata and machine-readable indexes.",
       "codeRepository": "https://github.com/mgifford/mgifford.github.io",
-      "url": "http://mgifford.github.io/",
+      "url": "https://mgifford.github.io/",
       "keywords": [
-        "Web Platform"
+        "Accessibility",
+        "Discovery",
+        "accessibility",
+        "catalogue",
+        "discovery",
+        "github-pages",
+        "open-source"
       ],
       "alternateName": [
-        "Repo Catalog and Maintenance Dashboard"
+        "Repository Atlas"
       ]
     },
     {
@@ -1183,7 +1189,14 @@
       "codeRepository": "https://github.com/mgifford/oln",
       "url": "https://mgifford.github.io/oln/",
       "keywords": [
-        "General"
+        "Accessibility",
+        "accessibility",
+        "digital-health",
+        "interoperability",
+        "knowledge-graph",
+        "mcp",
+        "open-learning-network",
+        "open-source"
       ]
     },
     {
