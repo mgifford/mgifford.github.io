@@ -96,14 +96,15 @@ HTML and attack surface.
 ### D11 — Registry is a projection, not a second inventory
 
 **Decision:** `projects.json`, `projects.jsonld` and `llms.txt` are generated from
-`data/site-data.json` by `scripts/build-registry.mjs`. Website URLs are marked
-`unverified`; `http://` declarations are preserved rather than rewritten.
+`data/site-data.json` by `scripts/build-registry.mjs`. Website URLs carry the latest
+bounded live-status check (`verified`, `unavailable` or `unverified`); `http://`
+declarations are preserved rather than rewritten.
 
 **Why:** one inventory, stable keys, deterministic outputs and explicit
 provenance. Rewriting a project's declared URL would fabricate evidence.
 
-**Consequence:** website counts describe declared links, not verified live sites
-until the audit pipeline runs. JSON-LD covers the 60 cards actually rendered on
+**Consequence:** a `verified` website means a 2xx response at check time, not a
+content or accessibility claim. JSON-LD covers the 60 cards actually rendered on
 the homepage so structured data matches visible content.
 
 ## Lessons and open limitations
@@ -123,13 +124,16 @@ the homepage so structured data matches visible content.
   skip-link gaps remained. Automated checks are a floor, not a certificate.
 - The project taxonomy has five broad themes; federated thematic pages need
   editorial work, not automatic topic-to-page generation.
-- External URL verification was intentionally out of scope for this baseline.
-  Do not describe unverified project sites as "working" or "current".
+- The early baseline deferred external URL verification. It is now a bounded
+  live-status check: 2xx is live, 404/410 is missing, other HTTP statuses are
+  unavailable, and DNS/TLS/timeout is unverified. Never describe unverified sites
+  as "working" or "current".
 - GitHub's REST list-pull-requests endpoint does not expose `merged_by`, and a
   per-PR detail fetch would add roughly 1,100 requests per run. Merge events keep
   the author attribution and `mergedByKnown: false`; a batched GraphQL enrichment
   is the evidence-based way to fix this later, not a guess.
 - Registry verification timestamps currently change when the source snapshot
   changes, so a weekly sync can rewrite `projects.json` even when no project
-  content changed. A per-project state file should suppress unchanged records in
-  Phase 3.
+  content changed. A per-project state file should suppress unchanged records.
+- See [`session-lessons.md`](session-lessons.md) for the 2026-12-07 publication,
+  workflow-race, artifact and live-status lessons.

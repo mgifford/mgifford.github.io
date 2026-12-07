@@ -446,6 +446,7 @@ Changes to project descriptions should remain factual and traceable to the corre
 - [Discovery workflow design](docs/discovery/workflows.md).
 - [Baseline discovery audit](docs/discovery/baseline-audit.md).
 - [Discovery decisions and lessons](docs/discovery/decisions.md).
+- [Session lessons learned](docs/discovery/session-lessons.md).
 - [Deployment evidence](docs/discovery/deployment-evidence.md).
 - [MCP server directory](mcp/) and [machine-readable directory](.well-known/mcp-servers.json).
 - [GitHub Actions](.github/workflows/).
