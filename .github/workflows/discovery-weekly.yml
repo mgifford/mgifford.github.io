@@ -44,6 +44,9 @@ jobs:
       - name: Ingest all project.json declarations
         run: npm run project:ingest -- --all
 
+      - name: Audit MCP endpoints
+        run: npm run audit:mcp
+
       - name: Rebuild data, registry and catalogue with declared metadata
         run: |
           npm run build:data

@@ -70,8 +70,8 @@
     {
       "id": "mcp",
       "label": "MCP endpoint connectivity",
-      "status": "not-tested",
-      "evidence": "Only the existing OLN discovery document is published; no federated check has run."
+      "status": "pass",
+      "evidence": "2 endpoints checked: 2 pass, 0 warning, 0 unable to verify; 0 drifted from card."
     },
     {
       "id": "accessibility",

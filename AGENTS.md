@@ -41,6 +41,7 @@ The site has three goals:
   - scripts/audit-links.mjs (canonical, redirect and broken-link audit)
   - scripts/check-repo-changes.mjs (daily metadata change trigger)
   - scripts/ingest-project-metadata.mjs (bounded project.json ingestion)
+  - scripts/audit-mcp.mjs (read-only MCP endpoint audit)
   - scripts/stage-pages-artifact.mjs (public Pages artifact allowlist)
   - scripts/capture-pages-screenshots.mjs
 - Discovery design and metadata
@@ -71,6 +72,7 @@ The site has three goals:
   - data/generated/discovery/state.json
   - data/generated/discovery/links.json
   - data/generated/discovery/project-metadata.json
+  - data/generated/discovery/mcp.json
   - data/generated/discovery/repo-head.json
 - Automation
   - .github/workflows/pages.yml

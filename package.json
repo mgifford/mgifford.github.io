@@ -26,7 +26,8 @@
     "build:mcp": "node scripts/build-mcp-directory.mjs",
     "discovery:audit": "node scripts/audit-discovery.mjs",
     "audit:links": "node scripts/audit-links.mjs",
-    "project:ingest": "node scripts/ingest-project-metadata.mjs"
+    "project:ingest": "node scripts/ingest-project-metadata.mjs",
+    "audit:mcp": "node scripts/audit-mcp.mjs"
   },
   "engines": {
     "node": ">=22"
