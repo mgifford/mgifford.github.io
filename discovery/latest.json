@@ -5,7 +5,7 @@
   "summary": {
     "projects": 354,
     "withWebsite": 210,
-    "registeredSitemaps": 2,
+    "registeredSitemaps": 7,
     "descriptionWarnings": 11,
     "projectStatus": {
       "pass": 138,
@@ -16,8 +16,8 @@
       "unable-to-verify": 0
     },
     "checkStatus": {
-      "pass": 972,
-      "warning": 332,
+      "pass": 977,
+      "warning": 327,
       "fail": 24,
       "not-applicable": 288,
       "not-tested": 354,
@@ -53,7 +53,7 @@
       "id": "project_sitemaps",
       "label": "Verified project sitemaps",
       "status": "warning",
-      "evidence": "2 verified project sitemaps registered; 2 of 210 catalogue websites are covered."
+      "evidence": "7 verified project sitemaps registered; 7 of 210 catalogue websites are covered."
     },
     {
       "id": "project_metadata",
@@ -4901,8 +4901,8 @@
           "evidence": "https://mgifford.github.io/FerroEHR/"
         },
         "sitemap": {
-          "status": "warning",
-          "evidence": "No verified sitemap is registered."
+          "status": "pass",
+          "evidence": "Registered in data/discovery/sitemaps.yml."
         },
         "projectMetadata": {
           "status": "not-tested",
@@ -4913,9 +4913,7 @@
           "evidence": "cross-origin"
         }
       },
-      "recommendations": [
-        "Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml."
-      ]
+      "recommendations": []
     },
     {
       "repository": "mgifford/filescan",
@@ -5649,8 +5647,8 @@
           "evidence": "http://government.github.com/"
         },
         "sitemap": {
-          "status": "warning",
-          "evidence": "No verified sitemap is registered."
+          "status": "pass",
+          "evidence": "Registered in data/discovery/sitemaps.yml."
         },
         "projectMetadata": {
           "status": "not-tested",
@@ -5661,9 +5659,7 @@
           "evidence": "cross-origin"
         }
       },
-      "recommendations": [
-        "Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml."
-      ]
+      "recommendations": []
     },
     {
       "repository": "mgifford/govuk-accessibility-reports",
@@ -6438,8 +6434,8 @@
           "evidence": "https://mgifford.github.io/medicare_monthly_enrollment_dashboard/"
         },
         "sitemap": {
-          "status": "warning",
-          "evidence": "No verified sitemap is registered."
+          "status": "pass",
+          "evidence": "Registered in data/discovery/sitemaps.yml."
         },
         "projectMetadata": {
           "status": "not-tested",
@@ -6450,9 +6446,7 @@
           "evidence": "mismatch"
         }
       },
-      "recommendations": [
-        "Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml."
-      ]
+      "recommendations": []
     },
     {
       "repository": "mgifford/mena-policy-observatory",
@@ -9196,8 +9190,8 @@
           "evidence": "https://mgifford.github.io/sam_gov_md/"
         },
         "sitemap": {
-          "status": "warning",
-          "evidence": "No verified sitemap is registered."
+          "status": "pass",
+          "evidence": "Registered in data/discovery/sitemaps.yml."
         },
         "projectMetadata": {
           "status": "not-tested",
@@ -9208,9 +9202,7 @@
           "evidence": "missing"
         }
       },
-      "recommendations": [
-        "Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml."
-      ]
+      "recommendations": []
     },
     {
       "repository": "mgifford/section508-to-wcag2aa",
@@ -12072,8 +12064,8 @@
           "evidence": "https://mgifford.github.io/wolford-or-gifsack/"
         },
         "sitemap": {
-          "status": "warning",
-          "evidence": "No verified sitemap is registered."
+          "status": "pass",
+          "evidence": "Registered in data/discovery/sitemaps.yml."
         },
         "projectMetadata": {
           "status": "not-tested",
@@ -12084,9 +12076,7 @@
           "evidence": "missing"
         }
       },
-      "recommendations": [
-        "Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml."
-      ]
+      "recommendations": []
     },
     {
       "repository": "mgifford/wpds-ui-kit",
