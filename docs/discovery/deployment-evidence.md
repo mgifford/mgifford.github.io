@@ -95,8 +95,13 @@ new discovery. The weekly run checks every repository.
 
 The same run rebuilds `data/site-data.json` after ingestion, so declared titles,
 descriptions, themes, topics and websites reach the visible catalogue without a
-second-day delay. Atlas's card now shows the declared name, description,
-`Discovery` theme and `https://mgifford.github.io/` website.
+second-day delay.
+
+- Production verification: https://github.com/mgifford/mgifford.github.io/actions/runs/47768481492
+- Commit: `089d0a6`
+- Pages deployment: https://github.com/mgifford/mgifford.github.io/actions/runs/47768603499
+- Live homepage card: **Project Atlas**, declared description, **Discovery** theme and `https://mgifford.github.io/`
+- Live registry: `projectDeclared: 1`, five recorded conflicts
 
 ## Link and canonical audit evidence
 
