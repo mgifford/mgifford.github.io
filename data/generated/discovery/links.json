@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "cursor": 62,
+  "cursor": 82,
   "summary": {
     "checked": 210,
     "pass": 56,
@@ -2436,9 +2436,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://techfarhub.usds.gov/get-started/8a/"
+        },
+        {
+          "url": "https://techfarhub.usds.gov/pre-solicitation/agile-overview/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://techfarhub.usds.gov/pre-solicitation/agile-overview/"
+        },
+        {
+          "url": "https://techfarhub.usds.gov/pre-solicitation/the-agile-team/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://techfarhub.usds.gov/pre-solicitation/the-agile-team/"
+        },
+        {
+          "url": "https://techfarhub.usds.gov/pre-solicitation/planning-for-agile/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://techfarhub.usds.gov/pre-solicitation/planning-for-agile/"
+        },
+        {
+          "url": "https://techfarhub.usds.gov/pre-solicitation/market-research/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://techfarhub.usds.gov/pre-solicitation/market-research/"
+        },
+        {
+          "url": "https://techfarhub.usds.gov/pre-solicitation/requirements-development/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://techfarhub.usds.gov/pre-solicitation/requirements-development/"
+        },
+        {
+          "url": "https://techfarhub.usds.gov/solicitation/contract-design/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://techfarhub.usds.gov/solicitation/contract-design/"
+        },
+        {
+          "url": "https://techfarhub.usds.gov/solicitation/vehicles/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://techfarhub.usds.gov/solicitation/vehicles/"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T07:02:13.187Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -2480,9 +2522,15 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://handbook.floeproject.org/approaches/"
+        },
+        {
+          "url": "https://handbook.floeproject.org/techniques/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://handbook.floeproject.org/techniques/"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T07:02:13.187Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -2524,9 +2572,33 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/dot-gov-scans/social-media.html"
+        },
+        {
+          "url": "https://mgifford.github.io/dot-gov-scans/accessibility-statements.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/dot-gov-scans/accessibility-statements.html"
+        },
+        {
+          "url": "https://mgifford.github.io/dot-gov-scans/technology-scanning.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/dot-gov-scans/technology-scanning.html"
+        },
+        {
+          "url": "https://mgifford.github.io/dot-gov-scans/third-party-tools.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/dot-gov-scans/third-party-tools.html"
+        },
+        {
+          "url": "https://mgifford.github.io/dot-gov-scans/lighthouse-scanning.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/dot-gov-scans/lighthouse-scanning.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T07:02:13.187Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -2568,9 +2640,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/dpg-dpi-govstack-map/compare/"
+        },
+        {
+          "url": "https://mgifford.github.io/dpg-dpi-govstack-map/map/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/dpg-dpi-govstack-map/map/"
+        },
+        {
+          "url": "https://mgifford.github.io/dpg-dpi-govstack-map/graph/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/dpg-dpi-govstack-map/graph/"
+        },
+        {
+          "url": "https://mgifford.github.io/dpg-dpi-govstack-map/standards/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/dpg-dpi-govstack-map/standards/"
+        },
+        {
+          "url": "https://mgifford.github.io/dpg-dpi-govstack-map/about/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/dpg-dpi-govstack-map/about/"
+        },
+        {
+          "url": "https://mgifford.github.io/dpg-dpi-govstack-map/api/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/dpg-dpi-govstack-map/api/"
+        },
+        {
+          "url": "https://mgifford.github.io/dpg-dpi-govstack-map/projects/bebbo-parenting-app/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/dpg-dpi-govstack-map/projects/bebbo-parenting-app/"
+        },
+        {
+          "url": "https://mgifford.github.io/dpg-dpi-govstack-map/projects/chamilo/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/dpg-dpi-govstack-map/projects/chamilo/"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T07:02:13.187Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -2619,9 +2733,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://www.digitalpublicgoods.net/about-dpga"
+        },
+        {
+          "url": "https://www.digitalpublicgoods.net/community",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.digitalpublicgoods.net/community"
+        },
+        {
+          "url": "https://www.digitalpublicgoods.net/eligibility",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.digitalpublicgoods.net/eligibility"
+        },
+        {
+          "url": "https://www.digitalpublicgoods.net/digital-public-goods/submission-guide",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.digitalpublicgoods.net/digital-public-goods/submission-guide"
+        },
+        {
+          "url": "https://www.digitalpublicgoods.net/jobs",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.digitalpublicgoods.net/jobs"
+        },
+        {
+          "url": "https://www.digitalpublicgoods.net/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.digitalpublicgoods.net/"
+        },
+        {
+          "url": "https://www.digitalpublicgoods.net/governance",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.digitalpublicgoods.net/governance"
+        },
+        {
+          "url": "https://www.digitalpublicgoods.net/roadmap",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.digitalpublicgoods.net/roadmap"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T07:02:13.187Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -2676,9 +2832,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/drupal-core/DEFAULT-ADMIN-COLOR-REPORT-FOCUS-latest.html"
+        },
+        {
+          "url": "https://mgifford.github.io/drupal-core/DEFAULT-ADMIN-COLOR-REPORT-latest.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/drupal-core/DEFAULT-ADMIN-COLOR-REPORT-latest.html"
+        },
+        {
+          "url": "https://mgifford.github.io/drupal-core/DEFAULT-ADMIN-COLOR-MODE-GUIDE-latest.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/drupal-core/DEFAULT-ADMIN-COLOR-MODE-GUIDE-latest.html"
+        },
+        {
+          "url": "https://mgifford.github.io/drupal-core/CONTRAST-COLOR-CSS-INTEGRATION.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/drupal-core/CONTRAST-COLOR-CSS-INTEGRATION.html"
+        },
+        {
+          "url": "https://mgifford.github.io/drupal-core/KEYBOARD-REVIEW-latest.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/drupal-core/KEYBOARD-REVIEW-latest.html"
+        },
+        {
+          "url": "https://mgifford.github.io/drupal-core/KEYBOARD-REVIEW-latest.md",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/drupal-core/KEYBOARD-REVIEW-latest.md"
+        },
+        {
+          "url": "https://mgifford.github.io/drupal-core/keyboard-review-latest.json",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/drupal-core/keyboard-review-latest.json"
+        },
+        {
+          "url": "https://mgifford.github.io/drupal-core/pattern-report-latest.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/drupal-core/pattern-report-latest.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T07:02:13.187Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -2764,9 +2962,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/drupal-diff/report/20260604-080909/element-compare/bug-drafts-by-css.html"
+        },
+        {
+          "url": "https://mgifford.github.io/drupal-diff/report/20260604-080909/playwright-report/index.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/drupal-diff/report/20260604-080909/playwright-report/index.html"
+        },
+        {
+          "url": "https://mgifford.github.io/drupal-diff/report/20260604-080909/issue-3592061-summary.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/drupal-diff/report/20260604-080909/issue-3592061-summary.html"
+        },
+        {
+          "url": "https://mgifford.github.io/drupal-diff/report/20260604-080909/issue-3592061-summary.csv",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/drupal-diff/report/20260604-080909/issue-3592061-summary.csv"
+        },
+        {
+          "url": "https://mgifford.github.io/drupal-diff/report/20260604-065547/issue-3592061-summary.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/drupal-diff/report/20260604-065547/issue-3592061-summary.html"
+        },
+        {
+          "url": "https://mgifford.github.io/drupal-diff/report/20260528-092220/element-compare/element-compare-dashboard.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/drupal-diff/report/20260528-092220/element-compare/element-compare-dashboard.html"
+        },
+        {
+          "url": "https://mgifford.github.io/drupal-diff/report/20260528-081300/element-compare/element-compare-dashboard.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/drupal-diff/report/20260528-081300/element-compare/element-compare-dashboard.html"
+        },
+        {
+          "url": "https://mgifford.github.io/drupal-diff/report/20260527-211449/element-compare/element-compare-dashboard.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/drupal-diff/report/20260527-211449/element-compare/element-compare-dashboard.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T07:02:13.187Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -2808,9 +3048,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/Drupal-docs/content/docs/user/guide/en/prevent-status/html.html"
+        },
+        {
+          "url": "https://mgifford.github.io/Drupal-docs/content/docs/user/guide/en/security-cron-concept/html.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Drupal-docs/content/docs/user/guide/en/security-cron-concept/html.html"
+        },
+        {
+          "url": "https://mgifford.github.io/Drupal-docs/content/docs/user/guide/en/thoughts-learn-more/html.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Drupal-docs/content/docs/user/guide/en/thoughts-learn-more/html.html"
+        },
+        {
+          "url": "https://mgifford.github.io/Drupal-docs/content/docs/user/guide/en/install-run/html.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Drupal-docs/content/docs/user/guide/en/install-run/html.html"
+        },
+        {
+          "url": "https://mgifford.github.io/Drupal-docs/content/docs/user/guide/en/structure-content-type-delete/html.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Drupal-docs/content/docs/user/guide/en/structure-content-type-delete/html.html"
+        },
+        {
+          "url": "https://mgifford.github.io/Drupal-docs/AGENTS.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Drupal-docs/AGENTS.html"
+        },
+        {
+          "url": "https://mgifford.github.io/Drupal-docs/about/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Drupal-docs/about/"
+        },
+        {
+          "url": "https://mgifford.github.io/Drupal-docs/content/docs/7/organizing-content-with-taxonomies/add-a-field-to-a-taxonomy-term-drupal-7-and-later.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Drupal-docs/content/docs/7/organizing-content-with-taxonomies/add-a-field-to-a-taxonomy-term-drupal-7-and-later.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T07:02:13.187Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -2953,9 +3235,39 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/edu-scans/social-media.html"
+        },
+        {
+          "url": "https://mgifford.github.io/edu-scans/accessibility-statements.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/edu-scans/accessibility-statements.html"
+        },
+        {
+          "url": "https://mgifford.github.io/edu-scans/technology-scanning.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/edu-scans/technology-scanning.html"
+        },
+        {
+          "url": "https://mgifford.github.io/edu-scans/third-party-tools.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/edu-scans/third-party-tools.html"
+        },
+        {
+          "url": "https://mgifford.github.io/edu-scans/lighthouse-scanning.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/edu-scans/lighthouse-scanning.html"
+        },
+        {
+          "url": "https://mgifford.github.io/edu-scans/api.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/edu-scans/api.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T07:02:13.187Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -2997,9 +3309,27 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/EHRCON25-Barcelona/places/Els-4Gats.html"
+        },
+        {
+          "url": "https://mgifford.github.io/EHRCON25-Barcelona/places/La-Pepita.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/EHRCON25-Barcelona/places/La-Pepita.html"
+        },
+        {
+          "url": "https://mgifford.github.io/EHRCON25-Barcelona/LICENSE",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/EHRCON25-Barcelona/LICENSE"
+        },
+        {
+          "url": "https://mgifford.github.io/EHRCON25-Barcelona/CODE_OF_CONDUCT.md",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/EHRCON25-Barcelona/CODE_OF_CONDUCT.md"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T07:02:13.187Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -3041,9 +3371,39 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://elementary-jekyll.github.io/feed.xml"
+        },
+        {
+          "url": "https://elementary-jekyll.github.io/news/news-article",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://elementary-jekyll.github.io/news/news-article"
+        },
+        {
+          "url": "https://elementary-jekyll.github.io/post/sample-post",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://elementary-jekyll.github.io/post/sample-post"
+        },
+        {
+          "url": "https://elementary-jekyll.github.io/post/readability-post",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://elementary-jekyll.github.io/post/readability-post"
+        },
+        {
+          "url": "https://elementary-jekyll.github.io/post/video-post",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://elementary-jekyll.github.io/post/video-post"
+        },
+        {
+          "url": "https://elementary-jekyll.github.io/post/responsive-images",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://elementary-jekyll.github.io/post/responsive-images"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T07:02:13.187Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -3110,9 +3470,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/eu-plus-government-scans/social-media.html"
+        },
+        {
+          "url": "https://mgifford.github.io/eu-plus-government-scans/accessibility-statements.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/eu-plus-government-scans/accessibility-statements.html"
+        },
+        {
+          "url": "https://mgifford.github.io/eu-plus-government-scans/technology-scanning.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/eu-plus-government-scans/technology-scanning.html"
+        },
+        {
+          "url": "https://mgifford.github.io/eu-plus-government-scans/third-party-tools.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/eu-plus-government-scans/third-party-tools.html"
+        },
+        {
+          "url": "https://mgifford.github.io/eu-plus-government-scans/dependency-matrix.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/eu-plus-government-scans/dependency-matrix.html"
+        },
+        {
+          "url": "https://mgifford.github.io/eu-plus-government-scans/lighthouse-scanning.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/eu-plus-government-scans/lighthouse-scanning.html"
+        },
+        {
+          "url": "https://mgifford.github.io/eu-plus-government-scans/lighthouse-results.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/eu-plus-government-scans/lighthouse-results.html"
+        },
+        {
+          "url": "https://mgifford.github.io/eu-plus-government-scans/pace-report.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/eu-plus-government-scans/pace-report.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T07:02:13.187Z",
       "robots": {
         "noindex": false,
         "nofollow": false
