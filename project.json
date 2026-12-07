@@ -42,18 +42,11 @@
     "status": "unverified"
   },
   "accessibility": {
-    "statement": {
-      "url": "https://mgifford.github.io/ACCESSIBILITY.md",
-      "status": "unverified"
-    },
     "conformanceClaimed": false,
-    "notes": "Automated axe checks and manual review are documented in ACCESSIBILITY.md; no conformance claim is made."
+    "notes": "Contributor instructions live in the repository's local ACCESSIBILITY.md. That path is owned by the separate ACCESSIBILITY.md Pages project, so no public Atlas statement URL is claimed."
   },
   "sustainability": {
-    "statement": {
-      "url": "https://mgifford.github.io/SUSTAINABILITY.md",
-      "status": "unverified"
-    }
+    "notes": "Contributor instructions live in the repository's local SUSTAINABILITY.md. That path is owned by the separate SUSTAINABILITY.md Pages project, so no public Atlas statement URL is claimed."
   },
   "methodology": {
     "summary": "Generated from public GitHub metadata and deterministic local builds. Website, link and sitemap checks are bounded samples and never imply endorsement.",

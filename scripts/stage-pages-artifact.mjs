@@ -38,8 +38,6 @@ const PUBLIC_PATHS = [
   "robots.txt",
   "README.md",
   "AGENTS.md",
-  "ACCESSIBILITY.md",
-  "SUSTAINABILITY.md",
   "LICENSE"
 ];
 

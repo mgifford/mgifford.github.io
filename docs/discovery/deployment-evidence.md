@@ -111,9 +111,11 @@ missing from the central index. They are now registered in
 `data/discovery/sitemaps.yml`, and `sitemap.xml` contains Atlas plus 12 project
 sitemaps.
 
-See [`pages-estate-survey.md`](pages-estate-survey.md) for the full inventory,
-custom-domain findings and the unresolved `ACCESSIBILITY.md` /
-`SUSTAINABILITY.md` path collision.
+See [`pages-estate-survey.md`](pages-estate-survey.md) for the full inventory and
+custom-domain findings. The `ACCESSIBILITY.md` / `SUSTAINABILITY.md` collision is
+accepted: the child Pages projects own those URLs; the root Markdown files are local
+contributor instructions and are no longer included in the Pages artifact or claimed
+as public statement URLs.
 
 ## External accessibility screening evidence
 
