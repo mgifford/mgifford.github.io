@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "cursor": 12,
+  "cursor": 22,
   "scope": "Public https sites on mgifford.github.io only; axe-core WCAG 2.2 AA screening, not a conformance claim.",
   "summary": {
-    "checked": 12,
-    "pass": 6,
+    "checked": 22,
+    "pass": 9,
     "warning": 0,
-    "fail": 6,
-    "unableToVerify": 0
+    "fail": 12,
+    "unableToVerify": 1
   },
   "projects": {
     "mgifford/a11y-contracting": {
@@ -336,6 +336,259 @@
         "total": 0
       },
       "verifiedAt": "2026-12-07T07:47:25.352Z",
+      "httpStatus": 200
+    },
+    "mgifford/alt-text-scan": {
+      "repository": "mgifford/alt-text-scan",
+      "url": "https://mgifford.github.io/alt-text-scan/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "label-content-name-mismatch",
+            "impact": "serious",
+            "help": "Elements must have their visible text as part of their accessible name",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+            "nodes": 1
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-07T16:45:41.600Z",
+      "httpStatus": 200
+    },
+    "mgifford/apca-wcag2": {
+      "repository": "mgifford/apca-wcag2",
+      "url": "https://mgifford.github.io/apca-wcag2/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "select-name",
+            "impact": "critical",
+            "help": "Select element must have an accessible name",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=playwright",
+            "nodes": 4
+          },
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "nodes": 77
+          }
+        ],
+        "counts": {
+          "critical": 1,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 1,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 2
+      },
+      "verifiedAt": "2026-12-07T16:45:42.573Z",
+      "httpStatus": 200
+    },
+    "mgifford/arrm-checklist": {
+      "repository": "mgifford/arrm-checklist",
+      "url": "https://mgifford.github.io/arrm-checklist/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-07T16:45:43.152Z",
+      "httpStatus": 200
+    },
+    "mgifford/bellwether": {
+      "repository": "mgifford/bellwether",
+      "url": "https://mgifford.github.io/bellwether/",
+      "status": "unable-to-verify",
+      "summary": null,
+      "verifiedAt": "2026-12-07T16:45:43.222Z",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
+    },
+    "mgifford/blocknote-diff-lab": {
+      "repository": "mgifford/blocknote-diff-lab",
+      "url": "https://mgifford.github.io/blocknote-diff-lab/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "aria-input-field-name",
+            "impact": "serious",
+            "help": "ARIA input fields must have an accessible name",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-input-field-name?application=playwright",
+            "nodes": 2
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-07T16:45:45.903Z",
+      "httpStatus": 200
+    },
+    "mgifford/caart": {
+      "repository": "mgifford/caart",
+      "url": "https://mgifford.github.io/caart/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "link-in-text-block",
+            "impact": "serious",
+            "help": "Links must be distinguishable without relying on color",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=playwright",
+            "nodes": 3
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-07T16:45:46.449Z",
+      "httpStatus": 200
+    },
+    "mgifford/civicactions-a11ysite": {
+      "repository": "mgifford/civicactions-a11ysite",
+      "url": "https://mgifford.github.io/civicactions-a11ysite/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-07T16:45:47.043Z",
+      "httpStatus": 200
+    },
+    "mgifford/CKEditor5-A11yFirst": {
+      "repository": "mgifford/CKEditor5-A11yFirst",
+      "url": "https://mgifford.github.io/CKEditor5-A11yFirst/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "link-in-text-block",
+            "impact": "serious",
+            "help": "Links must be distinguishable without relying on color",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=playwright",
+            "nodes": 2
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-07T16:45:47.574Z",
+      "httpStatus": 200
+    },
+    "mgifford/codenames-game": {
+      "repository": "mgifford/codenames-game",
+      "url": "https://mgifford.github.io/codenames-game/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "nodes": 2
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-07T16:45:49.395Z",
+      "httpStatus": 200
+    },
+    "mgifford/Containers-Hamlet": {
+      "repository": "mgifford/Containers-Hamlet",
+      "url": "https://mgifford.github.io/Containers-Hamlet/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-07T16:45:50.907Z",
       "httpStatus": 200
     }
   }

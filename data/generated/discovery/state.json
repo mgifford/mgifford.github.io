@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "cursor": 203,
-  "totalProjects": 210,
+  "cursor": 14,
+  "totalProjects": 209,
   "summary": {
     "checked": 210,
     "verified": 25,
@@ -3196,12 +3196,12 @@
       "website": "https://build.washingtonpost.com",
       "sitemap": "https://build.washingtonpost.com/sitemap.xml",
       "status": "verified",
-      "httpStatus": 304,
+      "httpStatus": 200,
       "finalUrl": "https://build.washingtonpost.com/sitemap.xml",
       "urls": 70,
       "hash": "8a2789bc5611170a34ad27e53b104bd68f3cdbcb178368fadfb2c33c33adced9",
       "etag": "W/\"7f8f2fc1c5e486c17784d24784cfa430\"",
-      "lastModified": null,
+      "lastModified": "Tue, 30 Dec 2025 20:39:28 GMT",
       "verifiedAt": "2026-12-05T18:44:02.059Z",
       "reason": null,
       "lastValid": {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "cursor": 122,
+  "cursor": 142,
   "summary": {
     "checked": 210,
     "pass": 57,
@@ -5512,9 +5512,21 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://open.gsa.gov/api/"
+        },
+        {
+          "url": "https://open.gsa.gov/code",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://open.gsa.gov/code/"
+        },
+        {
+          "url": "https://open.gsa.gov/contact",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://open.gsa.gov/contact/"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T16:45:34.902Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -5594,9 +5606,27 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/alt-text-scan/"
+        },
+        {
+          "url": "https://mgifford.github.io/open-scans/index.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/open-scans/index.html"
+        },
+        {
+          "url": "https://mgifford.github.io/open-scans/reports.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/open-scans/reports.html"
+        },
+        {
+          "url": "https://mgifford.github.io/open-scans/trends.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/open-scans/trends.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T16:45:34.902Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -5752,9 +5782,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/openacr-release-evidence/drupal-core-10.6.21/summary.json"
+        },
+        {
+          "url": "https://mgifford.github.io/openacr-release-evidence/drupal-core-10.6.21/openacr.yaml",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/openacr-release-evidence/drupal-core-10.6.21/openacr.yaml"
+        },
+        {
+          "url": "https://mgifford.github.io/openacr-release-evidence/drupal-core-10.6.21/openacr-validation.json",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/openacr-release-evidence/drupal-core-10.6.21/openacr-validation.json"
+        },
+        {
+          "url": "https://mgifford.github.io/openacr-release-evidence/drupal-core-10.6.21/acr.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/openacr-release-evidence/drupal-core-10.6.21/acr.html"
+        },
+        {
+          "url": "https://mgifford.github.io/openacr-release-evidence/drupal-core-11.4.12/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/openacr-release-evidence/drupal-core-11.4.12/"
+        },
+        {
+          "url": "https://mgifford.github.io/openacr-release-evidence/drupal-core-11.4.12/evidence.json",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/openacr-release-evidence/drupal-core-11.4.12/evidence.json"
+        },
+        {
+          "url": "https://mgifford.github.io/openacr-release-evidence/drupal-core-11.4.12/summary.json",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/openacr-release-evidence/drupal-core-11.4.12/summary.json"
+        },
+        {
+          "url": "https://mgifford.github.io/openacr-release-evidence/drupal-core-11.4.12/openacr.yaml",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/openacr-release-evidence/drupal-core-11.4.12/openacr.yaml"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T16:45:34.902Z",
       "robots": {
         "noindex": true,
         "nofollow": false
@@ -5828,9 +5900,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://opendesign.guide/2-the-designers-role"
+        },
+        {
+          "url": "https://opendesign.guide/3-getting-started",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://opendesign.guide/3-getting-started"
+        },
+        {
+          "url": "https://opendesign.guide/4-collaborative-workflows",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://opendesign.guide/4-collaborative-workflows"
+        },
+        {
+          "url": "https://opendesign.guide/5-design-process",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://opendesign.guide/5-design-process"
+        },
+        {
+          "url": "https://opendesign.guide/6-design-tools",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://opendesign.guide/6-design-tools"
+        },
+        {
+          "url": "https://opendesign.guide/7-design-for-collaboration",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://opendesign.guide/7-design-for-collaboration"
+        },
+        {
+          "url": "https://opendesign.guide/8-improving-ux",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://opendesign.guide/8-improving-ux"
+        },
+        {
+          "url": "https://opendesign.guide/9-build-your-presence",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://opendesign.guide/9-build-your-presence"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T16:45:34.902Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -5878,9 +5992,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://openlayers.org/doc/faq.html"
+        },
+        {
+          "url": "https://openlayers.org/doc/tutorials/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://openlayers.org/doc/tutorials/"
+        },
+        {
+          "url": "https://openlayers.org/workshop/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://openlayers.org/workshop/"
+        },
+        {
+          "url": "https://openlayers.org/en/latest/examples/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://openlayers.org/en/latest/examples/"
+        },
+        {
+          "url": "https://openlayers.org/en/latest/apidoc/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://openlayers.org/en/latest/apidoc/"
+        },
+        {
+          "url": "https://openlayers.org/en/v9.2.4/apidoc/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://openlayers.org/en/v9.2.4/apidoc/"
+        },
+        {
+          "url": "https://openlayers.org/en/v8.2.0/apidoc/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://openlayers.org/en/v8.2.0/apidoc/"
+        },
+        {
+          "url": "https://openlayers.org/en/v7.5.2/apidoc/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://openlayers.org/en/v7.5.2/apidoc/"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T16:45:34.902Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -6078,9 +6234,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/ParaCharts/githubPagesShowcase.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ParaCharts/exampleGallery.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ParaCharts/exampleGallery.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ParaCharts/chartTypes.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ParaCharts/chartTypes.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ParaCharts/controlPanel.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ParaCharts/controlPanel.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ParaCharts/shortcutsAndCommands.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ParaCharts/shortcutsAndCommands.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ParaCharts/accessibility.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ParaCharts/accessibility.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ParaCharts/customElements.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ParaCharts/customElements.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ParaCharts/manifest.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ParaCharts/manifest.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T16:45:34.902Z",
       "robots": {
         "noindex": false,
         "nofollow": false

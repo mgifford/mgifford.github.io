@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "scope": "Declared catalogue websites; 2xx means reachable at check time, not a content or accessibility claim.",
   "summary": {
-    "checked": 210,
-    "live": 185,
-    "missing": 8,
-    "unavailable": 3,
+    "checked": 209,
+    "live": 184,
+    "missing": 7,
+    "unavailable": 4,
     "unverified": 14
   },
   "projects": {
@@ -723,8 +723,8 @@
     "mgifford/html5demos": {
       "repository": "mgifford/html5demos",
       "url": "http://html5demos.com",
-      "status": "live",
-      "httpStatus": 200,
+      "status": "unavailable",
+      "httpStatus": 403,
       "finalUrl": "https://bestvpn.org/html5demos/"
     },
     "mgifford/inclusive-design-personas": {
@@ -1421,14 +1421,7 @@
       "url": "https://web.dev",
       "status": "live",
       "httpStatus": 200,
-      "finalUrl": "https://web.dev/?hl=he"
-    },
-    "mgifford/weekly-dispatch": {
-      "repository": "mgifford/weekly-dispatch",
-      "url": "https://mgifford.github.io/weekly-dispatch/",
-      "status": "missing",
-      "httpStatus": 404,
-      "finalUrl": "https://mgifford.github.io/weekly-dispatch/"
+      "finalUrl": "https://web.dev/"
     },
     "mgifford/whisper-slides": {
       "repository": "mgifford/whisper-slides",

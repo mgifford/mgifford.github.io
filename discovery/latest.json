@@ -1,27 +1,27 @@
 {
   "schemaVersion": "0.1.0",
-  "sourceSnapshotAt": "2026-12-07T07:46:56.344Z",
+  "sourceSnapshotAt": "2026-12-07T16:44:41.345Z",
   "methodology": "Local, deterministic checks over the curated repository snapshot, projects.json and the explicit sitemap registry. No external URL, MCP or accessibility audit is claimed.",
   "summary": {
     "projects": 354,
-    "withWebsite": 210,
+    "withWebsite": 209,
     "registeredSitemaps": 7,
     "descriptionWarnings": 11,
     "projectStatus": {
       "pass": 138,
-      "warning": 189,
-      "fail": 27,
+      "warning": 182,
+      "fail": 34,
       "not-applicable": 0,
       "not-tested": 0,
       "unable-to-verify": 0
     },
     "checkStatus": {
-      "pass": 1162,
-      "warning": 341,
-      "fail": 35,
-      "not-applicable": 288,
+      "pass": 1163,
+      "warning": 340,
+      "fail": 41,
+      "not-applicable": 290,
       "not-tested": 354,
-      "unable-to-verify": 22
+      "unable-to-verify": 23
     }
   },
   "siteChecks": [
@@ -53,7 +53,7 @@
       "id": "project_sitemaps",
       "label": "Verified project sitemaps",
       "status": "warning",
-      "evidence": "7 verified project sitemaps registered; 7 of 210 catalogue websites are covered."
+      "evidence": "7 verified project sitemaps registered; 7 of 209 catalogue websites are covered."
     },
     {
       "id": "project_metadata",
@@ -65,7 +65,7 @@
       "id": "catalogue_websites",
       "label": "Declared catalogue websites return a live response",
       "status": "fail",
-      "evidence": "210 checked: 185 live, 8 missing, 3 unavailable, 14 unverified."
+      "evidence": "209 checked: 184 live, 7 missing, 4 unavailable, 14 unverified."
     },
     {
       "id": "external_urls",
@@ -76,14 +76,14 @@
     {
       "id": "mcp",
       "label": "MCP endpoint connectivity",
-      "status": "pass",
-      "evidence": "2 endpoints checked: 2 pass, 0 warning, 0 unable to verify; 0 drifted from card."
+      "status": "warning",
+      "evidence": "2 endpoints checked: 1 pass, 1 warning, 0 unable to verify; 1 drifted from card."
     },
     {
       "id": "accessibility",
       "label": "Accessibility of linked project sites",
       "status": "fail",
-      "evidence": "12 Atlas-host sites screened with axe WCAG 2.2 AA: 6 pass, 0 warning, 6 fail, 0 unable. Screening only; manual testing is still required."
+      "evidence": "22 Atlas-host sites screened with axe WCAG 2.2 AA: 9 pass, 0 warning, 12 fail, 1 unable. Screening only; manual testing is still required."
     }
   ],
   "projects": [
@@ -1893,7 +1893,7 @@
       "url": "https://github.com/mgifford/alt-text-scan",
       "id": "https://mgifford.github.io/projects.json#repo-1184299048",
       "website": "https://mgifford.github.io/alt-text-scan/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -1919,6 +1919,10 @@
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
         },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "1 axe rules reported; manual testing is still required."
+        },
         "homepageLinks": {
           "status": "warning",
           "evidence": "missing"
@@ -1933,7 +1937,7 @@
       "url": "https://github.com/mgifford/apca-wcag2",
       "id": "https://mgifford.github.io/projects.json#repo-1030399530",
       "website": "https://mgifford.github.io/apca-wcag2/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -1958,6 +1962,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "2 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "pass",
@@ -1998,6 +2006,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
@@ -2408,6 +2420,10 @@
           "status": "fail",
           "evidence": "Declared website returned 404."
         },
+        "externalAccessibility": {
+          "status": "unable-to-verify",
+          "evidence": "HTTP 404"
+        },
         "homepageLinks": {
           "status": "fail",
           "evidence": "homepage missing"
@@ -2422,7 +2438,7 @@
       "url": "https://github.com/mgifford/blocknote-diff-lab",
       "id": "https://mgifford.github.io/projects.json#repo-1469096400",
       "website": "https://mgifford.github.io/blocknote-diff-lab/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -2448,6 +2464,10 @@
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
         },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "1 axe rules reported; manual testing is still required."
+        },
         "homepageLinks": {
           "status": "warning",
           "evidence": "missing"
@@ -2462,7 +2482,7 @@
       "url": "https://github.com/mgifford/caart",
       "id": "https://mgifford.github.io/projects.json#repo-1025050923",
       "website": "https://mgifford.github.io/caart/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -2487,6 +2507,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "1 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "pass",
@@ -2623,6 +2647,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
@@ -2790,7 +2818,7 @@
       "url": "https://github.com/mgifford/CKEditor5-A11yFirst",
       "id": "https://mgifford.github.io/projects.json#repo-1171921412",
       "website": "https://mgifford.github.io/CKEditor5-A11yFirst/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -2816,6 +2844,10 @@
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
         },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "1 axe rules reported; manual testing is still required."
+        },
         "homepageLinks": {
           "status": "warning",
           "evidence": "missing"
@@ -2830,7 +2862,7 @@
       "url": "https://github.com/mgifford/codenames-game",
       "id": "https://mgifford.github.io/projects.json#repo-1228318383",
       "website": "https://mgifford.github.io/codenames-game/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -2855,6 +2887,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "1 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
@@ -2935,6 +2971,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
@@ -6348,7 +6388,7 @@
       "url": "https://github.com/mgifford/html5demos",
       "id": "https://mgifford.github.io/projects.json#repo-1968823",
       "website": "http://html5demos.com",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -6371,8 +6411,8 @@
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
         },
         "websiteReachability": {
-          "status": "pass",
-          "evidence": "Declared website returned a 2xx response at the last check."
+          "status": "fail",
+          "evidence": "Declared website returned 403."
         },
         "homepageLinks": {
           "status": "unable-to-verify",
@@ -12650,7 +12690,7 @@
       "repository": "mgifford/weekly-dispatch",
       "url": "https://github.com/mgifford/weekly-dispatch",
       "id": "https://mgifford.github.io/projects.json#repo-1478327079",
-      "website": "https://mgifford.github.io/weekly-dispatch/",
+      "website": null,
       "overall": "fail",
       "checks": {
         "source": {
@@ -12662,20 +12702,16 @@
           "evidence": "Catalogue description is present."
         },
         "website": {
-          "status": "pass",
-          "evidence": "https://mgifford.github.io/weekly-dispatch/"
+          "status": "not-applicable",
+          "evidence": "No published website declared."
         },
         "sitemap": {
-          "status": "warning",
-          "evidence": "No verified sitemap is registered."
+          "status": "not-applicable",
+          "evidence": "No website, so no sitemap is expected."
         },
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
-        },
-        "websiteReachability": {
-          "status": "fail",
-          "evidence": "Declared website returned 404."
         },
         "homepageLinks": {
           "status": "fail",
@@ -12683,7 +12719,7 @@
         }
       },
       "recommendations": [
-        "Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml."
+        "If this project has a public website, declare it and add it to the catalogue; otherwise no action is required."
       ]
     },
     {

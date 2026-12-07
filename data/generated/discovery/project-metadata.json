@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "cursor": 76,
+  "cursor": 95,
   "summary": {
     "valid": 1,
     "invalid": 0,
@@ -951,8 +951,8 @@
     "mgifford/mgifford.github.io": {
       "status": "valid",
       "url": "https://raw.githubusercontent.com/mgifford/mgifford.github.io/master/project.json",
-      "etag": "W/\"8ed567aed571812c5d6551607766e2fac86eef3de693238a71c08b7ddce0e330\"",
-      "hash": "f9b253d740144fe44c391d3a56b01d0b4bff0fbda2a52b7cb3575b194dbd4c24",
+      "etag": "W/\"f31d19faa7609479ab3828399fa646f059fc3f3b1c1670192f279e972ed58c07\"",
+      "hash": "32f2096d083555390d56aa06a7e464c79378016d1025f0e708ec2e0f42262ce7",
       "data": {
         "schemaVersion": "0.1.0",
         "id": "https://mgifford.github.io/projects.json#repo-21006958",
@@ -1012,18 +1012,11 @@
           "status": "unverified"
         },
         "accessibility": {
-          "statement": {
-            "url": "https://mgifford.github.io/ACCESSIBILITY.md",
-            "status": "unverified"
-          },
           "conformanceClaimed": false,
-          "notes": "Automated axe checks and manual review are documented in ACCESSIBILITY.md; no conformance claim is made."
+          "notes": "Contributor instructions live in the repository's local ACCESSIBILITY.md. That path is owned by the separate ACCESSIBILITY.md Pages project, so no public Atlas statement URL is claimed."
         },
         "sustainability": {
-          "statement": {
-            "url": "https://mgifford.github.io/SUSTAINABILITY.md",
-            "status": "unverified"
-          }
+          "notes": "Contributor instructions live in the repository's local SUSTAINABILITY.md. That path is owned by the separate SUSTAINABILITY.md Pages project, so no public Atlas statement URL is claimed."
         },
         "methodology": {
           "summary": "Generated from public GitHub metadata and deterministic local builds. Website, link and sitemap checks are bounded samples and never imply endorsement.",
@@ -1039,7 +1032,7 @@
           "verifiedAt": "2026-12-05T21:00:00Z"
         }
       },
-      "verifiedAt": "2026-12-05T20:08:39.351Z"
+      "verifiedAt": "2026-12-07T16:45:00.598Z"
     },
     "mgifford/minima": {
       "status": "missing",

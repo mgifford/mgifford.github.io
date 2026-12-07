@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "summary": {
     "checked": 2,
-    "pass": 2,
-    "warning": 0,
+    "pass": 1,
+    "warning": 1,
     "fail": 0,
-    "drifted": 0
+    "drifted": 1
   },
   "servers": {
     "OLN": {
       "name": "OLN",
       "cardUrl": "https://mgifford.github.io/.well-known/mcp.json",
       "endpoint": "https://oln-mcp.mike-gifford.workers.dev/mcp",
-      "status": "pass",
+      "status": "warning",
       "card": {
         "name": "oln",
         "version": "0.7.0",
@@ -42,6 +42,7 @@
         "tools": [
           "find_paths",
           "find_shared_sources",
+          "get_claim_evidence",
           "get_graph_metrics",
           "get_manifest",
           "get_neighbors",
@@ -51,11 +52,15 @@
           "list_sources",
           "list_topics",
           "recent_changes",
+          "search_claims",
           "search_records"
         ]
       },
-      "drift": [],
-      "verifiedAt": "2026-12-07T07:12:07.695Z"
+      "drift": [
+        "tool not in card: get_claim_evidence",
+        "tool not in card: search_claims"
+      ],
+      "verifiedAt": "2026-12-07T16:45:51.079Z"
     },
     "OCC Knowledge": {
       "name": "OCC Knowledge",
