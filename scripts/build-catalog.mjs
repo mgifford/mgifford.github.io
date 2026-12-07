@@ -72,7 +72,6 @@ export function selectCatalogueRepos(data) {
 
 function renderFlags(repo) {
   const flags = [];
-  if (repo.featured) flags.push("Featured");
   if (repo.archived) flags.push("Archived");
   if (repo.fork) flags.push("Fork");
   if (repo.readme?.needsAttention) flags.push("README needs update");
@@ -131,18 +130,17 @@ export function renderCatalogue(data) {
 
 export function renderStats(data) {
   const total = data?.summary?.total || data?.repos?.length || 0;
-  const featured = data?.summary?.featured || 0;
+  const archived = data?.summary?.archived || 0;
   const themes = (data?.themes || []).length;
   return `<article class="story__card"><strong>${escapeHtml(total)}</strong><span>Repositories tracked</span></article>
-<article class="story__card"><strong>${escapeHtml(featured)}</strong><span>Featured projects</span></article>
+<article class="story__card"><strong>${escapeHtml(archived)}</strong><span>Archived projects</span></article>
 <article class="story__card"><strong>${escapeHtml(themes)}</strong><span>Curated themes</span></article>`;
 }
 
 export function renderSummaryLine(data, catalogue) {
   const total = data?.summary?.total || data?.repos?.length || 0;
   const archived = data?.summary?.archived || 0;
-  const featured = data?.summary?.featured || 0;
-  return `<p>${escapeHtml(catalogue.text)} ${escapeHtml(total)} public repositories in the catalogue · ${escapeHtml(featured)} featured · ${escapeHtml(archived)} archived.</p>`;
+  return `<p>${escapeHtml(catalogue.text)} ${escapeHtml(total)} public repositories in the catalogue · ${escapeHtml(archived)} archived.</p>`;
 }
 
 export function renderFreshness(data) {

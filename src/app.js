@@ -38,7 +38,6 @@ function readJsonStorage(key, fallback) {
 
 const els = {
   storyStats: document.querySelector("#story-stats"),
-  featuredRow: document.querySelector("#featured-row"),
   freshness: document.querySelector("#freshness"),
   ownerAccess: document.querySelector("#owner-access"),
   ownerConnect: document.querySelector("#owner-connect"),
@@ -218,7 +217,7 @@ function applyPublicScope(sortedRepos) {
 
 function renderStoryStats() {
   const total = state.data.summary?.total || state.data.repos.length;
-  const featured = state.data.summary?.featured || 0;
+  const archived = state.data.summary?.archived || 0;
   const themes = (state.data.themes || []).length;
 
   els.storyStats.innerHTML = `
@@ -227,8 +226,8 @@ function renderStoryStats() {
       <span>Repositories tracked</span>
     </article>
     <article class="story__card">
-      <strong>${escapeHtml(featured)}</strong>
-      <span>Featured projects</span>
+      <strong>${escapeHtml(archived)}</strong>
+      <span>Archived projects</span>
     </article>
     <article class="story__card">
       <strong>${escapeHtml(themes)}</strong>
@@ -240,70 +239,9 @@ function renderStoryStats() {
 function renderSummary(visibleCount, totalFiltered) {
   const total = state.data.repos.length;
   const archived = state.data.repos.filter((repo) => repo.archived).length;
-  const featured = state.data.repos.filter((repo) => repo.featured).length;
   const scopeText = !isOwnerMode() && state.filters.publicScope === "curated" ? " · curated view" : "";
 
-  els.summary.textContent = `${visibleCount} shown of ${totalFiltered} filtered · ${total} total repos · ${featured} featured · ${archived} archived${scopeText}`;
-}
-
-function shortImpactText(repo) {
-  const source =
-    repo.featuredNarrative ||
-    repo.highlight ||
-    repo.cardSummary ||
-    repo.summary ||
-    repo.description ||
-    "No impact statement available yet.";
-  const compact = source.replace(/\s+/g, " ").trim();
-  if (compact.length <= 120) return compact;
-  return `${compact.slice(0, 117).trimEnd()}...`;
-}
-
-function topNarrativeRepos() {
-  const repos = state.data.repos || [];
-  const featured = repos
-    .filter((repo) => repo.featured && !repo.archived)
-    .sort((a, b) => {
-      const rankDelta = manualRankValue(a) - manualRankValue(b);
-      if (rankDelta !== 0) return rankDelta;
-      return (b.stars || 0) - (a.stars || 0);
-    });
-
-  const chosen = [...featured.slice(0, 3)];
-  if (chosen.length < 3) {
-    const selected = new Set(chosen.map((repo) => repo.name));
-    const fallback = repos
-      .filter((repo) => !repo.archived && !selected.has(repo.name))
-      .sort((a, b) => (b.stars || 0) - (a.stars || 0))
-      .slice(0, 3 - chosen.length);
-
-    chosen.push(...fallback);
-  }
-
-  return chosen;
-}
-
-function renderFeaturedNarrativeRow() {
-  const top = topNarrativeRepos();
-
-  if (!top.length) {
-    els.featuredRow.hidden = true;
-    els.featuredRow.innerHTML = "";
-    return;
-  }
-
-  els.featuredRow.hidden = false;
-  els.featuredRow.innerHTML = top
-    .map(
-      (repo) => `
-        <article class="featured-row__item">
-          <p class="featured-row__label">Featured</p>
-          <h2 class="featured-row__title"><a href="${escapeAttribute(repo.url)}" target="_blank" rel="noreferrer noopener">${escapeHtml(repo.cardTitle || repo.name)}</a></h2>
-          <p class="featured-row__impact">${escapeHtml(shortImpactText(repo))}</p>
-        </article>
-      `
-    )
-    .join("");
+  els.summary.textContent = `${visibleCount} shown of ${totalFiltered} filtered · ${total} total repos · ${archived} archived${scopeText}`;
 }
 
 function formatTimestamp(value) {
@@ -363,7 +301,6 @@ function renderRepos() {
       card.classList.add("card--has-action");
       badge.push("⚡ Needs attention");
     }
-    if (repo.featured) badge.push("Featured");
     if (repo.archived) badge.push("Archived");
     if (repo.readme?.needsAttention) badge.push("README needs update");
     if (repo.readme?.hasAiDisclosure) badge.push("AI Disclosure");
@@ -783,7 +720,6 @@ async function init() {
   els.themeFilter.value = state.filters.theme;
   els.archivedMode.value = state.filters.archivedMode;
   renderStoryStats();
-  renderFeaturedNarrativeRow();
   renderFreshnessFooter();
 
   const bind = (el, event, fn) => {

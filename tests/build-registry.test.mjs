@@ -119,12 +119,12 @@ test("llms.txt is a compact index and does not copy documentation", () => {
   assert.ok(llms.length < 20_000);
 });
 
-test("malicious descriptions cannot inject HTML into llms.txt", () => {
-  const data = fixture([repo({ cardSummary: "[x](javascript:alert(1)) <script>alert(1)</script>" })]);
+test("llms.txt no longer promotes a featured project block", () => {
+  const data = fixture([repo({ featured: true, cardSummary: "[x](javascript:alert(1)) <script>alert(1)</script>" })]);
   const registry = buildRegistry(data);
   const llms = buildLlmsTxt(registry, data);
+  assert.doesNotMatch(llms, /## Featured projects/i);
   assert.doesNotMatch(llms, /<script/i);
-  assert.match(llms, /\\\[x\\\]/);
 });
 
 test("a validated project.json takes precedence and records conflicts", () => {

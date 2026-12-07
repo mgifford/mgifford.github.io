@@ -147,29 +147,27 @@ export function filterRepos(repos, filters) {
 }
 
 /**
- * Applies the public curated scope cap and optional featured-first ordering.
+ * Applies the public curated scope cap.
  *
- * When the sort is the default "stars" sort, featured repos are pinned to the
- * top so they remain prominent. For any other user-selected sort the order is
- * left untouched so the sort is fully respected.
+ * Featured repos are not pinned or labelled, but they remain in the curated
+ * set even when the cap would otherwise cut them. Every project keeps its
+ * position in the selected sort.
  *
  * @param {object[]} sortedRepos
- * @param {{ ownerMode?: boolean, publicScope?: string, sortBy?: string, curatedMax?: number }} [opts]
+ * @param {{ ownerMode?: boolean, publicScope?: string, curatedMax?: number }} [opts]
  * @returns {object[]}
  */
 export function applyPublicScope(sortedRepos, opts = {}) {
-  const { ownerMode = false, publicScope = "curated", sortBy = "stars", curatedMax = 60 } = opts;
+  const { ownerMode = false, publicScope = "curated", curatedMax = 60 } = opts;
 
   if (ownerMode || publicScope === "all") {
     return sortedRepos;
   }
 
-  if (sortBy === "stars" || sortBy === "created") {
-    const featured = sortedRepos.filter((repo) => repo.featured);
-    const featuredSet = new Set(featured.map((repo) => repo.name));
-    const nonFeatured = sortedRepos.filter((repo) => !featuredSet.has(repo.name));
-    return [...featured, ...nonFeatured].slice(0, curatedMax);
-  }
-
-  return sortedRepos.slice(0, curatedMax);
+  const cap = Math.max(0, curatedMax);
+  const featured = sortedRepos.filter((repo) => repo.featured);
+  const others = sortedRepos.filter((repo) => !repo.featured);
+  const selected = [...featured.slice(0, cap), ...others.slice(0, Math.max(0, cap - Math.min(featured.length, cap)))];
+  const selectedSet = new Set(selected);
+  return sortedRepos.filter((repo) => selectedSet.has(repo));
 }

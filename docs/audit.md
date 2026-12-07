@@ -29,7 +29,7 @@ GitHub Pages (static)
 | Area | File | Notes |
 |---|---|---|
 | Catalogue UI | `index.html`, `src/app.js`, `src/filters.mjs`, `src/styles.css` | Client-rendered cards; no project content in the initial HTML |
-| Curation | `data/curation.yml` | Featured projects, themes, titles, summaries, ordering |
+| Curation | `data/curation.yml` | Themes, titles, summaries, manual ordering, visibility |
 | Repository sync | `scripts/sync-repos.mjs` | REST `/users/:owner/repos`, README fetch, AGENTS.md probe, GraphQL pinned repos |
 | Merged data | `scripts/build-site-data.mjs` | Curation + screenshots + repo metadata → `data/site-data.json` |
 | Screenshots | `scripts/capture-pages-screenshots.mjs` | Playwright capture, bounded by `MAX_SCREENSHOTS` |
