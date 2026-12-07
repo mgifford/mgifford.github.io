@@ -71,6 +71,9 @@ Current and planned checks for this repository:
 - Duplicate-id, heading, landmark, and table caption/scope checks in page tests
 - Contrast review for new visual styles
 - Link validation through scheduled workflows
+- A bounded axe-core WCAG 2.2 AA screening of project sites hosted on
+  `mgifford.github.io` (10 sites daily, 50 weekly). Results are published as a
+  screening signal, not a conformance claim, and do not replace manual testing
 - Periodic screen reader spot checks for key flows
 
 Recommended manual test pass before merge for UI changes:
@@ -122,4 +125,4 @@ Planned improvements:
 - Improve screenshot and image text alternatives over time
 - Add a periodic screen-reader pass over the activity filters and project timelines
 
-Last updated: 2026-11-23
+Last updated: 2026-12-07
