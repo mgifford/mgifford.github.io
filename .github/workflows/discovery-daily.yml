@@ -38,6 +38,9 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Install Playwright browser
+        run: npx playwright install --with-deps chromium
+
       - name: Check repository metadata
         id: repo_changes
         env:
@@ -81,6 +84,9 @@ jobs:
           else
             npm run audit:links
           fi
+
+      - name: Audit Atlas-host site accessibility
+        run: npm run audit:a11y
 
       - name: Audit MCP endpoints
         run: npm run audit:mcp

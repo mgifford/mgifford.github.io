@@ -40,7 +40,7 @@ function hasDescription(repo) {
   return text.length >= 40 && !/^No summary available yet\.?$/i.test(text);
 }
 
-function projectChecks(repo, { owner, registeredProjects, registryIds, linkRecord = null }) {
+function projectChecks(repo, { owner, registeredProjects, registryIds, linkRecord = null, a11yRecord = null }) {
   const website = liveUrlFor(repo, owner);
   const stableId = registryIds.has(repo.id);
   const registered = registeredProjects.has(repo.fullName);
@@ -69,6 +69,14 @@ function projectChecks(repo, { owner, registeredProjects, registryIds, linkRecor
       status: "not-tested",
       evidence: "project.json ingestion is not implemented yet; only the validator exists."
     },
+    ...(a11yRecord
+      ? {
+          externalAccessibility: {
+            status: a11yRecord.status || "not-tested",
+            evidence: a11yRecord.reason || `${a11yRecord.summary?.total || 0} axe rules reported; manual testing is still required.`
+          }
+        }
+      : {}),
     ...(linkRecord
       ? {
           homepageLinks: {
@@ -116,7 +124,7 @@ function countStatuses(checks) {
   return counts;
 }
 
-export function buildDiscoveryReport(data, registry, sitemapConfig, { catalogueCards = 0, linkState = null, mcpState = null } = {}) {
+export function buildDiscoveryReport(data, registry, sitemapConfig, { catalogueCards = 0, linkState = null, mcpState = null, a11yState = null } = {}) {
   const owner = data.owner || "mgifford";
   const registeredProjects = new Set(
     (sitemapConfig?.projects || []).filter((entry) => entry.status === "verified").map((entry) => entry.project)
@@ -131,7 +139,8 @@ export function buildDiscoveryReport(data, registry, sitemapConfig, { catalogueC
         owner,
         registeredProjects,
         registryIds,
-        linkRecord: linkState?.projects?.[repo.fullName] || null
+        linkRecord: linkState?.projects?.[repo.fullName] || null,
+        a11yRecord: a11yState?.projects?.[repo.fullName] || null
       });
       return {
         repository: repo.fullName,
@@ -218,8 +227,16 @@ export function buildDiscoveryReport(data, registry, sitemapConfig, { catalogueC
     {
       id: "accessibility",
       label: "Accessibility of linked project sites",
-      status: "not-tested",
-      evidence: "Automated Atlas page checks are not a conformance claim for external sites."
+      status: !a11yState
+        ? "not-tested"
+        : (a11yState.summary?.fail || 0) > 0
+          ? "fail"
+          : (a11yState.summary?.warning || 0) > 0 || (a11yState.summary?.unableToVerify || 0) > 0
+            ? "warning"
+            : "pass",
+      evidence: a11yState
+        ? `${a11yState.summary?.checked || 0} Atlas-host sites screened with axe WCAG 2.2 AA: ${a11yState.summary?.pass || 0} pass, ${a11yState.summary?.warning || 0} warning, ${a11yState.summary?.fail || 0} fail, ${a11yState.summary?.unableToVerify || 0} unable. Screening only; manual testing is still required.`
+        : "Automated Atlas page checks are not a conformance claim for external sites."
     }
   ];
 
@@ -356,10 +373,13 @@ export async function buildDiscoveryReportFiles() {
   const mcpState = existsSync("data/generated/discovery/mcp.json")
     ? JSON.parse(await readFile("data/generated/discovery/mcp.json", "utf8"))
     : null;
+  const a11yState = existsSync("data/generated/discovery/accessibility.json")
+    ? JSON.parse(await readFile("data/generated/discovery/accessibility.json", "utf8"))
+    : null;
   const indexHtml = await readFile("index.html", "utf8");
   const catalogueCards = (indexHtml.match(/<article class="card"/g) || []).length;
   const timeZone = data.activity?.timezone || "America/Toronto";
-  const report = buildDiscoveryReport(data, registry, sitemapConfig, { catalogueCards, linkState, mcpState });
+  const report = buildDiscoveryReport(data, registry, sitemapConfig, { catalogueCards, linkState, mcpState, a11yState });
 
   await mkdir("discovery", { recursive: true });
   await writeFile(OUTPUT_JSON, `${JSON.stringify(report, null, 2)}\n`, "utf8");

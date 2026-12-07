@@ -100,6 +100,18 @@ test("MCP audit results replace the not-tested placeholder", () => {
   assert.match(check.evidence, /2 endpoints checked/);
 });
 
+test("external accessibility results replace the not-tested placeholder", () => {
+  const a11yState = {
+    summary: { checked: 2, pass: 1, warning: 0, fail: 1, unableToVerify: 0 },
+    projects: { "mgifford/example": { status: "fail", summary: { total: 2 } } }
+  };
+  const report = buildDiscoveryReport(data(), registry(), { projects: [] }, { catalogueCards: 1, a11yState });
+  const check = report.siteChecks.find((item) => item.id === "accessibility");
+  assert.equal(check.status, "fail");
+  assert.equal(report.projects[0].checks.externalAccessibility.status, "fail");
+  assert.match(check.evidence, /2 Atlas-host sites screened/);
+});
+
 test("report and HTML are deterministic and accessible", () => {
   const report = buildDiscoveryReport(data(), registry(), { projects: [] }, { catalogueCards: 1 });
   assert.deepEqual(report, buildDiscoveryReport(data(), registry(), { projects: [] }, { catalogueCards: 1 }));
