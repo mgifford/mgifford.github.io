@@ -13,6 +13,7 @@ const INPUT_WORKSTREAMS = "data/workstreams.yml";
 const INPUT_ACTIVITY = "data/activity-data.json";
 const INPUT_ACTIVITY_EXTENDED = "data/activity-extended.json";
 const INPUT_ACTIVITY_INDEX = "data/generated/activity/repository-index.json";
+const INPUT_PROJECT_METADATA = "data/generated/discovery/project-metadata.json";
 const OUTPUT_SITE_DATA = "data/site-data.json";
 
 /** Small summary embedded in the catalogue dataset for cross-linking. */
@@ -213,6 +214,45 @@ export function applyCuration(repo, curation, autoFeaturedNames = new Set(), pin
   };
 }
 
+/** Applies a validated project.json declaration after editorial curation. */
+export function applyProjectDeclaration(repo, declared = null) {
+  if (!declared) return repo;
+  const conflicts = [];
+  const note = (field, selected, other, reason) => {
+    if (selected && other && String(selected) !== String(other)) {
+      conflicts.push({ field, selected: String(selected), other: String(other), reason });
+    }
+  };
+
+  note("description", declared.description, repo.cardSummary, "project.json takes precedence over the catalogue/GitHub description.");
+  note("title", declared.name, repo.cardTitle, "project.json declares the project name.");
+  if (declared.website?.url) note("website", declared.website.url, repo.homepage, "project.json declares the canonical website.");
+  if (declared.themes?.length) note("themes", declared.themes.join(", "), repo.theme, "project.json declares project themes.");
+
+  const next = {
+    ...repo,
+    cardTitle: declared.name || repo.cardTitle,
+    cardSummary: declared.description,
+    summary: declared.description,
+    projectMetadata: {
+      provenance: "project-declared",
+      verifiedAt: declared.metadata?.verifiedAt || null,
+      conflicts
+    }
+  };
+  if (declared.website?.url) {
+    next.homepage = declared.website.url;
+    next.website = { ...declared.website, status: declared.website.status || "unverified" };
+  }
+  if (declared.themes?.length) {
+    next.theme = declared.themes[0];
+    next.themes = [...new Set(declared.themes)];
+  }
+  if (declared.topics?.length) next.topics = declared.topics;
+  if (declared.status) next.declaredStatus = declared.status;
+  return next;
+}
+
 export function applyScreenshots(repos, screenshots) {
   const map = new Map((screenshots?.captures || []).filter((item) => item.ok).map((item) => [item.repo, item.path]));
   return repos.map((repo) => ({
@@ -233,6 +273,7 @@ export async function main() {
     ? { ...recentActivity, events: [...(recentActivity.events || []), ...(olderActivity.events || [])] }
     : null;
   const activityIndex = await readJson(INPUT_ACTIVITY_INDEX, { repositories: [] });
+  const projectMetadata = await readJson(INPUT_PROJECT_METADATA, { projects: {} });
 
   const pinnedRepoNames = new Set(Array.isArray(repoData.pinnedRepos) ? repoData.pinnedRepos : []);
 
@@ -240,6 +281,10 @@ export async function main() {
   const autoFeaturedNames = suggestFeaturedRepos(withScreens, curation);
   const curatedRepos = withScreens
     .map((repo) => applyCuration(repo, curation, autoFeaturedNames, pinnedRepoNames))
+    .map((repo) => {
+      const entry = projectMetadata?.projects?.[repo.fullName];
+      return entry?.status === "valid" ? applyProjectDeclaration(repo, entry.data) : repo;
+    })
     .filter((repo) => !repo.hidden);
 
   const themes = [...new Set(curatedRepos.map((repo) => repo.theme).filter(Boolean))].sort((a, b) => a.localeCompare(b));

@@ -133,6 +133,18 @@ repository's `raw.githubusercontent.com` URL for its default branch.
 Projects without `project.json` continue to appear in the catalogue with
 GitHub-verified data and provenance `github-verified`.
 
+## Visible catalogue precedence
+
+`build-site-data` applies a validated declaration after editorial curation. This
+means the declared name, description, themes, topics and website control the
+visible catalogue, search metadata and site-data-derived views. Editorial
+`visibility`, featured state, sort rank and screenshots remain editorial because
+they govern presentation, not project identity. A `projectMetadata` object records
+the declaration's provenance, verification date and conflicts.
+
+The registry and JSON-LD read the same declaration state directly, so a rebuild
+does not depend on a second metadata source.
+
 ## Registry outputs
 
 From the same catalogue snapshot the build now writes:

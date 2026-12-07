@@ -6547,7 +6547,7 @@
       "repository": "mgifford/mgifford.github.io",
       "url": "https://github.com/mgifford/mgifford.github.io",
       "id": "https://mgifford.github.io/projects.json#repo-21006958",
-      "website": "http://mgifford.github.io/",
+      "website": "https://mgifford.github.io/",
       "overall": "warning",
       "checks": {
         "source": {
@@ -6560,7 +6560,7 @@
         },
         "website": {
           "status": "pass",
-          "evidence": "http://mgifford.github.io/"
+          "evidence": "https://mgifford.github.io/"
         },
         "sitemap": {
           "status": "warning",
