@@ -112,6 +112,17 @@ test("external accessibility results replace the not-tested placeholder", () => 
   assert.match(check.evidence, /2 Atlas-host sites screened/);
 });
 
+test("catalogue website reachability is summarized from the full check", () => {
+  const websiteState = {
+    summary: { checked: 210, live: 185, missing: 8, unavailable: 3, unverified: 14 },
+    projects: {}
+  };
+  const report = buildDiscoveryReport(data(), registry(), { projects: [] }, { catalogueCards: 1, websiteState });
+  const check = report.siteChecks.find((item) => item.id === "catalogue_websites");
+  assert.equal(check.status, "fail");
+  assert.match(check.evidence, /185 live, 8 missing/);
+});
+
 test("report and HTML are deterministic and accessible", () => {
   const report = buildDiscoveryReport(data(), registry(), { projects: [] }, { catalogueCards: 1 });
   assert.deepEqual(report, buildDiscoveryReport(data(), registry(), { projects: [] }, { catalogueCards: 1 }));

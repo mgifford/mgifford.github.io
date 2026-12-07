@@ -69,6 +69,20 @@ function projectChecks(repo, { owner, registeredProjects, registryIds, linkRecor
       status: "not-tested",
       evidence: "project.json ingestion is not implemented yet; only the validator exists."
     },
+    ...(repo.websiteCheck
+      ? {
+          websiteReachability: {
+            status: repo.websiteCheck.status === "live"
+              ? "pass"
+              : repo.websiteCheck.status === "unverified"
+                ? "warning"
+                : "fail",
+            evidence: repo.websiteCheck.status === "live"
+              ? "Declared website returned a 2xx response at the last check."
+              : repo.websiteCheck.reason || `Declared website returned ${repo.websiteCheck.httpStatus || "no response"}.`
+          }
+        }
+      : {}),
     ...(a11yRecord
       ? {
           externalAccessibility: {
@@ -124,7 +138,7 @@ function countStatuses(checks) {
   return counts;
 }
 
-export function buildDiscoveryReport(data, registry, sitemapConfig, { catalogueCards = 0, linkState = null, mcpState = null, a11yState = null } = {}) {
+export function buildDiscoveryReport(data, registry, sitemapConfig, { catalogueCards = 0, linkState = null, mcpState = null, a11yState = null, websiteState = null } = {}) {
   const owner = data.owner || "mgifford";
   const registeredProjects = new Set(
     (sitemapConfig?.projects || []).filter((entry) => entry.status === "verified").map((entry) => entry.project)
@@ -195,6 +209,20 @@ export function buildDiscoveryReport(data, registry, sitemapConfig, { catalogueC
       label: "Adopted project.json metadata",
       status: "warning",
       evidence: "No repository has been ingested yet; the schema and validator are available."
+    },
+    {
+      id: "catalogue_websites",
+      label: "Declared catalogue websites return a live response",
+      status: !websiteState
+        ? "not-tested"
+        : (websiteState.summary?.missing || 0) > 0
+          ? "fail"
+          : (websiteState.summary?.unavailable || 0) > 0 || (websiteState.summary?.unverified || 0) > 0
+            ? "warning"
+            : "pass",
+      evidence: websiteState
+        ? `${websiteState.summary?.checked || 0} checked: ${websiteState.summary?.live || 0} live, ${websiteState.summary?.missing || 0} missing, ${websiteState.summary?.unavailable || 0} unavailable, ${websiteState.summary?.unverified || 0} unverified.`
+        : "No full catalogue website check has run."
     },
     {
       id: "external_urls",
@@ -376,10 +404,13 @@ export async function buildDiscoveryReportFiles() {
   const a11yState = existsSync("data/generated/discovery/accessibility.json")
     ? JSON.parse(await readFile("data/generated/discovery/accessibility.json", "utf8"))
     : null;
+  const websiteState = existsSync("data/generated/discovery/websites.json")
+    ? JSON.parse(await readFile("data/generated/discovery/websites.json", "utf8"))
+    : null;
   const indexHtml = await readFile("index.html", "utf8");
   const catalogueCards = (indexHtml.match(/<article class="card"/g) || []).length;
   const timeZone = data.activity?.timezone || "America/Toronto";
-  const report = buildDiscoveryReport(data, registry, sitemapConfig, { catalogueCards, linkState, mcpState, a11yState });
+  const report = buildDiscoveryReport(data, registry, sitemapConfig, { catalogueCards, linkState, mcpState, a11yState, websiteState });
 
   await mkdir("discovery", { recursive: true });
   await writeFile(OUTPUT_JSON, `${JSON.stringify(report, null, 2)}\n`, "utf8");
