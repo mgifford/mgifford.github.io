@@ -14,6 +14,7 @@
     "Accessibility",
     "AI and Automation",
     "Civic Tech",
+    "Discovery",
     "General",
     "Web Platform"
   ],
@@ -5748,8 +5749,14 @@
       "url": "https://github.com/mgifford/mgifford.github.io",
       "description": "A presentation view of my repositories in GitHub",
       "language": "HTML",
-      "topics": [],
-      "homepage": "http://mgifford.github.io/",
+      "topics": [
+        "accessibility",
+        "catalogue",
+        "discovery",
+        "github-pages",
+        "open-source"
+      ],
+      "homepage": "https://mgifford.github.io/",
       "hasPages": true,
       "archived": false,
       "fork": false,
@@ -5782,12 +5789,53 @@
       "featured": false,
       "featuredSource": "none",
       "manualSortRank": 1,
-      "theme": "Web Platform",
-      "cardTitle": "Repo Catalog and Maintenance Dashboard",
-      "cardSummary": "Curated table of contents and maintenance dashboard for repositories.",
-      "summary": "Curated table of contents and maintenance dashboard for repositories.",
+      "theme": "Discovery",
+      "cardTitle": "Project Atlas",
+      "cardSummary": "A static, evidence-backed catalogue of public projects with activity, discovery metadata and machine-readable indexes.",
+      "summary": "A static, evidence-backed catalogue of public projects with activity, discovery metadata and machine-readable indexes.",
       "featuredNarrative": "Brings together public storytelling and actionable repository maintenance signals.",
-      "highlight": "Brings together public storytelling and actionable repository maintenance signals."
+      "highlight": "Brings together public storytelling and actionable repository maintenance signals.",
+      "projectMetadata": {
+        "provenance": "project-declared",
+        "verifiedAt": "2026-12-05T21:00:00Z",
+        "conflicts": [
+          {
+            "field": "description",
+            "selected": "A static, evidence-backed catalogue of public projects with activity, discovery metadata and machine-readable indexes.",
+            "other": "Curated table of contents and maintenance dashboard for repositories.",
+            "reason": "project.json takes precedence over the catalogue/GitHub description."
+          },
+          {
+            "field": "title",
+            "selected": "Project Atlas",
+            "other": "Repo Catalog and Maintenance Dashboard",
+            "reason": "project.json declares the project name."
+          },
+          {
+            "field": "website",
+            "selected": "https://mgifford.github.io/",
+            "other": "http://mgifford.github.io/",
+            "reason": "project.json declares the canonical website."
+          },
+          {
+            "field": "themes",
+            "selected": "Discovery, Accessibility",
+            "other": "Web Platform",
+            "reason": "project.json declares project themes."
+          }
+        ]
+      },
+      "website": {
+        "url": "https://mgifford.github.io/",
+        "canonical": "https://mgifford.github.io/",
+        "label": "Project Atlas",
+        "status": "unverified"
+      },
+      "themes": [
+        "Discovery",
+        "Accessibility"
+      ],
+      "declaredStatus": "active"
     },
     {
       "id": 1469096400,

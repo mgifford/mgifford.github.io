@@ -93,6 +93,11 @@ full incremental path:
 The daily run rechecks adopted declarations first, then uses the remaining budget for
 new discovery. The weekly run checks every repository.
 
+The same run rebuilds `data/site-data.json` after ingestion, so declared titles,
+descriptions, themes, topics and websites reach the visible catalogue without a
+second-day delay. Atlas's card now shows the declared name, description,
+`Discovery` theme and `https://mgifford.github.io/` website.
+
 ## Link and canonical audit evidence
 
 - Daily run: https://github.com/mgifford/mgifford.github.io/actions/runs/47561562084

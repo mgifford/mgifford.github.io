@@ -476,22 +476,28 @@
             "reason": "project.json takes precedence over the catalogue/GitHub description."
           },
           {
+            "field": "title",
+            "selected": "Project Atlas",
+            "other": "Repo Catalog and Maintenance Dashboard",
+            "reason": "project.json declares the project name."
+          },
+          {
             "field": "website",
             "selected": "https://mgifford.github.io/",
             "other": "http://mgifford.github.io/",
-            "reason": "project.json declares the canonical project website."
-          },
-          {
-            "field": "status",
-            "selected": "active",
-            "other": "unknown",
-            "reason": "project.json declares the project maturity status."
+            "reason": "project.json declares the canonical website."
           },
           {
             "field": "themes",
             "selected": "Discovery, Accessibility",
             "other": "Web Platform",
             "reason": "project.json declares project themes."
+          },
+          {
+            "field": "status",
+            "selected": "active",
+            "other": "unknown",
+            "reason": "project.json declares the project maturity status."
           }
         ]
       },

@@ -247,6 +247,7 @@ Each repo record consumed by the frontend should include:
 - aiQuality: hasAgentsMd, hasCopilotInstructions, scannedAt
 - curation overlay: theme, featured flag, optional screenshot, optional highlight
 - presentation overrides when curated: cardTitle, cardSummary, featuredNarrative, manualSortRank, visibility
+- optional projectMetadata when a validated project.json is declared: provenance, verifiedAt, conflicts
 
 If this contract changes, update scripts and frontend together in the same change.
 

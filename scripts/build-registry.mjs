@@ -97,7 +97,12 @@ function applyDeclaration(record, repo, declared) {
     provenance: "project-declared",
     verifiedAt: declared.metadata.verifiedAt
   };
-  if (conflicts.length) record.metadata.conflicts = conflicts;
+  const priorConflicts = Array.isArray(repo.projectMetadata?.conflicts) ? repo.projectMetadata.conflicts : [];
+  const byField = new Map(priorConflicts.map((conflict) => [conflict.field, conflict]));
+  for (const conflict of conflicts) {
+    if (!byField.has(conflict.field)) byField.set(conflict.field, conflict);
+  }
+  if (byField.size) record.metadata.conflicts = [...byField.values()];
   return record;
 }
 
