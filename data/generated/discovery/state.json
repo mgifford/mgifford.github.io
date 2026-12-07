@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "cursor": 163,
+  "cursor": 183,
   "totalProjects": 210,
   "summary": {
     "checked": 210,
@@ -2693,17 +2693,17 @@
       "status": "verified",
       "httpStatus": 200,
       "finalUrl": "https://www.liip.ch/sitemap.xml",
-      "urls": 899,
-      "hash": "e81d26acd8361bd95bfcec2ed067b5e97de42da3c9de5514f876d21e00a6b320",
+      "urls": 898,
+      "hash": "a42079323458636eabfe7ed609c96f259daa279a6e0a7f74f04a31d9ffc9ecd4",
       "etag": null,
       "lastModified": null,
-      "verifiedAt": "2026-12-06T15:55:21.530Z",
+      "verifiedAt": "2026-12-07T07:15:36.111Z",
       "reason": null,
       "lastValid": {
         "sitemap": "https://www.liip.ch/sitemap.xml",
-        "urls": 899,
-        "hash": "e81d26acd8361bd95bfcec2ed067b5e97de42da3c9de5514f876d21e00a6b320",
-        "verifiedAt": "2026-12-06T15:55:21.530Z"
+        "urls": 898,
+        "hash": "a42079323458636eabfe7ed609c96f259daa279a6e0a7f74f04a31d9ffc9ecd4",
+        "verifiedAt": "2026-12-07T07:15:36.111Z"
       }
     },
     "mgifford/timezone-helper": {

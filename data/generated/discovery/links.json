@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "cursor": 82,
+  "cursor": 102,
   "summary": {
     "checked": 210,
     "pass": 56,
@@ -3620,9 +3620,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://1102tools.com/downloads/1102tools-prompt-guide.pdf"
+        },
+        {
+          "url": "https://1102tools.com/mcp/sam-gov",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://1102tools.com/mcp/sam-gov"
+        },
+        {
+          "url": "https://1102tools.com/downloads/1102tools-sam-gov-free-ai.mp4?v=20261117b",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://1102tools.com/downloads/1102tools-sam-gov-free-ai.mp4?v=20261117b"
+        },
+        {
+          "url": "https://1102tools.com/mcp/usaspending",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://1102tools.com/mcp/usaspending"
+        },
+        {
+          "url": "https://1102tools.com/downloads/1102tools-usaspending-demo.mp4?v=1080",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://1102tools.com/downloads/1102tools-usaspending-demo.mp4?v=1080"
+        },
+        {
+          "url": "https://1102tools.com/mcp/ecfr",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://1102tools.com/mcp/ecfr"
+        },
+        {
+          "url": "https://1102tools.com/downloads/1102tools-ecfr-demo.mp4?v=1080",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://1102tools.com/downloads/1102tools-ecfr-demo.mp4?v=1080"
+        },
+        {
+          "url": "https://1102tools.com/mcp/acquisition-gov",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://1102tools.com/mcp/acquisition-gov"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T07:15:37.527Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -3665,9 +3707,27 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/FerroEHR/docs/latest/licensing.html"
+        },
+        {
+          "url": "https://mgifford.github.io/FerroEHR/docs/latest/why-ferroehr.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/FerroEHR/docs/latest/why-ferroehr.html"
+        },
+        {
+          "url": "https://mgifford.github.io/FerroEHR/docs/latest/conformance.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/FerroEHR/docs/latest/conformance.html"
+        },
+        {
+          "url": "https://mgifford.github.io/FerroEHR/docs/latest/comparison.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/FerroEHR/docs/latest/comparison.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T07:15:37.527Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -3785,9 +3845,39 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/Food-FWD50-Ottawa/places/The-Whalesbone.html"
+        },
+        {
+          "url": "https://mgifford.github.io/Food-FWD50-Ottawa/places/BeaverTails.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Food-FWD50-Ottawa/places/BeaverTails.html"
+        },
+        {
+          "url": "https://mgifford.github.io/Food-FWD50-Ottawa/places/The-Shore-Club.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Food-FWD50-Ottawa/places/The-Shore-Club.html"
+        },
+        {
+          "url": "https://mgifford.github.io/Food-FWD50-Ottawa/places/Chez-Lucien.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Food-FWD50-Ottawa/places/Chez-Lucien.html"
+        },
+        {
+          "url": "https://mgifford.github.io/Food-FWD50-Ottawa/LICENSE",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Food-FWD50-Ottawa/LICENSE"
+        },
+        {
+          "url": "https://mgifford.github.io/Food-FWD50-Ottawa/CODE_OF_CONDUCT.md",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Food-FWD50-Ottawa/CODE_OF_CONDUCT.md"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T07:15:37.527Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -3829,9 +3919,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/Food-W3C-Kobe/places/Mouriya-Honten.html"
+        },
+        {
+          "url": "https://mgifford.github.io/Food-W3C-Kobe/places/Kobe-Beef-Daichi.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Food-W3C-Kobe/places/Kobe-Beef-Daichi.html"
+        },
+        {
+          "url": "https://mgifford.github.io/Food-W3C-Kobe/places/Kobe-Beef-KOJYU.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Food-W3C-Kobe/places/Kobe-Beef-KOJYU.html"
+        },
+        {
+          "url": "https://mgifford.github.io/Food-W3C-Kobe/places/Kobe-Port-Tower.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Food-W3C-Kobe/places/Kobe-Port-Tower.html"
+        },
+        {
+          "url": "https://mgifford.github.io/Food-W3C-Kobe/places/Meriken-Park.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Food-W3C-Kobe/places/Meriken-Park.html"
+        },
+        {
+          "url": "https://mgifford.github.io/Food-W3C-Kobe/places/Kobe-Shoyu-kei-Ramen.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Food-W3C-Kobe/places/Kobe-Shoyu-kei-Ramen.html"
+        },
+        {
+          "url": "https://mgifford.github.io/Food-W3C-Kobe/places/Starbucks-Reserve-Kobe.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Food-W3C-Kobe/places/Starbucks-Reserve-Kobe.html"
+        },
+        {
+          "url": "https://mgifford.github.io/Food-W3C-Kobe/places/UCC-Coffee-Museum-Cafe.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Food-W3C-Kobe/places/UCC-Coffee-Museum-Cafe.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T07:15:37.527Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -4082,9 +4214,45 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/Hex-Bicup-Rotor/step-by-step.html"
+        },
+        {
+          "url": "https://mgifford.github.io/Hex-Bicup-Rotor/theory.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Hex-Bicup-Rotor/theory.html"
+        },
+        {
+          "url": "https://mgifford.github.io/Hex-Bicup-Rotor/geometry-comparison.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Hex-Bicup-Rotor/geometry-comparison.html"
+        },
+        {
+          "url": "https://mgifford.github.io/Hex-Bicup-Rotor/generator.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Hex-Bicup-Rotor/generator.html"
+        },
+        {
+          "url": "https://mgifford.github.io/Hex-Bicup-Rotor/support-frame.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Hex-Bicup-Rotor/support-frame.html"
+        },
+        {
+          "url": "https://mgifford.github.io/Hex-Bicup-Rotor/kite-comparison.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Hex-Bicup-Rotor/kite-comparison.html"
+        },
+        {
+          "url": "https://mgifford.github.io/Hex-Bicup-Rotor/kite-energy.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Hex-Bicup-Rotor/kite-energy.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T07:15:37.527Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -4183,9 +4351,21 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/html2sign-language/experiments/html-to-asl/p2/"
+        },
+        {
+          "url": "https://mgifford.github.io/html2sign-language/experiments/html-to-asl/data/p2/review.md",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/html2sign-language/experiments/html-to-asl/data/p2/review.md"
+        },
+        {
+          "url": "https://mgifford.github.io/html2sign-language/docs/CURRENT-STATUS.md",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/html2sign-language/docs/CURRENT-STATUS.md"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T07:15:37.527Z",
       "robots": {
         "noindex": false,
         "nofollow": false
