@@ -71,28 +71,26 @@ The central repository is still the right place for domain-wide discovery:
 - `discovery/` and `projects.json` provide the catalogue of project sites.
 - Root path names must not collide with project Pages paths.
 
-## Path collisions
+## Path collisions: accepted ownership
 
 Two project Pages URLs collide with root files:
 
 - `https://mgifford.github.io/ACCESSIBILITY.md/`
 - `https://mgifford.github.io/SUSTAINABILITY.md/`
 
-The root repository also contains `ACCESSIBILITY.md` and `SUSTAINABILITY.md`.
-Live requests to the non-trailing-slash URL redirect to the child project page:
+The root repository also contains local `ACCESSIBILITY.md` and `SUSTAINABILITY.md`
+contributor instructions. They are not public pages, directories or policy
+statements. Live requests to the non-trailing-slash URL redirect to the child
+project page:
 
 ```text
 /ACCESSIBILITY.md  -> 301 -> /ACCESSIBILITY.md/
 /SUSTAINABILITY.md -> 301 -> /SUSTAINABILITY.md/
 ```
 
-The child page wins. Root links and `project.json` currently point at those child
-pages. This needs an explicit decision:
-
-1. Accept the child project pages as the canonical `/ACCESSIBILITY.md/` and
-   `/SUSTAINABILITY.md/` destinations; or
-2. Move the root policy documents under `/docs/` and update root links and
-   `project.json`.
+Decision: the child project pages own those public URLs. The root repository keeps
+the Markdown files as local contributor instructions but no longer includes them in
+the Pages artifact or claims them as public statement URLs in `project.json`.
 
 No other project path collides with the root public paths in the staged artifact.
 
