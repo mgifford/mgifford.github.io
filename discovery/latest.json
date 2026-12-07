@@ -9,16 +9,16 @@
     "descriptionWarnings": 11,
     "projectStatus": {
       "pass": 138,
-      "warning": 198,
-      "fail": 18,
+      "warning": 197,
+      "fail": 19,
       "not-applicable": 0,
       "not-tested": 0,
       "unable-to-verify": 0
     },
     "checkStatus": {
-      "pass": 965,
+      "pass": 966,
       "warning": 333,
-      "fail": 18,
+      "fail": 19,
       "not-applicable": 288,
       "not-tested": 354,
       "unable-to-verify": 22
@@ -76,8 +76,8 @@
     {
       "id": "accessibility",
       "label": "Accessibility of linked project sites",
-      "status": "not-tested",
-      "evidence": "Automated Atlas page checks are not a conformance claim for external sites."
+      "status": "fail",
+      "evidence": "2 Atlas-host sites screened with axe WCAG 2.2 AA: 1 pass, 0 warning, 1 fail, 0 unable. Screening only; manual testing is still required."
     }
   ],
   "projects": [
@@ -218,7 +218,7 @@
       "url": "https://github.com/mgifford/a11y-contracting",
       "id": "https://mgifford.github.io/projects.json#repo-85870974",
       "website": "https://mgifford.github.io/a11y-contracting/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -239,6 +239,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "4 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "pass",
@@ -371,6 +375,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",

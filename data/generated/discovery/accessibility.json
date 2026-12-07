@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "cursor": 2,
+  "scope": "Public https sites on mgifford.github.io only; axe-core WCAG 2.2 AA screening, not a conformance claim.",
+  "summary": {
+    "checked": 2,
+    "pass": 1,
+    "warning": 0,
+    "fail": 1,
+    "unableToVerify": 0
+  },
+  "projects": {
+    "mgifford/a11y-contracting": {
+      "repository": "mgifford/a11y-contracting",
+      "url": "https://mgifford.github.io/a11y-contracting/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "nodes": 1
+          },
+          {
+            "id": "link-in-text-block",
+            "impact": "serious",
+            "help": "Links must be distinguishable without relying on color",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=playwright",
+            "nodes": 4
+          },
+          {
+            "id": "scrollable-region-focusable",
+            "impact": "serious",
+            "help": "Scrollable region must have keyboard access",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=playwright",
+            "nodes": 2
+          },
+          {
+            "id": "target-size",
+            "impact": "serious",
+            "help": "All touch targets must be 24px large, or leave sufficient space",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
+            "nodes": 20
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 4,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 4,
+        "moderate": 0,
+        "minor": 0,
+        "total": 4
+      },
+      "verifiedAt": "2026-12-07T07:44:21.740Z",
+      "httpStatus": 200
+    },
+    "mgifford/a11y-maps": {
+      "repository": "mgifford/a11y-maps",
+      "url": "https://mgifford.github.io/a11y-maps/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-07T07:44:22.222Z",
+      "httpStatus": 200
+    }
+  }
+}

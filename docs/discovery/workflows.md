@@ -8,8 +8,10 @@ pipeline only when metadata changed. The daily job also checks homepage redirect
 canonical links and up to ten same-origin links per selected site; the weekly job
 does the same for all sites with three links per site. Both jobs perform a
 read-only MCP `initialize` and `tools/list` check against every advertised
-endpoint and compare live identity/tools with the card. Live external
-accessibility checks remain future work.
+endpoint and compare live identity/tools with the card. They also run a bounded
+axe-core WCAG 2.2 AA screening of Atlas-host project sites (10 daily, 50 weekly)
+and publish rule counts. This is a screening signal, not a conformance claim or a
+substitute for manual testing.
 
 ## Design constraints
 
