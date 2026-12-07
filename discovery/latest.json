@@ -1,6 +1,6 @@
 {
   "schemaVersion": "0.1.0",
-  "sourceSnapshotAt": "2026-12-07T07:15:21.398Z",
+  "sourceSnapshotAt": "2026-12-07T07:46:56.344Z",
   "methodology": "Local, deterministic checks over the curated repository snapshot, projects.json and the explicit sitemap registry. No external URL, MCP or accessibility audit is claimed.",
   "summary": {
     "projects": 354,
@@ -9,16 +9,16 @@
     "descriptionWarnings": 11,
     "projectStatus": {
       "pass": 138,
-      "warning": 197,
-      "fail": 19,
+      "warning": 192,
+      "fail": 24,
       "not-applicable": 0,
       "not-tested": 0,
       "unable-to-verify": 0
     },
     "checkStatus": {
-      "pass": 966,
-      "warning": 333,
-      "fail": 19,
+      "pass": 972,
+      "warning": 332,
+      "fail": 24,
       "not-applicable": 288,
       "not-tested": 354,
       "unable-to-verify": 22
@@ -65,7 +65,7 @@
       "id": "external_urls",
       "label": "Live homepage, redirect and canonical checks",
       "status": "fail",
-      "evidence": "210 checked: 56 pass, 114 warning, 18 fail, 22 unable to verify; 16 broken links."
+      "evidence": "210 checked: 57 pass, 113 warning, 18 fail, 22 unable to verify; 16 broken links."
     },
     {
       "id": "mcp",
@@ -77,7 +77,7 @@
       "id": "accessibility",
       "label": "Accessibility of linked project sites",
       "status": "fail",
-      "evidence": "2 Atlas-host sites screened with axe WCAG 2.2 AA: 1 pass, 0 warning, 1 fail, 0 unable. Screening only; manual testing is still required."
+      "evidence": "12 Atlas-host sites screened with axe WCAG 2.2 AA: 6 pass, 0 warning, 6 fail, 0 unable. Screening only; manual testing is still required."
     }
   ],
   "projects": [
@@ -394,7 +394,7 @@
       "url": "https://github.com/mgifford/a11y-mermaid-studio",
       "id": "https://mgifford.github.io/projects.json#repo-1135786003",
       "website": "https://mgifford.github.io/a11y-mermaid-studio/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -415,6 +415,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "1 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
@@ -530,7 +534,7 @@
       "url": "https://github.com/mgifford/a11y-svg",
       "id": "https://mgifford.github.io/projects.json#repo-1130781657",
       "website": "https://mgifford.github.io/a11y-svg/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -551,6 +555,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "2 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
@@ -1210,7 +1218,7 @@
       "url": "https://github.com/mgifford/accessibility-sandbox",
       "id": "https://mgifford.github.io/projects.json#repo-1341785930",
       "website": "https://mgifford.github.io/accessibility-sandbox/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -1231,6 +1239,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "1 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "pass",
@@ -1364,6 +1376,10 @@
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
         },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
+        },
         "homepageLinks": {
           "status": "warning",
           "evidence": "missing"
@@ -1400,6 +1416,10 @@
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
         },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
+        },
         "homepageLinks": {
           "status": "pass",
           "evidence": "Homepage, canonical and checked same-origin links passed."
@@ -1435,6 +1455,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "pass",
@@ -1514,7 +1538,7 @@
       "url": "https://github.com/mgifford/aedesproject-uif",
       "id": "https://mgifford.github.io/projects.json#repo-1241899043",
       "website": "https://mgifford.github.io/aedesproject-uif/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -1535,6 +1559,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "1 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
@@ -1583,7 +1611,7 @@
       "url": "https://github.com/mgifford/ai-browser-test",
       "id": "https://mgifford.github.io/projects.json#repo-1179108547",
       "website": "https://mgifford.github.io/ai-browser-test/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -1604,6 +1632,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "1 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
@@ -1641,6 +1673,10 @@
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
         },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
+        },
         "homepageLinks": {
           "status": "warning",
           "evidence": "missing"
@@ -1676,6 +1712,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
@@ -6579,8 +6619,8 @@
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
         },
         "homepageLinks": {
-          "status": "warning",
-          "evidence": "cross-origin"
+          "status": "pass",
+          "evidence": "Homepage, canonical and checked same-origin links passed."
         }
       },
       "recommendations": [

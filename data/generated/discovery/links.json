@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "cursor": 102,
+  "cursor": 122,
   "summary": {
     "checked": 210,
-    "pass": 56,
-    "warning": 114,
+    "pass": 57,
+    "warning": 113,
     "fail": 18,
     "unableToVerify": 22,
     "brokenLinks": 16
@@ -4463,9 +4463,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/inclusive-emergency-readiness/framework/resources.html"
+        },
+        {
+          "url": "https://mgifford.github.io/inclusive-emergency-readiness/toolkits/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/inclusive-emergency-readiness/toolkits/"
+        },
+        {
+          "url": "https://mgifford.github.io/inclusive-emergency-readiness/templates/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/inclusive-emergency-readiness/templates/"
+        },
+        {
+          "url": "https://mgifford.github.io/inclusive-emergency-readiness/about.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/inclusive-emergency-readiness/about.html"
+        },
+        {
+          "url": "https://mgifford.github.io/inclusive-emergency-readiness/framework/start-now.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/inclusive-emergency-readiness/framework/start-now.html"
+        },
+        {
+          "url": "https://mgifford.github.io/inclusive-emergency-readiness/ACCESSIBILITY.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/inclusive-emergency-readiness/ACCESSIBILITY.html"
+        },
+        {
+          "url": "https://mgifford.github.io/inclusive-emergency-readiness/SUSTAINABILITY.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/inclusive-emergency-readiness/SUSTAINABILITY.html"
+        },
+        {
+          "url": "https://mgifford.github.io/inclusive-emergency-readiness/CONTRIBUTING.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/inclusive-emergency-readiness/CONTRIBUTING.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T07:47:11.171Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -4626,9 +4668,27 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/mena-policy-observatory/mena/ar/"
+        },
+        {
+          "url": "https://mgifford.github.io/mena-policy-observatory/mena/en/visualizations/synthetic.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/mena-policy-observatory/mena/en/visualizations/synthetic.html"
+        },
+        {
+          "url": "https://mgifford.github.io/mena-policy-observatory/mena/en/countries/index.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/mena-policy-observatory/mena/en/countries/index.html"
+        },
+        {
+          "url": "https://mgifford.github.io/mena-policy-observatory/mena/en/index.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/mena-policy-observatory/mena/en/index.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T07:47:11.171Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -4649,16 +4709,15 @@
     },
     "mgifford/mgifford.github.io": {
       "repository": "mgifford/mgifford.github.io",
-      "website": "http://mgifford.github.io/",
-      "overall": "warning",
+      "website": "https://mgifford.github.io/",
+      "overall": "pass",
       "homepage": {
         "status": 200,
         "ok": true,
-        "finalUrl": "http://mgifford.github.io/"
+        "finalUrl": "https://mgifford.github.io/"
       },
       "canonical": {
-        "status": "warning",
-        "reason": "cross-origin",
+        "status": "pass",
         "value": "https://mgifford.github.io/"
       },
       "redirects": {
@@ -4668,25 +4727,67 @@
       },
       "links": [
         {
-          "url": "http://mgifford.github.io/index.html",
+          "url": "https://mgifford.github.io/index.html",
           "status": "pass",
           "httpStatus": 200,
-          "finalUrl": "http://mgifford.github.io/index.html"
+          "finalUrl": "https://mgifford.github.io/index.html"
         },
         {
-          "url": "http://mgifford.github.io/activity.html",
+          "url": "https://mgifford.github.io/activity.html",
           "status": "pass",
           "httpStatus": 200,
-          "finalUrl": "http://mgifford.github.io/activity.html"
+          "finalUrl": "https://mgifford.github.io/activity.html"
         },
         {
-          "url": "http://mgifford.github.io/contributions.html",
+          "url": "https://mgifford.github.io/contributions.html",
           "status": "pass",
           "httpStatus": 200,
-          "finalUrl": "http://mgifford.github.io/contributions.html"
+          "finalUrl": "https://mgifford.github.io/contributions.html"
+        },
+        {
+          "url": "https://mgifford.github.io/workstreams.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/workstreams.html"
+        },
+        {
+          "url": "https://mgifford.github.io/reports.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/reports.html"
+        },
+        {
+          "url": "https://mgifford.github.io/discovery/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/discovery/"
+        },
+        {
+          "url": "https://mgifford.github.io/mcp/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/mcp/"
+        },
+        {
+          "url": "https://mgifford.github.io/vital-core/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/vital-core/"
+        },
+        {
+          "url": "https://mgifford.github.io/EchoLocate/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/EchoLocate/"
+        },
+        {
+          "url": "https://mgifford.github.io/pdf-crawler/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/pdf-crawler/"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T07:47:11.171Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -4728,9 +4829,39 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://jekyll.github.io/minima/junk/2016/05/20/this-post-demonstrates-post-content-styles.html"
+        },
+        {
+          "url": "https://jekyll.github.io/minima/misc/2016/05/20/super-long-article.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://jekyll.github.io/minima/misc/2016/05/20/super-long-article.html"
+        },
+        {
+          "url": "https://jekyll.github.io/minima/2016/05/20/my-example-post.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://jekyll.github.io/minima/2016/05/20/my-example-post.html"
+        },
+        {
+          "url": "https://jekyll.github.io/minima/misc/2016/05/19/super-short-article.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://jekyll.github.io/minima/misc/2016/05/19/super-short-article.html"
+        },
+        {
+          "url": "https://jekyll.github.io/minima/2016/05/19/codeblocks-ahoy.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://jekyll.github.io/minima/2016/05/19/codeblocks-ahoy.html"
+        },
+        {
+          "url": "https://jekyll.github.io/minima/feed.xml",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://jekyll.github.io/minima/feed.xml"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T07:47:11.171Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -4822,9 +4953,27 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/neighbourhood-solar/community-leaders.html"
+        },
+        {
+          "url": "https://mgifford.github.io/neighbourhood-solar/pamphlet.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/neighbourhood-solar/pamphlet.html"
+        },
+        {
+          "url": "https://mgifford.github.io/neighbourhood-solar/poster.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/neighbourhood-solar/poster.html"
+        },
+        {
+          "url": "https://mgifford.github.io/neighbourhood-solar/outreach.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/neighbourhood-solar/outreach.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T07:47:11.171Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -4866,9 +5015,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/o-hat-scanner/runs/www-elysee-fr/www-elysee-fr--2026-05-27T05-29-10-329Z--france-weekly-desktop-light-chromium/index.html"
+        },
+        {
+          "url": "https://mgifford.github.io/o-hat-scanner/runs/www-government-bg/www-government-bg--2026-05-26T07-07-53-168Z--bulgaria-weekly-desktop-light-chromium/index.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/o-hat-scanner/runs/www-government-bg/www-government-bg--2026-05-26T07-07-53-168Z--bulgaria-weekly-desktop-light-chromium/index.html"
+        },
+        {
+          "url": "https://mgifford.github.io/o-hat-scanner/runs/www-gov-ie/www-gov-ie--2026-05-26T05-38-58-887Z--ireland-weekly-desktop-light-chromium/index.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/o-hat-scanner/runs/www-gov-ie/www-gov-ie--2026-05-26T05-38-58-887Z--ireland-weekly-desktop-light-chromium/index.html"
+        },
+        {
+          "url": "https://mgifford.github.io/o-hat-scanner/runs/www-italia-it/www-italia-it--2026-05-26T05-36-12-219Z--italy-weekly-desktop-light-chromium/index.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/o-hat-scanner/runs/www-italia-it/www-italia-it--2026-05-26T05-36-12-219Z--italy-weekly-desktop-light-chromium/index.html"
+        },
+        {
+          "url": "https://mgifford.github.io/o-hat-scanner/runs/europa-eu/europa-eu--2026-05-25T07-28-24-280Z--eu-weekly-desktop-light-chromium/index.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/o-hat-scanner/runs/europa-eu/europa-eu--2026-05-25T07-28-24-280Z--eu-weekly-desktop-light-chromium/index.html"
+        },
+        {
+          "url": "https://mgifford.github.io/o-hat-scanner/runs/valtioneuvosto-fi/valtioneuvosto-fi--2026-05-25T05-32-14-276Z--finland-weekly-desktop-light-chromium/index.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/o-hat-scanner/runs/valtioneuvosto-fi/valtioneuvosto-fi--2026-05-25T05-32-14-276Z--finland-weekly-desktop-light-chromium/index.html"
+        },
+        {
+          "url": "https://mgifford.github.io/o-hat-scanner/runs/gouvernement-lu/gouvernement-lu--2026-05-24T05-19-16-710Z--luxembourg-weekly-desktop-light-chromium/index.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/o-hat-scanner/runs/gouvernement-lu/gouvernement-lu--2026-05-24T05-19-16-710Z--luxembourg-weekly-desktop-light-chromium/index.html"
+        },
+        {
+          "url": "https://mgifford.github.io/o-hat-scanner/runs/www-gov-pl/www-gov-pl--2026-05-23T09-36-04-892Z--poland-weekly-desktop-light-chromium/index.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/o-hat-scanner/runs/www-gov-pl/www-gov-pl--2026-05-23T09-36-04-892Z--poland-weekly-desktop-light-chromium/index.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T07:47:11.171Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -4910,9 +5101,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/o-hat-scanner/"
+        },
+        {
+          "url": "https://mgifford.github.io/o-hat-standalone/page1.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/o-hat-standalone/page1.html"
+        },
+        {
+          "url": "https://mgifford.github.io/o-hat-standalone/page2.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/o-hat-standalone/page2.html"
+        },
+        {
+          "url": "https://mgifford.github.io/o-hat-standalone/page3.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/o-hat-standalone/page3.html"
+        },
+        {
+          "url": "https://mgifford.github.io/o-hat-standalone/page4.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/o-hat-standalone/page4.html"
+        },
+        {
+          "url": "https://mgifford.github.io/o-hat-standalone/demo-bad.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/o-hat-standalone/demo-bad.html"
+        },
+        {
+          "url": "https://mgifford.github.io/o-hat-standalone/auth/login.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/o-hat-standalone/auth/login.html"
+        },
+        {
+          "url": "https://mgifford.github.io/o-hat-standalone/blog/post1.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/o-hat-standalone/blog/post1.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T07:47:11.171Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -4954,9 +5187,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/occ/adoption.html"
+        },
+        {
+          "url": "https://mgifford.github.io/occ/architecture.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/occ/architecture.html"
+        },
+        {
+          "url": "https://mgifford.github.io/occ/building-blocks.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/occ/building-blocks.html"
+        },
+        {
+          "url": "https://mgifford.github.io/occ/software.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/occ/software.html"
+        },
+        {
+          "url": "https://mgifford.github.io/occ/sandbox.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/occ/sandbox.html"
+        },
+        {
+          "url": "https://mgifford.github.io/occ/assurance.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/occ/assurance.html"
+        },
+        {
+          "url": "https://mgifford.github.io/occ/gaps.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/occ/gaps.html"
+        },
+        {
+          "url": "https://mgifford.github.io/occ/community.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/occ/community.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T07:47:11.171Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -5005,6 +5280,12 @@
           "finalUrl": "https://mgifford.github.io/oln/index.html"
         },
         {
+          "url": "https://mgifford.github.io/oln/search.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/oln/search.html"
+        },
+        {
           "url": "https://mgifford.github.io/oln/records/index.html",
           "status": "pass",
           "httpStatus": 200,
@@ -5015,9 +5296,45 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/oln/topics/index.html"
+        },
+        {
+          "url": "https://mgifford.github.io/oln/sources.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/oln/sources.html"
+        },
+        {
+          "url": "https://mgifford.github.io/oln/api/index.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/oln/api/index.html"
+        },
+        {
+          "url": "https://mgifford.github.io/oln/events/index.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/oln/events/index.html"
+        },
+        {
+          "url": "https://mgifford.github.io/oln/guides/index.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/oln/guides/index.html"
+        },
+        {
+          "url": "https://mgifford.github.io/oln/skills/index.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/oln/skills/index.html"
+        },
+        {
+          "url": "https://mgifford.github.io/oln/disagreements.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/oln/disagreements.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T07:47:11.171Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -5059,9 +5376,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/ontario-home-energy-futures/household.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ontario-home-energy-futures/value-streams.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ontario-home-energy-futures/value-streams.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ontario-home-energy-futures/net-metering.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ontario-home-energy-futures/net-metering.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ontario-home-energy-futures/battery-generator.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ontario-home-energy-futures/battery-generator.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ontario-home-energy-futures/assumptions.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ontario-home-energy-futures/assumptions.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ontario-home-energy-futures/data-sources.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ontario-home-energy-futures/data-sources.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ontario-home-energy-futures/methodology.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ontario-home-energy-futures/methodology.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ontario-home-energy-futures/download.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ontario-home-energy-futures/download.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-07T07:47:11.171Z",
       "robots": {
         "noindex": false,
         "nofollow": false
