@@ -1,0 +1,1497 @@
+{
+  "schemaVersion": 1,
+  "scope": "Declared catalogue websites; 2xx means reachable at check time, not a content or accessibility claim.",
+  "summary": {
+    "checked": 210,
+    "live": 185,
+    "missing": 8,
+    "unavailable": 3,
+    "unverified": 14
+  },
+  "projects": {
+    "mgifford/18f.gsa.gov": {
+      "repository": "mgifford/18f.gsa.gov",
+      "url": "https://18f.gsa.gov",
+      "status": "unverified",
+      "httpStatus": null,
+      "finalUrl": null,
+      "reason": "fetch failed"
+    },
+    "mgifford/a11y-contracting": {
+      "repository": "mgifford/a11y-contracting",
+      "url": "https://mgifford.github.io/a11y-contracting/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/a11y-contracting/"
+    },
+    "mgifford/a11y-maps": {
+      "repository": "mgifford/a11y-maps",
+      "url": "https://mgifford.github.io/a11y-maps/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/a11y-maps/"
+    },
+    "mgifford/a11y-mermaid-studio": {
+      "repository": "mgifford/a11y-mermaid-studio",
+      "url": "https://mgifford.github.io/a11y-mermaid-studio/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/a11y-mermaid-studio/"
+    },
+    "mgifford/a11y-style-guide": {
+      "repository": "mgifford/a11y-style-guide",
+      "url": "http://a11y-style-guide.com/style-guide",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://a11y-style-guide.com/style-guide/"
+    },
+    "mgifford/a11y-svg": {
+      "repository": "mgifford/a11y-svg",
+      "url": "https://mgifford.github.io/a11y-svg/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/a11y-svg/"
+    },
+    "mgifford/a11y.reviews": {
+      "repository": "mgifford/a11y.reviews",
+      "url": "https://a11y.reviews",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://a11y.reviews/"
+    },
+    "mgifford/a11yproject.com": {
+      "repository": "mgifford/a11yproject.com",
+      "url": "https://a11yproject.com",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://www.a11yproject.com/"
+    },
+    "mgifford/a11ywatch": {
+      "repository": "mgifford/a11ywatch",
+      "url": "https://a11ywatch.com",
+      "status": "unverified",
+      "httpStatus": null,
+      "finalUrl": null,
+      "reason": "fetch failed"
+    },
+    "mgifford/aar": {
+      "repository": "mgifford/aar",
+      "url": "https://w3c-cg.github.io/aar/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://w3c-cg.github.io/aar/"
+    },
+    "mgifford/accessibility": {
+      "repository": "mgifford/accessibility",
+      "url": "https://pages.18f.gov/accessibility/",
+      "status": "unverified",
+      "httpStatus": null,
+      "finalUrl": null,
+      "reason": "fetch failed"
+    },
+    "mgifford/accessibility-1": {
+      "repository": "mgifford/accessibility-1",
+      "url": "https://accessibility.civicactions.com/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://accessibility.civicactions.com/"
+    },
+    "mgifford/accessibility-for-teams": {
+      "repository": "mgifford/accessibility-for-teams",
+      "url": "https://accessibility.digital.gov",
+      "status": "unverified",
+      "httpStatus": null,
+      "finalUrl": null,
+      "reason": "fetch failed"
+    },
+    "mgifford/accessibility-handbook": {
+      "repository": "mgifford/accessibility-handbook",
+      "url": "https://cds-accessibility-handbook.herokuapp.com/",
+      "status": "missing",
+      "httpStatus": 404,
+      "finalUrl": "https://cds-accessibility-handbook.herokuapp.com/"
+    },
+    "mgifford/accessibility-manual": {
+      "repository": "mgifford/accessibility-manual",
+      "url": "https://accessibility-manual.dwp.gov.uk",
+      "status": "unavailable",
+      "httpStatus": 503,
+      "finalUrl": "https://accessibility-manual.dwp.gov.uk/"
+    },
+    "mgifford/accessibility-sandbox": {
+      "repository": "mgifford/accessibility-sandbox",
+      "url": "https://mgifford.github.io/accessibility-sandbox/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/accessibility-sandbox/"
+    },
+    "mgifford/accessibility-tools": {
+      "repository": "mgifford/accessibility-tools",
+      "url": "https://mgifford.github.io/accessibility-tools/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/accessibility-tools/"
+    },
+    "mgifford/ACCESSIBILITY.md": {
+      "repository": "mgifford/ACCESSIBILITY.md",
+      "url": "https://mgifford.github.io/ACCESSIBILITY.md",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/ACCESSIBILITY.md/"
+    },
+    "mgifford/accessible-buildings": {
+      "repository": "mgifford/accessible-buildings",
+      "url": "https://mgifford.github.io/accessible-buildings/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/accessible-buildings/"
+    },
+    "mgifford/aedesproject-uif": {
+      "repository": "mgifford/aedesproject-uif",
+      "url": "https://mgifford.github.io/aedesproject-uif/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/aedesproject-uif/"
+    },
+    "mgifford/ai-browser-test": {
+      "repository": "mgifford/ai-browser-test",
+      "url": "https://mgifford.github.io/ai-browser-test/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/ai-browser-test/"
+    },
+    "mgifford/AirScript": {
+      "repository": "mgifford/AirScript",
+      "url": "https://mgifford.github.io/AirScript/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/AirScript/"
+    },
+    "mgifford/airtime2": {
+      "repository": "mgifford/airtime2",
+      "url": "https://mgifford.github.io/airtime2/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/airtime2/"
+    },
+    "mgifford/alt-text-scan": {
+      "repository": "mgifford/alt-text-scan",
+      "url": "https://mgifford.github.io/alt-text-scan/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/alt-text-scan/"
+    },
+    "mgifford/apca-wcag2": {
+      "repository": "mgifford/apca-wcag2",
+      "url": "https://mgifford.github.io/apca-wcag2/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/apca-wcag2/"
+    },
+    "mgifford/arrm-checklist": {
+      "repository": "mgifford/arrm-checklist",
+      "url": "https://mgifford.github.io/arrm-checklist/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/arrm-checklist/"
+    },
+    "mgifford/astro": {
+      "repository": "mgifford/astro",
+      "url": "https://astro.build",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://astro.build/"
+    },
+    "mgifford/awesome-copilot": {
+      "repository": "mgifford/awesome-copilot",
+      "url": "https://awesome-copilot.github.com/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://awesome-copilot.github.com/"
+    },
+    "mgifford/axe-core": {
+      "repository": "mgifford/axe-core",
+      "url": "https://www.deque.com/axe/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://www.deque.com/axe/"
+    },
+    "mgifford/badging": {
+      "repository": "mgifford/badging",
+      "url": "https://badging.chaoss.community",
+      "status": "unverified",
+      "httpStatus": null,
+      "finalUrl": null,
+      "reason": "fetch failed"
+    },
+    "mgifford/baselinealignment": {
+      "repository": "mgifford/baselinealignment",
+      "url": "https://section508coordinators.github.io/baselinealignment/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://section508coordinators.github.io/baselinealignment/"
+    },
+    "mgifford/bbc-a11y": {
+      "repository": "mgifford/bbc-a11y",
+      "url": "http://www.bbc.co.uk/guidelines/futuremedia/accessibility/mobile",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://www.bbc.co.uk/accessibility/forproducts/guides/mobile"
+    },
+    "mgifford/bellwether": {
+      "repository": "mgifford/bellwether",
+      "url": "https://mgifford.github.io/bellwether/",
+      "status": "missing",
+      "httpStatus": 404,
+      "finalUrl": "https://mgifford.github.io/bellwether/"
+    },
+    "mgifford/blocknote-diff-lab": {
+      "repository": "mgifford/blocknote-diff-lab",
+      "url": "https://mgifford.github.io/blocknote-diff-lab/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/blocknote-diff-lab/"
+    },
+    "mgifford/caart": {
+      "repository": "mgifford/caart",
+      "url": "https://mgifford.github.io/caart/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/caart/"
+    },
+    "mgifford/civicactions-a11ysite": {
+      "repository": "mgifford/civicactions-a11ysite",
+      "url": "https://mgifford.github.io/civicactions-a11ysite/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/civicactions-a11ysite/"
+    },
+    "mgifford/civictech.club": {
+      "repository": "mgifford/civictech.club",
+      "url": "https://civictech.club",
+      "status": "unverified",
+      "httpStatus": null,
+      "finalUrl": null,
+      "reason": "fetch failed"
+    },
+    "mgifford/ckan": {
+      "repository": "mgifford/ckan",
+      "url": "https://ckan.org/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://ckan.org/"
+    },
+    "mgifford/ckeditor5": {
+      "repository": "mgifford/ckeditor5",
+      "url": "https://ckeditor.com/ckeditor-5",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://ckeditor.com/ckeditor-5/"
+    },
+    "mgifford/CKEditor5-A11yFirst": {
+      "repository": "mgifford/CKEditor5-A11yFirst",
+      "url": "https://mgifford.github.io/CKEditor5-A11yFirst/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/CKEditor5-A11yFirst/"
+    },
+    "mgifford/codenames-game": {
+      "repository": "mgifford/codenames-game",
+      "url": "https://mgifford.github.io/codenames-game/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/codenames-game/"
+    },
+    "mgifford/connect": {
+      "repository": "mgifford/connect",
+      "url": "https://ofa.github.io/connect/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://ofa.github.io/connect/"
+    },
+    "mgifford/Containers-Hamlet": {
+      "repository": "mgifford/Containers-Hamlet",
+      "url": "https://mgifford.github.io/Containers-Hamlet/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/Containers-Hamlet/"
+    },
+    "mgifford/content-first-wireframe": {
+      "repository": "mgifford/content-first-wireframe",
+      "url": "https://mgifford.github.io/content-first-wireframe/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/content-first-wireframe/"
+    },
+    "mgifford/content-guide": {
+      "repository": "mgifford/content-guide",
+      "url": "https://content-guide.18f.gov/",
+      "status": "unverified",
+      "httpStatus": null,
+      "finalUrl": null,
+      "reason": "fetch failed"
+    },
+    "mgifford/contrast-plus": {
+      "repository": "mgifford/contrast-plus",
+      "url": "https://mgifford.github.io/contrast-plus/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/contrast-plus/"
+    },
+    "mgifford/cribbage-grid": {
+      "repository": "mgifford/cribbage-grid",
+      "url": "https://mgifford.github.io/cribbage-grid/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/cribbage-grid/"
+    },
+    "mgifford/daily-cap": {
+      "repository": "mgifford/daily-cap",
+      "url": "https://mgifford.github.io/daily-cap/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/daily-cap/"
+    },
+    "mgifford/daily-dap": {
+      "repository": "mgifford/daily-dap",
+      "url": "https://mgifford.github.io/daily-dap/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/daily-dap/"
+    },
+    "mgifford/daily-hhs": {
+      "repository": "mgifford/daily-hhs",
+      "url": "https://mgifford.github.io/daily-hhs/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/daily-hhs/"
+    },
+    "mgifford/daily-nsf": {
+      "repository": "mgifford/daily-nsf",
+      "url": "https://mgifford.github.io/daily-nsf/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/daily-nsf/"
+    },
+    "mgifford/design-system-lab": {
+      "repository": "mgifford/design-system-lab",
+      "url": "https://mgifford.github.io/design-system-lab/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/design-system-lab/"
+    },
+    "mgifford/design-system-scan": {
+      "repository": "mgifford/design-system-scan",
+      "url": "https://mgifford.github.io/design-system-scan/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/design-system-scan/"
+    },
+    "mgifford/DiDay": {
+      "repository": "mgifford/DiDay",
+      "url": "https://diday.ca/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://diday.ca/"
+    },
+    "mgifford/digital-canada-ca": {
+      "repository": "mgifford/digital-canada-ca",
+      "url": "https://digital.canada.ca/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://digital.canada.ca/"
+    },
+    "mgifford/digital-playbook-guide-numerique": {
+      "repository": "mgifford/digital-playbook-guide-numerique",
+      "url": "https://canada-ca.github.io/digital-playbook-guide-numerique/",
+      "status": "missing",
+      "httpStatus": 404,
+      "finalUrl": "https://canada-ca.github.io/digital-playbook-guide-numerique/"
+    },
+    "mgifford/Digital-Service-Standard": {
+      "repository": "mgifford/Digital-Service-Standard",
+      "url": "http://www.dto.gov.au",
+      "status": "unverified",
+      "httpStatus": null,
+      "finalUrl": null,
+      "reason": "fetch failed"
+    },
+    "mgifford/digitalbuyingguide.org": {
+      "repository": "mgifford/digitalbuyingguide.org",
+      "url": "https://mgifford.github.io/digitalbuyingguide.org/en/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/digitalbuyingguide.org/en/"
+    },
+    "mgifford/digitalgov.gov": {
+      "repository": "mgifford/digitalgov.gov",
+      "url": "https://digital.gov",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://digital.gov/"
+    },
+    "mgifford/DigitalPolicies": {
+      "repository": "mgifford/DigitalPolicies",
+      "url": "https://mgifford.github.io/DigitalPolicies/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/DigitalPolicies/"
+    },
+    "mgifford/digitalservicescoalition.org": {
+      "repository": "mgifford/digitalservicescoalition.org",
+      "url": "https://digitalservicescoalition.org",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://digitalservicescoalition.org/"
+    },
+    "mgifford/ditap-1-pager": {
+      "repository": "mgifford/ditap-1-pager",
+      "url": "https://mgifford.github.io/ditap-1-pager/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/ditap-1-pager/"
+    },
+    "mgifford/ditap-curriculum-update": {
+      "repository": "mgifford/ditap-curriculum-update",
+      "url": "https://techfarhub.usds.gov/get-started/ditap/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://techfarhub.usds.gov/get-started/ditap/"
+    },
+    "mgifford/docs-inclusive-learning": {
+      "repository": "mgifford/docs-inclusive-learning",
+      "url": "https://handbook.floeproject.org",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://handbook.floeproject.org/"
+    },
+    "mgifford/dot-gov-scans": {
+      "repository": "mgifford/dot-gov-scans",
+      "url": "https://mgifford.github.io/dot-gov-scans/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/dot-gov-scans/"
+    },
+    "mgifford/dpg-dpi-govstack-map": {
+      "repository": "mgifford/dpg-dpi-govstack-map",
+      "url": "https://mgifford.github.io/dpg-dpi-govstack-map/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/dpg-dpi-govstack-map/"
+    },
+    "mgifford/dpg-resources": {
+      "repository": "mgifford/dpg-resources",
+      "url": "https://digitalpublicgoods.net/digital-public-goods",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://www.digitalpublicgoods.net/digital-public-goods"
+    },
+    "mgifford/Drupal-CLF-2.0-Theme": {
+      "repository": "mgifford/Drupal-CLF-2.0-Theme",
+      "url": "http://clf.openconcept.ca",
+      "status": "unverified",
+      "httpStatus": null,
+      "finalUrl": null,
+      "reason": "fetch failed"
+    },
+    "mgifford/drupal-core": {
+      "repository": "mgifford/drupal-core",
+      "url": "https://mgifford.github.io/drupal-core/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/drupal-core/"
+    },
+    "mgifford/drupal-core-lab": {
+      "repository": "mgifford/drupal-core-lab",
+      "url": "https://mgifford.github.io/drupal-core-lab/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/drupal-core-lab/"
+    },
+    "mgifford/drupal-diff": {
+      "repository": "mgifford/drupal-diff",
+      "url": "https://mgifford.github.io/drupal-diff/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/drupal-diff/"
+    },
+    "mgifford/Drupal-docs": {
+      "repository": "mgifford/Drupal-docs",
+      "url": "https://mgifford.github.io/Drupal-docs/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/Drupal-docs/"
+    },
+    "mgifford/drupal-open-dash": {
+      "repository": "mgifford/drupal-open-dash",
+      "url": "https://mgifford.github.io/drupal-open-dash/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/drupal-open-dash/"
+    },
+    "mgifford/EchoDeMontolieu": {
+      "repository": "mgifford/EchoDeMontolieu",
+      "url": "https://mgifford.github.io/EchoDeMontolieu/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/EchoDeMontolieu/"
+    },
+    "mgifford/EchoLocate": {
+      "repository": "mgifford/EchoLocate",
+      "url": "https://mgifford.github.io/EchoLocate/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/EchoLocate/"
+    },
+    "mgifford/edu-scans": {
+      "repository": "mgifford/edu-scans",
+      "url": "https://mgifford.github.io/edu-scans/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/edu-scans/"
+    },
+    "mgifford/EHRCON25-Barcelona": {
+      "repository": "mgifford/EHRCON25-Barcelona",
+      "url": "https://mgifford.github.io/EHRCON25-Barcelona/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/EHRCON25-Barcelona/"
+    },
+    "mgifford/Elementary": {
+      "repository": "mgifford/Elementary",
+      "url": "https://elementary-jekyll.github.io/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://elementary-jekyll.github.io/"
+    },
+    "mgifford/empathy-prompts": {
+      "repository": "mgifford/empathy-prompts",
+      "url": "https://empathyprompts.net/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://empathyprompts.net/"
+    },
+    "mgifford/eu-plus-government-scans": {
+      "repository": "mgifford/eu-plus-government-scans",
+      "url": "https://mgifford.github.io/eu-plus-government-scans/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/eu-plus-government-scans/"
+    },
+    "mgifford/fast": {
+      "repository": "mgifford/fast",
+      "url": "https://w3c.github.io/fast/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://w3c.github.io/fast/"
+    },
+    "mgifford/FASTER": {
+      "repository": "mgifford/FASTER",
+      "url": "https://mgifford.github.io/FASTER/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/FASTER/"
+    },
+    "mgifford/federal-contracting-skills": {
+      "repository": "mgifford/federal-contracting-skills",
+      "url": "https://1102tools.com",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://1102tools.com/"
+    },
+    "mgifford/FerroEHR": {
+      "repository": "mgifford/FerroEHR",
+      "url": "https://mgifford.github.io/FerroEHR/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/FerroEHR/"
+    },
+    "mgifford/Find-Overlays": {
+      "repository": "mgifford/Find-Overlays",
+      "url": "https://mgifford.github.io/Find-Overlays/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/Find-Overlays/"
+    },
+    "mgifford/firefox-energy-scanner": {
+      "repository": "mgifford/firefox-energy-scanner",
+      "url": "https://mgifford.github.io/firefox-energy-scanner/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/firefox-energy-scanner/"
+    },
+    "mgifford/Food-FWD50-Ottawa": {
+      "repository": "mgifford/Food-FWD50-Ottawa",
+      "url": "https://mgifford.github.io/Food-FWD50-Ottawa/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/Food-FWD50-Ottawa/"
+    },
+    "mgifford/Food-W3C-Kobe": {
+      "repository": "mgifford/Food-W3C-Kobe",
+      "url": "https://mgifford.github.io/Food-W3C-Kobe/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/Food-W3C-Kobe/"
+    },
+    "mgifford/FOSDEM-website": {
+      "repository": "mgifford/FOSDEM-website",
+      "url": "https://mgifford.github.io/FOSDEM-website/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/FOSDEM-website/"
+    },
+    "mgifford/foss4gov": {
+      "repository": "mgifford/foss4gov",
+      "url": "https://mgifford.github.io/foss4gov/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/foss4gov/"
+    },
+    "mgifford/gh-open-dash": {
+      "repository": "mgifford/gh-open-dash",
+      "url": "https://mgifford.github.io/gh-open-dash/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/gh-open-dash/"
+    },
+    "mgifford/gh-summary": {
+      "repository": "mgifford/gh-summary",
+      "url": "https://mgifford.github.io/gh-summary/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/gh-summary/"
+    },
+    "mgifford/gifsack-or-wolford": {
+      "repository": "mgifford/gifsack-or-wolford",
+      "url": "https://mgifford.github.io/gifsack-or-wolford/",
+      "status": "unverified",
+      "httpStatus": null,
+      "finalUrl": null,
+      "reason": "fetch failed"
+    },
+    "mgifford/goteo": {
+      "repository": "mgifford/goteo",
+      "url": "http://goteo.org",
+      "status": "unavailable",
+      "httpStatus": 403,
+      "finalUrl": "http://goteo.org/"
+    },
+    "mgifford/government.github.com": {
+      "repository": "mgifford/government.github.com",
+      "url": "http://government.github.com/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://government.github.com/"
+    },
+    "mgifford/handbook": {
+      "repository": "mgifford/handbook",
+      "url": "https://handbook.18f.gov",
+      "status": "unverified",
+      "httpStatus": null,
+      "finalUrl": null,
+      "reason": "fetch failed"
+    },
+    "mgifford/Hex-Bicup-Rotor": {
+      "repository": "mgifford/Hex-Bicup-Rotor",
+      "url": "https://mgifford.github.io/Hex-Bicup-Rotor/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/Hex-Bicup-Rotor/"
+    },
+    "mgifford/holmes": {
+      "repository": "mgifford/holmes",
+      "url": "http://red-root.com/sandbox/holmes/",
+      "status": "missing",
+      "httpStatus": 404,
+      "finalUrl": "https://www.red-root.com/sandbox/holmes/"
+    },
+    "mgifford/html2html": {
+      "repository": "mgifford/html2html",
+      "url": "https://mgifford.github.io/html2html/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/html2html/"
+    },
+    "mgifford/html2sign-language": {
+      "repository": "mgifford/html2sign-language",
+      "url": "https://mgifford.github.io/html2sign-language/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/html2sign-language/"
+    },
+    "mgifford/html5demos": {
+      "repository": "mgifford/html5demos",
+      "url": "http://html5demos.com",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://bestvpn.org/html5demos/"
+    },
+    "mgifford/inclusive-design-personas": {
+      "repository": "mgifford/inclusive-design-personas",
+      "url": "https://mgifford.github.io/inclusive-design-personas/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/inclusive-design-personas/"
+    },
+    "mgifford/inclusive-emergency-readiness": {
+      "repository": "mgifford/inclusive-emergency-readiness",
+      "url": "https://mgifford.github.io/inclusive-emergency-readiness/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/inclusive-emergency-readiness/"
+    },
+    "mgifford/latest-news": {
+      "repository": "mgifford/latest-news",
+      "url": "https://mgifford.github.io/latest-news/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/latest-news/"
+    },
+    "mgifford/learn-github-game": {
+      "repository": "mgifford/learn-github-game",
+      "url": "https://mgifford.github.io/learn-github-game/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/learn-github-game/"
+    },
+    "mgifford/markdown-slides-editor": {
+      "repository": "mgifford/markdown-slides-editor",
+      "url": "https://mgifford.github.io/markdown-slides-editor/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/markdown-slides-editor/"
+    },
+    "mgifford/medblocks-ui": {
+      "repository": "mgifford/medblocks-ui",
+      "url": "https://www.npmjs.com/package/medblocks-ui",
+      "status": "unavailable",
+      "httpStatus": 403,
+      "finalUrl": "https://www.npmjs.com/package/medblocks-ui"
+    },
+    "mgifford/medicare_monthly_enrollment_dashboard": {
+      "repository": "mgifford/medicare_monthly_enrollment_dashboard",
+      "url": "https://mgifford.github.io/medicare_monthly_enrollment_dashboard/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/medicare_monthly_enrollment_dashboard/"
+    },
+    "mgifford/mena-policy-observatory": {
+      "repository": "mgifford/mena-policy-observatory",
+      "url": "https://mgifford.github.io/mena-policy-observatory/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/mena-policy-observatory/"
+    },
+    "mgifford/methods": {
+      "repository": "mgifford/methods",
+      "url": "https://methods.18f.gov/",
+      "status": "unverified",
+      "httpStatus": null,
+      "finalUrl": null,
+      "reason": "fetch failed"
+    },
+    "mgifford/mgifford.github.io": {
+      "repository": "mgifford/mgifford.github.io",
+      "url": "https://mgifford.github.io/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/"
+    },
+    "mgifford/minima": {
+      "repository": "mgifford/minima",
+      "url": "https://jekyll.github.io/minima/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://jekyll.github.io/minima/"
+    },
+    "mgifford/minimal": {
+      "repository": "mgifford/minimal",
+      "url": "https://pages-themes.github.io/minimal/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://pages-themes.github.io/minimal/"
+    },
+    "mgifford/mongo": {
+      "repository": "mgifford/mongo",
+      "url": "https://www.mongodb.com/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://www.mongodb.com/"
+    },
+    "mgifford/neighbourhood-solar": {
+      "repository": "mgifford/neighbourhood-solar",
+      "url": "https://mgifford.github.io/neighbourhood-solar/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/neighbourhood-solar/"
+    },
+    "mgifford/o-hat-scanner": {
+      "repository": "mgifford/o-hat-scanner",
+      "url": "https://mgifford.github.io/o-hat-scanner/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/o-hat-scanner/"
+    },
+    "mgifford/o-hat-standalone": {
+      "repository": "mgifford/o-hat-standalone",
+      "url": "https://mgifford.github.io/o-hat-standalone/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/o-hat-standalone/"
+    },
+    "mgifford/occ": {
+      "repository": "mgifford/occ",
+      "url": "https://mgifford.github.io/occ/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/occ/"
+    },
+    "mgifford/octicons": {
+      "repository": "mgifford/octicons",
+      "url": "https://primer.style/octicons/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://primer.style/octicons/"
+    },
+    "mgifford/oln": {
+      "repository": "mgifford/oln",
+      "url": "https://mgifford.github.io/oln/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/oln/"
+    },
+    "mgifford/ontario-home-energy-futures": {
+      "repository": "mgifford/ontario-home-energy-futures",
+      "url": "https://mgifford.github.io/ontario-home-energy-futures/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/ontario-home-energy-futures/"
+    },
+    "mgifford/open-accessibility-workbench": {
+      "repository": "mgifford/open-accessibility-workbench",
+      "url": "https://mgifford.github.io/open-accessibility-workbench/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/open-accessibility-workbench/"
+    },
+    "mgifford/open-data-guide": {
+      "repository": "mgifford/open-data-guide",
+      "url": "https://mgifford.github.io/open-data-guide/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/open-data-guide/"
+    },
+    "mgifford/open-gsa-redesign": {
+      "repository": "mgifford/open-gsa-redesign",
+      "url": "https://open.gsa.gov/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://open.gsa.gov/"
+    },
+    "mgifford/open-market-research-mcp": {
+      "repository": "mgifford/open-market-research-mcp",
+      "url": "https://mgifford.github.io/open-market-research-mcp/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/open-market-research-mcp/"
+    },
+    "mgifford/open-scans": {
+      "repository": "mgifford/open-scans",
+      "url": "https://mgifford.github.io/open-scans",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/open-scans/"
+    },
+    "mgifford/open-site-review": {
+      "repository": "mgifford/open-site-review",
+      "url": "https://mgifford.github.io/open-site-review/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/open-site-review/"
+    },
+    "mgifford/open-source-contracting": {
+      "repository": "mgifford/open-source-contracting",
+      "url": "https://mgifford.github.io/open-source-contracting/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/open-source-contracting/"
+    },
+    "mgifford/open-source-policy": {
+      "repository": "mgifford/open-source-policy",
+      "url": "https://18f.gsa.gov",
+      "status": "unverified",
+      "httpStatus": null,
+      "finalUrl": null,
+      "reason": "fetch failed"
+    },
+    "mgifford/open-susty-scans": {
+      "repository": "mgifford/open-susty-scans",
+      "url": "https://mgifford.github.io/open-susty-scans/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/open-susty-scans/"
+    },
+    "mgifford/openacr-release-evidence": {
+      "repository": "mgifford/openacr-release-evidence",
+      "url": "https://mgifford.github.io/openacr-release-evidence/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/openacr-release-evidence/"
+    },
+    "mgifford/openapi-reference": {
+      "repository": "mgifford/openapi-reference",
+      "url": "https://mgifford.github.io/openapi-reference/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/openapi-reference/"
+    },
+    "mgifford/opendesign.guide": {
+      "repository": "mgifford/opendesign.guide",
+      "url": "https://opendesign.guide",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://opendesign.guide/"
+    },
+    "mgifford/openlayers": {
+      "repository": "mgifford/openlayers",
+      "url": "http://openlayers.org/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://openlayers.org/"
+    },
+    "mgifford/openpracticelibrary": {
+      "repository": "mgifford/openpracticelibrary",
+      "url": "https://openpracticelibrary.com/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://openpracticelibrary.com/"
+    },
+    "mgifford/OpenWealth": {
+      "repository": "mgifford/OpenWealth",
+      "url": "https://mgifford.github.io/OpenWealth/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/OpenWealth/"
+    },
+    "mgifford/ore-ero": {
+      "repository": "mgifford/ore-ero",
+      "url": "https://canada-ca.github.io/ore-ero/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://code.open.canada.ca/"
+    },
+    "mgifford/oss-campaign": {
+      "repository": "mgifford/oss-campaign",
+      "url": "https://mgifford.github.io/oss-campaign/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/oss-campaign/"
+    },
+    "mgifford/ox.ca": {
+      "repository": "mgifford/ox.ca",
+      "url": "https://ox.ca",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://ox.ca/"
+    },
+    "mgifford/ParaCharts": {
+      "repository": "mgifford/ParaCharts",
+      "url": "https://mgifford.github.io/ParaCharts/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/ParaCharts/"
+    },
+    "mgifford/pdf-alt-fixer": {
+      "repository": "mgifford/pdf-alt-fixer",
+      "url": "https://mgifford.github.io/pdf-alt-fixer/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/pdf-alt-fixer/"
+    },
+    "mgifford/pdf-crawler": {
+      "repository": "mgifford/pdf-crawler",
+      "url": "https://mgifford.github.io/pdf-crawler/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/pdf-crawler/"
+    },
+    "mgifford/perception": {
+      "repository": "mgifford/perception",
+      "url": "https://mgifford.github.io/perception/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/perception/"
+    },
+    "mgifford/permutations": {
+      "repository": "mgifford/permutations",
+      "url": "https://mgifford.github.io/permutations/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/permutations/"
+    },
+    "mgifford/playbook-boston-ottawa": {
+      "repository": "mgifford/playbook-boston-ottawa",
+      "url": "https://mgifford.github.io/playbook-boston-ottawa/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/playbook-boston-ottawa/"
+    },
+    "mgifford/primero": {
+      "repository": "mgifford/primero",
+      "url": "https://www.primero.org",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://www.primero.org/"
+    },
+    "mgifford/print-css-bookmarklet": {
+      "repository": "mgifford/print-css-bookmarklet",
+      "url": "https://mgifford.github.io/print-css-bookmarklet/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/print-css-bookmarklet/"
+    },
+    "mgifford/procurement-ld": {
+      "repository": "mgifford/procurement-ld",
+      "url": "https://mgifford.github.io/procurement-ld/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/procurement-ld/"
+    },
+    "mgifford/project-open-data.github.io": {
+      "repository": "mgifford/project-open-data.github.io",
+      "url": "https://project-open-data.cio.gov/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://resources.data.gov/"
+    },
+    "mgifford/public-sans": {
+      "repository": "mgifford/public-sans",
+      "url": "https://public-sans.digital.gov/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://digital.gov/resources/an-introduction-to-typography"
+    },
+    "mgifford/publiccode-editor": {
+      "repository": "mgifford/publiccode-editor",
+      "url": "https://mgifford.github.io/publiccode-editor/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/publiccode-editor/"
+    },
+    "mgifford/publicgoods-website": {
+      "repository": "mgifford/publicgoods-website",
+      "url": "http://digitalpublicgoods.net",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://www.digitalpublicgoods.net/"
+    },
+    "mgifford/python-acr": {
+      "repository": "mgifford/python-acr",
+      "url": "https://mgifford.github.io/python-acr/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/python-acr/"
+    },
+    "mgifford/READi": {
+      "repository": "mgifford/READi",
+      "url": "https://mgifford.github.io/READi/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/READi/"
+    },
+    "mgifford/record-a-goose-sighting": {
+      "repository": "mgifford/record-a-goose-sighting",
+      "url": "https://mgifford.github.io/record-a-goose-sighting/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/record-a-goose-sighting/"
+    },
+    "mgifford/risky-weather": {
+      "repository": "mgifford/risky-weather",
+      "url": "https://mgifford.github.io/risky-weather/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/risky-weather/"
+    },
+    "mgifford/rockstar": {
+      "repository": "mgifford/rockstar",
+      "url": "https://mgifford.github.io/rockstar/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/rockstar/"
+    },
+    "mgifford/sam_gov_md": {
+      "repository": "mgifford/sam_gov_md",
+      "url": "https://mgifford.github.io/sam_gov_md/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/sam_gov_md/"
+    },
+    "mgifford/select2": {
+      "repository": "mgifford/select2",
+      "url": "http://ivaynberg.github.com/select2/",
+      "status": "unverified",
+      "httpStatus": null,
+      "finalUrl": null,
+      "reason": "fetch failed"
+    },
+    "mgifford/show-suggester": {
+      "repository": "mgifford/show-suggester",
+      "url": "https://mgifford.github.io/show-suggester/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/show-suggester/"
+    },
+    "mgifford/silver": {
+      "repository": "mgifford/silver",
+      "url": "https://w3c.github.io/silver/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://w3c.github.io/silver/"
+    },
+    "mgifford/slate": {
+      "repository": "mgifford/slate",
+      "url": "https://pages-themes.github.io/slate/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://pages-themes.github.io/slate/"
+    },
+    "mgifford/smart-cookbook": {
+      "repository": "mgifford/smart-cookbook",
+      "url": "https://mgifford.github.io/smart-cookbook/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/smart-cookbook/"
+    },
+    "mgifford/SOO-Wizard": {
+      "repository": "mgifford/SOO-Wizard",
+      "url": "https://mgifford.github.io/SOO-Wizard/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/SOO-Wizard/"
+    },
+    "mgifford/speedlify2": {
+      "repository": "mgifford/speedlify2",
+      "url": "https://www.speedlify.dev/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://www.speedlify.dev/"
+    },
+    "mgifford/standard": {
+      "repository": "mgifford/standard",
+      "url": "https://standard.publiccode.net",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://standard.publiccode.net/"
+    },
+    "mgifford/strapi": {
+      "repository": "mgifford/strapi",
+      "url": "https://strapi.io",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://strapi.io/"
+    },
+    "mgifford/STYLES.md": {
+      "repository": "mgifford/STYLES.md",
+      "url": "https://mgifford.github.io/STYLES.md",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/STYLES.md/"
+    },
+    "mgifford/sunclipse": {
+      "repository": "mgifford/sunclipse",
+      "url": "https://mgifford.github.io/sunclipse/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/sunclipse/"
+    },
+    "mgifford/SUSTAINABILITY.md": {
+      "repository": "mgifford/SUSTAINABILITY.md",
+      "url": "https://mgifford.github.io/SUSTAINABILITY.md",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/SUSTAINABILITY.md/"
+    },
+    "mgifford/susty-house": {
+      "repository": "mgifford/susty-house",
+      "url": "https://mgifford.github.io/susty-house/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/susty-house/"
+    },
+    "mgifford/svg-review": {
+      "repository": "mgifford/svg-review",
+      "url": "https://mgifford.github.io/svg-review/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/svg-review/"
+    },
+    "mgifford/TheA11yMachine": {
+      "repository": "mgifford/TheA11yMachine",
+      "url": "https://www.liip.ch/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://www.liip.ch/en"
+    },
+    "mgifford/timezone-helper": {
+      "repository": "mgifford/timezone-helper",
+      "url": "https://mgifford.github.io/timezone-helper/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/timezone-helper/"
+    },
+    "mgifford/top-task-finder": {
+      "repository": "mgifford/top-task-finder",
+      "url": "https://mgifford.github.io/top-task-finder/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/top-task-finder/"
+    },
+    "mgifford/TraceA11y": {
+      "repository": "mgifford/TraceA11y",
+      "url": "https://mgifford.github.io/TraceA11y/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/TraceA11y/"
+    },
+    "mgifford/tune-my-repos": {
+      "repository": "mgifford/tune-my-repos",
+      "url": "https://mgifford.github.io/tune-my-repos/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/tune-my-repos/"
+    },
+    "mgifford/ui-palette-generator": {
+      "repository": "mgifford/ui-palette-generator",
+      "url": "https://mgifford.github.io/ui-palette-generator/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/ui-palette-generator/"
+    },
+    "mgifford/unosw.plus": {
+      "repository": "mgifford/unosw.plus",
+      "url": "https://unosw.plus",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://unosw.plus/"
+    },
+    "mgifford/User-Interface-Options-UIO-Bookmarklet": {
+      "repository": "mgifford/User-Interface-Options-UIO-Bookmarklet",
+      "url": "https://mgifford.github.io/User-Interface-Options-UIO-Bookmarklet/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/User-Interface-Options-UIO-Bookmarklet/"
+    },
+    "mgifford/uswds": {
+      "repository": "mgifford/uswds",
+      "url": "https://mgifford.github.io/uswds/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/uswds/"
+    },
+    "mgifford/uswds-sandbox": {
+      "repository": "mgifford/uswds-sandbox",
+      "url": "https://mgifford.github.io/uswds-sandbox/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/uswds-sandbox/"
+    },
+    "mgifford/uswds-site": {
+      "repository": "mgifford/uswds-site",
+      "url": "https://designsystem.digital.gov",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://designsystem.digital.gov/"
+    },
+    "mgifford/va.gov-team": {
+      "repository": "mgifford/va.gov-team",
+      "url": "https://depo-platform-documentation.scrollhelp.site/index.html",
+      "status": "missing",
+      "httpStatus": 404,
+      "finalUrl": "https://depo-platform-documentation.scrollhelp.site/index.html"
+    },
+    "mgifford/vital-core": {
+      "repository": "mgifford/vital-core",
+      "url": "https://mgifford.github.io/vital-core/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/vital-core/"
+    },
+    "mgifford/vital-core-nsf": {
+      "repository": "mgifford/vital-core-nsf",
+      "url": "https://mgifford.github.io/vital-core-nsf/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/vital-core-nsf/"
+    },
+    "mgifford/w3c-a11y-maturity-model": {
+      "repository": "mgifford/w3c-a11y-maturity-model",
+      "url": "https://mgifford.github.io/w3c-a11y-maturity-model/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/w3c-a11y-maturity-model/"
+    },
+    "mgifford/w3c-tpac-arrm-breakout": {
+      "repository": "mgifford/w3c-tpac-arrm-breakout",
+      "url": "https://mgifford.github.io/w3c-tpac-arrm-breakout/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/w3c-tpac-arrm-breakout/"
+    },
+    "mgifford/w3c-tpac-susty-breakout": {
+      "repository": "mgifford/w3c-tpac-susty-breakout",
+      "url": "https://mgifford.github.io/w3c-tpac-susty-breakout/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/w3c-tpac-susty-breakout/"
+    },
+    "mgifford/w3c-tpac-template": {
+      "repository": "mgifford/w3c-tpac-template",
+      "url": "https://mgifford.github.io/w3c-tpac-template/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/w3c-tpac-template/"
+    },
+    "mgifford/wagtail": {
+      "repository": "mgifford/wagtail",
+      "url": "https://wagtail.org",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://wagtail.org/"
+    },
+    "mgifford/wai-eval-tools": {
+      "repository": "mgifford/wai-eval-tools",
+      "url": "http://w3c.github.io/wai-eval-tools/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://w3c.github.io/wai-eval-tools/"
+    },
+    "mgifford/wai-policies-prototype": {
+      "repository": "mgifford/wai-policies-prototype",
+      "url": "https://w3c.github.io/wai-policies-prototype/",
+      "status": "missing",
+      "httpStatus": 404,
+      "finalUrl": "https://w3c.github.io/wai-policies-prototype/"
+    },
+    "mgifford/wai-wcag-em-report-tool": {
+      "repository": "mgifford/wai-wcag-em-report-tool",
+      "url": "https://w3.org/WAI/eval/report-tool",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://www.w3.org/WAI/eval/report-tool/"
+    },
+    "mgifford/wai-wcag-quickref": {
+      "repository": "mgifford/wai-wcag-quickref",
+      "url": "https://wai-wcag-quickref.netlify.com",
+      "status": "missing",
+      "httpStatus": 404,
+      "finalUrl": "https://wai-wcag-quickref.netlify.com/"
+    },
+    "mgifford/wai-yaml-ld": {
+      "repository": "mgifford/wai-yaml-ld",
+      "url": "https://mgifford.github.io/wai-yaml-ld/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/wai-yaml-ld/"
+    },
+    "mgifford/WCAG_by_Role": {
+      "repository": "mgifford/WCAG_by_Role",
+      "url": "https://mgifford.github.io/WCAG_by_Role/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/WCAG_by_Role/"
+    },
+    "mgifford/wcag-spine": {
+      "repository": "mgifford/wcag-spine",
+      "url": "https://mgifford.github.io/wcag-spine/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/wcag-spine/"
+    },
+    "mgifford/We4Authors": {
+      "repository": "mgifford/We4Authors",
+      "url": "https://mgifford.github.io/We4Authors/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/We4Authors/"
+    },
+    "mgifford/web.dev": {
+      "repository": "mgifford/web.dev",
+      "url": "https://web.dev",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://web.dev/?hl=he"
+    },
+    "mgifford/weekly-dispatch": {
+      "repository": "mgifford/weekly-dispatch",
+      "url": "https://mgifford.github.io/weekly-dispatch/",
+      "status": "missing",
+      "httpStatus": 404,
+      "finalUrl": "https://mgifford.github.io/weekly-dispatch/"
+    },
+    "mgifford/whisper-slides": {
+      "repository": "mgifford/whisper-slides",
+      "url": "https://mgifford.github.io/whisper-slides/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/whisper-slides/"
+    },
+    "mgifford/whisper-web": {
+      "repository": "mgifford/whisper-web",
+      "url": "https://mgifford.github.io/whisper-web/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/whisper-web/"
+    },
+    "mgifford/wolford-or-gifsack": {
+      "repository": "mgifford/wolford-or-gifsack",
+      "url": "https://mgifford.github.io/wolford-or-gifsack/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/wolford-or-gifsack/"
+    },
+    "mgifford/wpds-ui-kit": {
+      "repository": "mgifford/wpds-ui-kit",
+      "url": "https://build.washingtonpost.com",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://build.washingtonpost.com/"
+    },
+    "mgifford/wsg-mooc": {
+      "repository": "mgifford/wsg-mooc",
+      "url": "https://mgifford.github.io/wsg-mooc/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/wsg-mooc/"
+    },
+    "mgifford/wsg-priority": {
+      "repository": "mgifford/wsg-priority",
+      "url": "https://mgifford.github.io/wsg-priority/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/wsg-priority/"
+    },
+    "mgifford/wsg-webmcp-experiment": {
+      "repository": "mgifford/wsg-webmcp-experiment",
+      "url": "https://mgifford.github.io/wsg-webmcp-experiment/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/wsg-webmcp-experiment/"
+    },
+    "mgifford/xgov-opensource-repo-scraper": {
+      "repository": "mgifford/xgov-opensource-repo-scraper",
+      "url": "https://uk-x-gov-software-community.github.io/xgov-opensource-repo-scraper/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://www.uk-x-gov-software-community.org.uk/xgov-opensource-repo-scraper/"
+    },
+    "mgifford/year-in-review-cif": {
+      "repository": "mgifford/year-in-review-cif",
+      "url": "https://mgifford.github.io/year-in-review-cif/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/year-in-review-cif/"
+    }
+  }
+}

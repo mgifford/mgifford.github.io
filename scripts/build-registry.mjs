@@ -78,7 +78,8 @@ function applyDeclaration(record, repo, declared) {
   }
   if (declared.website) {
     note("website", declared.website.url, record.website?.url, "project.json declares the canonical project website.");
-    record.website = { ...declared.website, status: declared.website.status || "unverified" };
+    const checkedLive = repo.websiteCheck?.status === "live" && repo.websiteCheck.url === declared.website.url;
+    record.website = { ...declared.website, status: checkedLive ? "verified" : declared.website.status || "unverified" };
   }
   if (declared.documentation) record.documentation = { ...declared.documentation, status: declared.documentation.status || "unverified" };
   if (declared.sitemap) record.sitemap = { ...declared.sitemap, status: declared.sitemap.status || "unverified" };
@@ -130,7 +131,17 @@ export function buildProject(repo, { owner, snapshotAt, declared = null }) {
   };
 
   if (repo.cardTitle && repo.cardTitle !== repo.name) record.alternateNames = [repo.cardTitle];
-  if (website) record.website = { url: website, status: "unverified" };
+  if (website) {
+    const check = repo.websiteCheck;
+    const status = !check
+      ? "unverified"
+      : check.status === "live"
+        ? "verified"
+        : check.status === "unverified"
+          ? "unverified"
+          : "unavailable";
+    record.website = { url: website, status };
+  }
   record.documentation = { url: readmeUrlFor(repo), status: "unverified" };
 
   return declared ? applyDeclaration(record, repo, declared) : record;
@@ -179,7 +190,7 @@ export function buildRegistry(data, { projectMetadata = null } = {}) {
     },
     byTheme,
     limitations: [
-      "Project records are derived from the curated GitHub repository snapshot; website URLs are not HTTP-verified in this build.",
+      "Project records are derived from the curated GitHub repository snapshot; declared website URLs carry the latest bounded live-status check, not a content audit.",
       "A project status of unknown means no verified maturity metadata has been declared; it is not an inactivity judgement.",
       "Optional project.json declarations are used when present and validated; GitHub/editorial fallbacks otherwise.",
       "Private repositories, notifications and authenticated-only data are excluded."

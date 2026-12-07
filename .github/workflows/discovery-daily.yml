@@ -69,6 +69,12 @@ jobs:
       - name: Apply declared metadata to site data
         run: npm run build:data
 
+      - name: Audit live website status
+        run: npm run audit:websites
+
+      - name: Apply website status to site data
+        run: npm run build:data
+
       - name: Audit project sitemaps
         run: |
           if [ "${{ github.event.inputs.full }}" = "true" ]; then

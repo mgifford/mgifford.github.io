@@ -14,6 +14,7 @@ const INPUT_ACTIVITY = "data/activity-data.json";
 const INPUT_ACTIVITY_EXTENDED = "data/activity-extended.json";
 const INPUT_ACTIVITY_INDEX = "data/generated/activity/repository-index.json";
 const INPUT_PROJECT_METADATA = "data/generated/discovery/project-metadata.json";
+const INPUT_WEBSITES = "data/generated/discovery/websites.json";
 const OUTPUT_SITE_DATA = "data/site-data.json";
 
 /** Small summary embedded in the catalogue dataset for cross-linking. */
@@ -253,6 +254,18 @@ export function applyProjectDeclaration(repo, declared = null) {
   return next;
 }
 
+/** Attaches a live-status record only when it refers to the current website URL. */
+export function applyWebsiteCheck(repo, check = null, owner = "mgifford") {
+  if (!check) return repo;
+  const current = repo.homepage && /^https?:\/\//.test(repo.homepage)
+    ? repo.homepage
+    : repo.hasPages
+      ? `https://${owner}.github.io/${repo.name}/`
+      : "";
+  if (!current || check.url !== current) return repo;
+  return { ...repo, websiteCheck: check };
+}
+
 export function applyScreenshots(repos, screenshots) {
   const map = new Map((screenshots?.captures || []).filter((item) => item.ok).map((item) => [item.repo, item.path]));
   return repos.map((repo) => ({
@@ -274,6 +287,7 @@ export async function main() {
     : null;
   const activityIndex = await readJson(INPUT_ACTIVITY_INDEX, { repositories: [] });
   const projectMetadata = await readJson(INPUT_PROJECT_METADATA, { projects: {} });
+  const websiteChecks = await readJson(INPUT_WEBSITES, { projects: {} });
 
   const pinnedRepoNames = new Set(Array.isArray(repoData.pinnedRepos) ? repoData.pinnedRepos : []);
 
@@ -283,7 +297,8 @@ export async function main() {
     .map((repo) => applyCuration(repo, curation, autoFeaturedNames, pinnedRepoNames))
     .map((repo) => {
       const entry = projectMetadata?.projects?.[repo.fullName];
-      return entry?.status === "valid" ? applyProjectDeclaration(repo, entry.data) : repo;
+      const declared = entry?.status === "valid" ? applyProjectDeclaration(repo, entry.data) : repo;
+      return applyWebsiteCheck(declared, websiteChecks?.projects?.[repo.fullName] || null, repoData.owner || "mgifford");
     })
     .filter((repo) => !repo.hidden);
 

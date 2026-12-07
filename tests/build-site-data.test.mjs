@@ -4,7 +4,7 @@ import { mkdtemp, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
-import { applyCuration, applyProjectDeclaration, applyScreenshots, suggestFeaturedRepos, readJson, readYaml } from "../scripts/build-site-data.mjs";
+import { applyCuration, applyProjectDeclaration, applyScreenshots, applyWebsiteCheck, suggestFeaturedRepos, readJson, readYaml } from "../scripts/build-site-data.mjs";
 
 test("applyScreenshots maps successful captures by repo name", () => {
   const repos = [
@@ -382,4 +382,11 @@ test("a validated project.json overrides visible catalogue fields after curation
   assert.equal(out.projectMetadata.provenance, "project-declared");
   assert.ok(out.projectMetadata.conflicts.some((conflict) => conflict.field === "description"));
   assert.ok(out.projectMetadata.conflicts.some((conflict) => conflict.field === "website"));
+});
+
+test("website status is only attached when it matches the current URL", () => {
+  const repo = { name: "example", homepage: "https://mgifford.github.io/example/", hasPages: true };
+  const check = { url: repo.homepage, status: "live", httpStatus: 200 };
+  assert.equal(applyWebsiteCheck(repo, check).websiteCheck.status, "live");
+  assert.equal(applyWebsiteCheck(repo, { ...check, url: "https://old.example/" }).websiteCheck, undefined);
 });

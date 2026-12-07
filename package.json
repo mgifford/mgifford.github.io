@@ -28,7 +28,8 @@
     "audit:links": "node scripts/audit-links.mjs",
     "project:ingest": "node scripts/ingest-project-metadata.mjs",
     "audit:mcp": "node scripts/audit-mcp.mjs",
-    "audit:a11y": "node scripts/audit-external-a11y.mjs"
+    "audit:a11y": "node scripts/audit-external-a11y.mjs",
+    "audit:websites": "node scripts/audit-websites.mjs"
   },
   "engines": {
     "node": ">=22"

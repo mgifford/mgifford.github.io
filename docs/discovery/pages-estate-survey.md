@@ -94,6 +94,24 @@ the Pages artifact or claims them as public statement URLs in `project.json`.
 
 No other project path collides with the root public paths in the staged artifact.
 
+## Live catalogue check
+
+A full check of the 210 declared catalogue websites found:
+
+- **185 live**
+- **8 missing** (HTTP 404/410)
+- **3 unavailable** (HTTP 403/503)
+- **14 unverified** (DNS/TLS/network failures, not treated as dead)
+
+The missing sites include `weekly-dispatch`, `bellwether`,
+`accessibility-handbook`, `digital-playbook-guide-numerique`, `holmes`,
+`va.gov-team`, `wai-policies-prototype` and `wai-wcag-quickref`.
+
+The catalogue now carries a `websiteCheck` per repository. Static and interactive
+cards only show a Live Site link for a confirmed 2xx response; missing/unavailable
+sites are labelled with the HTTP status and link to the repository instead.
+Unverified sites are labelled “Website (unverified)”.
+
 ## Recommendations
 
 1. Keep the origin `robots.txt` permissive. It currently allows all paths and
