@@ -4,7 +4,8 @@ Status: partially implemented. The daily/weekly sitemap audit and shared publish
 lock exist in `.github/workflows/discovery-daily.yml` and
 `discovery-weekly.yml`. The daily job also performs a one-request ETag check of
 the most-recently-updated repository page and runs the existing `sync-repos`
-pipeline only when metadata changed. The daily job also checks homepage redirects,
+pipeline only when metadata changed. Every run checks all 210 declared websites for
+live status before rebuilding the catalogue. The daily job also checks homepage redirects,
 canonical links and up to ten same-origin links per selected site; the weekly job
 does the same for all sites with three links per site. Both jobs perform a
 read-only MCP `initialize` and `tools/list` check against every advertised

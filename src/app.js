@@ -280,10 +280,12 @@ function renderRepos() {
 
     const pagesUrl = repo.hasPages ? `https://${state.data.owner}.github.io/${repo.name}/` : "";
     const liveUrl = repo.homepage && /^https?:\/\//.test(repo.homepage) ? repo.homepage : pagesUrl;
-    const imageTarget = liveUrl || repo.url;
+    const websiteStatus = repo.websiteCheck?.status || "unverified";
+    const websiteLive = websiteStatus === "live";
+    const imageTarget = websiteLive ? liveUrl : repo.url;
 
     imageLink.href = imageTarget;
-    imageLink.setAttribute("aria-label", liveUrl ? `Open live site for ${repo.name}` : `Open repository for ${repo.name}`);
+    imageLink.setAttribute("aria-label", websiteLive ? `Open live site for ${repo.name}` : `Open repository for ${repo.name}`);
 
     image.src = repo.screenshot || "src/assets/placeholder.svg";
     image.alt = `Preview of ${repo.name}`;
@@ -314,7 +316,13 @@ function renderRepos() {
       `<a href="${escapeAttribute(readmeUrl)}" target="_blank" rel="noreferrer noopener">README</a>`
     ];
     if (liveUrl && liveUrl !== repo.url) {
-      linkParts.unshift(`<a href="${escapeAttribute(liveUrl)}" target="_blank" rel="noreferrer noopener">Live Site</a>`);
+      if (websiteLive) {
+        linkParts.unshift(`<a href="${escapeAttribute(liveUrl)}" target="_blank" rel="noreferrer noopener">Live Site</a>`);
+      } else if (websiteStatus === "unverified") {
+        linkParts.unshift(`<a href="${escapeAttribute(liveUrl)}" target="_blank" rel="noreferrer noopener">Website (unverified)</a>`);
+      } else {
+        linkParts.unshift(`<span class="muted">Website unavailable${repo.websiteCheck?.httpStatus ? ` (HTTP ${escapeHtml(repo.websiteCheck.httpStatus)})` : ""}</span>`);
+      }
     }
     links.innerHTML = linkParts.join(" · ");
 

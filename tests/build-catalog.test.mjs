@@ -131,3 +131,17 @@ test("generated index.html contains a no-JavaScript catalogue and no owner marku
   assert.doesNotMatch(html, /MGIFFORD_TOKEN/);
   assert.doesNotMatch(html, /<script>alert/);
 });
+
+test("a missing website is not rendered as a live link", () => {
+  const repo = {
+    name: "weekly-dispatch",
+    fullName: "mgifford/weekly-dispatch",
+    url: "https://github.com/mgifford/weekly-dispatch",
+    homepage: "https://mgifford.github.io/weekly-dispatch/",
+    hasPages: true,
+    websiteCheck: { url: "https://mgifford.github.io/weekly-dispatch/", status: "missing", httpStatus: 404 }
+  };
+  const html = renderCard(repo, "mgifford");
+  assert.match(html, /Website unavailable \(HTTP 404\)/);
+  assert.doesNotMatch(html, />Published site</);
+});

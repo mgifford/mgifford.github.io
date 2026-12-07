@@ -86,15 +86,21 @@ export function renderCard(repo, owner) {
   const title = repo.cardTitle || repo.name;
   const description = repo.cardSummary || repo.summary || repo.description || "No description recorded.";
   const liveUrl = liveUrlFor(repo, owner);
+  const websiteStatus = repo.websiteCheck?.status || "unverified";
+  const websiteLive = websiteStatus === "live";
   const image = repo.screenshot || PLACEHOLDER_IMAGE;
   const imageAlt = repo.screenshot ? `Screenshot of ${title}` : `Placeholder image for ${title}`;
-  const imageHref = liveUrl || repo.url;
-  const imageLabel = liveUrl ? `Open the published website for ${title}` : `Open the source repository for ${title}`;
+  const imageHref = websiteLive ? liveUrl : repo.url;
+  const imageLabel = websiteLive ? `Open the published website for ${title}` : `Open the source repository for ${title}`;
   const flags = renderFlags(repo);
   const meta = [repo.language || "Unknown language", repo.theme || "General", `${Number(repo.stars || 0)} stars`, `${Number(repo.watchers || 0)} watchers`];
 
   const links = [];
-  if (liveUrl && liveUrl !== repo.url) links.push(externalLink(liveUrl, "Published site"));
+  if (liveUrl && liveUrl !== repo.url) {
+    if (websiteLive) links.push(externalLink(liveUrl, "Published site"));
+    else if (websiteStatus === "unverified") links.push(externalLink(liveUrl, "Website (unverified)"));
+    else links.push(`<span class="muted">Website unavailable${repo.websiteCheck?.httpStatus ? ` (HTTP ${repo.websiteCheck.httpStatus})` : ""}</span>`);
+  }
   links.push(externalLink(repo.url, "Source repository"));
   links.push(externalLink(readmeUrlFor(repo), "README"));
 

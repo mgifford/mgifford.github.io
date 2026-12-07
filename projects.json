@@ -20,7 +20,7 @@
     "Discovery": 1
   },
   "limitations": [
-    "Project records are derived from the curated GitHub repository snapshot; website URLs are not HTTP-verified in this build.",
+    "Project records are derived from the curated GitHub repository snapshot; declared website URLs carry the latest bounded live-status check, not a content audit.",
     "A project status of unknown means no verified maturity metadata has been declared; it is not an inactivity judgement.",
     "Optional project.json declarations are used when present and validated; GitHub/editorial fallbacks otherwise.",
     "Private repositories, notifications and authenticated-only data are excluded."
@@ -127,7 +127,7 @@
       },
       "website": {
         "url": "http://red-root.com/sandbox/holmes/",
-        "status": "unverified"
+        "status": "unavailable"
       },
       "documentation": {
         "url": "https://github.com/mgifford/holmes/blob/master/README.md",
@@ -156,7 +156,7 @@
       },
       "website": {
         "url": "http://html5demos.com",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/html5demos/blob/master/README.md",
@@ -210,7 +210,7 @@
       },
       "website": {
         "url": "http://openlayers.org/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/openlayers/blob/master/README.md",
@@ -508,7 +508,7 @@
         "url": "https://mgifford.github.io/",
         "canonical": "https://mgifford.github.io/",
         "label": "Project Atlas",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://mgifford.github.io/docs/discovery/architecture.md",
@@ -636,7 +636,7 @@
       },
       "website": {
         "url": "https://project-open-data.cio.gov/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/project-open-data.github.io/blob/master/README.md",
@@ -719,7 +719,7 @@
       },
       "website": {
         "url": "https://ofa.github.io/connect/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/connect/blob/master/README.md",
@@ -879,7 +879,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/open-source-contracting/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/open-source-contracting/blob/master/README.md",
@@ -1005,7 +1005,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/a11y-contracting/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/a11y-contracting/blob/master/README.md",
@@ -1067,7 +1067,7 @@
       },
       "website": {
         "url": "https://pages-themes.github.io/minimal/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/minimal/blob/master/README.md",
@@ -1096,7 +1096,7 @@
       },
       "website": {
         "url": "https://pages-themes.github.io/slate/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/slate/blob/master/README.md",
@@ -1125,7 +1125,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/READi/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/READi/blob/master/README.md",
@@ -1154,7 +1154,7 @@
       },
       "website": {
         "url": "http://a11y-style-guide.com/style-guide",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/a11y-style-guide/blob/master/README.md",
@@ -1490,7 +1490,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/wolford-or-gifsack/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/wolford-or-gifsack/blob/master/README.md",
@@ -1729,7 +1729,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/playbook-boston-ottawa/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/playbook-boston-ottawa/blob/gh-pages/README.md",
@@ -1758,7 +1758,7 @@
       },
       "website": {
         "url": "http://goteo.org",
-        "status": "unverified"
+        "status": "unavailable"
       },
       "documentation": {
         "url": "https://github.com/mgifford/goteo/blob/devel/README.md",
@@ -1812,7 +1812,7 @@
       },
       "website": {
         "url": "https://canada-ca.github.io/digital-playbook-guide-numerique/",
-        "status": "unverified"
+        "status": "unavailable"
       },
       "documentation": {
         "url": "https://github.com/mgifford/digital-playbook-guide-numerique/blob/master/README.md",
@@ -1916,7 +1916,7 @@
       },
       "website": {
         "url": "https://www.deque.com/axe/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/axe-core/blob/develop/README.md",
@@ -1970,7 +1970,7 @@
       },
       "website": {
         "url": "https://canada-ca.github.io/ore-ero/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/ore-ero/blob/master/README.md",
@@ -1999,7 +1999,7 @@
       },
       "website": {
         "url": "https://cds-accessibility-handbook.herokuapp.com/",
-        "status": "unverified"
+        "status": "unavailable"
       },
       "documentation": {
         "url": "https://github.com/mgifford/accessibility-handbook/blob/master/README.md",
@@ -2086,7 +2086,7 @@
       },
       "website": {
         "url": "https://digital.canada.ca/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/digital-canada-ca/blob/master/README.md",
@@ -2115,7 +2115,7 @@
       },
       "website": {
         "url": "https://a11y.reviews",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/a11y.reviews/blob/master/README.md",
@@ -2144,7 +2144,7 @@
       },
       "website": {
         "url": "https://elementary-jekyll.github.io/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/Elementary/blob/master/README.md",
@@ -2173,7 +2173,7 @@
       },
       "website": {
         "url": "https://jekyll.github.io/minima/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/minima/blob/master/README.md",
@@ -2202,7 +2202,7 @@
       },
       "website": {
         "url": "https://w3c.github.io/wai-policies-prototype/",
-        "status": "unverified"
+        "status": "unavailable"
       },
       "documentation": {
         "url": "https://github.com/mgifford/wai-policies-prototype/blob/master/README.md",
@@ -2306,7 +2306,7 @@
       },
       "website": {
         "url": "https://strapi.io",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/strapi/blob/master/README.md",
@@ -2439,7 +2439,7 @@
       },
       "website": {
         "url": "http://government.github.com/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/government.github.com/blob/gh-pages/README.md",
@@ -2493,7 +2493,7 @@
       },
       "website": {
         "url": "https://www.mongodb.com/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/mongo/blob/master/README.md",
@@ -2622,7 +2622,7 @@
       },
       "website": {
         "url": "http://www.bbc.co.uk/guidelines/futuremedia/accessibility/mobile",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/bbc-a11y/blob/master/README.md",
@@ -2651,7 +2651,7 @@
       },
       "website": {
         "url": "https://www.liip.ch/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/TheA11yMachine/blob/master/README.md",
@@ -2930,7 +2930,7 @@
       },
       "website": {
         "url": "https://digital.gov",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/digitalgov.gov/blob/main/README.md",
@@ -3009,7 +3009,7 @@
       },
       "website": {
         "url": "https://wai-wcag-quickref.netlify.com",
-        "status": "unverified"
+        "status": "unavailable"
       },
       "documentation": {
         "url": "https://github.com/mgifford/wai-wcag-quickref/blob/gh-pages/README.md",
@@ -3038,7 +3038,7 @@
       },
       "website": {
         "url": "https://accessibility.civicactions.com/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/accessibility-1/blob/main/README.md",
@@ -3092,7 +3092,7 @@
       },
       "website": {
         "url": "https://primer.style/octicons/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/octicons/blob/master/README.md",
@@ -3146,7 +3146,7 @@
       },
       "website": {
         "url": "https://section508coordinators.github.io/baselinealignment/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/baselinealignment/blob/master/README.md",
@@ -3250,7 +3250,7 @@
       },
       "website": {
         "url": "https://empathyprompts.net/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/empathy-prompts/blob/main/README.md",
@@ -3279,7 +3279,7 @@
       },
       "website": {
         "url": "https://accessibility-manual.dwp.gov.uk",
-        "status": "unverified"
+        "status": "unavailable"
       },
       "documentation": {
         "url": "https://github.com/mgifford/accessibility-manual/blob/master/README.md",
@@ -3358,7 +3358,7 @@
       },
       "website": {
         "url": "https://w3c.github.io/silver/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/silver/blob/main/README.md",
@@ -3387,7 +3387,7 @@
       },
       "website": {
         "url": "https://a11yproject.com",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/a11yproject.com/blob/main/README.md",
@@ -3416,7 +3416,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/uswds/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/uswds/blob/develop/README.md",
@@ -3445,7 +3445,7 @@
       },
       "website": {
         "url": "https://handbook.floeproject.org",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/docs-inclusive-learning/blob/main/README.md",
@@ -3499,7 +3499,7 @@
       },
       "website": {
         "url": "https://designsystem.digital.gov",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/uswds-site/blob/main/README.md",
@@ -3828,7 +3828,7 @@
       },
       "website": {
         "url": "https://public-sans.digital.gov/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/public-sans/blob/develop/README.md",
@@ -3932,7 +3932,7 @@
       },
       "website": {
         "url": "http://w3c.github.io/wai-eval-tools/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/wai-eval-tools/blob/gh-pages/README.md",
@@ -3961,7 +3961,7 @@
       },
       "website": {
         "url": "https://web.dev",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/web.dev/blob/main/README.md",
@@ -3990,7 +3990,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/record-a-goose-sighting/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/record-a-goose-sighting/blob/master/README.md",
@@ -4019,7 +4019,7 @@
       },
       "website": {
         "url": "https://w3.org/WAI/eval/report-tool",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/wai-wcag-em-report-tool/blob/main/README.md",
@@ -4181,7 +4181,7 @@
       },
       "website": {
         "url": "https://depo-platform-documentation.scrollhelp.site/index.html",
-        "status": "unverified"
+        "status": "unavailable"
       },
       "documentation": {
         "url": "https://github.com/mgifford/va.gov-team/blob/master/README.md",
@@ -4210,7 +4210,7 @@
       },
       "website": {
         "url": "https://ckan.org/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/ckan/blob/master/README.md",
@@ -4418,7 +4418,7 @@
       },
       "website": {
         "url": "https://build.washingtonpost.com",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/wpds-ui-kit/blob/main/README.md",
@@ -4472,7 +4472,7 @@
       },
       "website": {
         "url": "https://astro.build",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/astro/blob/main/README.md",
@@ -4501,7 +4501,7 @@
       },
       "website": {
         "url": "https://digitalservicescoalition.org",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/digitalservicescoalition.org/blob/master/README.md",
@@ -4530,7 +4530,7 @@
       },
       "website": {
         "url": "https://open.gsa.gov/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/open-gsa-redesign/blob/master/README.md",
@@ -4634,7 +4634,7 @@
       },
       "website": {
         "url": "https://standard.publiccode.net",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/standard/blob/develop/README.md",
@@ -4713,7 +4713,7 @@
       },
       "website": {
         "url": "https://uk-x-gov-software-community.github.io/xgov-opensource-repo-scraper/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/xgov-opensource-repo-scraper/blob/master/README.md",
@@ -4742,7 +4742,7 @@
       },
       "website": {
         "url": "https://wagtail.org",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/wagtail/blob/main/README.md",
@@ -4771,7 +4771,7 @@
       },
       "website": {
         "url": "http://digitalpublicgoods.net",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/publicgoods-website/blob/main/README.md",
@@ -4800,7 +4800,7 @@
       },
       "website": {
         "url": "https://techfarhub.usds.gov/get-started/ditap/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/ditap-curriculum-update/blob/main/README.md",
@@ -4829,7 +4829,7 @@
       },
       "website": {
         "url": "https://w3c-cg.github.io/aar/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/aar/blob/main/README.md",
@@ -4910,7 +4910,7 @@
       },
       "website": {
         "url": "https://ckeditor.com/ckeditor-5",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/ckeditor5/blob/master/README.md",
@@ -5017,7 +5017,7 @@
       },
       "website": {
         "url": "https://ox.ca",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/ox.ca/blob/main/README.md",
@@ -5046,7 +5046,7 @@
       },
       "website": {
         "url": "https://openpracticelibrary.com/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/openpracticelibrary/blob/main/README.md",
@@ -5075,7 +5075,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/wsg-priority/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/wsg-priority/blob/main/README.md",
@@ -5104,7 +5104,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/caart/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/caart/blob/main/README.md",
@@ -5158,7 +5158,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/print-css-bookmarklet/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/print-css-bookmarklet/blob/main/README.md",
@@ -5223,7 +5223,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/apca-wcag2/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/apca-wcag2/blob/main/README.md",
@@ -5252,7 +5252,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/arrm-checklist/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/arrm-checklist/blob/main/README.md",
@@ -5284,7 +5284,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/gh-summary/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/gh-summary/blob/main/README.md",
@@ -5313,7 +5313,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/oss-campaign/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/oss-campaign/blob/main/README.md",
@@ -5367,7 +5367,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/User-Interface-Options-UIO-Bookmarklet/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/User-Interface-Options-UIO-Bookmarklet/blob/main/README.md",
@@ -5446,7 +5446,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/foss4gov/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/foss4gov/blob/main/README.md",
@@ -5475,7 +5475,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/EHRCON25-Barcelona/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/EHRCON25-Barcelona/blob/main/README.md",
@@ -5557,7 +5557,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/digitalbuyingguide.org/en/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/digitalbuyingguide.org/blob/main/README.md",
@@ -5586,7 +5586,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/latest-news/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/latest-news/blob/main/README.md",
@@ -5615,7 +5615,7 @@
       },
       "website": {
         "url": "https://digitalpublicgoods.net/digital-public-goods",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/dpg-resources/blob/main/README.md",
@@ -5644,7 +5644,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/Food-FWD50-Ottawa/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/Food-FWD50-Ottawa/blob/main/README.md",
@@ -5673,7 +5673,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/Food-W3C-Kobe/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/Food-W3C-Kobe/blob/main/README.md",
@@ -5731,7 +5731,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/w3c-tpac-template/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/w3c-tpac-template/blob/main/README.md",
@@ -5760,7 +5760,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/w3c-tpac-susty-breakout/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/w3c-tpac-susty-breakout/blob/main/README.md",
@@ -5789,7 +5789,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/w3c-tpac-arrm-breakout/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/w3c-tpac-arrm-breakout/blob/main/README.md",
@@ -5822,7 +5822,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/w3c-a11y-maturity-model/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/w3c-a11y-maturity-model/blob/main/README.md",
@@ -5851,7 +5851,7 @@
       },
       "website": {
         "url": "https://opendesign.guide",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/opendesign.guide/blob/main/README.md",
@@ -5886,7 +5886,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/airtime2/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/airtime2/blob/main/README.md",
@@ -5924,7 +5924,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/contrast-plus/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/contrast-plus/blob/main/README.md",
@@ -5953,7 +5953,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/civicactions-a11ysite/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/civicactions-a11ysite/blob/main/README.md",
@@ -5989,7 +5989,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/risky-weather/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/risky-weather/blob/main/README.md",
@@ -6072,7 +6072,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/Find-Overlays/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/Find-Overlays/blob/main/README.md",
@@ -6106,7 +6106,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/timezone-helper/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/timezone-helper/blob/main/README.md",
@@ -6140,7 +6140,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/python-acr/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/python-acr/blob/main/README.md",
@@ -6176,7 +6176,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/ui-palette-generator/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/ui-palette-generator/blob/main/README.md",
@@ -6208,7 +6208,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/learn-github-game/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/learn-github-game/blob/main/README.md",
@@ -6240,7 +6240,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/show-suggester/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/show-suggester/blob/main/README.md",
@@ -6274,7 +6274,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/smart-cookbook/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/smart-cookbook/blob/main/README.md",
@@ -6308,7 +6308,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/content-first-wireframe/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/content-first-wireframe/blob/main/README.md",
@@ -6340,7 +6340,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/SOO-Wizard/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/SOO-Wizard/blob/main/README.md",
@@ -6374,7 +6374,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/a11y-svg/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/a11y-svg/blob/main/README.md",
@@ -6433,7 +6433,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/o-hat-scanner/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/o-hat-scanner/blob/main/README.md",
@@ -6467,7 +6467,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/tune-my-repos/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/tune-my-repos/blob/main/README.md",
@@ -6501,7 +6501,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/gh-open-dash/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/gh-open-dash/blob/main/README.md",
@@ -6535,7 +6535,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/wsg-mooc/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/wsg-mooc/blob/main/README.md",
@@ -6570,7 +6570,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/a11y-mermaid-studio/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/a11y-mermaid-studio/blob/main/README.md",
@@ -6605,7 +6605,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/o-hat-standalone/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/o-hat-standalone/blob/main/README.md",
@@ -6637,7 +6637,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/openapi-reference/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/openapi-reference/blob/main/README.md",
@@ -6672,7 +6672,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/We4Authors/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/We4Authors/blob/main/README.md",
@@ -6732,7 +6732,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/whisper-slides/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/whisper-slides/blob/main/README.md",
@@ -6761,7 +6761,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/ditap-1-pager/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/ditap-1-pager/blob/main/README.md",
@@ -6790,7 +6790,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/html2sign-language/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/html2sign-language/blob/main/README.md",
@@ -6846,7 +6846,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/drupal-open-dash/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/drupal-open-dash/blob/main/README.md",
@@ -6879,7 +6879,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/a11y-maps/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/a11y-maps/blob/main/README.md",
@@ -6914,7 +6914,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/accessible-buildings/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/accessible-buildings/blob/main/README.md",
@@ -6951,7 +6951,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/ACCESSIBILITY.md",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/ACCESSIBILITY.md/blob/main/README.md",
@@ -6986,7 +6986,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/SUSTAINABILITY.md",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/SUSTAINABILITY.md/blob/main/README.md",
@@ -7015,7 +7015,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/wai-yaml-ld/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/wai-yaml-ld/blob/main/README.md",
@@ -7050,7 +7050,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/open-scans",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/open-scans/blob/main/README.md",
@@ -7086,7 +7086,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/daily-dap/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/daily-dap/blob/main/README.md",
@@ -7170,7 +7170,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/top-task-finder/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/top-task-finder/blob/main/README.md",
@@ -7206,7 +7206,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/eu-plus-government-scans/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/eu-plus-government-scans/blob/main/README.md",
@@ -7235,7 +7235,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/procurement-ld/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/procurement-ld/blob/procurement-mind-map-2026-v1-17571514656555226024/README.md",
@@ -7266,7 +7266,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/perception/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/perception/blob/main/README.md",
@@ -7300,7 +7300,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/inclusive-emergency-readiness/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/inclusive-emergency-readiness/blob/main/README.md",
@@ -7329,7 +7329,7 @@
       },
       "website": {
         "url": "https://www.primero.org",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/primero/blob/main/README.md",
@@ -7363,7 +7363,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/CKEditor5-A11yFirst/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/CKEditor5-A11yFirst/blob/a11yfirst-master/README.md",
@@ -7396,7 +7396,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/Drupal-docs/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/Drupal-docs/blob/main/README.md",
@@ -7425,7 +7425,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/sam_gov_md/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/sam_gov_md/blob/main/README.md",
@@ -7461,7 +7461,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/wcag-spine/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/wcag-spine/blob/main/README.md",
@@ -7490,7 +7490,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/OpenWealth/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/OpenWealth/blob/main/README.md",
@@ -7524,7 +7524,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/pdf-crawler/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/pdf-crawler/blob/main/README.md",
@@ -7557,7 +7557,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/ai-browser-test/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/ai-browser-test/blob/main/README.md",
@@ -7617,7 +7617,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/ParaCharts/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/ParaCharts/blob/main/README.md",
@@ -7651,7 +7651,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/open-susty-scans/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/open-susty-scans/blob/main/README.md",
@@ -7686,7 +7686,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/open-site-review/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/open-site-review/blob/main/README.md",
@@ -7720,7 +7720,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/alt-text-scan/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/alt-text-scan/blob/main/README.md",
@@ -7755,7 +7755,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/STYLES.md",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/STYLES.md/blob/main/README.md",
@@ -7789,7 +7789,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/design-system-scan/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/design-system-scan/blob/main/README.md",
@@ -7822,7 +7822,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/markdown-slides-editor/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/markdown-slides-editor/blob/main/README.md",
@@ -7858,7 +7858,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/daily-cap/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/daily-cap/blob/main/README.md",
@@ -7947,7 +7947,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/AirScript/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/AirScript/blob/main/README.md",
@@ -7980,7 +7980,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/EchoLocate/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/EchoLocate/blob/main/README.md",
@@ -8009,7 +8009,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/drupal-core/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/drupal-core/blob/main/README.md",
@@ -8038,7 +8038,7 @@
       },
       "website": {
         "url": "https://1102tools.com",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/federal-contracting-skills/blob/main/README.md",
@@ -8094,7 +8094,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/TraceA11y/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/TraceA11y/blob/main/README.md",
@@ -8123,7 +8123,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/daily-nsf/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/daily-nsf/blob/main/README.md",
@@ -8152,7 +8152,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/daily-hhs/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/daily-hhs/blob/main/README.md",
@@ -8185,7 +8185,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/html2html/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/html2html/blob/main/README.md",
@@ -8217,7 +8217,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/DigitalPolicies/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/DigitalPolicies/blob/main/README.md",
@@ -8271,7 +8271,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/Hex-Bicup-Rotor/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/Hex-Bicup-Rotor/blob/main/README.md",
@@ -8300,7 +8300,7 @@
       },
       "website": {
         "url": "https://awesome-copilot.github.com/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/awesome-copilot/blob/main/README.md",
@@ -8329,7 +8329,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/rockstar/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/rockstar/blob/main/README.md",
@@ -8358,7 +8358,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/inclusive-design-personas/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/inclusive-design-personas/blob/main/README.md",
@@ -8387,7 +8387,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/dot-gov-scans/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/dot-gov-scans/blob/main/README.md",
@@ -8416,7 +8416,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/edu-scans/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/edu-scans/blob/main/README.md",
@@ -8445,7 +8445,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/accessibility-tools/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/accessibility-tools/blob/master/README.md",
@@ -8499,7 +8499,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/cribbage-grid/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/cribbage-grid/blob/main/README.md",
@@ -8528,7 +8528,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/codenames-game/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/codenames-game/blob/master/README.md",
@@ -8607,7 +8607,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/aedesproject-uif/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/aedesproject-uif/blob/main/README.md",
@@ -8641,7 +8641,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/dpg-dpi-govstack-map/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/dpg-dpi-govstack-map/blob/main/README.md",
@@ -8675,7 +8675,7 @@
       },
       "website": {
         "url": "https://unosw.plus",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/unosw.plus/blob/main/README.md",
@@ -8704,7 +8704,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/drupal-diff/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/drupal-diff/blob/main/README.md",
@@ -8738,7 +8738,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/vital-core/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/vital-core/blob/main/README.md",
@@ -8767,7 +8767,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/susty-house/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/susty-house/blob/main/README.md",
@@ -8796,7 +8796,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/wsg-webmcp-experiment/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/wsg-webmcp-experiment/blob/main/README.md",
@@ -8850,7 +8850,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/neighbourhood-solar/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/neighbourhood-solar/blob/main/README.md",
@@ -8904,7 +8904,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/publiccode-editor/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/publiccode-editor/blob/main/README.md",
@@ -8933,7 +8933,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/bellwether/",
-        "status": "unverified"
+        "status": "unavailable"
       },
       "documentation": {
         "url": "https://github.com/mgifford/bellwether/blob/main/README.md",
@@ -8962,7 +8962,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/uswds-sandbox/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/uswds-sandbox/blob/main/README.md",
@@ -9069,7 +9069,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/ontario-home-energy-futures/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/ontario-home-energy-futures/blob/main/README.md",
@@ -9098,7 +9098,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/firefox-energy-scanner/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/firefox-energy-scanner/blob/main/README.md",
@@ -9129,7 +9129,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/accessibility-sandbox/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/accessibility-sandbox/blob/main/README.md",
@@ -9158,7 +9158,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/open-data-guide/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/open-data-guide/blob/main/README.md",
@@ -9187,7 +9187,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/open-accessibility-workbench/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/open-accessibility-workbench/blob/main/README.md",
@@ -9216,7 +9216,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/year-in-review-cif/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/year-in-review-cif/blob/main/README.md",
@@ -9245,7 +9245,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/medicare_monthly_enrollment_dashboard/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/medicare_monthly_enrollment_dashboard/blob/main/README.md",
@@ -9274,7 +9274,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/sunclipse/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/sunclipse/blob/main/README.md",
@@ -9353,7 +9353,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/whisper-web/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/whisper-web/blob/main/README.md",
@@ -9382,7 +9382,7 @@
       },
       "website": {
         "url": "https://www.npmjs.com/package/medblocks-ui",
-        "status": "unverified"
+        "status": "unavailable"
       },
       "documentation": {
         "url": "https://github.com/mgifford/medblocks-ui/blob/master/README.md",
@@ -9411,7 +9411,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/FerroEHR/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/FerroEHR/blob/main/README.md",
@@ -9444,7 +9444,7 @@
       },
       "website": {
         "url": "https://diday.ca/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/DiDay/blob/main/README.md",
@@ -9473,7 +9473,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/FOSDEM-website/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/FOSDEM-website/blob/main/README.md",
@@ -9502,7 +9502,7 @@
       },
       "website": {
         "url": "https://www.speedlify.dev/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/speedlify2/blob/main/README.md",
@@ -9531,7 +9531,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/drupal-core-lab/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/drupal-core-lab/blob/main/README.md",
@@ -9560,7 +9560,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/EchoDeMontolieu/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/EchoDeMontolieu/blob/main/README.md",
@@ -9699,7 +9699,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/pdf-alt-fixer/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/pdf-alt-fixer/blob/main/README.md",
@@ -9728,7 +9728,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/permutations/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/permutations/blob/main/README.md",
@@ -9757,7 +9757,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/vital-core-nsf/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/vital-core-nsf/blob/main/README.md",
@@ -9811,7 +9811,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/mena-policy-observatory/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/mena-policy-observatory/blob/main/README.md",
@@ -9840,7 +9840,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/openacr-release-evidence/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/openacr-release-evidence/blob/main/README.md",
@@ -9869,7 +9869,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/open-market-research-mcp/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/open-market-research-mcp/blob/main/README.md",
@@ -9898,7 +9898,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/WCAG_by_Role/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/WCAG_by_Role/blob/main/README.md",
@@ -9927,7 +9927,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/Containers-Hamlet/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/Containers-Hamlet/blob/main/README.md",
@@ -9956,7 +9956,7 @@
       },
       "website": {
         "url": "https://w3c.github.io/fast/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/fast/blob/main/README.md",
@@ -9994,7 +9994,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/FASTER/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/FASTER/blob/main/README.md",
@@ -10025,7 +10025,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/design-system-lab/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/design-system-lab/blob/main/README.md",
@@ -10054,7 +10054,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/blocknote-diff-lab/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/blocknote-diff-lab/blob/main/README.md",
@@ -10083,7 +10083,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/svg-review/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/svg-review/blob/main/README.md",
@@ -10120,7 +10120,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/oln/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/oln/blob/main/README.md",
@@ -10149,7 +10149,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/weekly-dispatch/",
-        "status": "unverified"
+        "status": "unavailable"
       },
       "documentation": {
         "url": "https://github.com/mgifford/weekly-dispatch/blob/main/README.md",
@@ -10178,7 +10178,7 @@
       },
       "website": {
         "url": "https://mgifford.github.io/occ/",
-        "status": "unverified"
+        "status": "verified"
       },
       "documentation": {
         "url": "https://github.com/mgifford/occ/blob/main/README.md",
