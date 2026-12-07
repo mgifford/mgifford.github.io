@@ -103,6 +103,20 @@ second-day delay.
 - Live homepage card: **Project Atlas**, declared description, **Discovery** theme and `https://mgifford.github.io/`
 - Live registry: `projectDeclared: 1`, five recorded conflicts
 
+## MCP endpoint audit evidence
+
+- Daily run: https://github.com/mgifford/mgifford.github.io/actions/runs/47770315666
+- Commit: `127584d`
+- Pages deployment: https://github.com/mgifford/mgifford.github.io/actions/runs/47770416402
+- Live state: https://mgifford.github.io/data/generated/discovery/mcp.json (200)
+- Result: 2 endpoints checked, 2 pass, 0 warning, 0 unable, 0 drifted.
+  - OLN 0.7.0, 12 tools.
+  - OCC Knowledge 0.2.0, 14 tools.
+- The discovery dashboard shows **MCP endpoint connectivity: Pass**.
+
+The audit only performs `initialize` and `tools/list`; it never calls a tool and
+rejects non-HTTPS or private endpoints.
+
 ## Link and canonical audit evidence
 
 - Daily run: https://github.com/mgifford/mgifford.github.io/actions/runs/47561562084
