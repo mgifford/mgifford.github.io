@@ -62,7 +62,8 @@ const NAV = [
   { id: "workstreams", label: "Workstreams", href: "workstreams.html" },
   { id: "reports", label: "Reports", href: "reports.html" },
   { id: "discovery", label: "Discovery", href: "discovery/" },
-  { id: "mcp", label: "MCP", href: "mcp/" }
+  { id: "mcp", label: "MCP", href: "mcp/" },
+  { id: "about", label: "About Mike Gifford", href: "https://ox.ca/" }
 ];
 
 async function readJson(path, fallback) {
