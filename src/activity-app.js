@@ -17,11 +17,11 @@ import {
   resolveFiltersRange
 } from "./activity-filters.mjs";
 import { labelForCategory } from "./render.mjs";
+import { initDisplayPreferences } from "./theme.mjs";
 import { formatLocalDateTime } from "./time.mjs";
 import { renderActivityView, renderContributionsView } from "./views.mjs";
 
 const DATA_PATH = "data/activity-data.json";
-const THEME_KEY = "mgiffordRepoCatalogTheme";
 
 const results = document.querySelector("#atlas-results");
 const form = document.querySelector("#atlas-filters");
@@ -51,33 +51,6 @@ let extendedLoaded = false;
 
 function setStatus(message) {
   if (statusRegion) statusRegion.textContent = message;
-}
-
-// ---------------------------------------------------------------------------
-// Theme
-// ---------------------------------------------------------------------------
-
-function getCurrentTheme() {
-  return document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
-}
-
-function applyTheme(theme, persist = true) {
-  document.documentElement.setAttribute("data-theme", theme);
-  if (persist) window.localStorage.setItem(THEME_KEY, theme);
-  const toggle = document.querySelector("#theme-toggle");
-  if (toggle) {
-    const next = theme === "dark" ? "light" : "dark";
-    toggle.setAttribute("aria-label", `Switch to ${next} mode`);
-    toggle.setAttribute("title", `Switch to ${next} mode`);
-    toggle.setAttribute("aria-pressed", String(theme === "dark"));
-  }
-}
-
-function initTheme() {
-  applyTheme(getCurrentTheme(), false);
-  document.querySelector("#theme-toggle")?.addEventListener("click", () => {
-    applyTheme(getCurrentTheme() === "dark" ? "light" : "dark", true);
-  });
 }
 
 // ---------------------------------------------------------------------------
@@ -285,7 +258,9 @@ function initialiseForm() {
 }
 
 async function init() {
-  initTheme();
+  // The theme control is independent of the activity data and must keep
+  // working when the payload fails to load.
+  initDisplayPreferences();
 
   if (!form || !results || view === "reports") return;
 

@@ -15,9 +15,11 @@ This repository is a curated catalog and maintenance dashboard for GitHub reposi
 | Open accessibility issues | View issues with accessibility label (create label if missing) |
 | Accessibility checks in CI | Automated axe scans for the catalogue and four activity pages, light/dark, plus validation workflow |
 | Keyboard navigation status | Required for primary controls and activity filters; covered by tests |
-| Contrast review status | Reviewed for the activity views in light and dark mode |
+| Contrast review status | Every theme and preset meets 4.5:1 text and 3:1 non-text contrast, measured in light and dark modes |
+| Display preferences | System (default), Light and Dark; saved on this device only; System keeps following the OS setting |
+| Reflow status | Every page reflows at 320 CSS pixels, with and without text-spacing overrides; covered by tests |
 | No-JavaScript status | Activity pages ship a complete static snapshot; interactive controls appear only after enhancement |
-| Last accessibility review date | 2026-11-23 |
+| Last accessibility review date | 2026-12-09 |
 
 ## 3. Contributor requirements (guardrails)
 
@@ -36,6 +38,11 @@ Contributors should follow these requirements for UI, docs, and automation chang
   equivalent spacing for interactive targets.
 - Ensure activity status is communicated in text, not colour alone (automated,
   human, completed, in progress, uncertain).
+- Let operating-system preferences win by default. An explicit site choice must
+  override only its own presentation dimension, and "System" must always remain
+  reachable.
+- Every author-provided theme must independently meet contrast, focus, state and
+  forced-colors requirements.
 - Ensure coverage and data limitations are always disclosed, not hidden in a
   collapsed panel.
 
@@ -69,7 +76,9 @@ Current and planned checks for this repository:
 - Keyboard-only interaction pass for filter/search/sort controls, including date range,
   custom range, project, workstream, activity type, and automation toggle
 - Duplicate-id, heading, landmark, and table caption/scope checks in page tests
-- Contrast review for new visual styles
+- Contrast review for new visual styles, in every theme and in forced-colors mode
+- Automated reflow and text-spacing checks at 320 CSS pixels, plus axe scans that
+  include WCAG 2.1 Level A rules
 - Link validation through scheduled workflows
 - A bounded axe-core WCAG 2.2 AA screening of project sites hosted on
   `mgifford.github.io` (10 sites daily, 50 weekly). Results are published as a
@@ -103,6 +112,8 @@ Assistive technology spot-check targets (when available):
   partial. Coverage and limitations are disclosed on every activity page.
 - Interactive activity filters require JavaScript. The default seven-day snapshot,
   evidence links, project timelines, and coverage notes are available without it.
+- Display preferences are saved in this browser on this device only. They are not
+  synchronised to an account, and clearing site data removes them.
 - Wide activity tables scroll horizontally at narrow viewport widths; each table also
   has a caption and scoped headers for assistive technology.
 - External linked project pages may not meet the same accessibility level as this repository.
@@ -125,4 +136,4 @@ Planned improvements:
 - Improve screenshot and image text alternatives over time
 - Add a periodic screen-reader pass over the activity filters and project timelines
 
-Last updated: 2026-12-07
+Last updated: 2026-12-09

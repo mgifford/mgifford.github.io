@@ -23,6 +23,7 @@ The site has three goals:
   - activity.html, contributions.html, workstreams.html, reports.html (generated)
   - src/app.js, src/activity-app.js
   - src/time.mjs, src/activity.mjs, src/queries.mjs, src/activity-filters.mjs
+  - src/theme.mjs (shared display preferences: System/Light/Dark, storage-safe)
   - src/render.mjs, src/views.mjs
   - src/styles.css
 - Data and automation: Node.js scripts
