@@ -24,7 +24,8 @@ const NAV = [
   ["/workstreams.html", "Workstreams"],
   ["/reports.html", "Reports"],
   ["/discovery/", "Discovery"],
-  ["/mcp/", "MCP"]
+  ["/mcp/", "MCP"],
+  ["https://ox.ca/", "About Mike Gifford"]
 ];
 
 export function buildMcpPage({ olnEndpoint, olnCard = `${SITE_URL}/.well-known/mcp.json` }) {
