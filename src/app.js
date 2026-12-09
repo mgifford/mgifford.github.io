@@ -1,10 +1,10 @@
 import { manualRankValue, parseFiltersFromUrl as _parseFiltersFromUrl, buildFilterSearch, sortRepos as _sortRepos, filterRepos as _filterRepos, applyPublicScope as _applyPublicScope } from "./filters.mjs";
 import { escapeAttribute, escapeHtml } from "./render.mjs";
+import { initDisplayPreferences } from "./theme.mjs";
 
 const DATA_PATH = "data/site-data.json";
 const OWNER_ACTION_PREFS_KEY = "mgiffordRepoCatalogOwnerActionPrefs";
 const DEFAULT_SNOOZE_DAYS = 7;
-const THEME_KEY = "mgiffordRepoCatalogTheme";
 
 // Storage can throw (blocked cookies, privacy modes) and can contain values
 // written by older versions. Never let either condition stop the catalogue
@@ -43,7 +43,6 @@ const els = {
   ownerConnect: document.querySelector("#owner-connect"),
   ownerBadge: document.querySelector("#owner-badge"),
   heroActions: document.querySelector(".hero__actions"),
-  themeToggle: document.querySelector("#theme-toggle"),
   publicScopeWrap: document.querySelector("#public-scope-wrap"),
   publicScope: document.querySelector("#public-scope"),
   search: document.querySelector("#search"),
@@ -93,42 +92,6 @@ const state = {
 
 function isOwnerMode() {
   return Boolean(els.ownerPanel) && !els.ownerPanel.hidden;
-}
-
-function getCurrentTheme() {
-  const theme = document.documentElement.getAttribute("data-theme");
-  return theme === "dark" ? "dark" : "light";
-}
-
-function applyTheme(theme, persist = true) {
-  document.documentElement.setAttribute("data-theme", theme);
-
-  if (persist) {
-    writeStorage(THEME_KEY, theme);
-  }
-
-  const nextAction = theme === "dark" ? "light" : "dark";
-  els.themeToggle.setAttribute("aria-label", `Switch to ${nextAction} mode`);
-  els.themeToggle.setAttribute("title", `Switch to ${nextAction} mode`);
-  els.themeToggle.setAttribute("aria-pressed", String(theme === "dark"));
-}
-
-function initTheme() {
-  const savedTheme = readStorage(THEME_KEY);
-  const mediaQuery = window.matchMedia("(prefers-color-scheme: dark)");
-
-  applyTheme(savedTheme || (mediaQuery.matches ? "dark" : "light"), false);
-
-  mediaQuery.addEventListener("change", (event) => {
-    const override = readStorage(THEME_KEY);
-    if (override) return;
-    applyTheme(event.matches ? "dark" : "light", false);
-  });
-}
-
-function toggleTheme() {
-  const nextTheme = getCurrentTheme() === "dark" ? "light" : "dark";
-  applyTheme(nextTheme, true);
 }
 
 function renderOwnerBadge() {
@@ -265,7 +228,12 @@ function renderRepos() {
   const visibleRepos = applyPublicScope(sorted);
   const actionRepos = isOwnerMode() ? getActionItemRepoNames() : new Set();
 
-  els.grid.innerHTML = "";
+  // Remove only the rendered cards. The grid also holds the visually hidden
+  // "Project catalogue" heading, which names the region through
+  // aria-labelledby and must survive every re-render.
+  for (const card of els.grid.querySelectorAll(".card")) {
+    card.remove();
+  }
 
   for (const repo of visibleRepos) {
     const fragment = els.template.content.cloneNode(true);
@@ -291,8 +259,13 @@ function renderRepos() {
     image.alt = `Preview of ${repo.name}`;
 
     titleLink.href = repo.url;
+    // Keep the visible project name as the accessible name (WCAG 2.5.3) and
+    // append the new-tab cue instead of replacing the text with an aria-label.
     titleLink.textContent = repo.cardTitle || repo.name;
-    titleLink.setAttribute("aria-label", `Open repository for ${repo.name}`);
+    const newTabCue = document.createElement("span");
+    newTabCue.className = "visually-hidden";
+    newTabCue.textContent = " (opens in a new tab)";
+    titleLink.append(newTabCue);
 
     desc.textContent = repo.cardSummary || repo.summary;
     meta.textContent = `${repo.language} · ${repo.theme} · ${repo.stars} stars · ${repo.watchers} watchers`;
@@ -683,6 +656,10 @@ function disableOwnerMode() {
 }
 
 async function init() {
+  // Wire the theme control before any data loads: it must work even if the
+  // catalogue fetch fails.
+  initDisplayPreferences();
+
   const response = await fetch(DATA_PATH);
   if (!response.ok) {
     throw new Error("Cannot load site data. Run sync scripts first.");
@@ -769,7 +746,6 @@ async function init() {
   bind(els.enableOwner, "click", enableOwnerMode);
   bind(els.ownerConnect, "click", enableOwnerMode);
   bind(els.clearOwner, "click", disableOwnerMode);
-  bind(els.themeToggle, "click", toggleTheme);
   bind(els.impactOpenTop, "click", openCurrentImpactPage);
   bind(els.impactPrev, "click", () => {
     state.ownerActions.page = Math.max(0, state.ownerActions.page - 1);
@@ -815,7 +791,6 @@ async function init() {
   }
 
   renderOwnerBadge();
-  initTheme();
 
   // Reveal interactive controls only after the catalogue data has loaded. Until
   // this point the static, build-time catalogue remains the usable view.

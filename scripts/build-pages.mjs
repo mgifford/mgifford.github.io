@@ -85,26 +85,40 @@ async function writeFileEnsured(path, contents) {
   await writeFile(path, contents, "utf8");
 }
 
+// Apply an explicit saved theme before the first paint. "System" is the default
+// and needs no script: the stylesheet follows prefers-color-scheme, so the OS
+// setting keeps being honoured (and keeps being followed if it changes).
 const THEME_SCRIPT = `<script>
   (function () {
-    const storageKey = "mgiffordRepoCatalogTheme";
-    const savedTheme = window.localStorage.getItem(storageKey);
-    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-    const theme = savedTheme || (prefersDark ? "dark" : "light");
-    document.documentElement.setAttribute("data-theme", theme);
+    var key = "mgiffordRepoCatalogTheme";
+    var allowed = { light: true, dark: true };
+    var saved = "";
+    try {
+      saved = window.localStorage.getItem(key) || "";
+    } catch (error) {
+      saved = "";
+    }
+    if (allowed[saved]) {
+      document.documentElement.setAttribute("data-theme", saved);
+    }
   })();
 </script>`;
 
-function themeToggle() {
-  return `<button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
-  <svg aria-hidden="true" class="theme-icon sun-icon" viewBox="0 0 24 24" width="20" height="20">
-    <circle cx="12" cy="12" r="4.25" fill="currentColor"></circle>
-    <path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path>
-  </svg>
-  <svg aria-hidden="true" class="theme-icon moon-icon" viewBox="0 0 24 24" width="20" height="20">
-    <path fill="currentColor" d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"></path>
-  </svg>
-</button>`;
+function displayPreferences() {
+  return `<details class="display-preferences" id="display-preferences" data-display-preferences hidden>
+  <summary class="display-preferences__summary">Display preferences<span class="display-preferences__chevron" aria-hidden="true"></span></summary>
+  <form class="display-preferences__panel" id="display-preferences-form" aria-label="Display preferences">
+    <fieldset class="display-preferences__group">
+      <legend>Color theme</legend>
+      <label class="display-preferences__option"><input type="radio" name="theme" value="system" checked /> System</label>
+      <label class="display-preferences__option"><input type="radio" name="theme" value="light" /> Light</label>
+      <label class="display-preferences__option"><input type="radio" name="theme" value="dark" /> Dark</label>
+    </fieldset>
+    <p class="display-preferences__hint">Saved on this device. System follows your device setting.</p>
+    <button type="button" class="btn btn--ghost display-preferences__reset" data-reset-display-preferences>Reset to defaults</button>
+    <p class="display-preferences__status" data-display-preferences-status role="status"></p>
+  </form>
+</details>`;
 }
 
 function siteHeader(currentPage) {
@@ -121,7 +135,7 @@ function siteHeader(currentPage) {
 ${items}
       </ul>
     </nav>
-    ${themeToggle()}
+    ${displayPreferences()}
   </div>
 </header>`;
 }
