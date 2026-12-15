@@ -1,235 +1,272 @@
-# Project Atlas pay-period report: 16–30 November 2026
+# Project Atlas pay-period report: 1–15 December 2026
 
-Generated: 2026-11-23T20:14:51.558Z
-Edition: Preliminary
-Range: 16 November 2026, 00:00 – 23 November 2026, 23:59 (America/Toronto)
+Generated: 2026-12-15T16:46:08.169Z
+Edition: Final
+Range: 1 December 2026, 00:00 – 15 December 2026, 23:59 (America/Toronto)
 Time zone: America/Toronto
 
-Covers activity collected through 23 November 2026. The final edition publishes after the period closes.
+Final edition for this pay period.
 
 ## Summary
 
-- Human events: 1241
-- Automated events: 354
-- Projects with activity: 35
-- Completed or merged: 161
-- In progress: 859
-- Discussions and reviews: 41
-- Attributable contributions by mgifford: 922
+- Human events: 2514
+- Automated events: 661
+- Projects with activity: 71
+- Completed or merged: 443
+- In progress: 1622
+- Discussions and reviews: 42
+- Attributable contributions by mgifford: 2056
 
 ## Completed and merged work
 
-- 23 November 2026, 15:08 · [mgifford/design-system-lab](https://github.com/mgifford/design-system-lab/pull/7) · mgifford · Add fixture performance evidence and budget checks
-- 23 November 2026, 14:59 · [mgifford/design-system-lab](https://github.com/mgifford/design-system-lab/pull/8) · mgifford · Make side-by-side panes share the available width
-- 23 November 2026, 13:44 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/432) · mgifford · fix(ci): keep slow Playwright installs from skipping scans
-- 23 November 2026, 13:39 · [mgifford/design-system-lab](https://github.com/mgifford/design-system-lab/pull/6) · mgifford · Add a preference-aware evaluation workspace with an Alert pilot
-- 23 November 2026, 13:33 · [mgifford/drupal-core](https://github.com/mgifford/drupal-core/pull/97) · mgifford · feat: Phase 2 upstream sources, pinned checkouts and provenance
-- 23 November 2026, 13:31 · [mgifford/blocknote-diff-lab](https://github.com/mgifford/blocknote-diff-lab/pull/2) · mgifford · Harden state handling and document live BlockNote validation
-- 23 November 2026, 13:31 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/pull/31) · mgifford · Define v2 image descriptions and complete the pattern lens
-- 23 November 2026, 13:27 · [mgifford/drupal-core](https://github.com/mgifford/drupal-core/pull/96) · mgifford · Merge upstream Drupal core main (97c6ff8b25), replacing PR 94
-- 23 November 2026, 12:51 · [mgifford/blocknote-diff-lab](https://github.com/mgifford/blocknote-diff-lab/pull/1) · mgifford · Add BlockNote Accessibility Diff Lab starter kit
-- 23 November 2026, 12:48 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/pull/30) · mgifford · Consolidate Phases 4–5 into main
-- 23 November 2026, 12:37 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/pull/29) · mgifford · Pattern Language Phase 5: resident evaluation framework
-- 23 November 2026, 12:37 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/pull/28) · mgifford · Pattern Language Phase 4: initial pattern lens
-- 23 November 2026, 12:37 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/pull/27) · mgifford · Bring Phase 3 scenario comparison to main
-- 23 November 2026, 11:56 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/431) · mgifford · feat(registry): make report-derived ACT mappings reproducible
-- 23 November 2026, 11:52 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/pull/26) · mgifford · Pattern Language Phase 3: baseline-preserving scenario comparison
-- 23 November 2026, 10:50 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/pull/25) · mgifford · Pattern Language Phase 2: site-plan highlighting
-- 23 November 2026, 09:48 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/pull/24) · mgifford · Add fire and rainwater service transparency
-- 23 November 2026, 09:47 · [mgifford/smart-cookbook](https://github.com/mgifford/smart-cookbook/pull/14) · mgifford · Round nutrition sensibly and pair it with cooking science
-- 23 November 2026, 09:44 · [mgifford/drupal-core](https://github.com/mgifford/drupal-core/pull/93) · mgifford · test: expect the by-design 403 on the home page and record the Phase 1 run
-- 23 November 2026, 09:15 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/pull/23) · mgifford · Add a source-verified Pattern Language Explorer
-- 23 November 2026, 09:14 · [mgifford/smart-cookbook](https://github.com/mgifford/smart-cookbook/pull/13) · mgifford · Round nutrition sensibly and pair it with cooking science
-- 23 November 2026, 08:46 · [mgifford/smart-cookbook](https://github.com/mgifford/smart-cookbook/pull/12) · mgifford · Add focused recipe pages, dietary clarity, rounded nutrition, and CI guard
-- 23 November 2026, 08:42 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/430) · mgifford · feat(report): mapped-but-silent engines, single-engine findings and frame scope
-- 23 November 2026, 08:36 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/pull/22) · mgifford · Publish v1 concept visualisation placeholders and v2 brief
-- 23 November 2026, 08:31 · [mgifford/smart-cookbook](https://github.com/mgifford/smart-cookbook/pull/11) · mgifford · Make recipes shareable and add section anchors
-- 23 November 2026, 08:22 · [mgifford/smart-cookbook](https://github.com/mgifford/smart-cookbook/pull/10) · mgifford · Consolidate bookmarklet into one tested source
-- 23 November 2026, 08:10 · [mgifford/drupal-core-lab](https://github.com/mgifford/drupal-core-lab/pull/94) · mgifford · Start #2942404: MR evaluation with interdiffs, three message-landmark variants, evaluator, handoff
-- 23 November 2026, 08:04 · [mgifford/smart-cookbook](https://github.com/mgifford/smart-cookbook/pull/9) · mgifford · Finish reliability work and add local cooking experiments
-- 23 November 2026, 07:54 · [mgifford/drupal-core-lab](https://github.com/mgifford/drupal-core-lab/pull/93) · mgifford · AI-LEARNING: learnings from the 2026-11-19/20 session
-- 23 November 2026, 06:48 · [mgifford/smart-cookbook](https://github.com/mgifford/smart-cookbook/pull/8) · mgifford · Document Milestone 1 implementation and remaining work
-- 23 November 2026, 06:45 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/pull/21) · mgifford · Correct Phase 3 scope and reduce page weight
-- 22 November 2026, 20:04 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/pull/20) · mgifford · Phase 3: single-storey residences and interior spatial model
-- 22 November 2026, 18:49 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/pull/19) · mgifford · Add reproducible architectural illustration pipeline
-- 22 November 2026, 18:18 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/pull/18) · mgifford · Add Cabin A electrical, PV and battery architecture
-- 22 November 2026, 18:06 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/pull/17) · mgifford · Add Cabin A ventilation and wood-heat design studies
-- 22 November 2026, 18:00 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/pull/16) · mgifford · Phase 2: architectural diversity, stacked containers and integrated Design Lab
-- 20 November 2026, 15:32 · [mgifford/design-system-lab](https://github.com/mgifford/design-system-lab/pull/5) · mgifford · Refactor comparisons onto a shared content model
-- 20 November 2026, 14:37 · [mgifford/drupal-core-lab](https://github.com/mgifford/drupal-core-lab/pull/92) · mgifford · Add a CSS build service: .pcss.css to .css with core's own build:css
-- 20 November 2026, 14:35 · [mgifford/drupal-core-lab](https://github.com/mgifford/drupal-core-lab/pull/91) · mgifford · 3637163: correct the run READMEs (titled as the navigation toggle)
-- 20 November 2026, 14:29 · [mgifford/design-system-lab](https://github.com/mgifford/design-system-lab/pull/4) · mgifford · Integrate licensed OGDS Elements hybrid into the landing comparison
+- 15 December 2026, 11:19 · [mgifford/occ](https://github.com/mgifford/occ/pull/121) · mgifford · Research: restate findings from the sources read on 2026-12-15
+- 15 December 2026, 08:56 · [mgifford/occ](https://github.com/mgifford/occ/pull/120) · mgifford · Lessons: data invariants live outside the validator
+- 13 December 2026, 16:11 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/515) · mgifford · docs(handoff): reporting consolidation wrap-up
+- 13 December 2026, 15:33 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/514) · mgifford · feat(reporting): note engine version updates in weekly comments
+- 13 December 2026, 15:28 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/513) · mgifford · feat(report): canonical summary cards and advisory section
+- 13 December 2026, 15:03 · [mgifford/oln](https://github.com/mgifford/oln/pull/144) · mgifford · Record the wind-down: lessons, resting state and a shorter handover
+- 13 December 2026, 15:02 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/512) · mgifford · feat(reporting): comment lifecycle tests and migration policy
+- 13 December 2026, 15:02 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/511) · mgifford · feat(reporting): block comparisons across fingerprint/grouping versions
+- 13 December 2026, 15:02 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/510) · mgifford · feat(reporting): embed canonical summary in report artifacts
+- 13 December 2026, 15:02 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/509) · mgifford · feat(reporting): preserve mixed engine versions across recovery
+- 13 December 2026, 15:01 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/508) · mgifford · feat(reporting): SCAN trends and real-report regression fixtures
+- 13 December 2026, 12:47 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/507) · mgifford · feat(reporting): shared summary and consolidated issue comments
+- 13 December 2026, 11:47 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/506) · mgifford · fix(report): show the scanned path, not just the origin
+- 12 December 2026, 12:57 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/505) · mgifford · docs(scan): scheduled scan options and issue template
+- 12 December 2026, 11:33 · [mgifford/oln](https://github.com/mgifford/oln/pull/143) · mgifford · Except the dcpc.info page the runners cannot reach
+- 12 December 2026, 11:20 · [mgifford/oln](https://github.com/mgifford/oln/pull/142) · mgifford · Except the FDA page the Actions runners cannot fetch
+- 12 December 2026, 11:08 · [mgifford/oln](https://github.com/mgifford/oln/pull/140) · mgifford · Give a timed-out source a slower second attempt
+- 12 December 2026, 11:00 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/502) · mgifford · fix(scheduler): dispatch after a successful Pages deployment
+- 12 December 2026, 10:25 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/503) · mgifford · fix(scan): retry a failed URL/engine once within the same run
+- 12 December 2026, 10:25 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/501) · mgifford · fix(scan): hard-kill engine children after a timeout
+- 12 December 2026, 10:25 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/500) · mgifford · fix(actions): skip CI for checkpoint and plan commits
+- 12 December 2026, 10:22 · [mgifford/oln](https://github.com/mgifford/oln/pull/138) · mgifford · Correct the FDA link and except three client-blocked sources
+- 12 December 2026, 09:40 · [mgifford/tune-my-repos](https://github.com/mgifford/tune-my-repos/pull/170) · mgifford · Fix dark-mode contrast for loading progress text
+- 11 December 2026, 21:14 · [mgifford/tune-my-repos](https://github.com/mgifford/tune-my-repos/pull/169) · mgifford · Add prioritized checklist and deterministic starter files
+- 11 December 2026, 21:05 · [mgifford/tune-my-repos](https://github.com/mgifford/tune-my-repos/pull/167) · mgifford · Check robots.txt and sitemap.xml for Pages sites
+- 11 December 2026, 21:03 · [mgifford/tune-my-repos](https://github.com/mgifford/tune-my-repos/pull/166) · mgifford · Add community signals, Pages discoverability, and agent guidance
+- 11 December 2026, 20:20 · [mgifford/tune-my-repos](https://github.com/mgifford/tune-my-repos/pull/165) · mgifford · Contribution guidelines
+- 11 December 2026, 19:29 · [mgifford/blocknote-diff-lab](https://github.com/mgifford/blocknote-diff-lab/pull/19) · mgifford · Contributing & conduct files
+- 11 December 2026, 17:40 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/499) · mgifford · docs: give the wrap-up protocol an explicit no-op exit
+- 11 December 2026, 14:26 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/492) · mgifford · docs: close out evidence work and record lessons
+- 11 December 2026, 14:21 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/491) · mgifford · feat(reference): consume the published conforming-control manifest
+- 11 December 2026, 14:20 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/490) · mgifford · docs(handoff): record live Pages verification
+- 11 December 2026, 13:29 · [mgifford/ai-baseline](https://github.com/mgifford/ai-baseline/pull/1) · mgifford · Phase 2 static quality infrastructure (spelling, Markdown, links) with tests
+- 11 December 2026, 12:50 · [mgifford/oln](https://github.com/mgifford/oln/pull/137) · mgifford · Write up the unpublished records by risk
+- 11 December 2026, 12:49 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/489) · mgifford · docs(handoff): record the merge of #488
+- 11 December 2026, 12:49 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/488) · mgifford · Accessibility evidence, false-positive transparency and ACT alignment
+- 11 December 2026, 12:02 · [mgifford/oln](https://github.com/mgifford/oln/pull/136) · mgifford · Record review decisions by class so they can be sampled
+- 11 December 2026, 11:57 · [mgifford/oln](https://github.com/mgifford/oln/pull/135) · mgifford · Review in batches and show the review debt
+- 11 December 2026, 11:53 · [mgifford/openacr-release-evidence](https://github.com/mgifford/openacr-release-evidence/pull/59) · mgifford · Separate OpenACR format validity from publication approval
+- 11 December 2026, 11:49 · [mgifford/openacr-release-evidence](https://github.com/mgifford/openacr-release-evidence/pull/58) · mgifford · Evidence review
 
 ## Work in progress
 
-- 23 November 2026, 15:10 · [mgifford/blocknote-diff-lab](https://github.com/mgifford/blocknote-diff-lab/commit/eee9ec98e48a0f5946cc15981ac905eb9d242d49) · mgifford · Add multi-issue catalog and validation checklists
-- 23 November 2026, 15:07 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/433) · mgifford · fix(scan): keep the Chromium Puppeteer path out of WebKit/Firefox
-- 23 November 2026, 15:04 · [mgifford/design-system-lab](https://github.com/mgifford/design-system-lab/commit/578fbee8d03356c1c8a1bede6ee41bf79ed03f53) · mgifford · Update combined test counts after performance and layout merge
-- 23 November 2026, 15:01 · [mgifford/blocknote-diff-lab](https://github.com/mgifford/blocknote-diff-lab/commit/71f79e187e55382e204a350ce6313c3dc810d67b) · mgifford · Add inert-only and activation-only comparator variants
-- 23 November 2026, 15:00 · [mgifford/design-system-lab](https://github.com/mgifford/design-system-lab/commit/fce57b7bbdc8a0e7f2116d3bebb0178484deb040) · mgifford · Merge main into performance evidence branch
-- 23 November 2026, 14:52 · [mgifford/vital-core-data](https://github.com/mgifford/vital-core-data/commit/26403ac83d80997670c4236d1fa6d627dc2d81e4) · vital-scans@users.noreply.github.com · scan(www.healthcare.gov): 2026-11-23T19:52Z
-- 23 November 2026, 14:46 · [mgifford/blocknote-diff-lab](https://github.com/mgifford/blocknote-diff-lab/commit/744b843a771413a6a6a175307e484c5ed34929fd) · mgifford · Rebuild Pages as a static FOSDEM-style comparator
-- 23 November 2026, 14:45 · [mgifford/vital-core-data](https://github.com/mgifford/vital-core-data/commit/a05b6b551ecd4900b843cad058b2491720992195) · vital-scans@users.noreply.github.com · scan(www.medicare.gov): 2026-11-23T19:45Z
-- 23 November 2026, 14:37 · [mgifford/design-system-lab](https://github.com/mgifford/design-system-lab/pull/8) · mgifford · Make side-by-side panes share the available width
-- 23 November 2026, 14:37 · [mgifford/design-system-lab](https://github.com/mgifford/design-system-lab/commit/c7f117763150ae9ca23924cecbfbe937d1bb7dc2) · mgifford · Make side-by-side panes share the available width
-- 23 November 2026, 14:33 · [mgifford/vital-core-data](https://github.com/mgifford/vital-core-data/commit/10b1a1f26e004fa3e873b3926c15cb2d674cb059) · vital-scans@users.noreply.github.com · scan(data.medicaid.gov): 2026-11-23T19:32Z
-- 23 November 2026, 14:26 · [mgifford/vital-core-data](https://github.com/mgifford/vital-core-data/commit/09e88003a4c53aeaa779a7554b0c6d53f6023b71) · vital-scans@users.noreply.github.com · scan(data.healthcare.gov): 2026-11-23T19:26Z
-- 23 November 2026, 14:22 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/8f80040f103593b128624dc75c7786f20948d195) · vital-scans@users.noreply.github.com · scan(www.nsf.gov): 2026-11-23T19:22Z
-- 23 November 2026, 14:19 · [mgifford/design-system-lab](https://github.com/mgifford/design-system-lab/pull/7) · mgifford · Add fixture performance evidence and budget checks
-- 23 November 2026, 14:19 · [mgifford/design-system-lab](https://github.com/mgifford/design-system-lab/commit/80625a193105e4ec291cb5d9481d4d7a9b5caf1b) · mgifford · Add fixture performance evidence and budget checks
-- 23 November 2026, 14:17 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/631ffb25d33d717ce594e63b8b035267ebefa4cd) · vital-scans@users.noreply.github.com · scan(ncses.nsf.gov): 2026-11-23T19:17Z
-- 23 November 2026, 14:16 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/472a0f1dd17714b233534502d929f49d52b1c68d) · vital-scans@users.noreply.github.com · scan(iucrc.nsf.gov): 2026-11-23T19:16Z
-- 23 November 2026, 14:14 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/84ba655f79dfc1d48f2f437b60bac223285b5eb7) · vital-scans@users.noreply.github.com · scan(seedfund.nsf.gov): 2026-11-23T19:14Z
-- 23 November 2026, 14:04 · [mgifford/blocknote-diff-lab](https://github.com/mgifford/blocknote-diff-lab/commit/793b18beefd6f4f40a1e68654a7d94e8543ab42e) · mgifford · Add static #2854 evidence report and GitHub Pages workflow
-- 23 November 2026, 13:57 · [mgifford/mgifford.github.io](https://github.com/mgifford/mgifford.github.io/commit/c528d83c8ce02f2e079af4628f5cd33137241fe1) · mgifford · Enhance SEO with updated title and meta tags
-- 23 November 2026, 13:55 · [mgifford/mgifford.github.io](https://github.com/mgifford/mgifford.github.io/commit/2657c7db6f736a0af87c931a92e64000c31b20ec) · mgifford · Add robots.txt for site indexing instructions
-- 23 November 2026, 13:53 · [mgifford/blocknote-diff-lab](https://github.com/mgifford/blocknote-diff-lab/commit/0f38fa1385a5cee7cb93bc87ac29685a10d8608c) · mgifford · Document the local fixture commit boundary
-- 23 November 2026, 13:53 · [mgifford/blocknote-diff-lab](https://github.com/mgifford/blocknote-diff-lab/commit/c5e90eea19b662f274943c2c1b4e5660fd970673) · mgifford · Seed the #2854 comparison fixture and record provenance
-- 23 November 2026, 13:53 · [mgifford/mgifford.github.io](https://github.com/mgifford/mgifford.github.io/commit/2e8208bb5bf96b1038f5e19404b5e1ef6ed24bc8) · mgifford · Revise README for clarity and project emphasis
-- 23 November 2026, 13:41 · [mgifford/blocknote-diff-lab](https://github.com/mgifford/blocknote-diff-lab/commit/ea3f32ad26d4e4d317a3f1eda216c7107dcde610) · mgifford · Integrate #2854 side-menu focus comparison into the viewer
-- 23 November 2026, 13:38 · [mgifford/blocknote-diff-lab](https://github.com/mgifford/blocknote-diff-lab/commit/69acb73dcf49f88b612f13e7e1a5565dba92dfe2) · mgifford · Add accessibility issue inventory and #2854 investigation
-- 23 November 2026, 13:36 · [mgifford/open-scans](https://github.com/mgifford/open-scans/commit/bf69b4423c5abd35ea1c8c3ef24509fbf0354cad) · mgifford · docs(handoff): record the merged mapping step and the install-timeout guardrail
-- 23 November 2026, 13:33 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/432) · mgifford · fix(ci): keep slow Playwright installs from skipping scans
-- 23 November 2026, 13:32 · [mgifford/open-scans](https://github.com/mgifford/open-scans/commit/1856f04cf5f04c3a274545235f9e6fe190ee18c1) · mgifford · fix(ci): allow slow Playwright installs 20 minutes
-- 23 November 2026, 13:31 · [mgifford/design-system-lab](https://github.com/mgifford/design-system-lab/commit/32fa30414ed09fa2df61eaaaff48cacdbbcbec59) · mgifford · Keep the experiment filter test independent of local evidence
-- 23 November 2026, 13:30 · [mgifford/drupal-core](https://github.com/mgifford/drupal-core/pull/97) · mgifford · feat: Phase 2 upstream sources, pinned checkouts and provenance
-- 23 November 2026, 13:30 · [mgifford/design-system-lab](https://github.com/mgifford/design-system-lab/pull/6) · mgifford · Add a preference-aware evaluation workspace with an Alert pilot
-- 23 November 2026, 13:30 · [mgifford/design-system-lab](https://github.com/mgifford/design-system-lab/commit/f1733e585d1b0820e68e2f95b97945ab87c55a37) · mgifford · Add a preference-aware evaluation workspace with an Alert pilot
-- 23 November 2026, 13:29 · [mgifford/drupal-core](https://github.com/mgifford/drupal-core/commit/86014b902dfd4e41e6b4c88dc93d9dd71497ca5d) · mgifford · Merge remote-tracking branch 'origin/main' into phase-2-sources
-- 23 November 2026, 13:26 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/pull/31) · mgifford · Define v2 image descriptions and complete the pattern lens
-- 23 November 2026, 13:26 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/commit/264a00cd71189dcf5d530a1bf4fb9dbc36cbd232) · mgifford · Define v2 image descriptions and complete the pattern lens
-- 23 November 2026, 13:05 · [mgifford/blocknote-diff-lab](https://github.com/mgifford/blocknote-diff-lab/pull/2) · mgifford · Harden state handling and document live BlockNote validation
-- 23 November 2026, 13:04 · [mgifford/blocknote-diff-lab](https://github.com/mgifford/blocknote-diff-lab/commit/cdc62b55d3f841426492fd8ee48511bd67538eb0) · mgifford · Harden state handling and surface live worktree changes
-- 23 November 2026, 12:42 · [mgifford/blocknote-diff-lab](https://github.com/mgifford/blocknote-diff-lab/pull/1) · mgifford · Add BlockNote Accessibility Diff Lab starter kit
-- 23 November 2026, 12:42 · [mgifford/blocknote-diff-lab](https://github.com/mgifford/blocknote-diff-lab/commit/74e37becada8500ac5c5b7fb99a04fe81e3f6c80) · mgifford · Add BlockNote Accessibility Diff Lab starter kit
+- 15 December 2026, 11:20 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/72d77244c7f0b6bb3169b60917c7f811c45117a7) · vital-scans@users.noreply.github.com · pdf-audit: 2026-12-15T16:20Z
+- 15 December 2026, 10:56 · [mgifford/occ](https://github.com/mgifford/occ/pull/121) · mgifford · Research: restate findings from the sources read on 2026-12-15
+- 15 December 2026, 10:56 · [mgifford/occ](https://github.com/mgifford/occ/commit/11d9c09f98b046aede8769ff3897bb71ae767b5f) · mgifford · research: restate findings from the sources read on 2026-12-15
+- 15 December 2026, 08:55 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/517) · mgifford · fix(workflow): repair audit comment update after selector import
+- 15 December 2026, 08:51 · [mgifford/occ](https://github.com/mgifford/occ/pull/120) · mgifford · Lessons: data invariants live outside the validator
+- 15 December 2026, 08:51 · [mgifford/occ](https://github.com/mgifford/occ/commit/d9aff5ea773398e56c45c305348f8872903f083f) · mgifford · docs(lessons): record process lessons from the research-source pass
+- 15 December 2026, 05:21 · [mgifford/vital-core-data](https://github.com/mgifford/vital-core-data/commit/e2738b6a34068c6813a47184d82b23fa525459cb) · vital-scans@users.noreply.github.com · report: summaries 2026-12-15
+- 15 December 2026, 05:18 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/d02fa693f28b14c7543a519c7f6e39308d08227d) · vital-scans@users.noreply.github.com · report: summaries 2026-12-15
+- 15 December 2026, 02:36 · [mgifford/vital-core-data](https://github.com/mgifford/vital-core-data/commit/ada6aa9ee59a24e3c3019aed7cafc3e428a90cf2) · vital-scans@users.noreply.github.com · scan(www.medicare.gov): 2026-12-15T07:36Z
+- 15 December 2026, 02:22 · [mgifford/vital-core-data](https://github.com/mgifford/vital-core-data/commit/b9c7790916c31d0d8d4adfed858981ad28fa8ebd) · vital-scans@users.noreply.github.com · scan(data.healthcare.gov): 2026-12-15T07:22Z
+- 15 December 2026, 02:10 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/e5bf8cb1a14872be0a2d971132ae3da880dcc72a) · vital-scans@users.noreply.github.com · scan(ncses.nsf.gov): 2026-12-15T07:10Z
+- 15 December 2026, 02:09 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/4bbd6f674eacff99eaacbe2ff5479fcc79ff7f29) · vital-scans@users.noreply.github.com · scan(www.nsf.gov): 2026-12-15T07:09Z
+- 15 December 2026, 02:08 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/d3f4b63aac0fe7a08c2ee1553f9cef399059281a) · vital-scans@users.noreply.github.com · scan(seedfund.nsf.gov): 2026-12-15T07:08Z
+- 15 December 2026, 02:08 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/571c6fb8ffa614d0effe33b36ccc11f2f905209c) · vital-scans@users.noreply.github.com · scan(iucrc.nsf.gov): 2026-12-15T07:08Z
+- 15 December 2026, 00:59 · [mgifford/vital-core-data](https://github.com/mgifford/vital-core-data/commit/2516912dd3cd6c83bbfb30f7e37279b4986f3a93) · vital-scans@users.noreply.github.com · scan(www.medicare.gov): 2026-12-15T05:59Z
+- 15 December 2026, 00:46 · [mgifford/vital-core-data](https://github.com/mgifford/vital-core-data/commit/8ffc60201002f5c0c4fd33daed877d7f73aa1bc3) · vital-scans@users.noreply.github.com · scan(data.healthcare.gov): 2026-12-15T05:46Z
+- 15 December 2026, 00:36 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/fbe3f9681bbb22d82dd0d0dc4b9cdb917fd7bc64) · vital-scans@users.noreply.github.com · scan(ncses.nsf.gov): 2026-12-15T05:36Z
+- 15 December 2026, 00:35 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/49a3d9b539d4676f3fe12da4196ae73aa3d8ec09) · vital-scans@users.noreply.github.com · scan(www.nsf.gov): 2026-12-15T05:35Z
+- 15 December 2026, 00:34 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/f2f9bae5d4805a1f944816df374d82fbbb0c67f3) · vital-scans@users.noreply.github.com · scan(iucrc.nsf.gov): 2026-12-15T05:34Z
+- 15 December 2026, 00:33 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/bb6054eb11508eacd267be9d5cd05df65e6bc6aa) · vital-scans@users.noreply.github.com · scan(seedfund.nsf.gov): 2026-12-15T05:33Z
+- 14 December 2026, 23:03 · [mgifford/vital-core-data](https://github.com/mgifford/vital-core-data/commit/eac2bcac007add4317225ac4f6df60f5e7358bce) · vital-scans@users.noreply.github.com · scan(www.medicare.gov): 2026-12-15T04:03Z
+- 14 December 2026, 22:43 · [mgifford/vital-core-data](https://github.com/mgifford/vital-core-data/commit/a094c7412ed6321919c47b07304406b2db496499) · vital-scans@users.noreply.github.com · scan(data.healthcare.gov): 2026-12-15T03:43Z
+- 14 December 2026, 22:35 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/c0d03104bd67d416bfd2f77f30e3cdb6af592e43) · vital-scans@users.noreply.github.com · scan(ncses.nsf.gov): 2026-12-15T03:35Z
+- 14 December 2026, 22:34 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/aa589ecfab4db29685eb235f2d96dc513cf16385) · vital-scans@users.noreply.github.com · scan(www.nsf.gov): 2026-12-15T03:33Z
+- 14 December 2026, 22:33 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/60fcd02a704265bf583036e2a38b91fc1189ae38) · vital-scans@users.noreply.github.com · scan(iucrc.nsf.gov): 2026-12-15T03:33Z
+- 14 December 2026, 22:33 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/a7dda9a393c337fb4bf9adf40866d77289beacfd) · vital-scans@users.noreply.github.com · scan(seedfund.nsf.gov): 2026-12-15T03:33Z
+- 14 December 2026, 19:03 · [mgifford/vital-core-data](https://github.com/mgifford/vital-core-data/commit/e9ba9d693ed0d6c6e9e2335c4f23e63d331ca388) · vital-scans@users.noreply.github.com · scan(www.medicare.gov): 2026-12-15T00:03Z
+- 14 December 2026, 18:46 · [mgifford/vital-core-data](https://github.com/mgifford/vital-core-data/commit/ba993c6d9eab7d94ecd5a74df1169ca9908cd70a) · vital-scans@users.noreply.github.com · scan(data.healthcare.gov): 2026-12-14T23:46Z
+- 14 December 2026, 18:36 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/c0211676f8a74f499bec8437828435f6add29b21) · vital-scans@users.noreply.github.com · scan(ncses.nsf.gov): 2026-12-14T23:36Z
+- 14 December 2026, 18:33 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/55e027b5711e6a707009c8d08fbf0136f0e76852) · vital-scans@users.noreply.github.com · scan(www.nsf.gov): 2026-12-14T23:33Z
+- 14 December 2026, 18:32 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/88b8385a81c071ed59c8cf544167c89bdfa73816) · vital-scans@users.noreply.github.com · scan(seedfund.nsf.gov): 2026-12-14T23:32Z
+- 14 December 2026, 18:32 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/48b87581236b9cb512280c04c9568492db9a0821) · vital-scans@users.noreply.github.com · scan(iucrc.nsf.gov): 2026-12-14T23:32Z
+- 14 December 2026, 16:54 · [mgifford/vital-core-data](https://github.com/mgifford/vital-core-data/commit/64b8a2c1d1bcba0d1cc089405ac64b6e93bb8e5b) · vital-scans@users.noreply.github.com · scan(www.medicare.gov): 2026-12-14T21:54Z
+- 14 December 2026, 16:41 · [mgifford/vital-core-data](https://github.com/mgifford/vital-core-data/commit/e8a9e26b807ad9bf16f7794f6a6fb4c8effbea18) · vital-scans@users.noreply.github.com · scan(data.healthcare.gov): 2026-12-14T21:41Z
+- 14 December 2026, 16:28 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/30af2025982256acfcb92417db5a72ba50c35431) · vital-scans@users.noreply.github.com · scan(ncses.nsf.gov): 2026-12-14T21:28Z
+- 14 December 2026, 16:26 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/c21c7476dbc4b656ea4c950d80cab7c37eb102b2) · vital-scans@users.noreply.github.com · scan(www.nsf.gov): 2026-12-14T21:26Z
+- 14 December 2026, 16:26 · [mgifford/vital-core-data](https://github.com/mgifford/vital-core-data/commit/e8692c3f3378f88a1d0d5eb5b5216528e2994757) · vital-scans@users.noreply.github.com · scan(data.medicaid.gov): 2026-12-14T21:26Z
+- 14 December 2026, 16:25 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/5df1b39e630c9e388ad08903e0e6ee30026d4c85) · vital-scans@users.noreply.github.com · scan(iucrc.nsf.gov): 2026-12-14T21:25Z
+- 14 December 2026, 16:24 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/2fa623e9a5945bbe18b41c745ce3426f96b5be1d) · vital-scans@users.noreply.github.com · scan(seedfund.nsf.gov): 2026-12-14T21:24Z
+- 14 December 2026, 14:43 · [mgifford/vital-core-data](https://github.com/mgifford/vital-core-data/commit/83b2c0e96891ad0b077aa4c080f73ccb659b3248) · vital-scans@users.noreply.github.com · scan(www.healthcare.gov): 2026-12-14T19:43Z
 
 ## Discussions and reviews
 
-- 23 November 2026, 10:44 · [mgifford/drupal-core-lab](https://github.com/mgifford/drupal-core-lab/issues/95) · mgifford · Explore OpenTelemetry and Rosetta integration for reproducible Drupal issue testing
-- 23 November 2026, 10:44 · [mgifford/drupal-core-lab](https://github.com/mgifford/drupal-core-lab/issues/95) · mgifford · Explore OpenTelemetry and Rosetta integration for reproducible Drupal issue testing
-- 23 November 2026, 10:44 · [mgifford/drupal-core](https://github.com/mgifford/drupal-core/issues/95) · mgifford · Explore OpenTelemetry and Rosetta integration for Drupal Core quality reporting
-- 23 November 2026, 10:44 · [mgifford/drupal-core](https://github.com/mgifford/drupal-core/issues/95) · mgifford · Explore OpenTelemetry and Rosetta integration for Drupal Core quality reporting
-- 22 November 2026, 18:11 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/pull/18#issuecomment-7087389902) · mgifford · Added a follow-up commit covering the everyday electrical and low-voltage needs:
-- 22 November 2026, 18:00 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/issues/15) · mgifford · Design Prompt: Evergreen Conduit Electrical, Photovoltaic & Cold-Climate Battery Architecture
-- 22 November 2026, 18:00 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/issues/15) · mgifford · Design Prompt: Evergreen Conduit Electrical, Photovoltaic & Cold-Climate Battery Architecture
-- 22 November 2026, 18:00 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/issues/14) · mgifford · Wood Stove Sizing, Masonry Thermal Mass & Ventilated Heat Shielding
-- 22 November 2026, 18:00 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/issues/14) · mgifford · Wood Stove Sizing, Masonry Thermal Mass & Ventilated Heat Shielding
-- 22 November 2026, 18:00 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/issues/13) · mgifford · Passive & Filtered End-to-End Ventilation for Containers
-- 22 November 2026, 18:00 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/issues/13) · mgifford · Passive & Filtered End-to-End Ventilation for Containers
-- 22 November 2026, 06:50 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/issues/15#issuecomment-7078700610) · mgifford · ​Note on Bathroom & Kitchen Moisture: Shower steam and boiling water should exhaust directly through a dedicated short-run bath/range exhaust fan with a tight motorized or spring damper—never routed a
-- 22 November 2026, 06:46 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/issues/15#issuecomment-7078666341) · mgifford · # Design Lab: Passive Airflow, Masonry Wood Heat & Evergreen Electrical (Cabin A)
-- 22 November 2026, 06:44 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/issues/15) · mgifford · Design Prompt: Evergreen Conduit Electrical, Photovoltaic & Cold-Climate Battery Architecture
-- 22 November 2026, 06:44 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/issues/15) · mgifford · Design Prompt: Evergreen Conduit Electrical, Photovoltaic & Cold-Climate Battery Architecture
-- 22 November 2026, 06:42 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/issues/14#issuecomment-7078613742) · mgifford · ​Note on Bathroom & Kitchen Moisture: Shower steam and boiling water should exhaust directly through a dedicated short-run bath/range exhaust fan with a tight motorized or spring damper—never routed a
-- 22 November 2026, 06:40 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/issues/14#issuecomment-7078598264) · mgifford · INTERIOR                                                    EXTERIOR
-- 22 November 2026, 06:36 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/issues/14#issuecomment-7078556904) · mgifford · (Note: I wasn't able to open the /cabin-a/ subpage directly due to access restrictions, so the dimensions below are anchored to the main site's Cabin A specs—a 40-ft high-cube container with ~27 m² cl
-- 22 November 2026, 06:33 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/issues/14) · mgifford · Wood Stove Sizing, Masonry Thermal Mass & Ventilated Heat Shielding
-- 22 November 2026, 06:33 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/issues/14) · mgifford · Wood Stove Sizing, Masonry Thermal Mass & Ventilated Heat Shielding
-- 22 November 2026, 06:31 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/issues/13) · mgifford · Passive & Filtered End-to-End Ventilation for Containers
-- 22 November 2026, 06:31 · [mgifford/Containers-Hamlet](https://github.com/mgifford/Containers-Hamlet/issues/13) · mgifford · Passive & Filtered End-to-End Ventilation for Containers
-- 20 November 2026, 15:13 · [mgifford/open-scans](https://github.com/mgifford/open-scans/issues/355#issuecomment-7049567087) · Jay-Gar · Just one, thank you! Enjoyed trying this out - so easy and fast!
-- 20 November 2026, 11:35 · [mgifford/eu-plus-government-scans](https://github.com/mgifford/eu-plus-government-scans/issues/160) · mgifford · Stronger classification of goverment domains
-- 20 November 2026, 10:02 · [mgifford/open-scans](https://github.com/mgifford/open-scans/issues/355#issuecomment-7042824620) · mgifford · @Jay-Gar did you want just one URL or a crawl of others?
-- 20 November 2026, 09:50 · [mgifford/drupal-core-lab](https://github.com/mgifford/drupal-core-lab/issues/90) · mgifford · Replace root package.json that still contains 12 legacy npm scripts
-- 20 November 2026, 05:53 · [mgifford/drupal-core](https://github.com/mgifford/drupal-core/issues/91) · mgifford · Drupal Quality Observatory (future work)
-- 20 November 2026, 05:37 · [mgifford/drupal-core](https://github.com/mgifford/drupal-core/issues/88) · mgifford · [Observation]: Fresh web install saved a container without the Standard profile (500 on /admin/welcome)
-- 19 November 2026, 10:30 · [mgifford/Find-Overlays](https://github.com/mgifford/Find-Overlays/issues/8) · mgifford · FAST checklist
-- 19 November 2026, 10:30 · [mgifford/Find-Overlays](https://github.com/mgifford/Find-Overlays/issues/8) · mgifford · FAST checklist
-- 19 November 2026, 05:59 · [mgifford/open-scans](https://github.com/mgifford/open-scans/issues/401) · mgifford · SUNDAY: ALL Complete audit - Report a Goose
-- 19 November 2026, 05:17 · [mgifford/open-scans](https://github.com/mgifford/open-scans/issues/398#issuecomment-7006222143) · mgifford · The failure was in the **BDD guardrail**, before any scan ran: the workflow's `if:` expression was updated to also accept `#SCAN:`, but the BDD assertion still expected the old exact string. Fixed on 
-- 19 November 2026, 04:31 · [mgifford/open-scans](https://github.com/mgifford/open-scans/issues/397#issuecomment-7005189227) · mgifford · Correction to my earlier note: `#SCAN:` was not recognised by the scanner — runnable titles must start with `SCAN:`, and `SUNDAY` at the end is not a timed prefix. That is now fixed: `#SCAN:` and `#SU
-- 19 November 2026, 04:22 · [mgifford/open-scans](https://github.com/mgifford/open-scans/issues/397#issuecomment-7005000651) · mgifford · Superseded by the new **ACT Laboratory (weekly)** workflow (`.github/workflows/act-lab-weekly.yml`). It runs every Sunday at 06:00 UTC against all 11 laboratory fixtures with all operational engines, 
-- 18 November 2026, 18:18 · [mgifford/firefox-energy-scanner](https://github.com/mgifford/firefox-energy-scanner/pull/63#issuecomment-6994505678) · mgifford · Review of record (cross-repo integration session): accepted.
-- 18 November 2026, 18:18 · [mgifford/firefox-energy-scanner](https://github.com/mgifford/firefox-energy-scanner/pull/62#issuecomment-6994505342) · mgifford · Review of record (cross-repo integration session): accepted as an **opt-in preview**, with one defect to fix.
-- 18 November 2026, 18:18 · [mgifford/firefox-energy-scanner](https://github.com/mgifford/firefox-energy-scanner/pull/61#issuecomment-6994505017) · mgifford · Review of record (cross-repo integration session): the dispatch-only checklist passes.
-- 17 November 2026, 13:49 · [mgifford/open-scans](https://github.com/mgifford/open-scans/issues/394) · mgifford · PERF: FOSDEM light validation
-- 17 November 2026, 13:22 · [mgifford/open-scans](https://github.com/mgifford/open-scans/issues/394) · mgifford · PERF: FOSDEM light validation
-- 16 November 2026, 13:20 · [sitespeedio/sitespeed.io](https://github.com/sitespeedio/sitespeed.io/issues/3945) · mgifford · Provide a CSV version of the report
+- 14 December 2026, 12:09 · [mgifford/ACCESSIBILITY.md](https://github.com/mgifford/ACCESSIBILITY.md/pull/182#issuecomment-7707309683) · lissy93 · I wouldn't merge this, did you notice they are sneaking a link into their own paid service (`[Cloudbrowser Browser Sandbox](https://cloudbrowser.tv/browser-sandbox))`) into your codebase?
+- 12 December 2026, 22:38 · [AccessLint/accesslint](https://github.com/AccessLint/accesslint/issues/46) · mgifford · What license is this under?
+- 12 December 2026, 12:24 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/504#issuecomment-7656436560) · mgifford · Closing this retirement: the AccessLint maintainer has confirmed the project remains MIT-licensed, so Open Scans will keep the engine, defaults and templates. The scheduled-scan documentation is movin
+- 12 December 2026, 11:22 · [AccessLint/accesslint](https://github.com/AccessLint/accesslint/issues/46#issuecomment-7655468685) · mgifford · It says it is MIT here https://www.npmjs.com/package/@accesslint/core
+- 12 December 2026, 11:09 · [mgifford/oln](https://github.com/mgifford/oln/issues/139) · mgifford · Link check: recorded sources need attention
+- 12 December 2026, 11:04 · [AccessLint/accesslint](https://github.com/AccessLint/accesslint/issues/46) · mgifford · What license is this under?
+- 11 December 2026, 14:28 · [mgifford/open-scans](https://github.com/mgifford/open-scans/issues/498) · mgifford · THURSDAY: ALL Complete audit - Atomic Accessibility Accessible
+- 11 December 2026, 14:28 · [mgifford/open-scans](https://github.com/mgifford/open-scans/issues/497) · mgifford · THURSDAY: ALL Complete audit - Atomic Accessibility Inaccessible
+- 11 December 2026, 14:28 · [mgifford/open-scans](https://github.com/mgifford/open-scans/issues/496) · mgifford · WEDNESDAY: ALL Complete audit - Acme Widgets
+- 11 December 2026, 14:28 · [mgifford/open-scans](https://github.com/mgifford/open-scans/issues/495) · mgifford · TUESDAY: ALL Complete audit - Accessible University After
+- 11 December 2026, 14:27 · [mgifford/open-scans](https://github.com/mgifford/open-scans/issues/494) · mgifford · TUESDAY: ALL Complete audit - Accessible University Before
+- 11 December 2026, 14:27 · [mgifford/open-scans](https://github.com/mgifford/open-scans/issues/493) · mgifford · MONDAY: ALL Complete audit - W3C Before and After Demonstration
+- 10 December 2026, 07:08 · [ckan/ckan](https://github.com/ckan/ckan/issues/7189) · mgifford · Range Inputs Need Labels
+- 9 December 2026, 20:17 · [mgifford/oln](https://github.com/mgifford/oln/issues/6#issuecomment-7571510660) · mgifford · Verified by me, and the following is written by AI:
+- 9 December 2026, 09:55 · [mgifford/oln](https://github.com/mgifford/oln/issues/6#issuecomment-7555084547) · mgifford · PR #127 merged, which stages the three URL corrections. They are **still pending approval**, and `check-links` reads records rather than staged updates, so this report will keep listing those three UR
+- 9 December 2026, 08:56 · [mgifford/oln](https://github.com/mgifford/oln/issues/6#issuecomment-7553364519) · mgifford · Status check, re-run locally on 2026-12-09 (672 URLs from 141 records). This report is out of
+- 9 December 2026, 06:52 · [mgifford/wcag-spine](https://github.com/mgifford/wcag-spine/issues/57) · mgifford · Look at the gap
+- 9 December 2026, 06:52 · [mgifford/wcag-spine](https://github.com/mgifford/wcag-spine/issues/57#issuecomment-7550103894) · mgifford · Looking at that now
+- 9 December 2026, 06:47 · [mgifford/ACCESSIBILITY.md](https://github.com/mgifford/ACCESSIBILITY.md/issues/157) · mgifford · SkipTo
+- 9 December 2026, 06:47 · [mgifford/ACCESSIBILITY.md](https://github.com/mgifford/ACCESSIBILITY.md/issues/157#issuecomment-7549958868) · mgifford · Merged https://github.com/mgifford/ACCESSIBILITY.md/pull/178
+- 9 December 2026, 06:38 · [mgifford/ACCESSIBILITY.md](https://github.com/mgifford/ACCESSIBILITY.md/issues/61) · mgifford · possible evaluation methodology 
+- 9 December 2026, 06:38 · [mgifford/ACCESSIBILITY.md](https://github.com/mgifford/ACCESSIBILITY.md/issues/61#issuecomment-7549760556) · mgifford · Moved over for considration in https://github.com/mgifford/accessibility-skills/
+- 9 December 2026, 06:37 · [mgifford/ACCESSIBILITY.md](https://github.com/mgifford/ACCESSIBILITY.md/issues/135) · mgifford · ai comparisons
+- 9 December 2026, 06:37 · [mgifford/ACCESSIBILITY.md](https://github.com/mgifford/ACCESSIBILITY.md/issues/135#issuecomment-7549725092) · mgifford · Much of this has, or will be addressed later on today.
+- 9 December 2026, 06:30 · [mgifford/ACCESSIBILITY.md](https://github.com/mgifford/ACCESSIBILITY.md/issues/155) · mgifford · Updated Light/Dark Mode
+- 9 December 2026, 05:53 · [mgifford/ACCESSIBILITY.md](https://github.com/mgifford/ACCESSIBILITY.md/issues/160) · fstrr · Links to accessibility-template are broken on accessibility.md page
+- 9 December 2026, 05:53 · [mgifford/ACCESSIBILITY.md](https://github.com/mgifford/ACCESSIBILITY.md/issues/160#issuecomment-7548655597) · mgifford · Working
+- 9 December 2026, 05:26 · [LiaScript/LiaScript](https://github.com/LiaScript/LiaScript/issues/243) · mgifford · Insufficient Focus on Navigation
+- 9 December 2026, 03:49 · [mgifford/ACCESSIBILITY.md](https://github.com/mgifford/ACCESSIBILITY.md/pull/173#issuecomment-7545569847) · mgifford · External link check now passes. It required two narrow exclusions, each documented in .github/lychee.toml, for pre-existing flaky citations outside this diff: the NIST FIPS 180-4 page (503 to automate
+- 9 December 2026, 03:39 · [mgifford/ACCESSIBILITY.md](https://github.com/mgifford/ACCESSIBILITY.md/pull/173#issuecomment-7545353048) · mgifford · CI note: all substantive checks pass, including the new System Colour Observatory, axe, Lighthouse, reflow/focus, repair catalogue, information efficiency, local links and AccessLint.
+- 8 December 2026, 11:18 · [mgifford/open-scans](https://github.com/mgifford/open-scans/issues/461#issuecomment-7523232048) · mgifford · @claylc Should be good now.
+- 8 December 2026, 08:43 · [mgifford/oln](https://github.com/mgifford/oln/issues/45#issuecomment-7518860159) · mgifford · PR #121 publishes the 30 GovStack records with needs_review: https://github.com/mgifford/oln/pull/121
+- 8 December 2026, 08:27 · [mgifford/oln](https://github.com/mgifford/oln/issues/45#issuecomment-7518433718) · mgifford · A3 review prepared in PR #121: https://github.com/mgifford/oln/pull/121
+- 5 December 2026, 10:48 · [mgifford/mgifford.github.io](https://github.com/mgifford/mgifford.github.io/pull/31#issuecomment-7440747877) · mgifford · ## Post-merge deployment evidence
+- 5 December 2026, 07:30 · [mgifford/open-scans](https://github.com/mgifford/open-scans/issues/461#issuecomment-7437999832) · mgifford · @claylc let me figure out hy this failed and re-run it.
+- 5 December 2026, 07:28 · [mgifford/pdf-crawler](https://github.com/mgifford/pdf-crawler/issues/308) · developeraman146-crypto · Tracking PDF accessibility over time — a ledger that consumes the crawler's report
+- 5 December 2026, 03:40 · [ckeditor/ckeditor5](https://github.com/ckeditor/ckeditor5/issues/20289) · mgifford · Improve image accessibility authoring defaults: contextual alternative text and explicit decorative images
+- 5 December 2026, 03:40 · [ckeditor/ckeditor5](https://github.com/ckeditor/ckeditor5/issues/20289) · mgifford · Improve image accessibility authoring defaults: contextual alternative text and explicit decorative images
+- 4 December 2026, 06:31 · [mgifford/oln](https://github.com/mgifford/oln/issues/45#issuecomment-7410218832) · mgifford · PR #46 carries the public compliance-list evidence that landed after PR #44 merged: 54 rows, 32 products, one commit.
+- 4 December 2026, 06:31 · [mgifford/oln](https://github.com/mgifford/oln/issues/45) · mgifford · Needs human review: 27 GovStack/health records and 8 staged updates
 
 ## Projects
 
 | Project | Human events | Automated | Last human activity |
 | --- | --- | --- | --- |
-| mgifford/blocknote-diff-lab | 18 | 0 | 23 November 2026, 15:10 |
-| mgifford/design-system-lab | 39 | 0 | 23 November 2026, 15:08 |
-| mgifford/open-scans | 226 | 73 | 23 November 2026, 15:07 |
-| mgifford/vital-core-data | 194 | 0 | 23 November 2026, 14:52 |
-| mgifford/eu-plus-government-scans | 2 | 116 | 20 November 2026, 11:35 |
-| mgifford/vital-core-nsf-data | 99 | 0 | 23 November 2026, 14:22 |
-| mgifford/drupal-core-lab | 90 | 10 | 23 November 2026, 10:44 |
-| mgifford/mgifford.github.io | 3 | 2 | 23 November 2026, 13:57 |
-| mgifford/drupal-core | 76 | 15 | 23 November 2026, 13:33 |
-| mgifford/Containers-Hamlet | 101 | 0 | 23 November 2026, 13:31 |
-| mgifford/Find-Overlays | 7 | 11 | 19 November 2026, 13:23 |
-| mgifford/dot-gov-scans | 0 | 8 | not recorded |
-| mgifford/edu-scans | 0 | 9 | not recorded |
-| mgifford/FOSDEM-website | 0 | 3 | not recorded |
-| mgifford/smart-cookbook | 36 | 0 | 23 November 2026, 09:47 |
-| localgovdrupal/vital-core-lgd-data | 33 | 0 | 23 November 2026, 07:31 |
-| mgifford/daily-dap | 0 | 10 | not recorded |
-| mgifford/wcag-spine | 0 | 8 | not recorded |
-| mgifford/vital-core | 106 | 8 | 20 November 2026, 10:51 |
-| mgifford/tune-my-repos | 3 | 24 | 16 November 2026, 12:40 |
-| mgifford/drupal-open-dash | 1 | 0 | 21 November 2026, 23:23 |
-| mgifford/pdf-crawler | 0 | 45 | not recorded |
-| mgifford/a11y-svg | 0 | 1 | not recorded |
-| mgifford/FASTER | 29 | 0 | 20 November 2026, 06:03 |
-| mgifford/fast | 1 | 0 | 19 November 2026, 13:07 |
-| localgovdrupal/vital-core-lgd | 54 | 0 | 19 November 2026, 11:53 |
-| mgifford/firefox-energy-scanner | 101 | 0 | 19 November 2026, 05:25 |
-| mgifford/openacr-release-evidence | 1 | 3 | 18 November 2026, 10:38 |
-| w3c/wai-arrm | 2 | 0 | 18 November 2026, 09:03 |
-| mgifford/w3c-a11y-maturity-model | 0 | 3 | not recorded |
-| mgifford/daily-cap | 0 | 1 | not recorded |
-| mgifford/DiDay | 0 | 1 | not recorded |
-| sitespeedio/sitespeed.io | 2 | 0 | 16 November 2026, 13:20 |
-| mgifford/drupal-cms | 13 | 2 | 16 November 2026, 08:29 |
-| mgifford/contrast-plus | 4 | 1 | 16 November 2026, 07:36 |
+| mgifford/vital-core-nsf-data | 175 | 0 | 15 December 2026, 11:20 |
+| mgifford/occ | 565 | 9 | 15 December 2026, 11:19 |
+| mgifford/eu-plus-government-scans | 3 | 136 | 11 December 2026, 17:47 |
+| mgifford/open-scans | 115 | 221 | 15 December 2026, 08:55 |
+| mgifford/openacr-release-evidence | 20 | 5 | 11 December 2026, 19:39 |
+| mgifford/vital-core | 3 | 19 | 11 December 2026, 20:05 |
+| mgifford/vital-core-data | 143 | 0 | 15 December 2026, 05:21 |
+| mgifford/vital-core-nsf | 2 | 17 | 7 December 2026, 10:46 |
+| mgifford/daily-dap | 9 | 25 | 7 December 2026, 10:49 |
+| mgifford/tune-my-repos | 15 | 45 | 12 December 2026, 09:40 |
+| mgifford/gh-open-dash | 0 | 2 | not recorded |
+| mgifford/drupal-core-lab | 43 | 10 | 11 December 2026, 17:50 |
+| mgifford/EchoDeMontolieu | 0 | 2 | not recorded |
+| mgifford/oln | 642 | 7 | 13 December 2026, 15:03 |
+| mgifford/Find-Overlays | 0 | 2 | not recorded |
+| mgifford/edu-scans | 4 | 23 | 11 December 2026, 19:57 |
+| mgifford/dot-gov-scans | 3 | 16 | 11 December 2026, 19:55 |
+| mgifford/FOSDEM-website | 15 | 13 | 1 December 2026, 20:22 |
+| mgifford/ACCESSIBILITY.md | 102 | 4 | 14 December 2026, 12:09 |
+| mgifford/accessibility-skills | 167 | 7 | 14 December 2026, 09:48 |
+| localgovdrupal/vital-core-lgd-data | 75 | 0 | 14 December 2026, 05:14 |
+| mgifford/DiDay | 1 | 4 | 7 December 2026, 10:54 |
+| mgifford/wcag-spine | 29 | 14 | 11 December 2026, 20:01 |
+| ministryofjustice/record-a-goose-sighting | 2 | 0 | 13 December 2026, 18:08 |
+| mgifford/WCAG_by_Role | 1 | 1 | 11 December 2026, 19:38 |
+| mgifford/open-market-research-mcp | 1 | 1 | 11 December 2026, 19:35 |
+| mgifford/drupal-open-dash | 2 | 1 | 13 December 2026, 06:01 |
+| AccessLint/accesslint | 3 | 0 | 12 December 2026, 22:38 |
+| mgifford/inclusive-emergency-readiness | 0 | 1 | not recorded |
+| mgifford/mena-policy-observatory | 2 | 0 | 11 December 2026, 20:34 |
+| mgifford/daily-cap | 1 | 2 | 11 December 2026, 20:20 |
+| mgifford/html2sign-language | 3 | 0 | 11 December 2026, 20:17 |
+| mgifford/EchoLocate | 1 | 0 | 11 December 2026, 20:07 |
+| mgifford/We4Authors | 1 | 0 | 11 December 2026, 19:34 |
+| mgifford/FASTER | 2 | 0 | 11 December 2026, 19:33 |
+| mgifford/Containers-Hamlet | 1 | 0 | 11 December 2026, 19:30 |
+| mgifford/blocknote-diff-lab | 4 | 0 | 11 December 2026, 19:29 |
+| mgifford/mgifford.github.io | 148 | 15 | 11 December 2026, 19:24 |
+| mgifford/design-system-lab | 1 | 0 | 11 December 2026, 19:16 |
+| mgifford/svg-review | 2 | 0 | 11 December 2026, 17:48 |
+| mgifford/open-susty-scans | 2 | 0 | 11 December 2026, 17:41 |
+| mgifford/firefox-energy-scanner | 3 | 1 | 11 December 2026, 17:21 |
+| mgifford/ai-baseline | 19 | 0 | 11 December 2026, 13:29 |
+| mgifford/markdown-slides-editor | 0 | 1 | not recorded |
+| mgifford/threadwise | 1 | 0 | 10 December 2026, 20:20 |
+| mgifford/OpenWealth | 0 | 1 | not recorded |
+| mgifford/dpg-dpi-govstack-map | 135 | 7 | 10 December 2026, 08:50 |
+| ckan/ckan | 1 | 0 | 10 December 2026, 07:08 |
+| mgifford/unosw.plus | 0 | 1 | not recorded |
+| mgifford/ditap-1-pager | 0 | 1 | not recorded |
+| mgifford/alt-text-scan | 0 | 1 | not recorded |
+| mgifford/ai-browser-test | 0 | 1 | not recorded |
+| mgifford/drupal-core | 5 | 3 | 9 December 2026, 23:38 |
+| mgifford/pdf-crawler | 3 | 17 | 9 December 2026, 23:38 |
+| mgifford/weekly-dispatch | 1 | 0 | 9 December 2026, 23:25 |
+| mgifford/whisper-slides | 0 | 1 | not recorded |
+| mgifford/wai-yaml-ld | 0 | 1 | not recorded |
+| mgifford/openapi-reference | 0 | 1 | not recorded |
+| mgifford/airtime2 | 0 | 1 | not recorded |
+| mgifford/ox.ca | 22 | 3 | 9 December 2026, 07:21 |
+| LiaScript/LiaScript | 1 | 0 | 9 December 2026, 05:26 |
+| mgifford/wsg-mooc | 0 | 1 | not recorded |
+| w3c/wai-arrm | 2 | 0 | 8 December 2026, 09:14 |
+| mgifford/top-task-finder | 2 | 4 | 7 December 2026, 13:32 |
+| mgifford/AirScript | 1 | 3 | 7 December 2026, 11:19 |
+| mgifford/a11y-svg | 0 | 5 | not recorded |
+| mgifford/daily-hhs | 1 | 3 | 7 December 2026, 10:54 |
+| mgifford/contrast-plus | 1 | 1 | 7 December 2026, 10:53 |
+| mgifford/sunclipse | 6 | 0 | 5 December 2026, 15:36 |
+| ckeditor/ckeditor5 | 2 | 0 | 5 December 2026, 03:40 |
+| mgifford/SUSTAINABILITY.md | 0 | 1 | not recorded |
 
 ## Contributions by mgifford
 
 | Type | Count |
 | --- | --- |
-| commit_pushed | 556 |
-| pull_request_merged | 161 |
-| pull_request_opened | 161 |
-| issue_opened | 17 |
-| issue_commented | 13 |
-| issue_closed | 10 |
-| repository_created | 4 |
+| commit_pushed | 1122 |
+| pull_request_opened | 446 |
+| pull_request_merged | 443 |
+| issue_commented | 19 |
+| issue_opened | 11 |
+| issue_closed | 9 |
+| pull_request_closed | 3 |
+| repository_created | 3 |
 
 ## Automation
 
-- 23 November 2026, 14:28 · mgifford/eu-plus-government-scans · github-actions[bot] · Weekly digest drafts: week ending 2026-11-22
-- 23 November 2026, 14:28 · mgifford/eu-plus-government-scans · github-actions[bot] · data: weekly digest evidence for week ending 2026-11-22 [skip ci]
-- 23 November 2026, 14:16 · mgifford/drupal-core-lab · github-actions[bot] · Issue status: weekly check 2026-11-23
-- 23 November 2026, 14:04 · mgifford/eu-plus-government-scans · github-actions[bot] · docs: update scan reports and generated site pages [skip ci]
-- 23 November 2026, 14:02 · mgifford/open-scans · mgifford · SCAN: ALL Complete Audit - Record a Goose
-- 23 November 2026, 14:02 · mgifford/open-scans · github-actions[bot] · Scan complete for **Complete Audit - Record a Goose**.
-- 23 November 2026, 14:02 · mgifford/open-scans · github-actions[bot] · chore(scan): issue #398 Complete Audit - Record a Goose
-- 23 November 2026, 13:45 · mgifford/open-scans · mgifford · SCAN: ALL Complete Audit - Record a Goose
-- 23 November 2026, 13:27 · mgifford/drupal-core · github-actions[bot] · Merge upstream Drupal core main
-- 23 November 2026, 13:18 · mgifford/eu-plus-government-scans · github-actions[bot] · data: Progressive relationship scan update [skip ci]
-- 23 November 2026, 13:16 · mgifford/mgifford.github.io · github-actions[bot] · chore: weekly repo sync
-- 23 November 2026, 12:31 · mgifford/open-scans · github-actions[bot] · Scan complete for **Complete Audit - Record a Goose**.
-- 23 November 2026, 12:31 · mgifford/open-scans · github-actions[bot] · chore(scan): issue #398 Complete Audit - Record a Goose
-- 23 November 2026, 11:13 · mgifford/Find-Overlays · github-actions[bot] · Update scan results [skip ci]
-- 23 November 2026, 10:57 · mgifford/dot-gov-scans · github-actions[bot] · docs: update scan reports and generated site pages [skip ci]
-- 23 November 2026, 10:57 · mgifford/edu-scans · github-actions[bot] · docs: update scan reports and generated site pages [skip ci]
-- 23 November 2026, 10:30 · mgifford/drupal-core · github-actions[bot] · Merge upstream Drupal core main
-- 23 November 2026, 10:20 · mgifford/FOSDEM-website · github-actions[bot] · Merge upstream FOSDEM/website 686d3c8
-- 23 November 2026, 08:43 · mgifford/open-scans · mgifford · SCAN: ALL Complete Audit - Record a Goose
-- 23 November 2026, 05:20 · mgifford/daily-dap · dependabot[bot] · build(deps): Bump the npm-minor-patch group across 1 directory with 2 updates
+- 15 December 2026, 10:46 · mgifford/eu-plus-government-scans · github-actions[bot] · docs: update scan reports and generated site pages [skip ci]
+- 15 December 2026, 09:31 · mgifford/open-scans · github-actions[bot] · chore(scan): audit for issue #495
+- 15 December 2026, 09:30 · mgifford/open-scans · github-actions[bot] · chore(checkpoint): issue-495-2026-12-15T05:00:00.000Z segment-2026-12-15T14-30-32-366Z-000-49563037672-issue-495-2026-12-15T05-00-00-000Z.ndjson.gz [skip ci]
+- 15 December 2026, 09:28 · mgifford/open-scans · github-actions[bot] · chore(scheduler): plan audits for run 49563037672 [skip ci]
+- 15 December 2026, 09:13 · mgifford/open-scans · github-actions[bot] · chore(scan): audit for issue #38
+- 15 December 2026, 09:12 · mgifford/open-scans · github-actions[bot] · chore(checkpoint): issue-38-2026-12-14T05:00:00.000Z segment-2026-12-15T14-12-47-747Z-000-49557194283-issue-38-2026-12-14T05-00-00-000Z.ndjson.gz [skip ci]
+- 15 December 2026, 09:11 · mgifford/open-scans · github-actions[bot] · chore(checkpoint): issue-38-2026-12-14T05:00:00.000Z segment-2026-12-15T14-11-45-758Z-000-49557194283-issue-38-2026-12-14T05-00-00-000Z.ndjson.gz [skip ci]
+- 15 December 2026, 09:10 · mgifford/open-scans · github-actions[bot] · chore(checkpoint): issue-38-2026-12-14T05:00:00.000Z segment-2026-12-15T14-10-43-909Z-000-49557194283-issue-38-2026-12-14T05-00-00-000Z.ndjson.gz [skip ci]
+- 15 December 2026, 09:09 · mgifford/open-scans · github-actions[bot] · chore(checkpoint): issue-38-2026-12-14T05:00:00.000Z segment-2026-12-15T14-09-41-712Z-000-49557194283-issue-38-2026-12-14T05-00-00-000Z.ndjson.gz [skip ci]
+- 15 December 2026, 09:08 · mgifford/open-scans · github-actions[bot] · chore(checkpoint): issue-38-2026-12-14T05:00:00.000Z segment-2026-12-15T14-08-39-745Z-000-49557194283-issue-38-2026-12-14T05-00-00-000Z.ndjson.gz [skip ci]
+- 15 December 2026, 09:07 · mgifford/open-scans · github-actions[bot] · chore(checkpoint): issue-38-2026-12-14T05:00:00.000Z segment-2026-12-15T14-07-37-434Z-000-49557194283-issue-38-2026-12-14T05-00-00-000Z.ndjson.gz [skip ci]
+- 15 December 2026, 09:06 · mgifford/open-scans · github-actions[bot] · chore(checkpoint): issue-38-2026-12-14T05:00:00.000Z segment-2026-12-15T14-06-35-509Z-000-49557194283-issue-38-2026-12-14T05-00-00-000Z.ndjson.gz [skip ci]
+- 15 December 2026, 09:05 · mgifford/open-scans · github-actions[bot] · chore(checkpoint): issue-38-2026-12-14T05:00:00.000Z segment-2026-12-15T14-05-33-660Z-000-49557194283-issue-38-2026-12-14T05-00-00-000Z.ndjson.gz [skip ci]
+- 15 December 2026, 09:04 · mgifford/open-scans · github-actions[bot] · chore(checkpoint): issue-38-2026-12-14T05:00:00.000Z segment-2026-12-15T14-04-31-366Z-000-49557194283-issue-38-2026-12-14T05-00-00-000Z.ndjson.gz [skip ci]
+- 15 December 2026, 09:03 · mgifford/open-scans · github-actions[bot] · chore(scan): audit for issue #494
+- 15 December 2026, 09:03 · mgifford/open-scans · github-actions[bot] · chore(checkpoint): issue-38-2026-12-14T05:00:00.000Z segment-2026-12-15T14-03-29-424Z-000-49557194283-issue-38-2026-12-14T05-00-00-000Z.ndjson.gz [skip ci]
+- 15 December 2026, 09:02 · mgifford/open-scans · github-actions[bot] · chore(checkpoint): issue-494-2026-12-15T05:00:00.000Z segment-2026-12-15T14-02-33-603Z-000-49557194283-issue-494-2026-12-15T05-00-00-000Z.ndjson.gz [skip ci]
+- 15 December 2026, 09:02 · mgifford/open-scans · github-actions[bot] · chore(checkpoint): issue-38-2026-12-14T05:00:00.000Z segment-2026-12-15T14-02-20-663Z-000-49557194283-issue-38-2026-12-14T05-00-00-000Z.ndjson.gz [skip ci]
+- 15 December 2026, 09:00 · mgifford/open-scans · github-actions[bot] · chore(scheduler): plan audits for run 49557194283 [skip ci]
+- 15 December 2026, 07:06 · mgifford/eu-plus-government-scans · github-actions[bot] · docs: update scan reports and generated site pages [skip ci]
 
 ## Coverage and limitations
 
-- Collection window: 2026-08-25T20:14:51.558Z to 2026-11-23T20:14:51.558Z (90 day lookback).
+- Collection window: 2026-09-16T16:46:08.169Z to 2026-12-15T16:46:08.169Z (90 day lookback).
 - Commit history (owned repositories): partial (page-cap).
 - Pull requests (owned repositories): partial (page-cap).
 - Issues (owned repositories): partial (page-cap).
 - Issue and review comments (owned repositories): partial (page-cap).
 - Releases (owned repositories): ok.
-- Workflow runs (bounded set): ok.
+- Workflow runs (bounded set): unavailable (page-cap).
 - Public contribution events: ok.
 - Authored issues and pull requests outside owned repositories: ok.
 - Authored commits outside owned repositories: ok.

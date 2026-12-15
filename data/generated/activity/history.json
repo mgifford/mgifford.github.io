@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T18:11:50.302Z",
+  "generatedAt": "2026-12-15T16:46:08.169Z",
   "timezone": "America/Toronto",
   "days": [
     {
@@ -975,35 +975,20 @@
     },
     {
       "date": "2026-10-23",
-      "total": 59,
-      "human": 19,
-      "automated": 40,
+      "total": 26,
+      "human": 11,
+      "automated": 15,
       "repositories": [
-        "mgifford/DiDay",
-        "mgifford/a11y-maps",
-        "mgifford/a11y-svg",
-        "mgifford/alt-text-scan",
-        "mgifford/daily-dap",
-        "mgifford/dpg-dpi-govstack-map",
-        "mgifford/drupal-core",
         "mgifford/drupal-core-lab",
         "mgifford/firefox-energy-scanner",
         "mgifford/gh-open-dash",
-        "mgifford/open-accessibility-workbench",
-        "mgifford/open-data-guide",
-        "mgifford/open-scans",
         "mgifford/pdf-crawler",
-        "mgifford/tune-my-repos",
-        "mgifford/vital-core",
-        "mgifford/vital-core-nsf",
-        "mgifford/w3c-a11y-maturity-model",
-        "mgifford/wai-yaml-ld",
-        "mgifford/wcag-spine"
+        "mgifford/vital-core-nsf"
       ],
       "byCategory": {
         "release": 1,
-        "pull_request": 43,
-        "issue": 15
+        "pull_request": 14,
+        "issue": 11
       }
     },
     {
@@ -1294,9 +1279,9 @@
     },
     {
       "date": "2026-11-05",
-      "total": 97,
-      "human": 73,
-      "automated": 24,
+      "total": 66,
+      "human": 43,
+      "automated": 23,
       "repositories": [
         "localgovdrupal/vital-core-lgd",
         "mgifford/drupal-core-lab",
@@ -1304,56 +1289,40 @@
         "mgifford/mena-policy-observatory",
         "mgifford/tune-my-repos",
         "mgifford/vital-core",
-        "mgifford/vital-core-nsf",
-        "mgifford/vital-core-nsf-data"
+        "mgifford/vital-core-nsf"
       ],
       "byCategory": {
-        "code_development": 31,
         "pull_request": 52,
         "issue": 14
       }
     },
     {
       "date": "2026-11-06",
-      "total": 200,
-      "human": 170,
-      "automated": 30,
+      "total": 85,
+      "human": 66,
+      "automated": 19,
       "repositories": [
-        "mgifford/FOSDEM-website",
         "mgifford/a11y-svg",
-        "mgifford/daily-dap",
-        "mgifford/dot-gov-scans",
-        "mgifford/drupal-core",
         "mgifford/drupal-core-lab",
-        "mgifford/edu-scans",
         "mgifford/firefox-energy-scanner",
         "mgifford/html2sign-language",
         "mgifford/mena-policy-observatory",
         "mgifford/pdf-crawler",
         "mgifford/tune-my-repos",
         "mgifford/vital-core",
-        "mgifford/vital-core-nsf",
-        "mgifford/vital-core-nsf-data",
-        "mgifford/wcag-spine"
+        "mgifford/vital-core-nsf"
       ],
       "byCategory": {
         "pull_request": 68,
-        "code_development": 115,
         "issue": 17
       }
     },
     {
       "date": "2026-11-07",
-      "total": 239,
-      "human": 204,
-      "automated": 35,
+      "total": 102,
+      "human": 75,
+      "automated": 27,
       "repositories": [
-        "mgifford/FOSDEM-website",
-        "mgifford/daily-dap",
-        "mgifford/dot-gov-scans",
-        "mgifford/drupal-core",
-        "mgifford/drupal-open-dash",
-        "mgifford/edu-scans",
         "mgifford/firefox-energy-scanner",
         "mgifford/html2sign-language",
         "mgifford/mena-policy-observatory",
@@ -1361,27 +1330,19 @@
         "mgifford/openacr-release-evidence",
         "mgifford/tune-my-repos",
         "mgifford/vital-core",
-        "mgifford/vital-core-nsf",
-        "mgifford/vital-core-nsf-data",
-        "mgifford/wcag-spine"
+        "mgifford/vital-core-nsf"
       ],
       "byCategory": {
-        "code_development": 137,
         "pull_request": 81,
         "issue": 21
       }
     },
     {
       "date": "2026-11-08",
-      "total": 101,
-      "human": 83,
-      "automated": 18,
+      "total": 48,
+      "human": 40,
+      "automated": 8,
       "repositories": [
-        "mgifford/FOSDEM-website",
-        "mgifford/daily-dap",
-        "mgifford/dot-gov-scans",
-        "mgifford/drupal-core",
-        "mgifford/edu-scans",
         "mgifford/eu-plus-government-scans",
         "mgifford/html2sign-language",
         "mgifford/mena-policy-observatory",
@@ -1389,149 +1350,114 @@
         "mgifford/tune-my-repos",
         "mgifford/vital-core",
         "mgifford/vital-core-nsf",
-        "mgifford/vital-core-nsf-data",
-        "mgifford/w3c-a11y-maturity-model",
-        "mgifford/wcag-spine"
+        "mgifford/w3c-a11y-maturity-model"
       ],
       "byCategory": {
         "pull_request": 42,
-        "code_development": 54,
-        "issue": 5
+        "issue": 6
       }
     },
     {
       "date": "2026-11-09",
-      "total": 154,
-      "human": 121,
-      "automated": 33,
+      "total": 55,
+      "human": 42,
+      "automated": 13,
       "repositories": [
         "mgifford/ACCESSIBILITY.md",
-        "mgifford/FOSDEM-website",
         "mgifford/Find-Overlays",
         "mgifford/a11y-svg",
         "mgifford/daily-dap",
-        "mgifford/dot-gov-scans",
         "mgifford/drupal-core",
         "mgifford/drupal-core-lab",
-        "mgifford/edu-scans",
         "mgifford/eu-plus-government-scans",
         "mgifford/html2sign-language",
         "mgifford/mena-policy-observatory",
-        "mgifford/mgifford.github.io",
         "mgifford/open-scans",
         "mgifford/openacr-release-evidence",
         "mgifford/tune-my-repos",
         "mgifford/vital-core",
-        "mgifford/vital-core-nsf",
-        "mgifford/vital-core-nsf-data",
-        "mgifford/wcag-spine"
+        "mgifford/vital-core-nsf"
       ],
       "byCategory": {
-        "code_development": 99,
         "pull_request": 40,
         "issue": 15
       }
     },
     {
       "date": "2026-11-10",
-      "total": 328,
-      "human": 302,
-      "automated": 26,
+      "total": 135,
+      "human": 117,
+      "automated": 18,
       "repositories": [
         "mgifford/EchoLocate",
-        "mgifford/FOSDEM-website",
-        "mgifford/daily-cap",
-        "mgifford/dot-gov-scans",
-        "mgifford/drupal-core",
         "mgifford/drupal-core-lab",
         "mgifford/edu-scans",
         "mgifford/eu-plus-government-scans",
         "mgifford/html2sign-language",
         "mgifford/mena-policy-observatory",
         "mgifford/openacr-release-evidence",
-        "mgifford/pen-archive",
         "mgifford/perception",
         "mgifford/tune-my-repos",
         "mgifford/vital-core",
         "mgifford/vital-core-nsf",
-        "mgifford/vital-core-nsf-data",
         "mgifford/w3c-a11y-maturity-model",
-        "mgifford/wcag-spine",
         "opengeos/RustGIS"
       ],
       "byCategory": {
         "pull_request": 104,
-        "code_development": 193,
         "issue": 31
       }
     },
     {
       "date": "2026-11-11",
-      "total": 263,
-      "human": 235,
-      "automated": 28,
+      "total": 91,
+      "human": 84,
+      "automated": 7,
       "repositories": [
-        "mgifford/ACCESSIBILITY.md",
         "mgifford/EchoLocate",
-        "mgifford/accessibility-skills",
-        "mgifford/dot-gov-scans",
-        "mgifford/drupal-core",
-        "mgifford/edu-scans",
-        "mgifford/eu-plus-government-scans",
         "mgifford/html2sign-language",
         "mgifford/openacr-release-evidence",
         "mgifford/pdf-crawler",
         "mgifford/tune-my-repos",
         "mgifford/vital-core",
         "mgifford/vital-core-nsf",
-        "mgifford/vital-core-nsf-data",
-        "mgifford/wcag-spine",
         "steveseguin/captionninja"
       ],
       "byCategory": {
-        "code_development": 172,
         "pull_request": 63,
         "issue": 28
       }
     },
     {
       "date": "2026-11-12",
-      "total": 240,
-      "human": 183,
-      "automated": 57,
+      "total": 103,
+      "human": 77,
+      "automated": 26,
       "repositories": [
         "mgifford/ACCESSIBILITY.md",
         "mgifford/DiDay",
         "mgifford/WCAG_by_Role",
         "mgifford/a11y-svg",
         "mgifford/accessibility-skills",
-        "mgifford/daily-dap",
-        "mgifford/dot-gov-scans",
-        "mgifford/drupal-core",
         "mgifford/drupal-core-lab",
-        "mgifford/edu-scans",
-        "mgifford/eu-plus-government-scans",
         "mgifford/open-market-research-mcp",
         "mgifford/open-scans",
         "mgifford/openacr-release-evidence",
         "mgifford/tune-my-repos",
         "mgifford/vital-core",
         "mgifford/vital-core-nsf",
-        "mgifford/vital-core-nsf-data",
-        "mgifford/wai-yaml-ld",
-        "mgifford/wcag-spine"
+        "mgifford/wai-yaml-ld"
       ],
       "byCategory": {
-        "code_development": 137,
         "pull_request": 81,
         "issue": 22
       }
     },
     {
       "date": "2026-11-13",
-      "total": 192,
-      "human": 145,
-      "automated": 47,
+      "total": 91,
+      "human": 72,
+      "automated": 19,
       "repositories": [
         "mgifford/ACCESSIBILITY.md",
         "mgifford/DiDay",
@@ -1539,12 +1465,8 @@
         "mgifford/FOSDEM-website",
         "mgifford/WCAG_by_Role",
         "mgifford/a11y-svg",
-        "mgifford/daily-dap",
         "mgifford/dot-gov-scans",
         "mgifford/dpg-dpi-govstack-map",
-        "mgifford/drupal-core",
-        "mgifford/edu-scans",
-        "mgifford/eu-plus-government-scans",
         "mgifford/inclusive-emergency-readiness",
         "mgifford/open-market-research-mcp",
         "mgifford/open-scans",
@@ -1554,50 +1476,39 @@
         "mgifford/tune-my-repos",
         "mgifford/vital-core",
         "mgifford/vital-core-nsf",
-        "mgifford/vital-core-nsf-data",
         "mgifford/wcag-spine"
       ],
       "byCategory": {
-        "code_development": 101,
         "pull_request": 79,
         "issue": 12
       }
     },
     {
       "date": "2026-11-14",
-      "total": 146,
-      "human": 111,
-      "automated": 35,
+      "total": 46,
+      "human": 35,
+      "automated": 11,
       "repositories": [
         "Stirling-Tools/Stirling-PDF",
         "localgovdrupal/vital-core-lgd",
         "mgifford/Containers-Hamlet",
         "mgifford/DiDay",
         "mgifford/WCAG_by_Role",
-        "mgifford/daily-dap",
-        "mgifford/dot-gov-scans",
-        "mgifford/drupal-core",
-        "mgifford/drupal-open-dash",
-        "mgifford/edu-scans",
-        "mgifford/eu-plus-government-scans",
         "mgifford/open-scans",
         "mgifford/tune-my-repos",
         "mgifford/vital-core",
-        "mgifford/vital-core-nsf",
-        "mgifford/vital-core-nsf-data",
-        "mgifford/wcag-spine"
+        "mgifford/vital-core-nsf"
       ],
       "byCategory": {
-        "code_development": 100,
         "pull_request": 38,
         "issue": 8
       }
     },
     {
       "date": "2026-11-15",
-      "total": 167,
-      "human": 105,
-      "automated": 62,
+      "total": 142,
+      "human": 91,
+      "automated": 51,
       "repositories": [
         "mgifford/ACCESSIBILITY.md",
         "mgifford/AirScript",
@@ -1610,7 +1521,6 @@
         "mgifford/drupal-core-lab",
         "mgifford/edu-scans",
         "mgifford/eu-plus-government-scans",
-        "mgifford/gh-summary",
         "mgifford/inclusive-emergency-readiness",
         "mgifford/open-susty-scans",
         "mgifford/pdf-crawler",
@@ -1623,16 +1533,16 @@
         "mgifford/wcag-spine"
       ],
       "byCategory": {
-        "code_development": 109,
+        "code_development": 84,
         "pull_request": 56,
         "issue": 2
       }
     },
     {
       "date": "2026-11-16",
-      "total": 270,
+      "total": 271,
       "human": 231,
-      "automated": 39,
+      "automated": 40,
       "repositories": [
         "localgovdrupal/vital-core-lgd",
         "mgifford/Containers-Hamlet",
@@ -1661,7 +1571,7 @@
         "w3c/wai-arrm"
       ],
       "byCategory": {
-        "code_development": 208,
+        "code_development": 209,
         "pull_request": 54,
         "issue": 8
       }
@@ -1887,8 +1797,8 @@
     },
     {
       "date": "2026-11-24",
-      "total": 189,
-      "human": 164,
+      "total": 200,
+      "human": 175,
       "automated": 25,
       "repositories": [
         "mgifford/Containers-Hamlet",
@@ -1912,15 +1822,15 @@
       ],
       "byCategory": {
         "pull_request": 50,
-        "code_development": 130,
+        "code_development": 141,
         "repository_administration": 3,
         "issue": 6
       }
     },
     {
       "date": "2026-11-25",
-      "total": 222,
-      "human": 197,
+      "total": 225,
+      "human": 200,
       "automated": 25,
       "repositories": [
         "mgifford/FASTER",
@@ -1943,7 +1853,7 @@
         "mgifford/wcag-spine"
       ],
       "byCategory": {
-        "code_development": 149,
+        "code_development": 152,
         "pull_request": 64,
         "issue": 7,
         "release": 1,
@@ -1952,8 +1862,8 @@
     },
     {
       "date": "2026-11-26",
-      "total": 152,
-      "human": 120,
+      "total": 160,
+      "human": 128,
       "automated": 32,
       "repositories": [
         "center4aos/center4aos.github.io",
@@ -1974,16 +1884,16 @@
         "mgifford/wcag-spine"
       ],
       "byCategory": {
-        "code_development": 112,
+        "code_development": 120,
         "pull_request": 33,
         "issue": 7
       }
     },
     {
       "date": "2026-11-27",
-      "total": 208,
-      "human": 182,
-      "automated": 26,
+      "total": 214,
+      "human": 187,
+      "automated": 27,
       "repositories": [
         "mgifford/FOSDEM-website",
         "mgifford/a11y-svg",
@@ -2003,19 +1913,20 @@
       ],
       "byCategory": {
         "pull_request": 80,
-        "code_development": 125,
+        "code_development": 131,
         "issue": 3
       }
     },
     {
       "date": "2026-11-28",
-      "total": 49,
-      "human": 24,
+      "total": 61,
+      "human": 36,
       "automated": 25,
       "repositories": [
         "mgifford/FOSDEM-website",
         "mgifford/daily-dap",
         "mgifford/dot-gov-scans",
+        "mgifford/drupal-core",
         "mgifford/drupal-core-lab",
         "mgifford/drupal-open-dash",
         "mgifford/edu-scans",
@@ -2030,7 +1941,7 @@
         "mgifford/weekly-dispatch"
       ],
       "byCategory": {
-        "code_development": 31,
+        "code_development": 43,
         "repository_administration": 1,
         "pull_request": 15,
         "issue": 2
@@ -2038,13 +1949,14 @@
     },
     {
       "date": "2026-11-29",
-      "total": 112,
-      "human": 64,
+      "total": 129,
+      "human": 81,
       "automated": 48,
       "repositories": [
         "mgifford/FOSDEM-website",
         "mgifford/daily-dap",
         "mgifford/dot-gov-scans",
+        "mgifford/drupal-core",
         "mgifford/drupal-core-lab",
         "mgifford/edu-scans",
         "mgifford/eu-plus-government-scans",
@@ -2060,16 +1972,16 @@
         "mgifford/wcag-spine"
       ],
       "byCategory": {
-        "code_development": 60,
+        "code_development": 77,
         "pull_request": 36,
         "issue": 16
       }
     },
     {
       "date": "2026-11-30",
-      "total": 162,
-      "human": 118,
-      "automated": 44,
+      "total": 172,
+      "human": 127,
+      "automated": 45,
       "repositories": [
         "mgifford/DiDay",
         "mgifford/FASTER",
@@ -2095,7 +2007,7 @@
       ],
       "byCategory": {
         "pull_request": 41,
-        "code_development": 103,
+        "code_development": 113,
         "issue": 16,
         "release": 1,
         "repository_administration": 1
@@ -2103,9 +2015,9 @@
     },
     {
       "date": "2026-12-01",
-      "total": 110,
+      "total": 113,
       "human": 85,
-      "automated": 25,
+      "automated": 28,
       "repositories": [
         "mgifford/AirScript",
         "mgifford/DiDay",
@@ -2126,15 +2038,15 @@
         "mgifford/wcag-spine"
       ],
       "byCategory": {
-        "code_development": 67,
+        "code_development": 70,
         "pull_request": 43
       }
     },
     {
       "date": "2026-12-02",
-      "total": 116,
+      "total": 117,
       "human": 99,
-      "automated": 17,
+      "automated": 18,
       "repositories": [
         "localgovdrupal/vital-core-lgd-data",
         "mgifford/daily-cap",
@@ -2152,16 +2064,16 @@
         "mgifford/wcag-spine"
       ],
       "byCategory": {
-        "code_development": 79,
+        "code_development": 80,
         "pull_request": 35,
         "issue": 2
       }
     },
     {
       "date": "2026-12-03",
-      "total": 128,
+      "total": 129,
       "human": 112,
-      "automated": 16,
+      "automated": 17,
       "repositories": [
         "localgovdrupal/vital-core-lgd-data",
         "mgifford/daily-dap",
@@ -2177,7 +2089,7 @@
         "mgifford/wcag-spine"
       ],
       "byCategory": {
-        "code_development": 98,
+        "code_development": 99,
         "pull_request": 27,
         "repository_administration": 1,
         "issue": 2
@@ -2216,13 +2128,14 @@
     },
     {
       "date": "2026-12-05",
-      "total": 199,
-      "human": 175,
-      "automated": 24,
+      "total": 372,
+      "human": 319,
+      "automated": 53,
       "repositories": [
         "ckeditor/ckeditor5",
         "localgovdrupal/vital-core-lgd-data",
         "mgifford/FOSDEM-website",
+        "mgifford/daily-dap",
         "mgifford/dot-gov-scans",
         "mgifford/drupal-core-lab",
         "mgifford/edu-scans",
@@ -2232,13 +2145,364 @@
         "mgifford/oln",
         "mgifford/open-scans",
         "mgifford/pdf-crawler",
+        "mgifford/sunclipse",
         "mgifford/tune-my-repos",
+        "mgifford/vital-core",
+        "mgifford/vital-core-data",
+        "mgifford/vital-core-nsf",
+        "mgifford/vital-core-nsf-data",
         "mgifford/wcag-spine"
       ],
       "byCategory": {
-        "pull_request": 79,
-        "code_development": 107,
-        "issue": 13
+        "code_development": 218,
+        "issue": 15,
+        "pull_request": 139
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "total": 34,
+      "human": 8,
+      "automated": 26,
+      "repositories": [
+        "mgifford/daily-dap",
+        "mgifford/dot-gov-scans",
+        "mgifford/dpg-dpi-govstack-map",
+        "mgifford/drupal-open-dash",
+        "mgifford/edu-scans",
+        "mgifford/eu-plus-government-scans",
+        "mgifford/mgifford.github.io",
+        "mgifford/occ",
+        "mgifford/oln",
+        "mgifford/tune-my-repos",
+        "mgifford/vital-core",
+        "mgifford/vital-core-data",
+        "mgifford/vital-core-nsf",
+        "mgifford/vital-core-nsf-data",
+        "mgifford/wcag-spine"
+      ],
+      "byCategory": {
+        "code_development": 29,
+        "pull_request": 3,
+        "issue": 2
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "total": 502,
+      "human": 416,
+      "automated": 86,
+      "repositories": [
+        "mgifford/ACCESSIBILITY.md",
+        "mgifford/AirScript",
+        "mgifford/DiDay",
+        "mgifford/EchoDeMontolieu",
+        "mgifford/FOSDEM-website",
+        "mgifford/Find-Overlays",
+        "mgifford/a11y-svg",
+        "mgifford/contrast-plus",
+        "mgifford/daily-dap",
+        "mgifford/daily-hhs",
+        "mgifford/dot-gov-scans",
+        "mgifford/dpg-dpi-govstack-map",
+        "mgifford/drupal-core",
+        "mgifford/drupal-core-lab",
+        "mgifford/edu-scans",
+        "mgifford/eu-plus-government-scans",
+        "mgifford/gh-open-dash",
+        "mgifford/mgifford.github.io",
+        "mgifford/occ",
+        "mgifford/oln",
+        "mgifford/open-scans",
+        "mgifford/openacr-release-evidence",
+        "mgifford/top-task-finder",
+        "mgifford/tune-my-repos",
+        "mgifford/vital-core",
+        "mgifford/vital-core-data",
+        "mgifford/vital-core-nsf",
+        "mgifford/vital-core-nsf-data",
+        "mgifford/wcag-spine"
+      ],
+      "byCategory": {
+        "code_development": 305,
+        "pull_request": 191,
+        "issue": 6
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "total": 396,
+      "human": 361,
+      "automated": 35,
+      "repositories": [
+        "mgifford/ACCESSIBILITY.md",
+        "mgifford/FOSDEM-website",
+        "mgifford/accessibility-skills",
+        "mgifford/ai-baseline",
+        "mgifford/daily-dap",
+        "mgifford/dot-gov-scans",
+        "mgifford/dpg-dpi-govstack-map",
+        "mgifford/edu-scans",
+        "mgifford/eu-plus-government-scans",
+        "mgifford/occ",
+        "mgifford/oln",
+        "mgifford/open-scans",
+        "mgifford/ox.ca",
+        "mgifford/tune-my-repos",
+        "mgifford/vital-core-data",
+        "mgifford/vital-core-nsf-data",
+        "mgifford/wcag-spine",
+        "w3c/wai-arrm"
+      ],
+      "byCategory": {
+        "code_development": 224,
+        "pull_request": 161,
+        "issue": 10,
+        "repository_administration": 1
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "total": 355,
+      "human": 318,
+      "automated": 37,
+      "repositories": [
+        "LiaScript/LiaScript",
+        "mgifford/ACCESSIBILITY.md",
+        "mgifford/accessibility-skills",
+        "mgifford/ai-baseline",
+        "mgifford/airtime2",
+        "mgifford/daily-cap",
+        "mgifford/daily-dap",
+        "mgifford/dot-gov-scans",
+        "mgifford/dpg-dpi-govstack-map",
+        "mgifford/drupal-core",
+        "mgifford/drupal-core-lab",
+        "mgifford/edu-scans",
+        "mgifford/eu-plus-government-scans",
+        "mgifford/mgifford.github.io",
+        "mgifford/occ",
+        "mgifford/oln",
+        "mgifford/open-scans",
+        "mgifford/openacr-release-evidence",
+        "mgifford/openapi-reference",
+        "mgifford/ox.ca",
+        "mgifford/pdf-crawler",
+        "mgifford/tune-my-repos",
+        "mgifford/vital-core",
+        "mgifford/vital-core-data",
+        "mgifford/vital-core-nsf",
+        "mgifford/vital-core-nsf-data",
+        "mgifford/wai-yaml-ld",
+        "mgifford/wcag-spine",
+        "mgifford/weekly-dispatch",
+        "mgifford/whisper-slides",
+        "mgifford/wsg-mooc"
+      ],
+      "byCategory": {
+        "pull_request": 121,
+        "code_development": 206,
+        "issue": 28
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "total": 88,
+      "human": 65,
+      "automated": 23,
+      "repositories": [
+        "ckan/ckan",
+        "localgovdrupal/vital-core-lgd-data",
+        "mgifford/ACCESSIBILITY.md",
+        "mgifford/FOSDEM-website",
+        "mgifford/OpenWealth",
+        "mgifford/ai-browser-test",
+        "mgifford/alt-text-scan",
+        "mgifford/daily-dap",
+        "mgifford/ditap-1-pager",
+        "mgifford/dot-gov-scans",
+        "mgifford/dpg-dpi-govstack-map",
+        "mgifford/drupal-core-lab",
+        "mgifford/edu-scans",
+        "mgifford/eu-plus-government-scans",
+        "mgifford/firefox-energy-scanner",
+        "mgifford/markdown-slides-editor",
+        "mgifford/occ",
+        "mgifford/oln",
+        "mgifford/open-scans",
+        "mgifford/threadwise",
+        "mgifford/tune-my-repos",
+        "mgifford/unosw.plus",
+        "mgifford/vital-core",
+        "mgifford/vital-core-data",
+        "mgifford/vital-core-nsf-data"
+      ],
+      "byCategory": {
+        "code_development": 49,
+        "pull_request": 36,
+        "repository_administration": 1,
+        "issue": 2
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "total": 165,
+      "human": 135,
+      "automated": 30,
+      "repositories": [
+        "localgovdrupal/vital-core-lgd-data",
+        "mgifford/Containers-Hamlet",
+        "mgifford/EchoLocate",
+        "mgifford/FASTER",
+        "mgifford/FOSDEM-website",
+        "mgifford/WCAG_by_Role",
+        "mgifford/We4Authors",
+        "mgifford/ai-baseline",
+        "mgifford/blocknote-diff-lab",
+        "mgifford/daily-cap",
+        "mgifford/daily-dap",
+        "mgifford/design-system-lab",
+        "mgifford/dot-gov-scans",
+        "mgifford/drupal-core-lab",
+        "mgifford/edu-scans",
+        "mgifford/eu-plus-government-scans",
+        "mgifford/firefox-energy-scanner",
+        "mgifford/html2sign-language",
+        "mgifford/inclusive-emergency-readiness",
+        "mgifford/mena-policy-observatory",
+        "mgifford/mgifford.github.io",
+        "mgifford/occ",
+        "mgifford/oln",
+        "mgifford/open-market-research-mcp",
+        "mgifford/open-scans",
+        "mgifford/open-susty-scans",
+        "mgifford/openacr-release-evidence",
+        "mgifford/svg-review",
+        "mgifford/tune-my-repos",
+        "mgifford/vital-core",
+        "mgifford/vital-core-data",
+        "mgifford/vital-core-nsf",
+        "mgifford/vital-core-nsf-data",
+        "mgifford/wcag-spine"
+      ],
+      "byCategory": {
+        "pull_request": 52,
+        "code_development": 96,
+        "repository_administration": 5,
+        "issue": 12
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "total": 120,
+      "human": 64,
+      "automated": 56,
+      "repositories": [
+        "AccessLint/accesslint",
+        "localgovdrupal/vital-core-lgd-data",
+        "mgifford/FOSDEM-website",
+        "mgifford/daily-dap",
+        "mgifford/dot-gov-scans",
+        "mgifford/edu-scans",
+        "mgifford/eu-plus-government-scans",
+        "mgifford/oln",
+        "mgifford/open-scans",
+        "mgifford/tune-my-repos",
+        "mgifford/vital-core",
+        "mgifford/vital-core-data",
+        "mgifford/vital-core-nsf",
+        "mgifford/vital-core-nsf-data"
+      ],
+      "byCategory": {
+        "issue": 19,
+        "code_development": 78,
+        "pull_request": 23
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "total": 220,
+      "human": 90,
+      "automated": 130,
+      "repositories": [
+        "localgovdrupal/vital-core-lgd-data",
+        "mgifford/ACCESSIBILITY.md",
+        "mgifford/DiDay",
+        "mgifford/FOSDEM-website",
+        "mgifford/WCAG_by_Role",
+        "mgifford/daily-dap",
+        "mgifford/dot-gov-scans",
+        "mgifford/drupal-open-dash",
+        "mgifford/edu-scans",
+        "mgifford/eu-plus-government-scans",
+        "mgifford/oln",
+        "mgifford/open-market-research-mcp",
+        "mgifford/open-scans",
+        "mgifford/tune-my-repos",
+        "mgifford/vital-core",
+        "mgifford/vital-core-data",
+        "mgifford/vital-core-nsf",
+        "mgifford/vital-core-nsf-data",
+        "mgifford/wcag-spine",
+        "ministryofjustice/record-a-goose-sighting"
+      ],
+      "byCategory": {
+        "issue": 11,
+        "code_development": 180,
+        "pull_request": 29
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "total": 94,
+      "human": 31,
+      "automated": 63,
+      "repositories": [
+        "localgovdrupal/vital-core-lgd-data",
+        "mgifford/ACCESSIBILITY.md",
+        "mgifford/EchoDeMontolieu",
+        "mgifford/FOSDEM-website",
+        "mgifford/Find-Overlays",
+        "mgifford/accessibility-skills",
+        "mgifford/daily-dap",
+        "mgifford/dot-gov-scans",
+        "mgifford/drupal-core-lab",
+        "mgifford/edu-scans",
+        "mgifford/eu-plus-government-scans",
+        "mgifford/oln",
+        "mgifford/open-scans",
+        "mgifford/vital-core-data",
+        "mgifford/vital-core-nsf-data"
+      ],
+      "byCategory": {
+        "code_development": 83,
+        "issue": 8,
+        "pull_request": 2,
+        "repository_administration": 1
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "total": 56,
+      "human": 24,
+      "automated": 32,
+      "repositories": [
+        "mgifford/daily-dap",
+        "mgifford/eu-plus-government-scans",
+        "mgifford/gh-open-dash",
+        "mgifford/occ",
+        "mgifford/open-scans",
+        "mgifford/openacr-release-evidence",
+        "mgifford/tune-my-repos",
+        "mgifford/vital-core",
+        "mgifford/vital-core-data",
+        "mgifford/vital-core-nsf",
+        "mgifford/vital-core-nsf-data"
+      ],
+      "byCategory": {
+        "code_development": 46,
+        "pull_request": 8,
+        "issue": 2
       }
     }
   ]
