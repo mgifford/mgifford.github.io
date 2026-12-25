@@ -21,7 +21,7 @@ concurrency:
 jobs:
   audit:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -92,6 +92,10 @@ jobs:
           fi
 
       - name: Audit Atlas-host site accessibility
+        # Results are saved after each site, so a timeout keeps completed work and
+        # must not stop the rest of the refresh from being published.
+        continue-on-error: true
+        timeout-minutes: 8
         run: npm run audit:a11y
 
       - name: Audit MCP endpoints
@@ -115,20 +119,10 @@ jobs:
 
       - name: Commit changed discovery state
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ "${{ steps.repo_changes.outputs.changed }}" = "true" ]; then
-            git add data reports index.html projects.json projects.jsonld llms.txt activity.html contributions.html workstreams.html sitemap.xml atlas-sitemap.xml discovery mcp src/assets/screenshots
-            message="chore: daily repository and discovery refresh"
+            bash scripts/commit-generated.sh "chore: daily repository and discovery refresh" \
+              data reports index.html projects.json projects.jsonld llms.txt activity.html contributions.html workstreams.html sitemap.xml atlas-sitemap.xml discovery mcp src/assets/screenshots
           else
-            git add data/generated/discovery sitemap.xml atlas-sitemap.xml discovery
-            message="chore: daily discovery refresh"
-          fi
-
-          if git diff --cached --quiet; then
-            echo "No changes to commit"
-          else
-            git commit -m "$message"
-            git pull --rebase origin master
-            git push
+            bash scripts/commit-generated.sh "chore: daily discovery refresh" \
+              data/generated/discovery sitemap.xml atlas-sitemap.xml discovery
           fi

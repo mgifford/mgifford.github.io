@@ -96,14 +96,5 @@ jobs:
       - name: Commit generated updates
         if: ${{ github.event.inputs.dry_run != 'true' }}
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          if git diff --quiet -- data reports index.html projects.json projects.jsonld llms.txt activity.html contributions.html workstreams.html reports.html sitemap.xml atlas-sitemap.xml discovery src/assets/screenshots; then
-            echo "No generated changes to commit"
-          else
-            git add data reports index.html projects.json projects.jsonld llms.txt activity.html contributions.html workstreams.html reports.html sitemap.xml atlas-sitemap.xml discovery src/assets/screenshots
-            git commit -m "chore: semi-monthly pay-period report"
-            git pull --rebase origin master
-            git push
-          fi
+          bash scripts/commit-generated.sh "chore: semi-monthly pay-period report" \
+            data reports index.html projects.json projects.jsonld llms.txt activity.html contributions.html workstreams.html reports.html sitemap.xml atlas-sitemap.xml discovery src/assets/screenshots

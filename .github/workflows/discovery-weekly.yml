@@ -16,7 +16,7 @@ concurrency:
 jobs:
   reconcile:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -48,6 +48,10 @@ jobs:
         run: npm run project:ingest -- --all
 
       - name: Audit Atlas-host site accessibility
+        # Results are saved after each site, so a timeout keeps completed work and
+        # must not stop the rest of the refresh from being published.
+        continue-on-error: true
+        timeout-minutes: 12
         run: npm run audit:a11y -- --max=50
 
       - name: Audit MCP endpoints
@@ -72,13 +76,5 @@ jobs:
 
       - name: Commit changed discovery state
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet -- data/generated/discovery sitemap.xml atlas-sitemap.xml discovery; then
-            echo "No discovery changes to commit"
-          else
-            git add data/generated/discovery sitemap.xml atlas-sitemap.xml discovery
-            git commit -m "chore: weekly discovery reconciliation"
-            git pull --rebase origin master
-            git push
-          fi
+          bash scripts/commit-generated.sh "chore: weekly discovery reconciliation" \
+            data/generated/discovery sitemap.xml atlas-sitemap.xml discovery

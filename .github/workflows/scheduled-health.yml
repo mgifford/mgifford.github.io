@@ -1,0 +1,46 @@
+name: Scheduled Refresh Health
+
+# A cancelled or timed-out scheduled run is easy to miss: GitHub does not show it
+# as failed. This records each one in a single open issue. The job is skipped, and
+# uses no runner time, when the run succeeded.
+on:
+  workflow_run:
+    workflows:
+      - Weekly Repository and Activity Sync
+      - Semi-Monthly Pay-Period Reports
+      - Daily Discovery Refresh
+      - Weekly Discovery Reconciliation
+      - Monthly GitHub Pages Screenshots
+    types:
+      - completed
+
+permissions:
+  issues: write
+
+concurrency:
+  group: scheduled-health
+  cancel-in-progress: false
+
+jobs:
+  report:
+    if: ${{ github.event.workflow_run.event == 'schedule' && contains(fromJSON('["failure", "cancelled", "timed_out"]'), github.event.workflow_run.conclusion) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Open or update the health issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TITLE: Scheduled refresh did not complete
+          WORKFLOW: ${{ github.event.workflow_run.name }}
+          CONCLUSION: ${{ github.event.workflow_run.conclusion }}
+          RUN_URL: ${{ github.event.workflow_run.html_url }}
+        run: |
+          body="**$WORKFLOW** ended as \`$CONCLUSION\`: $RUN_URL"
+          number=$(gh issue list --state open --limit 200 --json number,title \
+            --jq "[.[] | select(.title == \"$TITLE\")][0].number // empty")
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --body "$body"
+          else
+            gh issue create --title "$TITLE" --body "$body"
+          fi

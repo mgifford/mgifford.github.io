@@ -14,6 +14,16 @@ axe-core WCAG 2.2 AA screening of Atlas-host project sites (10 daily, 50 weekly)
 and publish rule counts. This is a screening signal, not a conformance claim or a
 substitute for manual testing.
 
+The accessibility screening saves its results and position after every site and
+allows each site 45 seconds. A site that stalls is recorded as
+`unable-to-verify`, and the step has its own time limit, so a slow site cannot
+stop the rest of the refresh from being published.
+
+All five publishing workflows commit through `scripts/commit-generated.sh`, which
+sets aside tracked files that a job changed but does not publish before it
+rebases. `scheduled-health.yml` records any scheduled run that failed, timed out
+or was cancelled in one open issue.
+
 ## Design constraints
 
 - One metadata collector. Discovery jobs consume `repos.json`,

@@ -86,6 +86,7 @@ The site has three goals:
   - .github/workflows/weekly-sync.yml
   - .github/workflows/semi-monthly-reports.yml
   - .github/workflows/monthly-screenshots.yml
+  - .github/workflows/scheduled-health.yml
   - .github/workflows/validate.yml
 
 ## Core Principles
