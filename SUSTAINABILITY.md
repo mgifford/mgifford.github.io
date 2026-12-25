@@ -16,7 +16,7 @@ For this repository, sustainability means:
 | Metric | Status / Value |
 | :--- | :--- |
 | Static site architecture | Yes (no always-on backend) |
-| Scheduled workflow frequency | Weekly sync, monthly screenshots. No daily jobs. |
+| Scheduled workflow frequency | Daily discovery refresh, weekly sync and reconciliation, semi-monthly reports, monthly screenshots |
 | Screenshot generation cap | Bounded by MAX_SCREENSHOTS |
 | Activity API budget | 1,200 requests per weekly run (measured: 579) |
 | Activity data retained | ~4.4 MB committed; recent payload ~1.1 MB / 120 KB gzip |

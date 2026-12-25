@@ -61,7 +61,7 @@ jobs:
         run: npm run sync:activity
 
       - name: Build site and activity data
-        run: npm run build:all
+        run: SKIP_REPORTS=1 npm run build:all
 
       - name: Validate generated data and curation
         run: |
@@ -80,7 +80,7 @@ jobs:
 
       - name: Rebuild site data after screenshots
         if: ${{ github.event.inputs.activity_only != 'true' }}
-        run: npm run build:all
+        run: SKIP_REPORTS=1 npm run build:all
 
       - name: Summarize run
         # Reporting must never block publication of otherwise validated data.
@@ -108,17 +108,8 @@ jobs:
       # metadata and push updates and made "updated this week" unreliable.
       - name: Commit generated updates
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
           # Reports publish on the semi-monthly schedule, not on every weekly
           # data refresh. Commit the sync report, MCP directory and dashboard
           # artifacts only.
-          if git diff --quiet -- data reports/changes-latest.md index.html discovery mcp projects.json projects.jsonld llms.txt activity.html contributions.html workstreams.html sitemap.xml atlas-sitemap.xml src/assets/screenshots; then
-            echo "No generated changes to commit"
-          else
-            git add data reports/changes-latest.md index.html discovery mcp projects.json projects.jsonld llms.txt activity.html contributions.html workstreams.html sitemap.xml atlas-sitemap.xml src/assets/screenshots
-            git commit -m "chore: weekly activity and catalogue sync"
-            git pull --rebase origin master
-            git push
-          fi
+          bash scripts/commit-generated.sh "chore: weekly activity and catalogue sync" \
+            data reports/changes-latest.md index.html discovery mcp projects.json projects.jsonld llms.txt activity.html contributions.html workstreams.html sitemap.xml atlas-sitemap.xml src/assets/screenshots
