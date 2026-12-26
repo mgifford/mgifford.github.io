@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "cursor": 142,
+  "cursor": 162,
   "summary": {
     "checked": 210,
     "pass": 57,
     "warning": 113,
     "fail": 18,
     "unableToVerify": 22,
-    "brokenLinks": 16
+    "brokenLinks": 17
   },
   "projects": {
     "mgifford/18f.gsa.gov": {
@@ -6465,9 +6465,33 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://www.primero.org/stories"
+        },
+        {
+          "url": "https://www.primero.org/pricing",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.primero.org/pricing"
+        },
+        {
+          "url": "https://www.primero.org/about-us",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.primero.org/about-us"
+        },
+        {
+          "url": "https://www.primero.org/search",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.primero.org/search"
+        },
+        {
+          "url": "https://www.primero.org/pages/cookie-policy",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.primero.org/pages/cookie-policy"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-26T14:18:00.655Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -6534,9 +6558,21 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/procurement-ld/docs/principle-mapping.yamlld"
+        },
+        {
+          "url": "https://mgifford.github.io/procurement-ld/docs/digital-regulations.yamlld",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/procurement-ld/docs/digital-regulations.yamlld"
+        },
+        {
+          "url": "https://mgifford.github.io/procurement-ld/docs/comparative-analysis.yamlld",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/procurement-ld/docs/comparative-analysis.yamlld"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-26T14:18:00.655Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -6584,9 +6620,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://resources.data.gov/categories/guidance/"
+        },
+        {
+          "url": "https://resources.data.gov/categories/publishing-and-harvesting-help",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://resources.data.gov/categories/publishing-and-harvesting-help/"
+        },
+        {
+          "url": "https://resources.data.gov/resources/harvester-help/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://resources.data.gov/resources/harvester-help/"
+        },
+        {
+          "url": "https://resources.data.gov/resources/dcat-us3/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://resources.data.gov/resources/dcat-us3/"
+        },
+        {
+          "url": "https://resources.data.gov/resources/dcat-us-priorities/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://resources.data.gov/resources/dcat-us-priorities/"
+        },
+        {
+          "url": "https://resources.data.gov/standards/catalog/dcat-us-3/catalog/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://resources.data.gov/standards/catalog/dcat-us-3/catalog/"
+        },
+        {
+          "url": "https://resources.data.gov/standards/catalog/dcat-us-3/dataset/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://resources.data.gov/standards/catalog/dcat-us-3/dataset/"
+        },
+        {
+          "url": "https://resources.data.gov/standards/catalog/dcat-us-3/distribution/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://resources.data.gov/standards/catalog/dcat-us-3/distribution/"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-26T14:18:00.655Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -6634,9 +6712,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://digital.gov/resources"
+        },
+        {
+          "url": "https://digital.gov/guides",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://digital.gov/guides"
+        },
+        {
+          "url": "https://digital.gov/news",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://digital.gov/news"
+        },
+        {
+          "url": "https://digital.gov/topics/user-experience",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://digital.gov/topics/user-experience"
+        },
+        {
+          "url": "https://digital.gov/guides/accessibility-for-teams/visual-design",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://digital.gov/guides/accessibility-for-teams/visual-design"
+        },
+        {
+          "url": "https://digital.gov/communities/communicators?promo",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://digital.gov/communities/communicators?promo"
+        },
+        {
+          "url": "https://digital.gov/communities/contact-center?promo",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://digital.gov/communities/contact-center?promo"
+        },
+        {
+          "url": "https://digital.gov/communities/multilingual?promo",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://digital.gov/communities/multilingual?promo"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-26T14:18:00.655Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -6715,9 +6835,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://www.digitalpublicgoods.net/registry"
+        },
+        {
+          "url": "https://www.digitalpublicgoods.net/decoded",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.digitalpublicgoods.net/decoded"
+        },
+        {
+          "url": "https://www.digitalpublicgoods.net/blog/dpgs-4-crisis-response",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.digitalpublicgoods.net/blog/dpgs-4-crisis-response"
+        },
+        {
+          "url": "https://www.digitalpublicgoods.net/blog/author/max-kintisch",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.digitalpublicgoods.net/blog/author/max-kintisch/page/1"
+        },
+        {
+          "url": "https://www.digitalpublicgoods.net/blog/sustaining-dpgs-4-dpi-interim-findings",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.digitalpublicgoods.net/blog/sustaining-dpgs-4-dpi-interim-findings"
+        },
+        {
+          "url": "https://www.digitalpublicgoods.net/blog/rethinking-friction-in-the-age-of-ai",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.digitalpublicgoods.net/blog/rethinking-friction-in-the-age-of-ai"
+        },
+        {
+          "url": "https://www.digitalpublicgoods.net/blog/author/lea-gimpel",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.digitalpublicgoods.net/blog/author/lea-gimpel/page/1"
+        },
+        {
+          "url": "https://www.digitalpublicgoods.net/blog/dpga-amm-2026-paris",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.digitalpublicgoods.net/blog/dpga-amm-2026-paris"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-26T14:18:00.655Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -6759,9 +6921,15 @@
           "status": "fail",
           "httpStatus": 404,
           "finalUrl": "https://mgifford.github.io/python-acr/$%7BlinkHref%7D"
+        },
+        {
+          "url": "https://mgifford.github.io/python-acr/$2",
+          "status": "fail",
+          "httpStatus": 404,
+          "finalUrl": "https://mgifford.github.io/python-acr/$2"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-26T14:18:00.655Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -6812,25 +6980,67 @@
       },
       "links": [
         {
-          "url": "https://mgifford.github.io/record-a-goose-sighting/lab/catalogue/",
+          "url": "https://mgifford.github.io/record-a-goose-sighting/search/",
           "status": "pass",
           "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/record-a-goose-sighting/lab/catalogue/"
+          "finalUrl": "https://mgifford.github.io/record-a-goose-sighting/search/"
         },
         {
-          "url": "https://mgifford.github.io/record-a-goose-sighting/hedgehog/",
+          "url": "https://mgifford.github.io/record-a-goose-sighting/settings/",
           "status": "pass",
           "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/record-a-goose-sighting/hedgehog/"
+          "finalUrl": "https://mgifford.github.io/record-a-goose-sighting/settings/"
         },
         {
-          "url": "https://mgifford.github.io/record-a-goose-sighting/wombat/",
+          "url": "https://mgifford.github.io/record-a-goose-sighting/explore/",
           "status": "pass",
           "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/record-a-goose-sighting/wombat/"
+          "finalUrl": "https://mgifford.github.io/record-a-goose-sighting/explore/"
+        },
+        {
+          "url": "https://mgifford.github.io/record-a-goose-sighting/journeys/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/record-a-goose-sighting/journeys/"
+        },
+        {
+          "url": "https://mgifford.github.io/record-a-goose-sighting/lab/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/record-a-goose-sighting/lab/"
+        },
+        {
+          "url": "https://mgifford.github.io/record-a-goose-sighting/learn/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/record-a-goose-sighting/learn/"
+        },
+        {
+          "url": "https://mgifford.github.io/record-a-goose-sighting/results/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/record-a-goose-sighting/results/"
+        },
+        {
+          "url": "https://mgifford.github.io/record-a-goose-sighting/reference/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/record-a-goose-sighting/reference/"
+        },
+        {
+          "url": "https://mgifford.github.io/record-a-goose-sighting/steps/start/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/record-a-goose-sighting/steps/start/"
+        },
+        {
+          "url": "https://mgifford.github.io/record-a-goose-sighting/steps/worksheet/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/record-a-goose-sighting/steps/worksheet/"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-26T14:18:00.655Z",
       "robots": {
         "noindex": true,
         "nofollow": false
@@ -6854,8 +7064,21 @@
         "crossOrigin": false,
         "chain": []
       },
-      "links": [],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "links": [
+        {
+          "url": "https://mgifford.github.io/risky-weather/projections.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/risky-weather/projections.html"
+        },
+        {
+          "url": "https://mgifford.github.io/risky-weather/VERIFICATION_METHODOLOGY.md",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/risky-weather/VERIFICATION_METHODOLOGY.md"
+        }
+      ],
+      "verifiedAt": "2026-12-26T14:18:00.655Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -7011,9 +7234,21 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://w3c.github.io/silver/explainer/"
+        },
+        {
+          "url": "https://w3c.github.io/silver/prototypes/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://w3c.github.io/silver/prototypes/"
+        },
+        {
+          "url": "https://w3c.github.io/silver/subgroups/xr/index.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://w3c.github.io/silver/subgroups/xr/index.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-26T14:18:00.655Z",
       "robots": {
         "noindex": false,
         "nofollow": false

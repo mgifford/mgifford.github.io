@@ -47,6 +47,7 @@
           "get_manifest",
           "get_neighbors",
           "get_record",
+          "get_research_bundle",
           "get_source",
           "list_records",
           "list_sources",
@@ -58,9 +59,10 @@
       },
       "drift": [
         "tool not in card: get_claim_evidence",
+        "tool not in card: get_research_bundle",
         "tool not in card: search_claims"
       ],
-      "verifiedAt": "2026-12-07T16:45:51.079Z"
+      "verifiedAt": "2026-12-26T14:18:15.597Z"
     },
     "OCC Knowledge": {
       "name": "OCC Knowledge",
@@ -69,27 +71,36 @@
       "status": "pass",
       "card": {
         "name": "occ-knowledge",
-        "version": "0.2.0",
+        "version": "0.6.0",
         "tools": [
+          "compare_software",
+          "find_software_by_technology",
           "get_block",
+          "get_collection_status",
           "get_evidence",
           "get_gap",
+          "get_governance",
+          "get_govstack_mapping",
           "get_health",
           "get_journey",
           "get_related",
           "get_requirement",
           "get_research",
           "get_software",
+          "get_technical_profile",
+          "get_transition",
+          "get_who_dpi_h",
           "list_dpg",
           "list_gaps",
           "list_journeys",
           "list_requirements",
+          "list_technologies",
           "search"
         ]
       },
       "live": {
         "name": "occ-knowledge",
-        "version": "0.2.0",
+        "version": "0.6.0",
         "protocolVersion": "2025-06-18",
         "capabilities": {
           "tools": {
@@ -101,24 +112,33 @@
           }
         },
         "tools": [
+          "compare_software",
+          "find_software_by_technology",
           "get_block",
+          "get_collection_status",
           "get_evidence",
           "get_gap",
+          "get_governance",
+          "get_govstack_mapping",
           "get_health",
           "get_journey",
           "get_related",
           "get_requirement",
           "get_research",
           "get_software",
+          "get_technical_profile",
+          "get_transition",
+          "get_who_dpi_h",
           "list_dpg",
           "list_gaps",
           "list_journeys",
           "list_requirements",
+          "list_technologies",
           "search"
         ]
       },
       "drift": [],
-      "verifiedAt": "2026-12-07T07:12:07.695Z"
+      "verifiedAt": "2026-12-26T14:18:15.597Z"
     }
   }
 }

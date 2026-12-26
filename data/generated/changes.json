@@ -1,483 +1,579 @@
 {
-  "generatedAt": "2026-12-15T16:45:49.581Z",
+  "generatedAt": "2026-12-26T14:17:18.423Z",
   "owner": "mgifford",
   "counts": {
-    "previous": 354,
+    "previous": 356,
     "current": 356,
-    "added": 2,
+    "added": 0,
     "deleted": 0,
-    "archivedNow": 0,
+    "archivedNow": 4,
     "unarchivedNow": 0,
-    "updated": 56
+    "updated": 68
   },
-  "added": [
-    "mgifford/ai-baseline",
-    "mgifford/threadwise"
-  ],
+  "added": [],
   "deleted": [],
-  "archivedNow": [],
+  "archivedNow": [
+    "mgifford/a11y-courses",
+    "mgifford/foss4gov",
+    "mgifford/w3c-tpac-susty-breakout",
+    "mgifford/wolford-or-gifsack"
+  ],
   "unarchivedNow": [],
   "updated": [
     {
-      "fullName": "mgifford/accessibility-skills",
-      "previousUpdatedAt": "2026-12-04T16:38:52Z",
-      "updatedAt": "2026-12-14T14:48:36Z",
-      "previousPushedAt": "2026-11-12T07:53:11Z",
-      "pushedAt": "2026-12-10T04:21:32Z",
+      "fullName": "mgifford/a11y-courses",
+      "previousUpdatedAt": "2026-11-08T06:09:38Z",
+      "updatedAt": "2026-12-20T22:19:42Z",
+      "previousPushedAt": "2020-03-06T14:25:35Z",
+      "pushedAt": "2020-03-06T14:25:35Z",
       "changes": [
-        "Homepage changed",
-        "GitHub Pages availability changed"
+        "Repository archived"
       ]
     },
     {
+      "fullName": "mgifford/a11y-maps",
+      "previousUpdatedAt": "2026-10-24T09:43:02Z",
+      "updatedAt": "2026-10-24T09:43:02Z",
+      "previousPushedAt": "2026-10-24T09:43:00Z",
+      "pushedAt": "2026-12-20T17:55:41Z",
+      "changes": []
+    },
+    {
+      "fullName": "mgifford/a11y-svg",
+      "previousUpdatedAt": "2026-11-09T23:05:26Z",
+      "updatedAt": "2026-11-09T23:05:26Z",
+      "previousPushedAt": "2026-12-07T16:00:47Z",
+      "pushedAt": "2026-12-25T15:21:03Z",
+      "changes": []
+    },
+    {
+      "fullName": "mgifford/accessibility-skills",
+      "previousUpdatedAt": "2026-12-14T14:48:36Z",
+      "updatedAt": "2026-12-24T05:42:00Z",
+      "previousPushedAt": "2026-12-10T04:21:32Z",
+      "pushedAt": "2026-12-25T19:47:03Z",
+      "changes": []
+    },
+    {
       "fullName": "mgifford/ACCESSIBILITY.md",
-      "previousUpdatedAt": "2026-11-28T17:57:51Z",
-      "updatedAt": "2026-12-14T23:20:38Z",
-      "previousPushedAt": "2026-12-07T16:19:51Z",
-      "pushedAt": "2026-12-09T13:53:31Z",
+      "previousUpdatedAt": "2026-12-14T23:20:38Z",
+      "updatedAt": "2026-12-19T10:33:02Z",
+      "previousPushedAt": "2026-12-09T13:53:31Z",
+      "pushedAt": "2026-12-25T15:13:51Z",
+      "changes": []
+    },
+    {
+      "fullName": "mgifford/accessible-buildings",
+      "previousUpdatedAt": "2026-11-02T19:30:17Z",
+      "updatedAt": "2026-11-02T19:30:17Z",
+      "previousPushedAt": "2026-11-02T19:30:15Z",
+      "pushedAt": "2026-12-23T18:32:08Z",
+      "changes": []
+    },
+    {
+      "fullName": "mgifford/ai-baseline",
+      "previousUpdatedAt": "2026-12-11T18:29:15Z",
+      "updatedAt": "2026-12-11T18:29:15Z",
+      "previousPushedAt": "2026-12-11T20:22:13Z",
+      "pushedAt": "2026-12-23T09:56:14Z",
       "changes": []
     },
     {
       "fullName": "mgifford/ai-browser-test",
       "previousUpdatedAt": "2026-10-30T10:46:19Z",
       "updatedAt": "2026-10-30T10:46:19Z",
-      "previousPushedAt": "2026-10-30T10:46:17Z",
-      "pushedAt": "2026-12-10T05:38:38Z",
+      "previousPushedAt": "2026-12-10T05:38:38Z",
+      "pushedAt": "2026-12-25T22:50:35Z",
+      "changes": []
+    },
+    {
+      "fullName": "mgifford/AirScript",
+      "previousUpdatedAt": "2026-10-30T10:55:59Z",
+      "updatedAt": "2026-10-30T10:55:59Z",
+      "previousPushedAt": "2026-12-07T16:19:11Z",
+      "pushedAt": "2026-12-25T15:20:03Z",
       "changes": []
     },
     {
       "fullName": "mgifford/airtime2",
       "previousUpdatedAt": "2026-10-24T09:46:24Z",
       "updatedAt": "2026-10-24T09:46:24Z",
-      "previousPushedAt": "2026-10-24T09:46:21Z",
-      "pushedAt": "2026-12-09T17:25:19Z",
+      "previousPushedAt": "2026-12-09T17:25:19Z",
+      "pushedAt": "2026-12-25T22:49:58Z",
       "changes": []
     },
     {
       "fullName": "mgifford/alt-text-scan",
       "previousUpdatedAt": "2026-11-01T09:00:40Z",
       "updatedAt": "2026-11-01T09:00:40Z",
-      "previousPushedAt": "2026-11-01T09:00:37Z",
-      "pushedAt": "2026-12-10T06:39:33Z",
-      "changes": []
-    },
-    {
-      "fullName": "mgifford/blocknote-diff-lab",
-      "previousUpdatedAt": "2026-11-23T17:52:16Z",
-      "updatedAt": "2026-11-23T17:52:16Z",
-      "previousPushedAt": "2026-11-26T00:41:20Z",
-      "pushedAt": "2026-12-12T00:29:46Z",
-      "changes": []
-    },
-    {
-      "fullName": "mgifford/Containers-Hamlet",
-      "previousUpdatedAt": "2026-11-23T00:00:40Z",
-      "updatedAt": "2026-11-23T00:00:40Z",
-      "previousPushedAt": "2026-11-24T14:22:18Z",
-      "pushedAt": "2026-12-12T00:30:24Z",
+      "previousPushedAt": "2026-12-10T06:39:33Z",
+      "pushedAt": "2026-12-25T19:44:18Z",
       "changes": []
     },
     {
       "fullName": "mgifford/daily-cap",
       "previousUpdatedAt": "2026-11-11T03:58:47Z",
       "updatedAt": "2026-11-11T03:58:47Z",
-      "previousPushedAt": "2026-12-02T18:26:30Z",
-      "pushedAt": "2026-12-12T01:20:43Z",
+      "previousPushedAt": "2026-12-12T01:20:43Z",
+      "pushedAt": "2026-12-23T03:35:42Z",
       "changes": []
     },
     {
       "fullName": "mgifford/daily-dap",
       "previousUpdatedAt": "2026-11-09T20:29:04Z",
       "updatedAt": "2026-11-09T20:29:04Z",
-      "previousPushedAt": "2026-12-07T15:49:53Z",
-      "pushedAt": "2026-12-15T07:14:19Z",
+      "previousPushedAt": "2026-12-15T07:14:19Z",
+      "pushedAt": "2026-12-25T17:06:09Z",
+      "changes": []
+    },
+    {
+      "fullName": "mgifford/daily-hhs",
+      "previousUpdatedAt": "2026-11-02T18:11:12Z",
+      "updatedAt": "2026-11-02T18:11:12Z",
+      "previousPushedAt": "2026-12-07T15:54:58Z",
+      "pushedAt": "2026-12-25T22:50:40Z",
       "changes": []
     },
     {
       "fullName": "mgifford/design-system-lab",
       "previousUpdatedAt": "2026-11-24T14:42:10Z",
       "updatedAt": "2026-11-24T14:42:10Z",
-      "previousPushedAt": "2026-11-24T00:31:16Z",
-      "pushedAt": "2026-12-12T00:16:41Z",
+      "previousPushedAt": "2026-12-12T00:16:41Z",
+      "pushedAt": "2026-12-21T20:15:04Z",
+      "changes": []
+    },
+    {
+      "fullName": "mgifford/DiDay",
+      "previousUpdatedAt": "2026-11-03T20:26:57Z",
+      "updatedAt": "2026-11-03T20:26:57Z",
+      "previousPushedAt": "2026-12-07T15:54:43Z",
+      "pushedAt": "2026-12-24T17:52:31Z",
       "changes": []
     },
     {
       "fullName": "mgifford/ditap-1-pager",
       "previousUpdatedAt": "2026-09-15T12:31:32Z",
       "updatedAt": "2026-09-15T12:31:32Z",
-      "previousPushedAt": "2026-09-15T12:31:34Z",
-      "pushedAt": "2026-12-10T09:57:28Z",
+      "previousPushedAt": "2026-12-10T09:57:28Z",
+      "pushedAt": "2026-12-25T22:50:13Z",
       "changes": []
     },
     {
       "fullName": "mgifford/dot-gov-scans",
-      "previousUpdatedAt": "2026-11-12T14:46:02Z",
+      "previousUpdatedAt": "2026-12-12T00:55:05Z",
       "updatedAt": "2026-12-12T00:55:05Z",
-      "previousPushedAt": "2026-12-07T15:49:10Z",
-      "pushedAt": "2026-12-14T22:31:23Z",
-      "changes": [
-        "Topics changed"
-      ]
+      "previousPushedAt": "2026-12-14T22:31:23Z",
+      "pushedAt": "2026-12-26T11:39:35Z",
+      "changes": []
     },
     {
       "fullName": "mgifford/dpg-dpi-govstack-map",
       "previousUpdatedAt": "2026-12-07T08:12:40Z",
       "updatedAt": "2026-12-07T08:12:40Z",
-      "previousPushedAt": "2026-12-07T16:34:54Z",
-      "pushedAt": "2026-12-10T13:50:25Z",
+      "previousPushedAt": "2026-12-10T13:50:25Z",
+      "pushedAt": "2026-12-25T22:48:51Z",
       "changes": []
     },
     {
       "fullName": "mgifford/drupal-core",
       "previousUpdatedAt": "2026-11-02T18:27:55Z",
       "updatedAt": "2026-11-02T18:27:55Z",
-      "previousPushedAt": "2026-12-07T16:30:07Z",
-      "pushedAt": "2026-12-14T21:49:43Z",
+      "previousPushedAt": "2026-12-14T21:49:43Z",
+      "pushedAt": "2026-12-24T21:24:42Z",
       "changes": []
     },
     {
       "fullName": "mgifford/drupal-core-lab",
       "previousUpdatedAt": "2026-11-24T15:22:10Z",
       "updatedAt": "2026-11-24T15:22:10Z",
-      "previousPushedAt": "2026-12-07T11:56:22Z",
-      "pushedAt": "2026-12-15T03:40:10Z",
+      "previousPushedAt": "2026-12-15T03:40:10Z",
+      "pushedAt": "2026-12-25T22:41:20Z",
+      "changes": []
+    },
+    {
+      "fullName": "mgifford/Drupal-docs",
+      "previousUpdatedAt": "2026-07-13T23:34:33Z",
+      "updatedAt": "2026-07-13T23:34:33Z",
+      "previousPushedAt": "2026-11-13T16:58:41Z",
+      "pushedAt": "2026-12-25T22:50:30Z",
       "changes": []
     },
     {
       "fullName": "mgifford/drupal-open-dash",
       "previousUpdatedAt": "2026-11-08T03:41:48Z",
       "updatedAt": "2026-11-08T03:41:48Z",
-      "previousPushedAt": "2026-12-06T05:06:04Z",
-      "pushedAt": "2026-12-13T11:01:04Z",
-      "changes": []
-    },
-    {
-      "fullName": "mgifford/EchoLocate",
-      "previousUpdatedAt": "2026-11-12T00:34:07Z",
-      "updatedAt": "2026-11-12T00:34:07Z",
-      "previousPushedAt": "2026-11-11T23:34:06Z",
-      "pushedAt": "2026-12-12T01:07:53Z",
+      "previousPushedAt": "2026-12-13T11:01:04Z",
+      "pushedAt": "2026-12-25T22:31:12Z",
       "changes": []
     },
     {
       "fullName": "mgifford/edu-scans",
       "previousUpdatedAt": "2026-11-12T14:45:08Z",
       "updatedAt": "2026-11-12T14:45:08Z",
-      "previousPushedAt": "2026-12-07T15:49:31Z",
-      "pushedAt": "2026-12-14T22:35:00Z",
+      "previousPushedAt": "2026-12-14T22:35:00Z",
+      "pushedAt": "2026-12-26T11:40:48Z",
       "changes": []
     },
     {
       "fullName": "mgifford/eu-plus-government-scans",
       "previousUpdatedAt": "2026-11-25T09:29:25Z",
       "updatedAt": "2026-11-25T09:29:25Z",
-      "previousPushedAt": "2026-12-07T15:52:16Z",
-      "pushedAt": "2026-12-15T15:46:39Z",
-      "changes": []
-    },
-    {
-      "fullName": "mgifford/FASTER",
-      "previousUpdatedAt": "2026-11-19T19:35:15Z",
-      "updatedAt": "2026-11-19T19:35:15Z",
-      "previousPushedAt": "2026-11-30T19:27:43Z",
-      "pushedAt": "2026-12-12T00:33:20Z",
+      "previousPushedAt": "2026-12-15T15:46:39Z",
+      "pushedAt": "2026-12-26T14:13:40Z",
       "changes": []
     },
     {
       "fullName": "mgifford/Find-Overlays",
       "previousUpdatedAt": "2026-11-09T23:52:05Z",
       "updatedAt": "2026-11-09T23:52:05Z",
-      "previousPushedAt": "2026-11-30T17:10:28Z",
-      "pushedAt": "2026-12-14T22:58:56Z",
+      "previousPushedAt": "2026-12-14T22:58:56Z",
+      "pushedAt": "2026-12-21T13:18:23Z",
       "changes": []
     },
     {
       "fullName": "mgifford/firefox-energy-scanner",
       "previousUpdatedAt": "2026-12-04T16:38:09Z",
       "updatedAt": "2026-12-04T16:38:09Z",
-      "previousPushedAt": "2026-11-19T10:25:58Z",
-      "pushedAt": "2026-12-11T22:21:47Z",
+      "previousPushedAt": "2026-12-11T22:21:47Z",
+      "pushedAt": "2026-12-25T20:54:01Z",
       "changes": []
     },
     {
-      "fullName": "mgifford/FOSDEM-website",
-      "previousUpdatedAt": "2026-09-30T06:33:34Z",
-      "updatedAt": "2026-09-30T06:33:34Z",
-      "previousPushedAt": "2026-12-07T16:14:02Z",
-      "pushedAt": "2026-12-08T15:54:38Z",
-      "changes": []
+      "fullName": "mgifford/foss4gov",
+      "previousUpdatedAt": "2025-12-12T14:16:47Z",
+      "updatedAt": "2026-12-20T22:15:03Z",
+      "previousPushedAt": "2025-12-12T14:16:43Z",
+      "pushedAt": "2025-12-12T14:16:43Z",
+      "changes": [
+        "Repository archived"
+      ]
     },
     {
       "fullName": "mgifford/gh-open-dash",
       "previousUpdatedAt": "2026-10-30T10:45:43Z",
       "updatedAt": "2026-10-30T10:45:43Z",
-      "previousPushedAt": "2026-11-23T21:01:43Z",
-      "pushedAt": "2026-12-15T06:01:04Z",
+      "previousPushedAt": "2026-12-15T06:01:04Z",
+      "pushedAt": "2026-12-19T23:05:19Z",
+      "changes": []
+    },
+    {
+      "fullName": "mgifford/gh-summary",
+      "previousUpdatedAt": "2026-10-31T04:56:25Z",
+      "updatedAt": "2026-10-31T04:56:25Z",
+      "previousPushedAt": "2026-11-30T07:25:03Z",
+      "pushedAt": "2026-12-20T17:49:13Z",
       "changes": []
     },
     {
       "fullName": "mgifford/html2sign-language",
-      "previousUpdatedAt": "2026-11-12T00:14:10Z",
+      "previousUpdatedAt": "2026-12-12T01:17:01Z",
       "updatedAt": "2026-12-12T01:17:01Z",
-      "previousPushedAt": "2026-11-11T23:29:50Z",
-      "pushedAt": "2026-12-12T01:15:28Z",
-      "changes": [
-        "Topics changed"
-      ]
-    },
-    {
-      "fullName": "mgifford/inclusive-emergency-readiness",
-      "previousUpdatedAt": "2026-10-11T16:12:59Z",
-      "updatedAt": "2026-10-11T16:12:59Z",
-      "previousPushedAt": "2026-11-15T21:04:21Z",
-      "pushedAt": "2026-12-12T04:21:02Z",
+      "previousPushedAt": "2026-12-12T01:15:28Z",
+      "pushedAt": "2026-12-25T15:20:14Z",
       "changes": []
     },
     {
       "fullName": "mgifford/markdown-slides-editor",
       "previousUpdatedAt": "2026-09-28T08:56:26Z",
       "updatedAt": "2026-09-28T08:56:26Z",
-      "previousPushedAt": "2026-09-24T12:58:37Z",
-      "pushedAt": "2026-12-11T02:24:38Z",
+      "previousPushedAt": "2026-12-11T02:24:38Z",
+      "pushedAt": "2026-12-25T22:41:37Z",
       "changes": []
-    },
-    {
-      "fullName": "mgifford/mena-policy-observatory",
-      "previousUpdatedAt": "2026-11-10T21:47:56Z",
-      "updatedAt": "2026-12-12T01:34:38Z",
-      "previousPushedAt": "2026-11-10T19:17:16Z",
-      "pushedAt": "2026-12-12T01:33:53Z",
-      "changes": [
-        "Topics changed"
-      ]
     },
     {
       "fullName": "mgifford/mgifford.github.io",
       "previousUpdatedAt": "2026-11-23T21:49:14Z",
       "updatedAt": "2026-11-23T21:49:14Z",
-      "previousPushedAt": "2026-12-07T16:38:13Z",
-      "pushedAt": "2026-12-12T00:24:46Z",
+      "previousPushedAt": "2026-12-12T00:24:46Z",
+      "pushedAt": "2026-12-25T21:59:03Z",
+      "changes": []
+    },
+    {
+      "fullName": "mgifford/neighbourhood-solar",
+      "previousUpdatedAt": "2026-09-03T00:57:58Z",
+      "updatedAt": "2026-09-03T00:57:58Z",
+      "previousPushedAt": "2026-10-10T21:31:10Z",
+      "pushedAt": "2026-12-25T22:49:17Z",
       "changes": []
     },
     {
       "fullName": "mgifford/occ",
-      "previousUpdatedAt": "2026-12-04T01:10:36Z",
-      "updatedAt": "2026-12-11T22:24:05Z",
-      "previousPushedAt": "2026-12-07T13:32:49Z",
-      "pushedAt": "2026-12-15T16:19:21Z",
+      "previousUpdatedAt": "2026-12-11T22:24:05Z",
+      "updatedAt": "2026-12-18T15:38:06Z",
+      "previousPushedAt": "2026-12-15T16:19:21Z",
+      "pushedAt": "2026-12-25T18:12:53Z",
       "changes": [
-        "Topics changed"
+        "Description changed"
       ]
     },
     {
       "fullName": "mgifford/oln",
       "previousUpdatedAt": "2026-12-07T07:35:32Z",
       "updatedAt": "2026-12-07T07:35:32Z",
-      "previousPushedAt": "2026-12-07T16:39:54Z",
-      "pushedAt": "2026-12-13T20:03:19Z",
+      "previousPushedAt": "2026-12-13T20:03:19Z",
+      "pushedAt": "2026-12-25T20:51:13Z",
+      "changes": []
+    },
+    {
+      "fullName": "mgifford/open-accessibility-workbench",
+      "previousUpdatedAt": "2026-10-23T21:39:17Z",
+      "updatedAt": "2026-10-23T21:39:17Z",
+      "previousPushedAt": "2026-10-23T21:39:12Z",
+      "pushedAt": "2026-12-25T22:40:02Z",
+      "changes": []
+    },
+    {
+      "fullName": "mgifford/open-data-guide",
+      "previousUpdatedAt": "2026-10-23T21:42:03Z",
+      "updatedAt": "2026-10-23T21:42:03Z",
+      "previousPushedAt": "2026-10-23T21:41:57Z",
+      "pushedAt": "2026-12-25T21:45:56Z",
       "changes": []
     },
     {
       "fullName": "mgifford/open-market-research-mcp",
       "previousUpdatedAt": "2026-11-13T22:07:25Z",
       "updatedAt": "2026-11-13T22:07:25Z",
-      "previousPushedAt": "2026-11-13T21:07:21Z",
-      "pushedAt": "2026-12-13T21:34:24Z",
+      "previousPushedAt": "2026-12-13T21:34:24Z",
+      "pushedAt": "2026-12-25T20:16:04Z",
       "changes": []
     },
     {
       "fullName": "mgifford/open-scans",
       "previousUpdatedAt": "2026-11-28T17:58:00Z",
-      "updatedAt": "2026-11-28T17:58:00Z",
-      "previousPushedAt": "2026-12-07T15:51:16Z",
-      "pushedAt": "2026-12-15T14:31:45Z",
+      "updatedAt": "2026-12-17T18:33:35Z",
+      "previousPushedAt": "2026-12-15T14:31:45Z",
+      "pushedAt": "2026-12-26T13:33:00Z",
       "changes": []
     },
     {
       "fullName": "mgifford/open-susty-scans",
       "previousUpdatedAt": "2026-11-25T09:30:51Z",
       "updatedAt": "2026-11-25T09:30:51Z",
-      "previousPushedAt": "2026-11-15T22:00:51Z",
-      "pushedAt": "2026-12-11T22:41:30Z",
+      "previousPushedAt": "2026-12-11T22:41:30Z",
+      "pushedAt": "2026-12-25T19:42:50Z",
       "changes": []
     },
     {
       "fullName": "mgifford/openacr-release-evidence",
-      "previousUpdatedAt": "2026-11-13T14:35:56Z",
+      "previousUpdatedAt": "2026-12-12T00:39:37Z",
       "updatedAt": "2026-12-12T00:39:37Z",
-      "previousPushedAt": "2026-12-05T03:26:58Z",
-      "pushedAt": "2026-12-15T10:33:48Z",
-      "changes": [
-        "Description changed",
-        "Topics changed"
-      ]
+      "previousPushedAt": "2026-12-15T10:33:48Z",
+      "pushedAt": "2026-12-25T22:41:40Z",
+      "changes": []
     },
     {
       "fullName": "mgifford/openapi-reference",
       "previousUpdatedAt": "2026-11-02T19:30:02Z",
       "updatedAt": "2026-11-02T19:30:02Z",
-      "previousPushedAt": "2026-11-02T19:29:58Z",
-      "pushedAt": "2026-12-09T18:27:33Z",
+      "previousPushedAt": "2026-12-09T18:27:33Z",
+      "pushedAt": "2026-12-25T22:50:09Z",
       "changes": []
     },
     {
       "fullName": "mgifford/OpenWealth",
       "previousUpdatedAt": "2026-11-02T18:10:57Z",
       "updatedAt": "2026-11-02T18:10:57Z",
-      "previousPushedAt": "2026-11-02T18:11:01Z",
-      "pushedAt": "2026-12-11T01:10:13Z",
+      "previousPushedAt": "2026-12-11T01:10:13Z",
+      "pushedAt": "2026-12-25T15:17:25Z",
       "changes": []
     },
     {
       "fullName": "mgifford/ox.ca",
       "previousUpdatedAt": "2026-11-05T13:01:31Z",
       "updatedAt": "2026-11-05T13:01:31Z",
-      "previousPushedAt": "2026-11-05T13:01:26Z",
-      "pushedAt": "2026-12-09T12:21:34Z",
+      "previousPushedAt": "2026-12-09T12:21:34Z",
+      "pushedAt": "2026-12-19T23:05:50Z",
+      "changes": []
+    },
+    {
+      "fullName": "mgifford/pdf-alt-fixer",
+      "previousUpdatedAt": "2026-10-15T21:47:15Z",
+      "updatedAt": "2026-10-15T21:47:15Z",
+      "previousPushedAt": "2026-10-15T21:47:18Z",
+      "pushedAt": "2026-12-25T20:47:31Z",
       "changes": []
     },
     {
       "fullName": "mgifford/pdf-crawler",
       "previousUpdatedAt": "2026-12-04T16:39:40Z",
       "updatedAt": "2026-12-04T16:39:40Z",
-      "previousPushedAt": "2026-12-06T00:38:10Z",
-      "pushedAt": "2026-12-10T04:38:05Z",
+      "previousPushedAt": "2026-12-10T04:38:05Z",
+      "pushedAt": "2026-12-26T00:08:49Z",
       "changes": []
+    },
+    {
+      "fullName": "mgifford/perception",
+      "previousUpdatedAt": "2026-10-30T10:54:42Z",
+      "updatedAt": "2026-10-30T10:54:42Z",
+      "previousPushedAt": "2026-11-10T22:14:45Z",
+      "pushedAt": "2026-12-25T22:50:23Z",
+      "changes": []
+    },
+    {
+      "fullName": "mgifford/python-acr",
+      "previousUpdatedAt": "2026-04-17T02:55:23Z",
+      "updatedAt": "2026-12-21T11:19:44Z",
+      "previousPushedAt": "2026-04-17T02:55:18Z",
+      "pushedAt": "2026-12-21T11:20:13Z",
+      "changes": [
+        "Description changed"
+      ]
     },
     {
       "fullName": "mgifford/record-a-goose-sighting",
       "previousUpdatedAt": "2026-11-20T02:48:31Z",
       "updatedAt": "2026-11-20T02:48:31Z",
-      "previousPushedAt": "2026-11-28T06:21:40Z",
-      "pushedAt": "2026-12-15T16:39:16Z",
+      "previousPushedAt": "2026-12-15T16:39:16Z",
+      "pushedAt": "2026-12-25T22:45:45Z",
       "changes": []
     },
     {
-      "fullName": "mgifford/svg-review",
-      "previousUpdatedAt": "2026-11-24T23:20:43Z",
-      "updatedAt": "2026-11-24T23:20:43Z",
-      "previousPushedAt": "2026-11-26T09:23:10Z",
-      "pushedAt": "2026-12-11T22:48:35Z",
+      "fullName": "mgifford/risky-weather",
+      "previousUpdatedAt": "2026-06-27T20:27:37Z",
+      "updatedAt": "2026-06-27T20:27:37Z",
+      "previousPushedAt": "2026-01-06T15:00:42Z",
+      "pushedAt": "2026-12-25T22:45:50Z",
+      "changes": []
+    },
+    {
+      "fullName": "mgifford/timezone-helper",
+      "previousUpdatedAt": "2026-05-23T18:22:22Z",
+      "updatedAt": "2026-05-23T18:22:22Z",
+      "previousPushedAt": "2026-05-23T18:22:18Z",
+      "pushedAt": "2026-12-21T19:10:53Z",
       "changes": []
     },
     {
       "fullName": "mgifford/top-task-finder",
       "previousUpdatedAt": "2026-11-05T15:02:48Z",
       "updatedAt": "2026-11-05T15:02:48Z",
-      "previousPushedAt": "2026-12-07T15:57:48Z",
-      "pushedAt": "2026-12-07T18:32:40Z",
+      "previousPushedAt": "2026-12-07T18:32:40Z",
+      "pushedAt": "2026-12-18T10:46:19Z",
       "changes": []
     },
     {
       "fullName": "mgifford/tune-my-repos",
       "previousUpdatedAt": "2026-11-11T17:54:06Z",
       "updatedAt": "2026-11-11T17:54:06Z",
-      "previousPushedAt": "2026-12-07T15:59:16Z",
-      "pushedAt": "2026-12-15T06:05:38Z",
+      "previousPushedAt": "2026-12-15T06:05:38Z",
+      "pushedAt": "2026-12-25T19:12:21Z",
       "changes": []
     },
     {
       "fullName": "mgifford/unosw.plus",
       "previousUpdatedAt": "2026-10-30T10:48:53Z",
       "updatedAt": "2026-10-30T10:48:53Z",
-      "previousPushedAt": "2026-10-30T10:48:51Z",
-      "pushedAt": "2026-12-10T12:05:43Z",
+      "previousPushedAt": "2026-12-10T12:05:43Z",
+      "pushedAt": "2026-12-25T19:45:36Z",
       "changes": []
     },
     {
       "fullName": "mgifford/vital-core",
       "previousUpdatedAt": "2026-11-12T08:55:57Z",
       "updatedAt": "2026-11-12T08:55:57Z",
-      "previousPushedAt": "2026-11-30T14:05:50Z",
-      "pushedAt": "2026-12-12T01:05:39Z",
+      "previousPushedAt": "2026-12-12T01:05:39Z",
+      "pushedAt": "2026-12-25T22:27:25Z",
       "changes": []
     },
     {
       "fullName": "mgifford/vital-core-data",
       "previousUpdatedAt": "2026-11-12T11:40:57Z",
       "updatedAt": "2026-11-12T11:40:57Z",
-      "previousPushedAt": "2026-12-07T16:40:00Z",
-      "pushedAt": "2026-12-15T10:21:04Z",
+      "previousPushedAt": "2026-12-15T10:21:04Z",
+      "pushedAt": "2026-12-25T19:01:18Z",
       "changes": []
     },
     {
       "fullName": "mgifford/vital-core-nsf",
       "previousUpdatedAt": "2026-11-05T18:17:42Z",
       "updatedAt": "2026-11-05T18:17:42Z",
-      "previousPushedAt": "2026-12-07T15:46:38Z",
-      "pushedAt": "2026-12-11T13:05:20Z",
+      "previousPushedAt": "2026-12-11T13:05:20Z",
+      "pushedAt": "2026-12-25T20:17:06Z",
       "changes": []
     },
     {
       "fullName": "mgifford/vital-core-nsf-data",
       "previousUpdatedAt": "2026-11-12T11:02:24Z",
       "updatedAt": "2026-11-12T11:02:24Z",
-      "previousPushedAt": "2026-12-07T16:03:05Z",
-      "pushedAt": "2026-12-15T16:20:53Z",
+      "previousPushedAt": "2026-12-15T16:20:53Z",
+      "pushedAt": "2026-12-26T02:40:00Z",
       "changes": []
+    },
+    {
+      "fullName": "mgifford/w3c-a11y-maturity-model",
+      "previousUpdatedAt": "2026-11-08T14:42:17Z",
+      "updatedAt": "2026-11-08T14:42:17Z",
+      "previousPushedAt": "2026-11-25T04:53:34Z",
+      "pushedAt": "2026-12-25T20:10:56Z",
+      "changes": []
+    },
+    {
+      "fullName": "mgifford/w3c-tpac-susty-breakout",
+      "previousUpdatedAt": "2025-11-09T23:40:47Z",
+      "updatedAt": "2026-12-20T22:16:55Z",
+      "previousPushedAt": "2025-11-09T23:40:44Z",
+      "pushedAt": "2025-11-09T23:40:44Z",
+      "changes": [
+        "Repository archived"
+      ]
     },
     {
       "fullName": "mgifford/wai-yaml-ld",
       "previousUpdatedAt": "2026-11-02T18:12:11Z",
       "updatedAt": "2026-11-02T18:12:11Z",
-      "previousPushedAt": "2026-11-15T22:00:05Z",
-      "pushedAt": "2026-12-09T23:14:02Z",
+      "previousPushedAt": "2026-12-09T23:14:02Z",
+      "pushedAt": "2026-12-25T22:51:48Z",
       "changes": []
     },
     {
       "fullName": "mgifford/WCAG_by_Role",
       "previousUpdatedAt": "2026-11-13T19:57:33Z",
       "updatedAt": "2026-11-13T19:57:33Z",
-      "previousPushedAt": "2026-11-15T02:33:08Z",
-      "pushedAt": "2026-12-13T22:12:39Z",
+      "previousPushedAt": "2026-12-13T22:12:39Z",
+      "pushedAt": "2026-12-25T20:10:14Z",
       "changes": []
     },
     {
       "fullName": "mgifford/wcag-spine",
       "previousUpdatedAt": "2026-11-12T10:14:00Z",
       "updatedAt": "2026-11-12T10:14:00Z",
-      "previousPushedAt": "2026-12-07T15:48:22Z",
-      "pushedAt": "2026-12-12T01:01:10Z",
-      "changes": []
-    },
-    {
-      "fullName": "mgifford/We4Authors",
-      "previousUpdatedAt": "2026-11-13T23:26:19Z",
-      "updatedAt": "2026-11-13T23:26:19Z",
-      "previousPushedAt": "2026-01-20T22:00:52Z",
-      "pushedAt": "2026-12-12T00:34:07Z",
-      "changes": []
-    },
-    {
-      "fullName": "mgifford/weekly-dispatch",
-      "previousUpdatedAt": "2026-12-07T16:41:29Z",
-      "updatedAt": "2026-12-07T16:41:29Z",
-      "previousPushedAt": "2026-11-30T19:31:37Z",
-      "pushedAt": "2026-12-10T04:25:07Z",
+      "previousPushedAt": "2026-12-12T01:01:10Z",
+      "pushedAt": "2026-12-26T08:07:07Z",
       "changes": []
     },
     {
       "fullName": "mgifford/whisper-slides",
       "previousUpdatedAt": "2026-11-02T18:10:10Z",
       "updatedAt": "2026-11-02T18:10:10Z",
-      "previousPushedAt": "2026-11-02T18:10:14Z",
-      "pushedAt": "2026-12-09T23:21:22Z",
+      "previousPushedAt": "2026-12-09T23:21:22Z",
+      "pushedAt": "2026-12-25T20:36:34Z",
       "changes": []
+    },
+    {
+      "fullName": "mgifford/wolford-or-gifsack",
+      "previousUpdatedAt": "2018-02-18T22:37:19Z",
+      "updatedAt": "2026-12-20T22:13:03Z",
+      "previousPushedAt": "2018-02-20T01:08:40Z",
+      "pushedAt": "2018-02-20T01:08:40Z",
+      "changes": [
+        "Repository archived"
+      ]
     },
     {
       "fullName": "mgifford/wsg-mooc",
       "previousUpdatedAt": "2026-10-30T10:46:01Z",
       "updatedAt": "2026-10-30T10:46:01Z",
-      "previousPushedAt": "2026-10-30T10:45:59Z",
-      "pushedAt": "2026-12-09T06:09:56Z",
+      "previousPushedAt": "2026-12-09T06:09:56Z",
+      "pushedAt": "2026-12-25T22:50:04Z",
       "changes": []
     },
     {
       "fullName": "mgifford/year-in-review-cif",
       "previousUpdatedAt": "2026-11-09T10:38:58Z",
       "updatedAt": "2026-11-09T10:38:58Z",
-      "previousPushedAt": "2026-12-07T12:22:21Z",
-      "pushedAt": "2026-12-14T18:14:56Z",
+      "previousPushedAt": "2026-12-14T18:14:56Z",
+      "pushedAt": "2026-12-21T09:55:44Z",
       "changes": []
     }
   ]

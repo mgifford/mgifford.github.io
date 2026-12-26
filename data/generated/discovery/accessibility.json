@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "cursor": 22,
+  "cursor": 32,
   "scope": "Public https sites on mgifford.github.io only; axe-core WCAG 2.2 AA screening, not a conformance claim.",
   "summary": {
-    "checked": 22,
-    "pass": 9,
+    "checked": 31,
+    "pass": 16,
     "warning": 0,
-    "fail": 12,
+    "fail": 14,
     "unableToVerify": 1
   },
   "projects": {
@@ -589,6 +589,211 @@
         "total": 0
       },
       "verifiedAt": "2026-12-07T16:45:50.907Z",
+      "httpStatus": 200
+    },
+    "mgifford/content-first-wireframe": {
+      "repository": "mgifford/content-first-wireframe",
+      "url": "https://mgifford.github.io/content-first-wireframe/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-26T14:18:10.377Z",
+      "httpStatus": 200
+    },
+    "mgifford/contrast-plus": {
+      "repository": "mgifford/contrast-plus",
+      "url": "https://mgifford.github.io/contrast-plus/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "label-content-name-mismatch",
+            "impact": "serious",
+            "help": "Elements must have their visible text as part of their accessible name",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+            "nodes": 4
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-26T14:18:11.198Z",
+      "httpStatus": 200
+    },
+    "mgifford/cribbage-grid": {
+      "repository": "mgifford/cribbage-grid",
+      "url": "https://mgifford.github.io/cribbage-grid/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-26T14:18:11.882Z",
+      "httpStatus": 200
+    },
+    "mgifford/daily-cap": {
+      "repository": "mgifford/daily-cap",
+      "url": "https://mgifford.github.io/daily-cap/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-26T14:18:12.538Z",
+      "httpStatus": 200
+    },
+    "mgifford/daily-dap": {
+      "repository": "mgifford/daily-dap",
+      "url": "https://mgifford.github.io/daily-dap/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "nodes": 2
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-26T14:18:13.151Z",
+      "httpStatus": 200
+    },
+    "mgifford/daily-hhs": {
+      "repository": "mgifford/daily-hhs",
+      "url": "https://mgifford.github.io/daily-hhs/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-26T14:18:13.779Z",
+      "httpStatus": 200
+    },
+    "mgifford/daily-nsf": {
+      "repository": "mgifford/daily-nsf",
+      "url": "https://mgifford.github.io/daily-nsf/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-26T14:18:14.379Z",
+      "httpStatus": 200
+    },
+    "mgifford/design-system-lab": {
+      "repository": "mgifford/design-system-lab",
+      "url": "https://mgifford.github.io/design-system-lab/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-26T14:18:14.960Z",
+      "httpStatus": 200
+    },
+    "mgifford/design-system-scan": {
+      "repository": "mgifford/design-system-scan",
+      "url": "https://mgifford.github.io/design-system-scan/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-26T14:18:15.437Z",
       "httpStatus": 200
     }
   }

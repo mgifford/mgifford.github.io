@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "scope": "Declared catalogue websites; 2xx means reachable at check time, not a content or accessibility claim.",
   "summary": {
-    "checked": 209,
-    "live": 184,
+    "checked": 210,
+    "live": 186,
     "missing": 7,
     "unavailable": 4,
-    "unverified": 14
+    "unverified": 13
   },
   "projects": {
     "mgifford/18f.gsa.gov": {
@@ -125,6 +125,13 @@
       "httpStatus": 200,
       "finalUrl": "https://mgifford.github.io/accessibility-sandbox/"
     },
+    "mgifford/accessibility-skills": {
+      "repository": "mgifford/accessibility-skills",
+      "url": "https://mgifford.github.io/accessibility-skills/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/accessibility-skills/"
+    },
     "mgifford/accessibility-tools": {
       "repository": "mgifford/accessibility-tools",
       "url": "https://mgifford.github.io/accessibility-tools/",
@@ -219,10 +226,9 @@
     "mgifford/badging": {
       "repository": "mgifford/badging",
       "url": "https://badging.chaoss.community",
-      "status": "unverified",
-      "httpStatus": null,
-      "finalUrl": null,
-      "reason": "fetch failed"
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://badging.chaoss.community/"
     },
     "mgifford/baselinealignment": {
       "repository": "mgifford/baselinealignment",
