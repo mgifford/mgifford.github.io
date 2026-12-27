@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "cursor": 32,
+  "cursor": 82,
   "scope": "Public https sites on mgifford.github.io only; axe-core WCAG 2.2 AA screening, not a conformance claim.",
   "summary": {
-    "checked": 31,
-    "pass": 16,
+    "checked": 81,
+    "pass": 50,
     "warning": 0,
-    "fail": 14,
-    "unableToVerify": 1
+    "fail": 29,
+    "unableToVerify": 2
   },
   "projects": {
     "mgifford/a11y-contracting": {
@@ -794,6 +794,1198 @@
         "total": 0
       },
       "verifiedAt": "2026-12-26T14:18:15.437Z",
+      "httpStatus": 200
+    },
+    "mgifford/digitalbuyingguide.org": {
+      "repository": "mgifford/digitalbuyingguide.org",
+      "url": "https://mgifford.github.io/digitalbuyingguide.org/en/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:53:08.350Z",
+      "httpStatus": 200
+    },
+    "mgifford/DigitalPolicies": {
+      "repository": "mgifford/DigitalPolicies",
+      "url": "https://mgifford.github.io/DigitalPolicies/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "label-content-name-mismatch",
+            "impact": "serious",
+            "help": "Elements must have their visible text as part of their accessible name",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+            "nodes": 1
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-27T13:53:09.424Z",
+      "httpStatus": 200
+    },
+    "mgifford/ditap-1-pager": {
+      "repository": "mgifford/ditap-1-pager",
+      "url": "https://mgifford.github.io/ditap-1-pager/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:53:10.802Z",
+      "httpStatus": 200
+    },
+    "mgifford/dot-gov-scans": {
+      "repository": "mgifford/dot-gov-scans",
+      "url": "https://mgifford.github.io/dot-gov-scans/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:53:11.591Z",
+      "httpStatus": 200
+    },
+    "mgifford/dpg-dpi-govstack-map": {
+      "repository": "mgifford/dpg-dpi-govstack-map",
+      "url": "https://mgifford.github.io/dpg-dpi-govstack-map/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:53:12.779Z",
+      "httpStatus": 200
+    },
+    "mgifford/drupal-core": {
+      "repository": "mgifford/drupal-core",
+      "url": "https://mgifford.github.io/drupal-core/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:53:13.680Z",
+      "httpStatus": 200
+    },
+    "mgifford/drupal-core-lab": {
+      "repository": "mgifford/drupal-core-lab",
+      "url": "https://mgifford.github.io/drupal-core-lab/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:53:14.706Z",
+      "httpStatus": 200
+    },
+    "mgifford/drupal-diff": {
+      "repository": "mgifford/drupal-diff",
+      "url": "https://mgifford.github.io/drupal-diff/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:53:15.276Z",
+      "httpStatus": 200
+    },
+    "mgifford/Drupal-docs": {
+      "repository": "mgifford/Drupal-docs",
+      "url": "https://mgifford.github.io/Drupal-docs/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:53:16.140Z",
+      "httpStatus": 200
+    },
+    "mgifford/drupal-open-dash": {
+      "repository": "mgifford/drupal-open-dash",
+      "url": "https://mgifford.github.io/drupal-open-dash/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "link-in-text-block",
+            "impact": "serious",
+            "help": "Links must be distinguishable without relying on color",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=playwright",
+            "nodes": 2
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-27T13:53:16.867Z",
+      "httpStatus": 200
+    },
+    "mgifford/EchoDeMontolieu": {
+      "repository": "mgifford/EchoDeMontolieu",
+      "url": "https://mgifford.github.io/EchoDeMontolieu/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:53:17.751Z",
+      "httpStatus": 200
+    },
+    "mgifford/EchoLocate": {
+      "repository": "mgifford/EchoLocate",
+      "url": "https://mgifford.github.io/EchoLocate/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "nodes": 1
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-27T13:53:18.750Z",
+      "httpStatus": 200
+    },
+    "mgifford/edu-scans": {
+      "repository": "mgifford/edu-scans",
+      "url": "https://mgifford.github.io/edu-scans/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:53:19.675Z",
+      "httpStatus": 200
+    },
+    "mgifford/EHRCON25-Barcelona": {
+      "repository": "mgifford/EHRCON25-Barcelona",
+      "url": "https://mgifford.github.io/EHRCON25-Barcelona/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "link-in-text-block",
+            "impact": "serious",
+            "help": "Links must be distinguishable without relying on color",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=playwright",
+            "nodes": 11
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-27T13:53:20.361Z",
+      "httpStatus": 200
+    },
+    "mgifford/eu-plus-government-scans": {
+      "repository": "mgifford/eu-plus-government-scans",
+      "url": "https://mgifford.github.io/eu-plus-government-scans/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "nodes": 1
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-27T13:53:21.211Z",
+      "httpStatus": 200
+    },
+    "mgifford/FASTER": {
+      "repository": "mgifford/FASTER",
+      "url": "https://mgifford.github.io/FASTER/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:53:22.053Z",
+      "httpStatus": 200
+    },
+    "mgifford/FerroEHR": {
+      "repository": "mgifford/FerroEHR",
+      "url": "https://mgifford.github.io/FerroEHR/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:53:22.877Z",
+      "httpStatus": 200
+    },
+    "mgifford/Find-Overlays": {
+      "repository": "mgifford/Find-Overlays",
+      "url": "https://mgifford.github.io/Find-Overlays/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:53:23.832Z",
+      "httpStatus": 200
+    },
+    "mgifford/firefox-energy-scanner": {
+      "repository": "mgifford/firefox-energy-scanner",
+      "url": "https://mgifford.github.io/firefox-energy-scanner/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:53:33.055Z",
+      "httpStatus": 200
+    },
+    "mgifford/Food-FWD50-Ottawa": {
+      "repository": "mgifford/Food-FWD50-Ottawa",
+      "url": "https://mgifford.github.io/Food-FWD50-Ottawa/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "link-in-text-block",
+            "impact": "serious",
+            "help": "Links must be distinguishable without relying on color",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=playwright",
+            "nodes": 17
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-27T13:53:33.953Z",
+      "httpStatus": 200
+    },
+    "mgifford/Food-W3C-Kobe": {
+      "repository": "mgifford/Food-W3C-Kobe",
+      "url": "https://mgifford.github.io/Food-W3C-Kobe/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "link-in-text-block",
+            "impact": "serious",
+            "help": "Links must be distinguishable without relying on color",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=playwright",
+            "nodes": 26
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-27T13:53:34.850Z",
+      "httpStatus": 200
+    },
+    "mgifford/FOSDEM-website": {
+      "repository": "mgifford/FOSDEM-website",
+      "url": "https://mgifford.github.io/FOSDEM-website/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:53:35.434Z",
+      "httpStatus": 200
+    },
+    "mgifford/foss4gov": {
+      "repository": "mgifford/foss4gov",
+      "url": "https://mgifford.github.io/foss4gov/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:53:36.292Z",
+      "httpStatus": 200
+    },
+    "mgifford/gh-open-dash": {
+      "repository": "mgifford/gh-open-dash",
+      "url": "https://mgifford.github.io/gh-open-dash/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:53:37.214Z",
+      "httpStatus": 200
+    },
+    "mgifford/gh-summary": {
+      "repository": "mgifford/gh-summary",
+      "url": "https://mgifford.github.io/gh-summary/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:53:38.156Z",
+      "httpStatus": 200
+    },
+    "mgifford/gifsack-or-wolford": {
+      "repository": "mgifford/gifsack-or-wolford",
+      "url": "https://mgifford.github.io/gifsack-or-wolford/",
+      "status": "unable-to-verify",
+      "summary": null,
+      "verifiedAt": "2026-12-27T13:53:38.224Z",
+      "reason": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://mgifford.github.io/gifsack-or-wolford/\nCall log:\n  - navigating to \"https://mgifford.github.io/gifsack-or-wolfo"
+    },
+    "mgifford/Hex-Bicup-Rotor": {
+      "repository": "mgifford/Hex-Bicup-Rotor",
+      "url": "https://mgifford.github.io/Hex-Bicup-Rotor/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "nodes": 3
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-27T13:53:38.974Z",
+      "httpStatus": 200
+    },
+    "mgifford/html2html": {
+      "repository": "mgifford/html2html",
+      "url": "https://mgifford.github.io/html2html/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "label-content-name-mismatch",
+            "impact": "serious",
+            "help": "Elements must have their visible text as part of their accessible name",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+            "nodes": 2
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-27T13:53:41.508Z",
+      "httpStatus": 200
+    },
+    "mgifford/html2sign-language": {
+      "repository": "mgifford/html2sign-language",
+      "url": "https://mgifford.github.io/html2sign-language/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:53:42.419Z",
+      "httpStatus": 200
+    },
+    "mgifford/inclusive-design-personas": {
+      "repository": "mgifford/inclusive-design-personas",
+      "url": "https://mgifford.github.io/inclusive-design-personas/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:53:43.848Z",
+      "httpStatus": 200
+    },
+    "mgifford/inclusive-emergency-readiness": {
+      "repository": "mgifford/inclusive-emergency-readiness",
+      "url": "https://mgifford.github.io/inclusive-emergency-readiness/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "nodes": 2
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-27T13:53:45.042Z",
+      "httpStatus": 200
+    },
+    "mgifford/latest-news": {
+      "repository": "mgifford/latest-news",
+      "url": "https://mgifford.github.io/latest-news/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "aria-required-children",
+            "impact": "critical",
+            "help": "Certain ARIA roles must contain particular children",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=playwright",
+            "nodes": 1
+          },
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "nodes": 1
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "impact": "serious",
+            "help": "Elements must have their visible text as part of their accessible name",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+            "nodes": 2
+          }
+        ],
+        "counts": {
+          "critical": 1,
+          "serious": 2,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 1,
+        "serious": 2,
+        "moderate": 0,
+        "minor": 0,
+        "total": 3
+      },
+      "verifiedAt": "2026-12-27T13:53:45.880Z",
+      "httpStatus": 200
+    },
+    "mgifford/learn-github-game": {
+      "repository": "mgifford/learn-github-game",
+      "url": "https://mgifford.github.io/learn-github-game/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "nodes": 2
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "impact": "serious",
+            "help": "Elements must have their visible text as part of their accessible name",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+            "nodes": 1
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 2,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 2,
+        "moderate": 0,
+        "minor": 0,
+        "total": 2
+      },
+      "verifiedAt": "2026-12-27T13:53:46.683Z",
+      "httpStatus": 200
+    },
+    "mgifford/markdown-slides-editor": {
+      "repository": "mgifford/markdown-slides-editor",
+      "url": "https://mgifford.github.io/markdown-slides-editor/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "aria-required-attr",
+            "impact": "critical",
+            "help": "Required ARIA attributes must be provided",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-attr?application=playwright",
+            "nodes": 1
+          }
+        ],
+        "counts": {
+          "critical": 1,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-27T13:53:47.693Z",
+      "httpStatus": 200
+    },
+    "mgifford/medicare_monthly_enrollment_dashboard": {
+      "repository": "mgifford/medicare_monthly_enrollment_dashboard",
+      "url": "https://mgifford.github.io/medicare_monthly_enrollment_dashboard/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:53:48.718Z",
+      "httpStatus": 200
+    },
+    "mgifford/mena-policy-observatory": {
+      "repository": "mgifford/mena-policy-observatory",
+      "url": "https://mgifford.github.io/mena-policy-observatory/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:53:49.374Z",
+      "httpStatus": 200
+    },
+    "mgifford/mgifford.github.io": {
+      "repository": "mgifford/mgifford.github.io",
+      "url": "https://mgifford.github.io/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:53:50.940Z",
+      "httpStatus": 200
+    },
+    "mgifford/neighbourhood-solar": {
+      "repository": "mgifford/neighbourhood-solar",
+      "url": "https://mgifford.github.io/neighbourhood-solar/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:53:51.793Z",
+      "httpStatus": 200
+    },
+    "mgifford/o-hat-scanner": {
+      "repository": "mgifford/o-hat-scanner",
+      "url": "https://mgifford.github.io/o-hat-scanner/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:53:54.212Z",
+      "httpStatus": 200
+    },
+    "mgifford/o-hat-standalone": {
+      "repository": "mgifford/o-hat-standalone",
+      "url": "https://mgifford.github.io/o-hat-standalone/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "nodes": 29
+          },
+          {
+            "id": "link-in-text-block",
+            "impact": "serious",
+            "help": "Links must be distinguishable without relying on color",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=playwright",
+            "nodes": 1
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 2,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 2,
+        "moderate": 0,
+        "minor": 0,
+        "total": 2
+      },
+      "verifiedAt": "2026-12-27T13:53:54.887Z",
+      "httpStatus": 200
+    },
+    "mgifford/occ": {
+      "repository": "mgifford/occ",
+      "url": "https://mgifford.github.io/occ/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:53:56.290Z",
+      "httpStatus": 200
+    },
+    "mgifford/oln": {
+      "repository": "mgifford/oln",
+      "url": "https://mgifford.github.io/oln/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:53:57.692Z",
+      "httpStatus": 200
+    },
+    "mgifford/ontario-home-energy-futures": {
+      "repository": "mgifford/ontario-home-energy-futures",
+      "url": "https://mgifford.github.io/ontario-home-energy-futures/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:53:59.251Z",
+      "httpStatus": 200
+    },
+    "mgifford/open-accessibility-workbench": {
+      "repository": "mgifford/open-accessibility-workbench",
+      "url": "https://mgifford.github.io/open-accessibility-workbench/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:54:00.030Z",
+      "httpStatus": 200
+    },
+    "mgifford/open-data-guide": {
+      "repository": "mgifford/open-data-guide",
+      "url": "https://mgifford.github.io/open-data-guide/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:54:01.030Z",
+      "httpStatus": 200
+    },
+    "mgifford/open-market-research-mcp": {
+      "repository": "mgifford/open-market-research-mcp",
+      "url": "https://mgifford.github.io/open-market-research-mcp/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:54:02.539Z",
+      "httpStatus": 200
+    },
+    "mgifford/open-scans": {
+      "repository": "mgifford/open-scans",
+      "url": "https://mgifford.github.io/open-scans",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:54:03.516Z",
+      "httpStatus": 200
+    },
+    "mgifford/open-site-review": {
+      "repository": "mgifford/open-site-review",
+      "url": "https://mgifford.github.io/open-site-review/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:54:04.125Z",
+      "httpStatus": 200
+    },
+    "mgifford/open-source-contracting": {
+      "repository": "mgifford/open-source-contracting",
+      "url": "https://mgifford.github.io/open-source-contracting/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "nodes": 16
+          },
+          {
+            "id": "link-in-text-block",
+            "impact": "serious",
+            "help": "Links must be distinguishable without relying on color",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=playwright",
+            "nodes": 6
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 2,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 2,
+        "moderate": 0,
+        "minor": 0,
+        "total": 2
+      },
+      "verifiedAt": "2026-12-27T13:54:04.834Z",
+      "httpStatus": 200
+    },
+    "mgifford/open-susty-scans": {
+      "repository": "mgifford/open-susty-scans",
+      "url": "https://mgifford.github.io/open-susty-scans/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T13:54:05.515Z",
       "httpStatus": 200
     }
   }

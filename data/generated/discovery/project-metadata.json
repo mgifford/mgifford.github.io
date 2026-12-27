@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "cursor": 114,
+  "cursor": 0,
   "summary": {
     "valid": 1,
     "invalid": 0,
-    "missing": 353,
+    "missing": 355,
     "unavailable": 0
   },
   "projects": {
@@ -226,6 +226,11 @@
     "mgifford/aegisdemo": {
       "status": "missing",
       "url": "https://raw.githubusercontent.com/mgifford/aegisdemo/master/project.json",
+      "lastValid": null
+    },
+    "mgifford/ai-baseline": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/ai-baseline/main/project.json",
       "lastValid": null
     },
     "mgifford/ai-browser-test": {
@@ -1562,6 +1567,11 @@
     "mgifford/thisiswcag-beta": {
       "status": "missing",
       "url": "https://raw.githubusercontent.com/mgifford/thisiswcag-beta/main/project.json",
+      "lastValid": null
+    },
+    "mgifford/threadwise": {
+      "status": "missing",
+      "url": "https://raw.githubusercontent.com/mgifford/threadwise/main/project.json",
       "lastValid": null
     },
     "mgifford/Thursday-Ted-Talk-Tapas": {

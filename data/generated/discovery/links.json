@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "cursor": 162,
   "summary": {
-    "checked": 210,
-    "pass": 57,
-    "warning": 113,
-    "fail": 18,
-    "unableToVerify": 22,
-    "brokenLinks": 17
+    "checked": 211,
+    "pass": 58,
+    "warning": 115,
+    "fail": 17,
+    "unableToVerify": 21,
+    "brokenLinks": 15
   },
   "projects": {
     "mgifford/18f.gsa.gov": {
@@ -278,7 +278,7 @@
       "overall": "unable-to-verify",
       "homepage": {
         "status": "unable-to-verify",
-        "reason": "The operation was aborted due to timeout"
+        "reason": "fetch failed"
       },
       "canonical": null,
       "redirects": null,
@@ -470,6 +470,44 @@
         "nofollow": false
       }
     },
+    "mgifford/accessibility-skills": {
+      "repository": "mgifford/accessibility-skills",
+      "website": "https://mgifford.github.io/accessibility-skills/",
+      "overall": "warning",
+      "homepage": {
+        "status": 200,
+        "ok": true,
+        "finalUrl": "https://mgifford.github.io/accessibility-skills/"
+      },
+      "canonical": {
+        "status": "warning",
+        "reason": "missing"
+      },
+      "redirects": {
+        "count": 0,
+        "crossOrigin": false,
+        "chain": []
+      },
+      "links": [
+        {
+          "url": "https://mgifford.github.io/accessibility-skills/coverage.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/accessibility-skills/coverage.html"
+        },
+        {
+          "url": "https://mgifford.github.io/accessibility-skills/profiles.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/accessibility-skills/profiles.html"
+        }
+      ],
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
+      "robots": {
+        "noindex": false,
+        "nofollow": false
+      }
+    },
     "mgifford/accessibility-tools": {
       "repository": "mgifford/accessibility-tools",
       "website": "https://mgifford.github.io/accessibility-tools/",
@@ -540,25 +578,25 @@
       },
       "links": [
         {
+          "url": "https://mgifford.github.io/ACCESSIBILITY.md/examples/BEYOND_AA_BEST_PRACTICES.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ACCESSIBILITY.md/examples/BEYOND_AA_BEST_PRACTICES.html"
+        },
+        {
           "url": "https://mgifford.github.io/ACCESSIBILITY.md/examples/ACCESSIBILITY-template.md",
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/ACCESSIBILITY.md/examples/ACCESSIBILITY-template.md"
         },
         {
-          "url": "https://mgifford.github.io/ACCESSIBILITY.md/examples/CI_CD_ACCESSIBILITY_BEST_PRACTICES.html",
+          "url": "https://mgifford.github.io/ACCESSIBILITY.md/examples/repair-catalogue/README.html",
           "status": "pass",
           "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/ACCESSIBILITY.md/examples/CI_CD_ACCESSIBILITY_BEST_PRACTICES.html"
-        },
-        {
-          "url": "https://mgifford.github.io/ACCESSIBILITY.md/examples/AXE_RULES_COVERAGE.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/ACCESSIBILITY.md/examples/AXE_RULES_COVERAGE.html"
+          "finalUrl": "https://mgifford.github.io/ACCESSIBILITY.md/examples/repair-catalogue/README.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -994,15 +1032,27 @@
     "mgifford/badging": {
       "repository": "mgifford/badging",
       "website": "https://badging.chaoss.community",
-      "overall": "unable-to-verify",
+      "overall": "warning",
       "homepage": {
-        "status": "unable-to-verify",
-        "reason": "fetch failed"
+        "status": 200,
+        "ok": true,
+        "finalUrl": "https://badging.chaoss.community"
       },
-      "canonical": null,
-      "redirects": null,
+      "canonical": {
+        "status": "warning",
+        "reason": "missing"
+      },
+      "redirects": {
+        "count": 0,
+        "crossOrigin": false,
+        "chain": []
+      },
       "links": [],
-      "verifiedAt": null
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
+      "robots": {
+        "noindex": false,
+        "nofollow": false
+      }
     },
     "mgifford/baselinealignment": {
       "repository": "mgifford/baselinealignment",
@@ -1493,51 +1543,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/Containers-Hamlet/homes/"
-        },
-        {
-          "url": "https://mgifford.github.io/Containers-Hamlet/design-lab/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Containers-Hamlet/design-lab/"
-        },
-        {
-          "url": "https://mgifford.github.io/Containers-Hamlet/living/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Containers-Hamlet/living/"
-        },
-        {
-          "url": "https://mgifford.github.io/Containers-Hamlet/participate/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Containers-Hamlet/participate/"
-        },
-        {
-          "url": "https://mgifford.github.io/Containers-Hamlet/community/ownership/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Containers-Hamlet/community/ownership/"
-        },
-        {
-          "url": "https://mgifford.github.io/Containers-Hamlet/community/scenarios/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Containers-Hamlet/community/scenarios/"
-        },
-        {
-          "url": "https://mgifford.github.io/Containers-Hamlet/cabin-a/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Containers-Hamlet/cabin-a/"
-        },
-        {
-          "url": "https://mgifford.github.io/Containers-Hamlet/lodge/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Containers-Hamlet/lodge/"
         }
       ],
-      "verifiedAt": "2026-12-06T16:28:20.496Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -1652,31 +1660,25 @@
       },
       "links": [
         {
-          "url": "https://mgifford.github.io/daily-cap/reports/daily/2026-11-25/index.html",
+          "url": "https://mgifford.github.io/daily-cap/reports/daily/2026-12-23/index.html",
           "status": "pass",
           "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/daily-cap/reports/daily/2026-11-25/index.html"
+          "finalUrl": "https://mgifford.github.io/daily-cap/reports/daily/2026-12-23/index.html"
         },
         {
-          "url": "https://mgifford.github.io/daily-cap/reports/daily/2026-11-18/index.html",
+          "url": "https://mgifford.github.io/daily-cap/reports/daily/2026-12-16/index.html",
           "status": "pass",
           "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/daily-cap/reports/daily/2026-11-18/index.html"
+          "finalUrl": "https://mgifford.github.io/daily-cap/reports/daily/2026-12-16/index.html"
         },
         {
-          "url": "https://mgifford.github.io/daily-cap/reports/daily/2026-11-11/index.html",
+          "url": "https://mgifford.github.io/daily-cap/reports/daily/2026-12-09/index.html",
           "status": "pass",
           "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/daily-cap/reports/daily/2026-11-11/index.html"
-        },
-        {
-          "url": "https://mgifford.github.io/daily-cap/reports/archive/index.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/daily-cap/reports/archive/index.html"
+          "finalUrl": "https://mgifford.github.io/daily-cap/reports/daily/2026-12-09/index.html"
         }
       ],
-      "verifiedAt": "2026-12-06T16:28:20.496Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -1814,51 +1816,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/design-system-lab/components.html"
-        },
-        {
-          "url": "https://mgifford.github.io/design-system-lab/experiments.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/design-system-lab/experiments.html"
-        },
-        {
-          "url": "https://mgifford.github.io/design-system-lab/demo.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/design-system-lab/demo.html"
-        },
-        {
-          "url": "https://mgifford.github.io/design-system-lab/ideas.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/design-system-lab/ideas.html"
-        },
-        {
-          "url": "https://mgifford.github.io/design-system-lab/evidence.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/design-system-lab/evidence.html"
-        },
-        {
-          "url": "https://mgifford.github.io/design-system-lab/guide.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/design-system-lab/guide.html"
-        },
-        {
-          "url": "https://mgifford.github.io/design-system-lab/compare.html?component=alert&experiment=dark-mode",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/design-system-lab/compare.html?component=alert&experiment=dark-mode"
-        },
-        {
-          "url": "https://mgifford.github.io/design-system-lab/experiment/dark-mode.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/design-system-lab/experiment/dark-mode.html"
         }
       ],
-      "verifiedAt": "2026-12-06T16:28:20.496Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -1900,51 +1860,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/design-system-scan/archives/"
-        },
-        {
-          "url": "https://mgifford.github.io/design-system-scan/systems/cms/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/design-system-scan/systems/cms/"
-        },
-        {
-          "url": "https://mgifford.github.io/design-system-scan/systems/gcds/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/design-system-scan/systems/gcds/"
-        },
-        {
-          "url": "https://mgifford.github.io/design-system-scan/systems/govuk/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/design-system-scan/systems/govuk/"
-        },
-        {
-          "url": "https://mgifford.github.io/design-system-scan/systems/kolibri/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/design-system-scan/systems/kolibri/"
-        },
-        {
-          "url": "https://mgifford.github.io/design-system-scan/systems/nlds/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/design-system-scan/systems/nlds/"
-        },
-        {
-          "url": "https://mgifford.github.io/design-system-scan/systems/uswds/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/design-system-scan/systems/uswds/"
-        },
-        {
-          "url": "https://mgifford.github.io/design-system-scan/systems/va/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/design-system-scan/systems/va/"
         }
       ],
-      "verifiedAt": "2026-12-06T16:28:20.496Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -2057,7 +1975,7 @@
     "mgifford/digitalbuyingguide.org": {
       "repository": "mgifford/digitalbuyingguide.org",
       "website": "https://mgifford.github.io/digitalbuyingguide.org/en/",
-      "overall": "fail",
+      "overall": "warning",
       "homepage": {
         "status": 200,
         "ok": true,
@@ -2090,51 +2008,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/digitalbuyingguide.org/en/guide/index.html"
-        },
-        {
-          "url": "https://mgifford.github.io/digitalbuyingguide.org/en/case-studies/index.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/digitalbuyingguide.org/en/case-studies/index.html"
-        },
-        {
-          "url": "https://mgifford.github.io/digitalbuyingguide.org/en/about/index.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/digitalbuyingguide.org/en/about/index.html"
-        },
-        {
-          "url": "https://mgifford.github.io/digitalbuyingguide.org/en/about/supporters/index.html",
-          "status": "fail",
-          "httpStatus": 404,
-          "finalUrl": "https://mgifford.github.io/digitalbuyingguide.org/en/about/supporters/index.html"
-        },
-        {
-          "url": "https://mgifford.github.io/digitalbuyingguide.org/en/case-studies/how-covid-19-has-accelerated-procurement-reform-ecuador/index.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/digitalbuyingguide.org/en/case-studies/how-covid-19-has-accelerated-procurement-reform-ecuador/index.html"
-        },
-        {
-          "url": "https://mgifford.github.io/digitalbuyingguide.org/en/case-studies/emergency-buying-colombias-digital-approach-to-covid-19/index.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/digitalbuyingguide.org/en/case-studies/emergency-buying-colombias-digital-approach-to-covid-19/index.html"
-        },
-        {
-          "url": "https://mgifford.github.io/digitalbuyingguide.org/en/case-studies/designing-cities-work-women-value-inclusive-design/index.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/digitalbuyingguide.org/en/case-studies/designing-cities-work-women-value-inclusive-design/index.html"
-        },
-        {
-          "url": "https://mgifford.github.io/digitalbuyingguide.org/en/guide/plan/index.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/digitalbuyingguide.org/en/guide/plan/index.html"
         }
       ],
-      "verifiedAt": "2026-12-06T16:28:20.496Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -2176,51 +2052,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://digital.gov/guides"
-        },
-        {
-          "url": "https://digital.gov/news",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://digital.gov/news"
-        },
-        {
-          "url": "https://digital.gov/events",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://digital.gov/events"
-        },
-        {
-          "url": "https://digital.gov/resources/an-introduction-to-accessibility",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://digital.gov/resources/an-introduction-to-accessibility"
-        },
-        {
-          "url": "https://digital.gov/guides/plain-language/writing",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://digital.gov/guides/plain-language/writing"
-        },
-        {
-          "url": "https://digital.gov/resources/how-develop-user-testing-participant-agreements",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://digital.gov/resources/how-develop-user-testing-participant-agreements"
-        },
-        {
-          "url": "https://digital.gov/resources/how-conduct-usability-test",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://digital.gov/resources/how-conduct-usability-test"
-        },
-        {
-          "url": "https://digital.gov/resources/an-introduction-to-domain-management",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://digital.gov/resources/an-introduction-to-domain-management"
         }
       ],
-      "verifiedAt": "2026-12-06T16:28:20.496Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -2262,51 +2096,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/DigitalPolicies/adoptions/"
-        },
-        {
-          "url": "https://mgifford.github.io/DigitalPolicies/tools/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/DigitalPolicies/tools/"
-        },
-        {
-          "url": "https://mgifford.github.io/DigitalPolicies/search/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/DigitalPolicies/search/"
-        },
-        {
-          "url": "https://mgifford.github.io/DigitalPolicies/domains/data-centers/full-model/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/DigitalPolicies/domains/data-centers/full-model/"
-        },
-        {
-          "url": "https://mgifford.github.io/DigitalPolicies/domains/right-to-repair/full-model/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/DigitalPolicies/domains/right-to-repair/full-model/"
-        },
-        {
-          "url": "https://mgifford.github.io/DigitalPolicies/domains/open-source-in-government/full-model/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/DigitalPolicies/domains/open-source-in-government/full-model/"
-        },
-        {
-          "url": "https://mgifford.github.io/DigitalPolicies/domains/ai-adoption/full-model/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/DigitalPolicies/domains/ai-adoption/full-model/"
-        },
-        {
-          "url": "https://mgifford.github.io/DigitalPolicies/domains/algorithmic-accountability/full-model/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/DigitalPolicies/domains/algorithmic-accountability/full-model/"
         }
       ],
-      "verifiedAt": "2026-12-06T16:28:20.496Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -2348,21 +2140,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://digitalservicescoalition.org/membership/"
-        },
-        {
-          "url": "https://digitalservicescoalition.org/careers/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://digitalservicescoalition.org/careers/"
-        },
-        {
-          "url": "https://digitalservicescoalition.org/contact/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://digitalservicescoalition.org/contact/"
         }
       ],
-      "verifiedAt": "2026-12-06T16:28:20.496Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -2436,51 +2216,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://techfarhub.usds.gov/get-started/8a/"
-        },
-        {
-          "url": "https://techfarhub.usds.gov/pre-solicitation/agile-overview/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://techfarhub.usds.gov/pre-solicitation/agile-overview/"
-        },
-        {
-          "url": "https://techfarhub.usds.gov/pre-solicitation/the-agile-team/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://techfarhub.usds.gov/pre-solicitation/the-agile-team/"
-        },
-        {
-          "url": "https://techfarhub.usds.gov/pre-solicitation/planning-for-agile/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://techfarhub.usds.gov/pre-solicitation/planning-for-agile/"
-        },
-        {
-          "url": "https://techfarhub.usds.gov/pre-solicitation/market-research/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://techfarhub.usds.gov/pre-solicitation/market-research/"
-        },
-        {
-          "url": "https://techfarhub.usds.gov/pre-solicitation/requirements-development/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://techfarhub.usds.gov/pre-solicitation/requirements-development/"
-        },
-        {
-          "url": "https://techfarhub.usds.gov/solicitation/contract-design/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://techfarhub.usds.gov/solicitation/contract-design/"
-        },
-        {
-          "url": "https://techfarhub.usds.gov/solicitation/vehicles/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://techfarhub.usds.gov/solicitation/vehicles/"
         }
       ],
-      "verifiedAt": "2026-12-07T07:02:13.187Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -2522,15 +2260,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://handbook.floeproject.org/approaches/"
-        },
-        {
-          "url": "https://handbook.floeproject.org/techniques/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://handbook.floeproject.org/techniques/"
         }
       ],
-      "verifiedAt": "2026-12-07T07:02:13.187Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -2572,33 +2304,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/dot-gov-scans/social-media.html"
-        },
-        {
-          "url": "https://mgifford.github.io/dot-gov-scans/accessibility-statements.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/dot-gov-scans/accessibility-statements.html"
-        },
-        {
-          "url": "https://mgifford.github.io/dot-gov-scans/technology-scanning.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/dot-gov-scans/technology-scanning.html"
-        },
-        {
-          "url": "https://mgifford.github.io/dot-gov-scans/third-party-tools.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/dot-gov-scans/third-party-tools.html"
-        },
-        {
-          "url": "https://mgifford.github.io/dot-gov-scans/lighthouse-scanning.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/dot-gov-scans/lighthouse-scanning.html"
         }
       ],
-      "verifiedAt": "2026-12-07T07:02:13.187Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -2640,51 +2348,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/dpg-dpi-govstack-map/compare/"
-        },
-        {
-          "url": "https://mgifford.github.io/dpg-dpi-govstack-map/map/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/dpg-dpi-govstack-map/map/"
-        },
-        {
-          "url": "https://mgifford.github.io/dpg-dpi-govstack-map/graph/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/dpg-dpi-govstack-map/graph/"
-        },
-        {
-          "url": "https://mgifford.github.io/dpg-dpi-govstack-map/standards/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/dpg-dpi-govstack-map/standards/"
-        },
-        {
-          "url": "https://mgifford.github.io/dpg-dpi-govstack-map/about/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/dpg-dpi-govstack-map/about/"
-        },
-        {
-          "url": "https://mgifford.github.io/dpg-dpi-govstack-map/api/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/dpg-dpi-govstack-map/api/"
-        },
-        {
-          "url": "https://mgifford.github.io/dpg-dpi-govstack-map/projects/bebbo-parenting-app/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/dpg-dpi-govstack-map/projects/bebbo-parenting-app/"
-        },
-        {
-          "url": "https://mgifford.github.io/dpg-dpi-govstack-map/projects/chamilo/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/dpg-dpi-govstack-map/projects/chamilo/"
         }
       ],
-      "verifiedAt": "2026-12-07T07:02:13.187Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -2733,51 +2399,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://www.digitalpublicgoods.net/about-dpga"
-        },
-        {
-          "url": "https://www.digitalpublicgoods.net/community",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://www.digitalpublicgoods.net/community"
-        },
-        {
-          "url": "https://www.digitalpublicgoods.net/eligibility",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://www.digitalpublicgoods.net/eligibility"
-        },
-        {
-          "url": "https://www.digitalpublicgoods.net/digital-public-goods/submission-guide",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://www.digitalpublicgoods.net/digital-public-goods/submission-guide"
-        },
-        {
-          "url": "https://www.digitalpublicgoods.net/jobs",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://www.digitalpublicgoods.net/jobs"
-        },
-        {
-          "url": "https://www.digitalpublicgoods.net/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://www.digitalpublicgoods.net/"
-        },
-        {
-          "url": "https://www.digitalpublicgoods.net/governance",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://www.digitalpublicgoods.net/governance"
-        },
-        {
-          "url": "https://www.digitalpublicgoods.net/roadmap",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://www.digitalpublicgoods.net/roadmap"
         }
       ],
-      "verifiedAt": "2026-12-07T07:02:13.187Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -2816,67 +2440,25 @@
       },
       "links": [
         {
-          "url": "https://mgifford.github.io/drupal-core/sustainability-baseline-2026-11.html",
+          "url": "https://mgifford.github.io/drupal-core/experiments/",
           "status": "pass",
           "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/drupal-core/sustainability-baseline-2026-11.html"
+          "finalUrl": "https://mgifford.github.io/drupal-core/experiments/"
         },
         {
-          "url": "https://mgifford.github.io/drupal-core/DEFAULT-ADMIN-COLOR-REPORT-FG-BG-latest.html",
+          "url": "https://mgifford.github.io/drupal-core/experiments/form-outline/",
           "status": "pass",
           "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/drupal-core/DEFAULT-ADMIN-COLOR-REPORT-FG-BG-latest.html"
+          "finalUrl": "https://mgifford.github.io/drupal-core/experiments/form-outline/"
         },
         {
-          "url": "https://mgifford.github.io/drupal-core/DEFAULT-ADMIN-COLOR-REPORT-FOCUS-latest.html",
+          "url": "https://mgifford.github.io/drupal-core/experiments/contextual-alt-text/",
           "status": "pass",
           "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/drupal-core/DEFAULT-ADMIN-COLOR-REPORT-FOCUS-latest.html"
-        },
-        {
-          "url": "https://mgifford.github.io/drupal-core/DEFAULT-ADMIN-COLOR-REPORT-latest.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/drupal-core/DEFAULT-ADMIN-COLOR-REPORT-latest.html"
-        },
-        {
-          "url": "https://mgifford.github.io/drupal-core/DEFAULT-ADMIN-COLOR-MODE-GUIDE-latest.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/drupal-core/DEFAULT-ADMIN-COLOR-MODE-GUIDE-latest.html"
-        },
-        {
-          "url": "https://mgifford.github.io/drupal-core/CONTRAST-COLOR-CSS-INTEGRATION.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/drupal-core/CONTRAST-COLOR-CSS-INTEGRATION.html"
-        },
-        {
-          "url": "https://mgifford.github.io/drupal-core/KEYBOARD-REVIEW-latest.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/drupal-core/KEYBOARD-REVIEW-latest.html"
-        },
-        {
-          "url": "https://mgifford.github.io/drupal-core/KEYBOARD-REVIEW-latest.md",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/drupal-core/KEYBOARD-REVIEW-latest.md"
-        },
-        {
-          "url": "https://mgifford.github.io/drupal-core/keyboard-review-latest.json",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/drupal-core/keyboard-review-latest.json"
-        },
-        {
-          "url": "https://mgifford.github.io/drupal-core/pattern-report-latest.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/drupal-core/pattern-report-latest.html"
+          "finalUrl": "https://mgifford.github.io/drupal-core/experiments/contextual-alt-text/"
         }
       ],
-      "verifiedAt": "2026-12-07T07:02:13.187Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -2962,51 +2544,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/drupal-diff/report/20260604-080909/element-compare/bug-drafts-by-css.html"
-        },
-        {
-          "url": "https://mgifford.github.io/drupal-diff/report/20260604-080909/playwright-report/index.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/drupal-diff/report/20260604-080909/playwright-report/index.html"
-        },
-        {
-          "url": "https://mgifford.github.io/drupal-diff/report/20260604-080909/issue-3592061-summary.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/drupal-diff/report/20260604-080909/issue-3592061-summary.html"
-        },
-        {
-          "url": "https://mgifford.github.io/drupal-diff/report/20260604-080909/issue-3592061-summary.csv",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/drupal-diff/report/20260604-080909/issue-3592061-summary.csv"
-        },
-        {
-          "url": "https://mgifford.github.io/drupal-diff/report/20260604-065547/issue-3592061-summary.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/drupal-diff/report/20260604-065547/issue-3592061-summary.html"
-        },
-        {
-          "url": "https://mgifford.github.io/drupal-diff/report/20260528-092220/element-compare/element-compare-dashboard.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/drupal-diff/report/20260528-092220/element-compare/element-compare-dashboard.html"
-        },
-        {
-          "url": "https://mgifford.github.io/drupal-diff/report/20260528-081300/element-compare/element-compare-dashboard.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/drupal-diff/report/20260528-081300/element-compare/element-compare-dashboard.html"
-        },
-        {
-          "url": "https://mgifford.github.io/drupal-diff/report/20260527-211449/element-compare/element-compare-dashboard.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/drupal-diff/report/20260527-211449/element-compare/element-compare-dashboard.html"
         }
       ],
-      "verifiedAt": "2026-12-07T07:02:13.187Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -3048,51 +2588,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/Drupal-docs/content/docs/user/guide/en/prevent-status/html.html"
-        },
-        {
-          "url": "https://mgifford.github.io/Drupal-docs/content/docs/user/guide/en/security-cron-concept/html.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Drupal-docs/content/docs/user/guide/en/security-cron-concept/html.html"
-        },
-        {
-          "url": "https://mgifford.github.io/Drupal-docs/content/docs/user/guide/en/thoughts-learn-more/html.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Drupal-docs/content/docs/user/guide/en/thoughts-learn-more/html.html"
-        },
-        {
-          "url": "https://mgifford.github.io/Drupal-docs/content/docs/user/guide/en/install-run/html.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Drupal-docs/content/docs/user/guide/en/install-run/html.html"
-        },
-        {
-          "url": "https://mgifford.github.io/Drupal-docs/content/docs/user/guide/en/structure-content-type-delete/html.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Drupal-docs/content/docs/user/guide/en/structure-content-type-delete/html.html"
-        },
-        {
-          "url": "https://mgifford.github.io/Drupal-docs/AGENTS.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Drupal-docs/AGENTS.html"
-        },
-        {
-          "url": "https://mgifford.github.io/Drupal-docs/about/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Drupal-docs/about/"
-        },
-        {
-          "url": "https://mgifford.github.io/Drupal-docs/content/docs/7/organizing-content-with-taxonomies/add-a-field-to-a-taxonomy-term-drupal-7-and-later.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Drupal-docs/content/docs/7/organizing-content-with-taxonomies/add-a-field-to-a-taxonomy-term-drupal-7-and-later.html"
         }
       ],
-      "verifiedAt": "2026-12-07T07:02:13.187Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -3235,39 +2733,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/edu-scans/social-media.html"
-        },
-        {
-          "url": "https://mgifford.github.io/edu-scans/accessibility-statements.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/edu-scans/accessibility-statements.html"
-        },
-        {
-          "url": "https://mgifford.github.io/edu-scans/technology-scanning.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/edu-scans/technology-scanning.html"
-        },
-        {
-          "url": "https://mgifford.github.io/edu-scans/third-party-tools.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/edu-scans/third-party-tools.html"
-        },
-        {
-          "url": "https://mgifford.github.io/edu-scans/lighthouse-scanning.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/edu-scans/lighthouse-scanning.html"
-        },
-        {
-          "url": "https://mgifford.github.io/edu-scans/api.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/edu-scans/api.html"
         }
       ],
-      "verifiedAt": "2026-12-07T07:02:13.187Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -3309,27 +2777,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/EHRCON25-Barcelona/places/Els-4Gats.html"
-        },
-        {
-          "url": "https://mgifford.github.io/EHRCON25-Barcelona/places/La-Pepita.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/EHRCON25-Barcelona/places/La-Pepita.html"
-        },
-        {
-          "url": "https://mgifford.github.io/EHRCON25-Barcelona/LICENSE",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/EHRCON25-Barcelona/LICENSE"
-        },
-        {
-          "url": "https://mgifford.github.io/EHRCON25-Barcelona/CODE_OF_CONDUCT.md",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/EHRCON25-Barcelona/CODE_OF_CONDUCT.md"
         }
       ],
-      "verifiedAt": "2026-12-07T07:02:13.187Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -3371,39 +2821,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://elementary-jekyll.github.io/feed.xml"
-        },
-        {
-          "url": "https://elementary-jekyll.github.io/news/news-article",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://elementary-jekyll.github.io/news/news-article"
-        },
-        {
-          "url": "https://elementary-jekyll.github.io/post/sample-post",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://elementary-jekyll.github.io/post/sample-post"
-        },
-        {
-          "url": "https://elementary-jekyll.github.io/post/readability-post",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://elementary-jekyll.github.io/post/readability-post"
-        },
-        {
-          "url": "https://elementary-jekyll.github.io/post/video-post",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://elementary-jekyll.github.io/post/video-post"
-        },
-        {
-          "url": "https://elementary-jekyll.github.io/post/responsive-images",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://elementary-jekyll.github.io/post/responsive-images"
         }
       ],
-      "verifiedAt": "2026-12-07T07:02:13.187Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -3470,51 +2890,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/eu-plus-government-scans/social-media.html"
-        },
-        {
-          "url": "https://mgifford.github.io/eu-plus-government-scans/accessibility-statements.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/eu-plus-government-scans/accessibility-statements.html"
-        },
-        {
-          "url": "https://mgifford.github.io/eu-plus-government-scans/technology-scanning.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/eu-plus-government-scans/technology-scanning.html"
-        },
-        {
-          "url": "https://mgifford.github.io/eu-plus-government-scans/third-party-tools.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/eu-plus-government-scans/third-party-tools.html"
-        },
-        {
-          "url": "https://mgifford.github.io/eu-plus-government-scans/dependency-matrix.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/eu-plus-government-scans/dependency-matrix.html"
-        },
-        {
-          "url": "https://mgifford.github.io/eu-plus-government-scans/lighthouse-scanning.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/eu-plus-government-scans/lighthouse-scanning.html"
-        },
-        {
-          "url": "https://mgifford.github.io/eu-plus-government-scans/lighthouse-results.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/eu-plus-government-scans/lighthouse-results.html"
-        },
-        {
-          "url": "https://mgifford.github.io/eu-plus-government-scans/pace-report.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/eu-plus-government-scans/pace-report.html"
         }
       ],
-      "verifiedAt": "2026-12-07T07:02:13.187Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -3604,16 +2982,10 @@
       },
       "links": [
         {
-          "url": "https://1102tools.com/usage",
+          "url": "https://1102tools.com/sam-explorer",
           "status": "pass",
           "httpStatus": 200,
-          "finalUrl": "https://1102tools.com/usage"
-        },
-        {
-          "url": "https://1102tools.com/privacy",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://1102tools.com/privacy"
+          "finalUrl": "https://1102tools.com/sam-explorer"
         },
         {
           "url": "https://1102tools.com/downloads/1102tools-prompt-guide.pdf",
@@ -3622,49 +2994,13 @@
           "finalUrl": "https://1102tools.com/downloads/1102tools-prompt-guide.pdf"
         },
         {
-          "url": "https://1102tools.com/mcp/sam-gov",
+          "url": "https://1102tools.com/usage",
           "status": "pass",
           "httpStatus": 200,
-          "finalUrl": "https://1102tools.com/mcp/sam-gov"
-        },
-        {
-          "url": "https://1102tools.com/downloads/1102tools-sam-gov-free-ai.mp4?v=20261117b",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://1102tools.com/downloads/1102tools-sam-gov-free-ai.mp4?v=20261117b"
-        },
-        {
-          "url": "https://1102tools.com/mcp/usaspending",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://1102tools.com/mcp/usaspending"
-        },
-        {
-          "url": "https://1102tools.com/downloads/1102tools-usaspending-demo.mp4?v=1080",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://1102tools.com/downloads/1102tools-usaspending-demo.mp4?v=1080"
-        },
-        {
-          "url": "https://1102tools.com/mcp/ecfr",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://1102tools.com/mcp/ecfr"
-        },
-        {
-          "url": "https://1102tools.com/downloads/1102tools-ecfr-demo.mp4?v=1080",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://1102tools.com/downloads/1102tools-ecfr-demo.mp4?v=1080"
-        },
-        {
-          "url": "https://1102tools.com/mcp/acquisition-gov",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://1102tools.com/mcp/acquisition-gov"
+          "finalUrl": "https://1102tools.com/usage"
         }
       ],
-      "verifiedAt": "2026-12-07T07:15:37.527Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -3707,27 +3043,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/FerroEHR/docs/latest/licensing.html"
-        },
-        {
-          "url": "https://mgifford.github.io/FerroEHR/docs/latest/why-ferroehr.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/FerroEHR/docs/latest/why-ferroehr.html"
-        },
-        {
-          "url": "https://mgifford.github.io/FerroEHR/docs/latest/conformance.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/FerroEHR/docs/latest/conformance.html"
-        },
-        {
-          "url": "https://mgifford.github.io/FerroEHR/docs/latest/comparison.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/FerroEHR/docs/latest/comparison.html"
         }
       ],
-      "verifiedAt": "2026-12-07T07:15:37.527Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -3845,39 +3163,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/Food-FWD50-Ottawa/places/The-Whalesbone.html"
-        },
-        {
-          "url": "https://mgifford.github.io/Food-FWD50-Ottawa/places/BeaverTails.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Food-FWD50-Ottawa/places/BeaverTails.html"
-        },
-        {
-          "url": "https://mgifford.github.io/Food-FWD50-Ottawa/places/The-Shore-Club.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Food-FWD50-Ottawa/places/The-Shore-Club.html"
-        },
-        {
-          "url": "https://mgifford.github.io/Food-FWD50-Ottawa/places/Chez-Lucien.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Food-FWD50-Ottawa/places/Chez-Lucien.html"
-        },
-        {
-          "url": "https://mgifford.github.io/Food-FWD50-Ottawa/LICENSE",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Food-FWD50-Ottawa/LICENSE"
-        },
-        {
-          "url": "https://mgifford.github.io/Food-FWD50-Ottawa/CODE_OF_CONDUCT.md",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Food-FWD50-Ottawa/CODE_OF_CONDUCT.md"
         }
       ],
-      "verifiedAt": "2026-12-07T07:15:37.527Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -3919,51 +3207,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/Food-W3C-Kobe/places/Mouriya-Honten.html"
-        },
-        {
-          "url": "https://mgifford.github.io/Food-W3C-Kobe/places/Kobe-Beef-Daichi.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Food-W3C-Kobe/places/Kobe-Beef-Daichi.html"
-        },
-        {
-          "url": "https://mgifford.github.io/Food-W3C-Kobe/places/Kobe-Beef-KOJYU.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Food-W3C-Kobe/places/Kobe-Beef-KOJYU.html"
-        },
-        {
-          "url": "https://mgifford.github.io/Food-W3C-Kobe/places/Kobe-Port-Tower.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Food-W3C-Kobe/places/Kobe-Port-Tower.html"
-        },
-        {
-          "url": "https://mgifford.github.io/Food-W3C-Kobe/places/Meriken-Park.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Food-W3C-Kobe/places/Meriken-Park.html"
-        },
-        {
-          "url": "https://mgifford.github.io/Food-W3C-Kobe/places/Kobe-Shoyu-kei-Ramen.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Food-W3C-Kobe/places/Kobe-Shoyu-kei-Ramen.html"
-        },
-        {
-          "url": "https://mgifford.github.io/Food-W3C-Kobe/places/Starbucks-Reserve-Kobe.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Food-W3C-Kobe/places/Starbucks-Reserve-Kobe.html"
-        },
-        {
-          "url": "https://mgifford.github.io/Food-W3C-Kobe/places/UCC-Coffee-Museum-Cafe.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Food-W3C-Kobe/places/UCC-Coffee-Museum-Cafe.html"
         }
       ],
-      "verifiedAt": "2026-12-07T07:15:37.527Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -4214,45 +3460,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/Hex-Bicup-Rotor/step-by-step.html"
-        },
-        {
-          "url": "https://mgifford.github.io/Hex-Bicup-Rotor/theory.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Hex-Bicup-Rotor/theory.html"
-        },
-        {
-          "url": "https://mgifford.github.io/Hex-Bicup-Rotor/geometry-comparison.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Hex-Bicup-Rotor/geometry-comparison.html"
-        },
-        {
-          "url": "https://mgifford.github.io/Hex-Bicup-Rotor/generator.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Hex-Bicup-Rotor/generator.html"
-        },
-        {
-          "url": "https://mgifford.github.io/Hex-Bicup-Rotor/support-frame.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Hex-Bicup-Rotor/support-frame.html"
-        },
-        {
-          "url": "https://mgifford.github.io/Hex-Bicup-Rotor/kite-comparison.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Hex-Bicup-Rotor/kite-comparison.html"
-        },
-        {
-          "url": "https://mgifford.github.io/Hex-Bicup-Rotor/kite-energy.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/Hex-Bicup-Rotor/kite-energy.html"
         }
       ],
-      "verifiedAt": "2026-12-07T07:15:37.527Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -4351,21 +3561,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/html2sign-language/experiments/html-to-asl/p2/"
-        },
-        {
-          "url": "https://mgifford.github.io/html2sign-language/experiments/html-to-asl/data/p2/review.md",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/html2sign-language/experiments/html-to-asl/data/p2/review.md"
-        },
-        {
-          "url": "https://mgifford.github.io/html2sign-language/docs/CURRENT-STATUS.md",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/html2sign-language/docs/CURRENT-STATUS.md"
         }
       ],
-      "verifiedAt": "2026-12-07T07:15:37.527Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -4463,51 +3661,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/inclusive-emergency-readiness/framework/resources.html"
-        },
-        {
-          "url": "https://mgifford.github.io/inclusive-emergency-readiness/toolkits/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/inclusive-emergency-readiness/toolkits/"
-        },
-        {
-          "url": "https://mgifford.github.io/inclusive-emergency-readiness/templates/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/inclusive-emergency-readiness/templates/"
-        },
-        {
-          "url": "https://mgifford.github.io/inclusive-emergency-readiness/about.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/inclusive-emergency-readiness/about.html"
-        },
-        {
-          "url": "https://mgifford.github.io/inclusive-emergency-readiness/framework/start-now.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/inclusive-emergency-readiness/framework/start-now.html"
-        },
-        {
-          "url": "https://mgifford.github.io/inclusive-emergency-readiness/ACCESSIBILITY.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/inclusive-emergency-readiness/ACCESSIBILITY.html"
-        },
-        {
-          "url": "https://mgifford.github.io/inclusive-emergency-readiness/SUSTAINABILITY.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/inclusive-emergency-readiness/SUSTAINABILITY.html"
-        },
-        {
-          "url": "https://mgifford.github.io/inclusive-emergency-readiness/CONTRIBUTING.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/inclusive-emergency-readiness/CONTRIBUTING.html"
         }
       ],
-      "verifiedAt": "2026-12-07T07:47:11.171Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -4668,27 +3824,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/mena-policy-observatory/mena/ar/"
-        },
-        {
-          "url": "https://mgifford.github.io/mena-policy-observatory/mena/en/visualizations/synthetic.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/mena-policy-observatory/mena/en/visualizations/synthetic.html"
-        },
-        {
-          "url": "https://mgifford.github.io/mena-policy-observatory/mena/en/countries/index.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/mena-policy-observatory/mena/en/countries/index.html"
-        },
-        {
-          "url": "https://mgifford.github.io/mena-policy-observatory/mena/en/index.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/mena-policy-observatory/mena/en/index.html"
         }
       ],
-      "verifiedAt": "2026-12-07T07:47:11.171Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -4743,51 +3881,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/contributions.html"
-        },
-        {
-          "url": "https://mgifford.github.io/workstreams.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/workstreams.html"
-        },
-        {
-          "url": "https://mgifford.github.io/reports.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/reports.html"
-        },
-        {
-          "url": "https://mgifford.github.io/discovery/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/discovery/"
-        },
-        {
-          "url": "https://mgifford.github.io/mcp/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/mcp/"
-        },
-        {
-          "url": "https://mgifford.github.io/vital-core/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/vital-core/"
-        },
-        {
-          "url": "https://mgifford.github.io/EchoLocate/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/EchoLocate/"
-        },
-        {
-          "url": "https://mgifford.github.io/pdf-crawler/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/pdf-crawler/"
         }
       ],
-      "verifiedAt": "2026-12-07T07:47:11.171Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -4829,39 +3925,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://jekyll.github.io/minima/junk/2016/05/20/this-post-demonstrates-post-content-styles.html"
-        },
-        {
-          "url": "https://jekyll.github.io/minima/misc/2016/05/20/super-long-article.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://jekyll.github.io/minima/misc/2016/05/20/super-long-article.html"
-        },
-        {
-          "url": "https://jekyll.github.io/minima/2016/05/20/my-example-post.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://jekyll.github.io/minima/2016/05/20/my-example-post.html"
-        },
-        {
-          "url": "https://jekyll.github.io/minima/misc/2016/05/19/super-short-article.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://jekyll.github.io/minima/misc/2016/05/19/super-short-article.html"
-        },
-        {
-          "url": "https://jekyll.github.io/minima/2016/05/19/codeblocks-ahoy.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://jekyll.github.io/minima/2016/05/19/codeblocks-ahoy.html"
-        },
-        {
-          "url": "https://jekyll.github.io/minima/feed.xml",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://jekyll.github.io/minima/feed.xml"
         }
       ],
-      "verifiedAt": "2026-12-07T07:47:11.171Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -4953,27 +4019,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/neighbourhood-solar/community-leaders.html"
-        },
-        {
-          "url": "https://mgifford.github.io/neighbourhood-solar/pamphlet.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/neighbourhood-solar/pamphlet.html"
-        },
-        {
-          "url": "https://mgifford.github.io/neighbourhood-solar/poster.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/neighbourhood-solar/poster.html"
-        },
-        {
-          "url": "https://mgifford.github.io/neighbourhood-solar/outreach.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/neighbourhood-solar/outreach.html"
         }
       ],
-      "verifiedAt": "2026-12-07T07:47:11.171Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -5015,51 +4063,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/o-hat-scanner/runs/www-elysee-fr/www-elysee-fr--2026-05-27T05-29-10-329Z--france-weekly-desktop-light-chromium/index.html"
-        },
-        {
-          "url": "https://mgifford.github.io/o-hat-scanner/runs/www-government-bg/www-government-bg--2026-05-26T07-07-53-168Z--bulgaria-weekly-desktop-light-chromium/index.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/o-hat-scanner/runs/www-government-bg/www-government-bg--2026-05-26T07-07-53-168Z--bulgaria-weekly-desktop-light-chromium/index.html"
-        },
-        {
-          "url": "https://mgifford.github.io/o-hat-scanner/runs/www-gov-ie/www-gov-ie--2026-05-26T05-38-58-887Z--ireland-weekly-desktop-light-chromium/index.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/o-hat-scanner/runs/www-gov-ie/www-gov-ie--2026-05-26T05-38-58-887Z--ireland-weekly-desktop-light-chromium/index.html"
-        },
-        {
-          "url": "https://mgifford.github.io/o-hat-scanner/runs/www-italia-it/www-italia-it--2026-05-26T05-36-12-219Z--italy-weekly-desktop-light-chromium/index.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/o-hat-scanner/runs/www-italia-it/www-italia-it--2026-05-26T05-36-12-219Z--italy-weekly-desktop-light-chromium/index.html"
-        },
-        {
-          "url": "https://mgifford.github.io/o-hat-scanner/runs/europa-eu/europa-eu--2026-05-25T07-28-24-280Z--eu-weekly-desktop-light-chromium/index.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/o-hat-scanner/runs/europa-eu/europa-eu--2026-05-25T07-28-24-280Z--eu-weekly-desktop-light-chromium/index.html"
-        },
-        {
-          "url": "https://mgifford.github.io/o-hat-scanner/runs/valtioneuvosto-fi/valtioneuvosto-fi--2026-05-25T05-32-14-276Z--finland-weekly-desktop-light-chromium/index.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/o-hat-scanner/runs/valtioneuvosto-fi/valtioneuvosto-fi--2026-05-25T05-32-14-276Z--finland-weekly-desktop-light-chromium/index.html"
-        },
-        {
-          "url": "https://mgifford.github.io/o-hat-scanner/runs/gouvernement-lu/gouvernement-lu--2026-05-24T05-19-16-710Z--luxembourg-weekly-desktop-light-chromium/index.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/o-hat-scanner/runs/gouvernement-lu/gouvernement-lu--2026-05-24T05-19-16-710Z--luxembourg-weekly-desktop-light-chromium/index.html"
-        },
-        {
-          "url": "https://mgifford.github.io/o-hat-scanner/runs/www-gov-pl/www-gov-pl--2026-05-23T09-36-04-892Z--poland-weekly-desktop-light-chromium/index.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/o-hat-scanner/runs/www-gov-pl/www-gov-pl--2026-05-23T09-36-04-892Z--poland-weekly-desktop-light-chromium/index.html"
         }
       ],
-      "verifiedAt": "2026-12-07T07:47:11.171Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -5101,51 +4107,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/o-hat-scanner/"
-        },
-        {
-          "url": "https://mgifford.github.io/o-hat-standalone/page1.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/o-hat-standalone/page1.html"
-        },
-        {
-          "url": "https://mgifford.github.io/o-hat-standalone/page2.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/o-hat-standalone/page2.html"
-        },
-        {
-          "url": "https://mgifford.github.io/o-hat-standalone/page3.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/o-hat-standalone/page3.html"
-        },
-        {
-          "url": "https://mgifford.github.io/o-hat-standalone/page4.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/o-hat-standalone/page4.html"
-        },
-        {
-          "url": "https://mgifford.github.io/o-hat-standalone/demo-bad.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/o-hat-standalone/demo-bad.html"
-        },
-        {
-          "url": "https://mgifford.github.io/o-hat-standalone/auth/login.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/o-hat-standalone/auth/login.html"
-        },
-        {
-          "url": "https://mgifford.github.io/o-hat-standalone/blog/post1.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/o-hat-standalone/blog/post1.html"
         }
       ],
-      "verifiedAt": "2026-12-07T07:47:11.171Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -5177,61 +4141,19 @@
           "finalUrl": "https://mgifford.github.io/occ/index.html"
         },
         {
+          "url": "https://mgifford.github.io/occ/search.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/occ/search.html"
+        },
+        {
           "url": "https://mgifford.github.io/occ/journeys.html",
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/occ/journeys.html"
-        },
-        {
-          "url": "https://mgifford.github.io/occ/adoption.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/occ/adoption.html"
-        },
-        {
-          "url": "https://mgifford.github.io/occ/architecture.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/occ/architecture.html"
-        },
-        {
-          "url": "https://mgifford.github.io/occ/building-blocks.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/occ/building-blocks.html"
-        },
-        {
-          "url": "https://mgifford.github.io/occ/software.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/occ/software.html"
-        },
-        {
-          "url": "https://mgifford.github.io/occ/sandbox.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/occ/sandbox.html"
-        },
-        {
-          "url": "https://mgifford.github.io/occ/assurance.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/occ/assurance.html"
-        },
-        {
-          "url": "https://mgifford.github.io/occ/gaps.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/occ/gaps.html"
-        },
-        {
-          "url": "https://mgifford.github.io/occ/community.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/occ/community.html"
         }
       ],
-      "verifiedAt": "2026-12-07T07:47:11.171Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -5280,61 +4202,19 @@
           "finalUrl": "https://mgifford.github.io/oln/index.html"
         },
         {
+          "url": "https://mgifford.github.io/oln/how-oln-works.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/oln/how-oln-works.html"
+        },
+        {
           "url": "https://mgifford.github.io/oln/search.html",
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/oln/search.html"
-        },
-        {
-          "url": "https://mgifford.github.io/oln/records/index.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/oln/records/index.html"
-        },
-        {
-          "url": "https://mgifford.github.io/oln/topics/index.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/oln/topics/index.html"
-        },
-        {
-          "url": "https://mgifford.github.io/oln/sources.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/oln/sources.html"
-        },
-        {
-          "url": "https://mgifford.github.io/oln/api/index.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/oln/api/index.html"
-        },
-        {
-          "url": "https://mgifford.github.io/oln/events/index.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/oln/events/index.html"
-        },
-        {
-          "url": "https://mgifford.github.io/oln/guides/index.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/oln/guides/index.html"
-        },
-        {
-          "url": "https://mgifford.github.io/oln/skills/index.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/oln/skills/index.html"
-        },
-        {
-          "url": "https://mgifford.github.io/oln/disagreements.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/oln/disagreements.html"
         }
       ],
-      "verifiedAt": "2026-12-07T07:47:11.171Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -5376,51 +4256,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/ontario-home-energy-futures/household.html"
-        },
-        {
-          "url": "https://mgifford.github.io/ontario-home-energy-futures/value-streams.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/ontario-home-energy-futures/value-streams.html"
-        },
-        {
-          "url": "https://mgifford.github.io/ontario-home-energy-futures/net-metering.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/ontario-home-energy-futures/net-metering.html"
-        },
-        {
-          "url": "https://mgifford.github.io/ontario-home-energy-futures/battery-generator.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/ontario-home-energy-futures/battery-generator.html"
-        },
-        {
-          "url": "https://mgifford.github.io/ontario-home-energy-futures/assumptions.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/ontario-home-energy-futures/assumptions.html"
-        },
-        {
-          "url": "https://mgifford.github.io/ontario-home-energy-futures/data-sources.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/ontario-home-energy-futures/data-sources.html"
-        },
-        {
-          "url": "https://mgifford.github.io/ontario-home-energy-futures/methodology.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/ontario-home-energy-futures/methodology.html"
-        },
-        {
-          "url": "https://mgifford.github.io/ontario-home-energy-futures/download.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/ontario-home-energy-futures/download.html"
         }
       ],
-      "verifiedAt": "2026-12-07T07:47:11.171Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -5512,21 +4350,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://open.gsa.gov/api/"
-        },
-        {
-          "url": "https://open.gsa.gov/code",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://open.gsa.gov/code/"
-        },
-        {
-          "url": "https://open.gsa.gov/contact",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://open.gsa.gov/contact/"
         }
       ],
-      "verifiedAt": "2026-12-07T16:45:34.902Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -5606,27 +4432,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/alt-text-scan/"
-        },
-        {
-          "url": "https://mgifford.github.io/open-scans/index.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/open-scans/index.html"
-        },
-        {
-          "url": "https://mgifford.github.io/open-scans/reports.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/open-scans/reports.html"
-        },
-        {
-          "url": "https://mgifford.github.io/open-scans/trends.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/open-scans/trends.html"
         }
       ],
-      "verifiedAt": "2026-12-07T16:45:34.902Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -5782,51 +4590,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/openacr-release-evidence/drupal-core-10.6.21/summary.json"
-        },
-        {
-          "url": "https://mgifford.github.io/openacr-release-evidence/drupal-core-10.6.21/openacr.yaml",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/openacr-release-evidence/drupal-core-10.6.21/openacr.yaml"
-        },
-        {
-          "url": "https://mgifford.github.io/openacr-release-evidence/drupal-core-10.6.21/openacr-validation.json",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/openacr-release-evidence/drupal-core-10.6.21/openacr-validation.json"
-        },
-        {
-          "url": "https://mgifford.github.io/openacr-release-evidence/drupal-core-10.6.21/acr.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/openacr-release-evidence/drupal-core-10.6.21/acr.html"
-        },
-        {
-          "url": "https://mgifford.github.io/openacr-release-evidence/drupal-core-11.4.12/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/openacr-release-evidence/drupal-core-11.4.12/"
-        },
-        {
-          "url": "https://mgifford.github.io/openacr-release-evidence/drupal-core-11.4.12/evidence.json",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/openacr-release-evidence/drupal-core-11.4.12/evidence.json"
-        },
-        {
-          "url": "https://mgifford.github.io/openacr-release-evidence/drupal-core-11.4.12/summary.json",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/openacr-release-evidence/drupal-core-11.4.12/summary.json"
-        },
-        {
-          "url": "https://mgifford.github.io/openacr-release-evidence/drupal-core-11.4.12/openacr.yaml",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/openacr-release-evidence/drupal-core-11.4.12/openacr.yaml"
         }
       ],
-      "verifiedAt": "2026-12-07T16:45:34.902Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": true,
         "nofollow": false
@@ -5900,51 +4666,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://opendesign.guide/2-the-designers-role"
-        },
-        {
-          "url": "https://opendesign.guide/3-getting-started",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://opendesign.guide/3-getting-started"
-        },
-        {
-          "url": "https://opendesign.guide/4-collaborative-workflows",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://opendesign.guide/4-collaborative-workflows"
-        },
-        {
-          "url": "https://opendesign.guide/5-design-process",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://opendesign.guide/5-design-process"
-        },
-        {
-          "url": "https://opendesign.guide/6-design-tools",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://opendesign.guide/6-design-tools"
-        },
-        {
-          "url": "https://opendesign.guide/7-design-for-collaboration",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://opendesign.guide/7-design-for-collaboration"
-        },
-        {
-          "url": "https://opendesign.guide/8-improving-ux",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://opendesign.guide/8-improving-ux"
-        },
-        {
-          "url": "https://opendesign.guide/9-build-your-presence",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://opendesign.guide/9-build-your-presence"
         }
       ],
-      "verifiedAt": "2026-12-07T16:45:34.902Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -5992,51 +4716,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://openlayers.org/doc/faq.html"
-        },
-        {
-          "url": "https://openlayers.org/doc/tutorials/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://openlayers.org/doc/tutorials/"
-        },
-        {
-          "url": "https://openlayers.org/workshop/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://openlayers.org/workshop/"
-        },
-        {
-          "url": "https://openlayers.org/en/latest/examples/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://openlayers.org/en/latest/examples/"
-        },
-        {
-          "url": "https://openlayers.org/en/latest/apidoc/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://openlayers.org/en/latest/apidoc/"
-        },
-        {
-          "url": "https://openlayers.org/en/v9.2.4/apidoc/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://openlayers.org/en/v9.2.4/apidoc/"
-        },
-        {
-          "url": "https://openlayers.org/en/v8.2.0/apidoc/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://openlayers.org/en/v8.2.0/apidoc/"
-        },
-        {
-          "url": "https://openlayers.org/en/v7.5.2/apidoc/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://openlayers.org/en/v7.5.2/apidoc/"
         }
       ],
-      "verifiedAt": "2026-12-07T16:45:34.902Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -6079,6 +4761,12 @@
       },
       "links": [
         {
+          "url": "https://mgifford.github.io/OpenWealth/practices/index.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/OpenWealth/practices/index.html"
+        },
+        {
           "url": "https://mgifford.github.io/OpenWealth/inflation-meter.html",
           "status": "pass",
           "httpStatus": 200,
@@ -6091,7 +4779,7 @@
           "finalUrl": "https://mgifford.github.io/OpenWealth/liquidity-levers.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -6180,19 +4868,25 @@
       },
       "links": [
         {
-          "url": "https://ox.ca/media/Open_UK_SOOC250460.jpg",
+          "url": "https://ox.ca/presentations/",
           "status": "pass",
           "httpStatus": 200,
-          "finalUrl": "https://ox.ca/media/Open_UK_SOOC250460.jpg"
+          "finalUrl": "https://ox.ca/presentations/"
         },
         {
           "url": "https://ox.ca/accessibility/",
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://ox.ca/accessibility/"
+        },
+        {
+          "url": "https://ox.ca/media/Open_UK_SOOC250460.jpg",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://ox.ca/media/Open_UK_SOOC250460.jpg"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -6234,51 +4928,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/ParaCharts/githubPagesShowcase.html"
-        },
-        {
-          "url": "https://mgifford.github.io/ParaCharts/exampleGallery.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/ParaCharts/exampleGallery.html"
-        },
-        {
-          "url": "https://mgifford.github.io/ParaCharts/chartTypes.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/ParaCharts/chartTypes.html"
-        },
-        {
-          "url": "https://mgifford.github.io/ParaCharts/controlPanel.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/ParaCharts/controlPanel.html"
-        },
-        {
-          "url": "https://mgifford.github.io/ParaCharts/shortcutsAndCommands.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/ParaCharts/shortcutsAndCommands.html"
-        },
-        {
-          "url": "https://mgifford.github.io/ParaCharts/accessibility.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/ParaCharts/accessibility.html"
-        },
-        {
-          "url": "https://mgifford.github.io/ParaCharts/customElements.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/ParaCharts/customElements.html"
-        },
-        {
-          "url": "https://mgifford.github.io/ParaCharts/manifest.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/ParaCharts/manifest.html"
         }
       ],
-      "verifiedAt": "2026-12-07T16:45:34.902Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -6465,33 +5117,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://www.primero.org/stories"
-        },
-        {
-          "url": "https://www.primero.org/pricing",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://www.primero.org/pricing"
-        },
-        {
-          "url": "https://www.primero.org/about-us",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://www.primero.org/about-us"
-        },
-        {
-          "url": "https://www.primero.org/search",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://www.primero.org/search"
-        },
-        {
-          "url": "https://www.primero.org/pages/cookie-policy",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://www.primero.org/pages/cookie-policy"
         }
       ],
-      "verifiedAt": "2026-12-26T14:18:00.655Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -6558,21 +5186,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/procurement-ld/docs/principle-mapping.yamlld"
-        },
-        {
-          "url": "https://mgifford.github.io/procurement-ld/docs/digital-regulations.yamlld",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/procurement-ld/docs/digital-regulations.yamlld"
-        },
-        {
-          "url": "https://mgifford.github.io/procurement-ld/docs/comparative-analysis.yamlld",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/procurement-ld/docs/comparative-analysis.yamlld"
         }
       ],
-      "verifiedAt": "2026-12-26T14:18:00.655Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -6620,51 +5236,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://resources.data.gov/categories/guidance/"
-        },
-        {
-          "url": "https://resources.data.gov/categories/publishing-and-harvesting-help",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://resources.data.gov/categories/publishing-and-harvesting-help/"
-        },
-        {
-          "url": "https://resources.data.gov/resources/harvester-help/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://resources.data.gov/resources/harvester-help/"
-        },
-        {
-          "url": "https://resources.data.gov/resources/dcat-us3/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://resources.data.gov/resources/dcat-us3/"
-        },
-        {
-          "url": "https://resources.data.gov/resources/dcat-us-priorities/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://resources.data.gov/resources/dcat-us-priorities/"
-        },
-        {
-          "url": "https://resources.data.gov/standards/catalog/dcat-us-3/catalog/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://resources.data.gov/standards/catalog/dcat-us-3/catalog/"
-        },
-        {
-          "url": "https://resources.data.gov/standards/catalog/dcat-us-3/dataset/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://resources.data.gov/standards/catalog/dcat-us-3/dataset/"
-        },
-        {
-          "url": "https://resources.data.gov/standards/catalog/dcat-us-3/distribution/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://resources.data.gov/standards/catalog/dcat-us-3/distribution/"
         }
       ],
-      "verifiedAt": "2026-12-26T14:18:00.655Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -6712,51 +5286,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://digital.gov/resources"
-        },
-        {
-          "url": "https://digital.gov/guides",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://digital.gov/guides"
-        },
-        {
-          "url": "https://digital.gov/news",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://digital.gov/news"
-        },
-        {
-          "url": "https://digital.gov/topics/user-experience",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://digital.gov/topics/user-experience"
-        },
-        {
-          "url": "https://digital.gov/guides/accessibility-for-teams/visual-design",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://digital.gov/guides/accessibility-for-teams/visual-design"
-        },
-        {
-          "url": "https://digital.gov/communities/communicators?promo",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://digital.gov/communities/communicators?promo"
-        },
-        {
-          "url": "https://digital.gov/communities/contact-center?promo",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://digital.gov/communities/contact-center?promo"
-        },
-        {
-          "url": "https://digital.gov/communities/multilingual?promo",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://digital.gov/communities/multilingual?promo"
         }
       ],
-      "verifiedAt": "2026-12-26T14:18:00.655Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -6835,51 +5367,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://www.digitalpublicgoods.net/registry"
-        },
-        {
-          "url": "https://www.digitalpublicgoods.net/decoded",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://www.digitalpublicgoods.net/decoded"
-        },
-        {
-          "url": "https://www.digitalpublicgoods.net/blog/dpgs-4-crisis-response",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://www.digitalpublicgoods.net/blog/dpgs-4-crisis-response"
-        },
-        {
-          "url": "https://www.digitalpublicgoods.net/blog/author/max-kintisch",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://www.digitalpublicgoods.net/blog/author/max-kintisch/page/1"
-        },
-        {
-          "url": "https://www.digitalpublicgoods.net/blog/sustaining-dpgs-4-dpi-interim-findings",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://www.digitalpublicgoods.net/blog/sustaining-dpgs-4-dpi-interim-findings"
-        },
-        {
-          "url": "https://www.digitalpublicgoods.net/blog/rethinking-friction-in-the-age-of-ai",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://www.digitalpublicgoods.net/blog/rethinking-friction-in-the-age-of-ai"
-        },
-        {
-          "url": "https://www.digitalpublicgoods.net/blog/author/lea-gimpel",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://www.digitalpublicgoods.net/blog/author/lea-gimpel/page/1"
-        },
-        {
-          "url": "https://www.digitalpublicgoods.net/blog/dpga-amm-2026-paris",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://www.digitalpublicgoods.net/blog/dpga-amm-2026-paris"
         }
       ],
-      "verifiedAt": "2026-12-26T14:18:00.655Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -6921,15 +5411,9 @@
           "status": "fail",
           "httpStatus": 404,
           "finalUrl": "https://mgifford.github.io/python-acr/$%7BlinkHref%7D"
-        },
-        {
-          "url": "https://mgifford.github.io/python-acr/$2",
-          "status": "fail",
-          "httpStatus": 404,
-          "finalUrl": "https://mgifford.github.io/python-acr/$2"
         }
       ],
-      "verifiedAt": "2026-12-26T14:18:00.655Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -6996,51 +5480,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/record-a-goose-sighting/explore/"
-        },
-        {
-          "url": "https://mgifford.github.io/record-a-goose-sighting/journeys/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/record-a-goose-sighting/journeys/"
-        },
-        {
-          "url": "https://mgifford.github.io/record-a-goose-sighting/lab/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/record-a-goose-sighting/lab/"
-        },
-        {
-          "url": "https://mgifford.github.io/record-a-goose-sighting/learn/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/record-a-goose-sighting/learn/"
-        },
-        {
-          "url": "https://mgifford.github.io/record-a-goose-sighting/results/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/record-a-goose-sighting/results/"
-        },
-        {
-          "url": "https://mgifford.github.io/record-a-goose-sighting/reference/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/record-a-goose-sighting/reference/"
-        },
-        {
-          "url": "https://mgifford.github.io/record-a-goose-sighting/steps/start/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/record-a-goose-sighting/steps/start/"
-        },
-        {
-          "url": "https://mgifford.github.io/record-a-goose-sighting/steps/worksheet/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/record-a-goose-sighting/steps/worksheet/"
         }
       ],
-      "verifiedAt": "2026-12-26T14:18:00.655Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": true,
         "nofollow": false
@@ -7234,21 +5676,9 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://w3c.github.io/silver/explainer/"
-        },
-        {
-          "url": "https://w3c.github.io/silver/prototypes/",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://w3c.github.io/silver/prototypes/"
-        },
-        {
-          "url": "https://w3c.github.io/silver/subgroups/xr/index.html",
-          "status": "pass",
-          "httpStatus": 200,
-          "finalUrl": "https://w3c.github.io/silver/subgroups/xr/index.html"
         }
       ],
-      "verifiedAt": "2026-12-26T14:18:00.655Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -7803,15 +6233,15 @@
     "mgifford/tune-my-repos": {
       "repository": "mgifford/tune-my-repos",
       "website": "https://mgifford.github.io/tune-my-repos/",
-      "overall": "warning",
+      "overall": "pass",
       "homepage": {
         "status": 200,
         "ok": true,
         "finalUrl": "https://mgifford.github.io/tune-my-repos/"
       },
       "canonical": {
-        "status": "warning",
-        "reason": "missing"
+        "status": "pass",
+        "value": "https://mgifford.github.io/tune-my-repos/"
       },
       "redirects": {
         "count": 0,
@@ -7838,7 +6268,7 @@
           "finalUrl": "https://mgifford.github.io/tune-my-repos/AGENTS.md"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -8162,19 +6592,19 @@
           "finalUrl": "https://mgifford.github.io/vital-core-nsf/index.html"
         },
         {
-          "url": "https://mgifford.github.io/vital-core-nsf/reports/www.nsf.gov/2026-W49/index.html",
+          "url": "https://mgifford.github.io/vital-core-nsf/reports/www.nsf.gov/2026-W52/index.html",
           "status": "pass",
           "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/vital-core-nsf/reports/www.nsf.gov/2026-W49/index.html"
+          "finalUrl": "https://mgifford.github.io/vital-core-nsf/reports/www.nsf.gov/2026-W52/index.html"
         },
         {
-          "url": "https://mgifford.github.io/vital-core-nsf/reports/par.nsf.gov/2026-W49/index.html",
+          "url": "https://mgifford.github.io/vital-core-nsf/reports/par.nsf.gov/2026-W52/index.html",
           "status": "pass",
           "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/vital-core-nsf/reports/par.nsf.gov/2026-W49/index.html"
+          "finalUrl": "https://mgifford.github.io/vital-core-nsf/reports/par.nsf.gov/2026-W52/index.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -8670,11 +7100,11 @@
       "homepage": {
         "status": 200,
         "ok": true,
-        "finalUrl": "https://web.dev/?hl=es-419"
+        "finalUrl": "https://web.dev/?hl=hi"
       },
       "canonical": {
         "status": "pass",
-        "value": "https://web.dev/?hl=es-419"
+        "value": "https://web.dev/?hl=hi"
       },
       "redirects": {
         "count": 1,
@@ -8682,7 +7112,7 @@
         "chain": [
           {
             "from": "https://web.dev",
-            "to": "https://web.dev/?hl=es-419",
+            "to": "https://web.dev/?hl=hi",
             "status": 302
           }
         ]
@@ -8692,22 +7122,22 @@
           "url": "https://web.dev/",
           "status": "pass",
           "httpStatus": 200,
-          "finalUrl": "https://web.dev/?hl=bn"
+          "finalUrl": "https://web.dev/?hl=hi"
         },
         {
-          "url": "https://web.dev/html?hl=es-419",
+          "url": "https://web.dev/html?hl=hi",
           "status": "pass",
           "httpStatus": 200,
-          "finalUrl": "https://web.dev/html?hl=es-419"
+          "finalUrl": "https://web.dev/html?hl=hi"
         },
         {
-          "url": "https://web.dev/css?hl=es-419",
+          "url": "https://web.dev/css?hl=hi",
           "status": "pass",
           "httpStatus": 200,
-          "finalUrl": "https://web.dev/css?hl=es-419"
+          "finalUrl": "https://web.dev/css?hl=hi"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-27T13:52:43.662Z",
       "robots": {
         "noindex": false,
         "nofollow": false
