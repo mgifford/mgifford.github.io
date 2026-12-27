@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "cursor": 162,
+  "cursor": 182,
   "summary": {
     "checked": 211,
-    "pass": 58,
+    "pass": 56,
     "warning": 115,
-    "fail": 17,
+    "fail": 19,
     "unableToVerify": 21,
-    "brokenLinks": 15
+    "brokenLinks": 21
   },
   "projects": {
     "mgifford/18f.gsa.gov": {
@@ -5676,9 +5676,21 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://w3c.github.io/silver/explainer/"
+        },
+        {
+          "url": "https://w3c.github.io/silver/prototypes/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://w3c.github.io/silver/prototypes/"
+        },
+        {
+          "url": "https://w3c.github.io/silver/subgroups/xr/index.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://w3c.github.io/silver/subgroups/xr/index.html"
         }
       ],
-      "verifiedAt": "2026-12-27T13:52:43.662Z",
+      "verifiedAt": "2026-12-27T14:42:09.906Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -5845,9 +5857,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://standard.publiccode.net/readers-guide.html"
+        },
+        {
+          "url": "https://standard.publiccode.net/criteria/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://standard.publiccode.net/criteria/"
+        },
+        {
+          "url": "https://standard.publiccode.net/criteria/code-in-the-open.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://standard.publiccode.net/criteria/code-in-the-open.html"
+        },
+        {
+          "url": "https://standard.publiccode.net/criteria/bundle-policy-and-source-code.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://standard.publiccode.net/criteria/bundle-policy-and-source-code.html"
+        },
+        {
+          "url": "https://standard.publiccode.net/criteria/make-the-codebase-reusable-and-portable.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://standard.publiccode.net/criteria/make-the-codebase-reusable-and-portable.html"
+        },
+        {
+          "url": "https://standard.publiccode.net/criteria/welcome-contributors.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://standard.publiccode.net/criteria/welcome-contributors.html"
+        },
+        {
+          "url": "https://standard.publiccode.net/criteria/make-contributing-easy.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://standard.publiccode.net/criteria/make-contributing-easy.html"
+        },
+        {
+          "url": "https://standard.publiccode.net/criteria/maintain-version-control.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://standard.publiccode.net/criteria/maintain-version-control.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-27T14:42:09.906Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -5889,9 +5943,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://strapi.io/user-stories"
+        },
+        {
+          "url": "https://strapi.io/community",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://strapi.io/community"
+        },
+        {
+          "url": "https://strapi.io/pricing-cms",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://strapi.io/pricing-cms"
+        },
+        {
+          "url": "https://strapi.io/contact-sales",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://strapi.io/contact-sales"
+        },
+        {
+          "url": "https://strapi.io/demo",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://strapi.io/demo"
+        },
+        {
+          "url": "https://strapi.io/create-apis",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://strapi.io/create-apis"
+        },
+        {
+          "url": "https://strapi.io/hosting",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://strapi.io/hosting"
+        },
+        {
+          "url": "https://strapi.io/user-stories/tesco",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://strapi.io/user-stories/tesco"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-27T14:42:09.906Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -5940,9 +6036,27 @@
           "status": "fail",
           "httpStatus": 404,
           "finalUrl": "https://mgifford.github.io/STYLES.md/examples/"
+        },
+        {
+          "url": "https://mgifford.github.io/STYLES.md/AGENTS.md",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/STYLES.md/AGENTS.md"
+        },
+        {
+          "url": "https://mgifford.github.io/STYLES.md/ACCESSIBILITY.md",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/STYLES.md/ACCESSIBILITY.md"
+        },
+        {
+          "url": "https://mgifford.github.io/STYLES.md/SUSTAINABILITY.md",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/STYLES.md/SUSTAINABILITY.md"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-27T14:42:09.906Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -5976,7 +6090,7 @@
     "mgifford/SUSTAINABILITY.md": {
       "repository": "mgifford/SUSTAINABILITY.md",
       "website": "https://mgifford.github.io/SUSTAINABILITY.md",
-      "overall": "pass",
+      "overall": "fail",
       "homepage": {
         "status": 200,
         "ok": true,
@@ -6015,9 +6129,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/SUSTAINABILITY.md/action-playbook/"
+        },
+        {
+          "url": "https://mgifford.github.io/SUSTAINABILITY.md/README/",
+          "status": "fail",
+          "httpStatus": 404,
+          "finalUrl": "https://mgifford.github.io/SUSTAINABILITY.md/README/"
+        },
+        {
+          "url": "https://mgifford.github.io/SUSTAINABILITY.md/github-actions-sustainability/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/SUSTAINABILITY.md/github-actions-sustainability/"
+        },
+        {
+          "url": "https://mgifford.github.io/SUSTAINABILITY.md/measuring-energy/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/SUSTAINABILITY.md/measuring-energy/"
+        },
+        {
+          "url": "https://mgifford.github.io/SUSTAINABILITY.md/reporting-sustainability-metrics/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/SUSTAINABILITY.md/reporting-sustainability-metrics/"
+        },
+        {
+          "url": "https://mgifford.github.io/SUSTAINABILITY.md/wsg-references/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/SUSTAINABILITY.md/wsg-references/"
+        },
+        {
+          "url": "https://mgifford.github.io/SUSTAINABILITY.md/resources/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/SUSTAINABILITY.md/resources/"
+        },
+        {
+          "url": "https://mgifford.github.io/SUSTAINABILITY.md/guidelines/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/SUSTAINABILITY.md/guidelines/"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-27T14:42:09.906Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -6084,9 +6240,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/svg-review/proposed/reports/patch-gallery.html"
+        },
+        {
+          "url": "https://mgifford.github.io/svg-review/proposed/reports/svg-properties.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/svg-review/proposed/reports/svg-properties.html"
+        },
+        {
+          "url": "https://mgifford.github.io/svg-review/proposed/reports/change-ledger.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/svg-review/proposed/reports/change-ledger.html"
+        },
+        {
+          "url": "https://mgifford.github.io/svg-review/proposed/reports/over-300-optimization.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/svg-review/proposed/reports/over-300-optimization.html"
+        },
+        {
+          "url": "https://mgifford.github.io/svg-review/SVG-IMPROVEMENT-PLAN.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/svg-review/SVG-IMPROVEMENT-PLAN.html"
+        },
+        {
+          "url": "https://mgifford.github.io/svg-review/proposed/index.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/svg-review/proposed/index.html"
+        },
+        {
+          "url": "https://mgifford.github.io/svg-review/proposed/reports/high-use-optimization.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/svg-review/proposed/reports/high-use-optimization.html"
+        },
+        {
+          "url": "https://mgifford.github.io/svg-review/proposed/reports/usage-method.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/svg-review/proposed/reports/usage-method.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-27T14:42:09.906Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -6134,9 +6332,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://www.liip.ch/en/services/strategy/understand-users"
+        },
+        {
+          "url": "https://www.liip.ch/en/services/strategy/fit-market-needs",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.liip.ch/en/services/strategy/fit-market-needs"
+        },
+        {
+          "url": "https://www.liip.ch/en/services/strategy/generate-business",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.liip.ch/en/services/strategy/generate-business"
+        },
+        {
+          "url": "https://www.liip.ch/en/services/strategy/improve-iteratively",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.liip.ch/en/services/strategy/improve-iteratively"
+        },
+        {
+          "url": "https://www.liip.ch/en/services/strategy/digital-responsibility",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.liip.ch/en/services/strategy/digital-responsibility"
+        },
+        {
+          "url": "https://www.liip.ch/en/services/content",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.liip.ch/en/services/content"
+        },
+        {
+          "url": "https://www.liip.ch/en/services/content/content-audit",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.liip.ch/en/services/content/content-audit"
+        },
+        {
+          "url": "https://www.liip.ch/en/services/content/ux-writing",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.liip.ch/en/services/content/ux-writing"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-27T14:42:09.906Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -6302,7 +6542,7 @@
     "mgifford/unosw.plus": {
       "repository": "mgifford/unosw.plus",
       "website": "https://unosw.plus",
-      "overall": "pass",
+      "overall": "fail",
       "homepage": {
         "status": 200,
         "ok": true,
@@ -6335,9 +6575,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://unosw.plus/events.html"
+        },
+        {
+          "url": "https://unosw.plus/places-map.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://unosw.plus/places-map.html"
+        },
+        {
+          "url": "https://unosw.plus/2025-resources.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://unosw.plus/2025-resources.html"
+        },
+        {
+          "url": "https://unosw.plus/$%7BgcalHref%7D",
+          "status": "fail",
+          "httpStatus": 404,
+          "finalUrl": "https://unosw.plus/$%7BgcalHref%7D"
+        },
+        {
+          "url": "https://unosw.plus/$%7BoutlookHref%7D",
+          "status": "fail",
+          "httpStatus": 404,
+          "finalUrl": "https://unosw.plus/$%7BoutlookHref%7D"
+        },
+        {
+          "url": "https://unosw.plus/$%7BicsHref%7D",
+          "status": "fail",
+          "httpStatus": 404,
+          "finalUrl": "https://unosw.plus/$%7BicsHref%7D"
+        },
+        {
+          "url": "https://unosw.plus/$%7BsafeHref%7D",
+          "status": "fail",
+          "httpStatus": 404,
+          "finalUrl": "https://unosw.plus/$%7BsafeHref%7D"
+        },
+        {
+          "url": "https://unosw.plus/$%7BUN_LINK%7D",
+          "status": "fail",
+          "httpStatus": 404,
+          "finalUrl": "https://unosw.plus/$%7BUN_LINK%7D"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-27T14:42:09.906Z",
       "robots": {
         "noindex": false,
         "nofollow": false

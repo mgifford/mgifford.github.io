@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "cursor": 82,
+  "cursor": 92,
   "scope": "Public https sites on mgifford.github.io only; axe-core WCAG 2.2 AA screening, not a conformance claim.",
   "summary": {
-    "checked": 81,
-    "pass": 50,
+    "checked": 90,
+    "pass": 56,
     "warning": 0,
-    "fail": 29,
+    "fail": 32,
     "unableToVerify": 2
   },
   "projects": {
@@ -1986,6 +1986,219 @@
         "total": 0
       },
       "verifiedAt": "2026-12-27T13:54:05.515Z",
+      "httpStatus": 200
+    },
+    "mgifford/openacr-release-evidence": {
+      "repository": "mgifford/openacr-release-evidence",
+      "url": "https://mgifford.github.io/openacr-release-evidence/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T14:42:23.553Z",
+      "httpStatus": 200
+    },
+    "mgifford/openapi-reference": {
+      "repository": "mgifford/openapi-reference",
+      "url": "https://mgifford.github.io/openapi-reference/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T14:42:24.186Z",
+      "httpStatus": 200
+    },
+    "mgifford/OpenWealth": {
+      "repository": "mgifford/OpenWealth",
+      "url": "https://mgifford.github.io/OpenWealth/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T14:42:25.446Z",
+      "httpStatus": 200
+    },
+    "mgifford/oss-campaign": {
+      "repository": "mgifford/oss-campaign",
+      "url": "https://mgifford.github.io/oss-campaign/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "link-in-text-block",
+            "impact": "serious",
+            "help": "Links must be distinguishable without relying on color",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=playwright",
+            "nodes": 2
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-27T14:42:26.040Z",
+      "httpStatus": 200
+    },
+    "mgifford/ParaCharts": {
+      "repository": "mgifford/ParaCharts",
+      "url": "https://mgifford.github.io/ParaCharts/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T14:42:26.607Z",
+      "httpStatus": 200
+    },
+    "mgifford/pdf-alt-fixer": {
+      "repository": "mgifford/pdf-alt-fixer",
+      "url": "https://mgifford.github.io/pdf-alt-fixer/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T14:42:27.338Z",
+      "httpStatus": 200
+    },
+    "mgifford/pdf-crawler": {
+      "repository": "mgifford/pdf-crawler",
+      "url": "https://mgifford.github.io/pdf-crawler/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "nodes": 7
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-27T14:42:27.884Z",
+      "httpStatus": 200
+    },
+    "mgifford/perception": {
+      "repository": "mgifford/perception",
+      "url": "https://mgifford.github.io/perception/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "nodes": 1
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-27T14:42:28.693Z",
+      "httpStatus": 200
+    },
+    "mgifford/permutations": {
+      "repository": "mgifford/permutations",
+      "url": "https://mgifford.github.io/permutations/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-27T14:42:29.414Z",
       "httpStatus": 200
     }
   }
