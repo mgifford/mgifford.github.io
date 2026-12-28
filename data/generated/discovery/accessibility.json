@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "cursor": 92,
+  "cursor": 102,
   "scope": "Public https sites on mgifford.github.io only; axe-core WCAG 2.2 AA screening, not a conformance claim.",
   "summary": {
-    "checked": 90,
-    "pass": 56,
+    "checked": 100,
+    "pass": 60,
     "warning": 0,
-    "fail": 32,
+    "fail": 38,
     "unableToVerify": 2
   },
   "projects": {
@@ -2199,6 +2199,299 @@
         "total": 0
       },
       "verifiedAt": "2026-12-27T14:42:29.414Z",
+      "httpStatus": 200
+    },
+    "mgifford/playbook-boston-ottawa": {
+      "repository": "mgifford/playbook-boston-ottawa",
+      "url": "https://mgifford.github.io/playbook-boston-ottawa/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "nodes": 8
+          },
+          {
+            "id": "meta-viewport",
+            "impact": "moderate",
+            "help": "Zooming and scaling must not be disabled",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=playwright",
+            "nodes": 1
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 1,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 1,
+        "minor": 0,
+        "total": 2
+      },
+      "verifiedAt": "2026-12-28T17:57:42.610Z",
+      "httpStatus": 200
+    },
+    "mgifford/print-css-bookmarklet": {
+      "repository": "mgifford/print-css-bookmarklet",
+      "url": "https://mgifford.github.io/print-css-bookmarklet/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "nodes": 21
+          },
+          {
+            "id": "link-in-text-block",
+            "impact": "serious",
+            "help": "Links must be distinguishable without relying on color",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=playwright",
+            "nodes": 6
+          },
+          {
+            "id": "scrollable-region-focusable",
+            "impact": "serious",
+            "help": "Scrollable region must have keyboard access",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=playwright",
+            "nodes": 2
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 3,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 3,
+        "moderate": 0,
+        "minor": 0,
+        "total": 3
+      },
+      "verifiedAt": "2026-12-28T17:57:43.543Z",
+      "httpStatus": 200
+    },
+    "mgifford/procurement-ld": {
+      "repository": "mgifford/procurement-ld",
+      "url": "https://mgifford.github.io/procurement-ld/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-28T17:57:44.102Z",
+      "httpStatus": 200
+    },
+    "mgifford/publiccode-editor": {
+      "repository": "mgifford/publiccode-editor",
+      "url": "https://mgifford.github.io/publiccode-editor/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-28T17:57:44.578Z",
+      "httpStatus": 200
+    },
+    "mgifford/python-acr": {
+      "repository": "mgifford/python-acr",
+      "url": "https://mgifford.github.io/python-acr/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "select-name",
+            "impact": "critical",
+            "help": "Select element must have an accessible name",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=playwright",
+            "nodes": 1
+          }
+        ],
+        "counts": {
+          "critical": 1,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 1,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-28T17:57:45.066Z",
+      "httpStatus": 200
+    },
+    "mgifford/READi": {
+      "repository": "mgifford/READi",
+      "url": "https://mgifford.github.io/READi/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "nodes": 9
+          },
+          {
+            "id": "html-has-lang",
+            "impact": "serious",
+            "help": "<html> element must have a lang attribute",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=playwright",
+            "nodes": 1
+          },
+          {
+            "id": "link-in-text-block",
+            "impact": "serious",
+            "help": "Links must be distinguishable without relying on color",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=playwright",
+            "nodes": 5
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 3,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 3,
+        "moderate": 0,
+        "minor": 0,
+        "total": 3
+      },
+      "verifiedAt": "2026-12-28T17:57:45.555Z",
+      "httpStatus": 200
+    },
+    "mgifford/record-a-goose-sighting": {
+      "repository": "mgifford/record-a-goose-sighting",
+      "url": "https://mgifford.github.io/record-a-goose-sighting/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-28T17:57:46.146Z",
+      "httpStatus": 200
+    },
+    "mgifford/risky-weather": {
+      "repository": "mgifford/risky-weather",
+      "url": "https://mgifford.github.io/risky-weather/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-28T17:57:46.939Z",
+      "httpStatus": 200
+    },
+    "mgifford/rockstar": {
+      "repository": "mgifford/rockstar",
+      "url": "https://mgifford.github.io/rockstar/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "nodes": 24
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-28T17:57:47.743Z",
+      "httpStatus": 200
+    },
+    "mgifford/sam_gov_md": {
+      "repository": "mgifford/sam_gov_md",
+      "url": "https://mgifford.github.io/sam_gov_md/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "target-size",
+            "impact": "serious",
+            "help": "All touch targets must be 24px large, or leave sufficient space",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
+            "nodes": 9
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-28T17:57:48.242Z",
       "httpStatus": 200
     }
   }

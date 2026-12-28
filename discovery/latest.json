@@ -1,6 +1,6 @@
 {
   "schemaVersion": "0.1.0",
-  "sourceSnapshotAt": "2026-12-28T16:46:05.137Z",
+  "sourceSnapshotAt": "2026-12-28T17:56:41.763Z",
   "methodology": "Local, deterministic checks over the curated repository snapshot, projects.json and the explicit sitemap registry. No external URL, MCP or accessibility audit is claimed.",
   "summary": {
     "projects": 357,
@@ -9,16 +9,16 @@
     "descriptionWarnings": 11,
     "projectStatus": {
       "pass": 139,
-      "warning": 163,
-      "fail": 55,
+      "warning": 158,
+      "fail": 60,
       "not-applicable": 0,
       "not-tested": 0,
       "unable-to-verify": 0
     },
     "checkStatus": {
-      "pass": 1220,
-      "warning": 343,
-      "fail": 62,
+      "pass": 1223,
+      "warning": 344,
+      "fail": 68,
       "not-applicable": 292,
       "not-tested": 357,
       "unable-to-verify": 23
@@ -65,13 +65,13 @@
       "id": "catalogue_websites",
       "label": "Declared catalogue websites return a live response",
       "status": "fail",
-      "evidence": "211 checked: 187 live, 7 missing, 4 unavailable, 13 unverified."
+      "evidence": "211 checked: 187 live, 6 missing, 5 unavailable, 13 unverified."
     },
     {
       "id": "external_urls",
       "label": "Live homepage, redirect and canonical checks",
       "status": "fail",
-      "evidence": "211 checked: 56 pass, 115 warning, 19 fail, 21 unable to verify; 21 broken links."
+      "evidence": "211 checked: 55 pass, 116 warning, 19 fail, 21 unable to verify; 26 broken links."
     },
     {
       "id": "mcp",
@@ -83,7 +83,7 @@
       "id": "accessibility",
       "label": "Accessibility of linked project sites",
       "status": "fail",
-      "evidence": "90 Atlas-host sites screened with axe WCAG 2.2 AA: 56 pass, 0 warning, 32 fail, 2 unable. Screening only; manual testing is still required."
+      "evidence": "100 Atlas-host sites screened with axe WCAG 2.2 AA: 60 pass, 0 warning, 38 fail, 2 unable. Screening only; manual testing is still required."
     }
   ],
   "projects": [
@@ -6476,7 +6476,7 @@
         },
         "websiteReachability": {
           "status": "fail",
-          "evidence": "Declared website returned 404."
+          "evidence": "Declared website returned 503."
         },
         "homepageLinks": {
           "status": "fail",
@@ -9421,7 +9421,7 @@
       "url": "https://github.com/mgifford/playbook-boston-ottawa",
       "id": "https://mgifford.github.io/projects.json#repo-127062640",
       "website": "https://mgifford.github.io/playbook-boston-ottawa/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -9446,6 +9446,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "2 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
@@ -9501,7 +9505,7 @@
       "url": "https://github.com/mgifford/print-css-bookmarklet",
       "id": "https://mgifford.github.io/projects.json#repo-1028551670",
       "website": "https://mgifford.github.io/print-css-bookmarklet/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -9526,6 +9530,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "3 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "pass",
@@ -9566,6 +9574,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "pass",
@@ -9687,6 +9699,10 @@
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
         },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
+        },
         "homepageLinks": {
           "status": "warning",
           "evidence": "missing"
@@ -9799,6 +9815,10 @@
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
         },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "1 axe rules reported; manual testing is still required."
+        },
         "homepageLinks": {
           "status": "fail",
           "evidence": "missing"
@@ -9877,7 +9897,7 @@
       "url": "https://github.com/mgifford/READi",
       "id": "https://mgifford.github.io/projects.json#repo-89957286",
       "website": "https://mgifford.github.io/READi/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -9902,6 +9922,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "3 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
@@ -9942,6 +9966,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
@@ -10111,6 +10139,10 @@
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
         },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
+        },
         "homepageLinks": {
           "status": "pass",
           "evidence": "Homepage, canonical and checked same-origin links passed."
@@ -10125,7 +10157,7 @@
       "url": "https://github.com/mgifford/rockstar",
       "id": "https://mgifford.github.io/projects.json#repo-1216271757",
       "website": "https://mgifford.github.io/rockstar/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -10150,6 +10182,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "1 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
@@ -10197,7 +10233,7 @@
       "url": "https://github.com/mgifford/sam_gov_md",
       "id": "https://mgifford.github.io/projects.json#repo-1172918240",
       "website": "https://mgifford.github.io/sam_gov_md/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -10222,6 +10258,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "1 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
@@ -13026,8 +13066,8 @@
           "evidence": "Declared website returned a 2xx response at the last check."
         },
         "homepageLinks": {
-          "status": "pass",
-          "evidence": "Homepage, canonical and checked same-origin links passed."
+          "status": "warning",
+          "evidence": "See data/generated/discovery/links.json."
         }
       },
       "recommendations": [
