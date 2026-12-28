@@ -1226,7 +1226,7 @@
       "@type": "SoftwareSourceCode",
       "@id": "https://mgifford.github.io/projects.json#repo-1513145104",
       "name": "marp-live",
-      "description": "A lightweight MVP for creating presentations with Markdown, built with Svelte, Vite, and Marp Core.",
+      "description": "A localfirst Marp Markdown authoring workspace, built with Svelte, Vite, and Marp Core.",
       "codeRepository": "https://github.com/mgifford/marp-live",
       "url": "https://mgifford.github.io/marp-live/",
       "keywords": [
