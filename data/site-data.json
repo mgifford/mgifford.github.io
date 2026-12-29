@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T17:56:41.763Z",
-  "sourceGeneratedAt": "2026-12-28T17:56:41.763Z",
+  "generatedAt": "2026-12-29T15:52:36.203Z",
+  "sourceGeneratedAt": "2026-12-29T15:52:36.203Z",
   "owner": "mgifford",
   "sortingDefaults": {
     "public": "created",
@@ -28,8 +28,8 @@
     "withCopilotInstructions": 43
   },
   "freshness": {
-    "repoSnapshotGeneratedAt": "2026-12-28T17:56:41.763Z",
-    "changesGeneratedAt": "2026-12-28T17:56:41.763Z",
+    "repoSnapshotGeneratedAt": "2026-12-29T15:52:36.203Z",
+    "changesGeneratedAt": "2026-12-29T15:52:36.203Z",
     "screenshotsGeneratedAt": "2026-12-28T16:48:14.058Z",
     "activityGeneratedAt": "2026-12-28T16:46:27.506Z",
     "repoCountDelta": 0
@@ -247,7 +247,7 @@
     ]
   },
   "changes": {
-    "generatedAt": "2026-12-28T17:56:41.763Z",
+    "generatedAt": "2026-12-29T15:52:36.203Z",
     "owner": "mgifford",
     "counts": {
       "previous": 357,
@@ -256,7 +256,7 @@
       "deleted": 0,
       "archivedNow": 0,
       "unarchivedNow": 0,
-      "updated": 10
+      "updated": 24
     },
     "added": [],
     "deleted": [],
@@ -264,83 +264,195 @@
     "unarchivedNow": [],
     "updated": [
       {
-        "fullName": "mgifford/Containers-Hamlet",
-        "previousUpdatedAt": "2026-11-23T00:00:40Z",
-        "updatedAt": "2026-11-23T00:00:40Z",
-        "previousPushedAt": "2026-12-28T16:44:18Z",
-        "pushedAt": "2026-12-28T17:40:55Z",
+        "fullName": "mgifford/a11y-svg",
+        "previousUpdatedAt": "2026-11-09T23:05:26Z",
+        "updatedAt": "2026-11-09T23:05:26Z",
+        "previousPushedAt": "2026-12-27T02:07:48Z",
+        "pushedAt": "2026-12-29T05:59:12Z",
         "changes": []
       },
       {
-        "fullName": "mgifford/drupal-core-lab",
-        "previousUpdatedAt": "2026-11-24T15:22:10Z",
-        "updatedAt": "2026-11-24T15:22:10Z",
-        "previousPushedAt": "2026-12-26T16:42:45Z",
-        "pushedAt": "2026-12-28T17:51:31Z",
+        "fullName": "mgifford/ACCESSIBILITY.md",
+        "previousUpdatedAt": "2026-12-19T10:33:02Z",
+        "updatedAt": "2026-12-19T10:33:02Z",
+        "previousPushedAt": "2026-12-28T16:35:41Z",
+        "pushedAt": "2026-12-29T05:58:15Z",
+        "changes": []
+      },
+      {
+        "fullName": "mgifford/Containers-Hamlet",
+        "previousUpdatedAt": "2026-11-23T00:00:40Z",
+        "updatedAt": "2026-12-29T06:34:10Z",
+        "previousPushedAt": "2026-12-28T17:40:55Z",
+        "pushedAt": "2026-12-29T15:14:00Z",
+        "changes": []
+      },
+      {
+        "fullName": "mgifford/contrast-plus",
+        "previousUpdatedAt": "2026-11-02T18:09:38Z",
+        "updatedAt": "2026-11-02T18:09:38Z",
+        "previousPushedAt": "2026-12-07T15:53:27Z",
+        "pushedAt": "2026-12-29T15:02:43Z",
+        "changes": []
+      },
+      {
+        "fullName": "mgifford/daily-dap",
+        "previousUpdatedAt": "2026-11-09T20:29:04Z",
+        "updatedAt": "2026-11-09T20:29:04Z",
+        "previousPushedAt": "2026-12-28T10:15:12Z",
+        "pushedAt": "2026-12-29T05:59:31Z",
+        "changes": []
+      },
+      {
+        "fullName": "mgifford/daily-hhs",
+        "previousUpdatedAt": "2026-11-02T18:11:12Z",
+        "updatedAt": "2026-11-02T18:11:12Z",
+        "previousPushedAt": "2026-12-27T17:55:39Z",
+        "pushedAt": "2026-12-28T20:22:39Z",
+        "changes": []
+      },
+      {
+        "fullName": "mgifford/dot-gov-scans",
+        "previousUpdatedAt": "2026-12-12T00:55:05Z",
+        "updatedAt": "2026-12-12T00:55:05Z",
+        "previousPushedAt": "2026-12-28T16:36:05Z",
+        "pushedAt": "2026-12-29T04:15:48Z",
+        "changes": []
+      },
+      {
+        "fullName": "mgifford/drupal-core",
+        "previousUpdatedAt": "2026-11-02T18:27:55Z",
+        "updatedAt": "2026-11-02T18:27:55Z",
+        "previousPushedAt": "2026-12-28T13:46:46Z",
+        "pushedAt": "2026-12-29T15:49:31Z",
         "changes": []
       },
       {
         "fullName": "mgifford/edu-scans",
         "previousUpdatedAt": "2026-11-12T14:45:08Z",
         "updatedAt": "2026-11-12T14:45:08Z",
-        "previousPushedAt": "2026-12-28T15:57:25Z",
-        "pushedAt": "2026-12-28T17:09:51Z",
+        "previousPushedAt": "2026-12-28T17:09:51Z",
+        "pushedAt": "2026-12-29T15:19:40Z",
         "changes": []
       },
       {
         "fullName": "mgifford/eu-plus-government-scans",
         "previousUpdatedAt": "2026-11-25T09:29:25Z",
         "updatedAt": "2026-11-25T09:29:25Z",
-        "previousPushedAt": "2026-12-28T14:36:42Z",
-        "pushedAt": "2026-12-28T17:32:55Z",
+        "previousPushedAt": "2026-12-28T17:32:55Z",
+        "pushedAt": "2026-12-29T13:04:05Z",
         "changes": []
       },
       {
         "fullName": "mgifford/FOSDEM-website",
         "previousUpdatedAt": "2026-09-30T06:33:34Z",
         "updatedAt": "2026-09-30T06:33:34Z",
-        "previousPushedAt": "2026-12-28T15:55:12Z",
-        "pushedAt": "2026-12-28T17:06:45Z",
+        "previousPushedAt": "2026-12-28T17:06:45Z",
+        "pushedAt": "2026-12-29T15:44:54Z",
         "changes": []
       },
       {
         "fullName": "mgifford/marp-live",
         "previousUpdatedAt": "2026-12-27T04:15:16Z",
         "updatedAt": "2026-12-27T04:15:16Z",
-        "previousPushedAt": "2026-12-28T16:30:43Z",
-        "pushedAt": "2026-12-28T17:52:32Z",
+        "previousPushedAt": "2026-12-28T17:52:32Z",
+        "pushedAt": "2026-12-29T14:51:03Z",
         "changes": []
       },
       {
         "fullName": "mgifford/mgifford.github.io",
         "previousUpdatedAt": "2026-11-23T21:49:14Z",
         "updatedAt": "2026-11-23T21:49:14Z",
-        "previousPushedAt": "2026-12-27T14:42:33Z",
-        "pushedAt": "2026-12-28T16:48:18Z",
+        "previousPushedAt": "2026-12-28T16:48:18Z",
+        "pushedAt": "2026-12-29T05:52:09Z",
+        "changes": []
+      },
+      {
+        "fullName": "mgifford/occ",
+        "previousUpdatedAt": "2026-12-18T15:38:06Z",
+        "updatedAt": "2026-12-18T15:38:06Z",
+        "previousPushedAt": "2026-12-25T18:12:53Z",
+        "pushedAt": "2026-12-29T15:51:14Z",
         "changes": []
       },
       {
         "fullName": "mgifford/open-scans",
         "previousUpdatedAt": "2026-12-17T18:33:35Z",
         "updatedAt": "2026-12-17T18:33:35Z",
-        "previousPushedAt": "2026-12-28T16:35:54Z",
-        "pushedAt": "2026-12-28T17:46:55Z",
+        "previousPushedAt": "2026-12-28T17:46:55Z",
+        "pushedAt": "2026-12-29T15:08:29Z",
+        "changes": []
+      },
+      {
+        "fullName": "mgifford/openacr-release-evidence",
+        "previousUpdatedAt": "2026-12-12T00:39:37Z",
+        "updatedAt": "2026-12-12T00:39:37Z",
+        "previousPushedAt": "2026-12-26T16:49:33Z",
+        "pushedAt": "2026-12-29T05:59:50Z",
+        "changes": []
+      },
+      {
+        "fullName": "mgifford/ox.ca",
+        "previousUpdatedAt": "2026-11-05T13:01:31Z",
+        "updatedAt": "2026-11-05T13:01:31Z",
+        "previousPushedAt": "2026-12-19T23:05:50Z",
+        "pushedAt": "2026-12-29T15:50:36Z",
         "changes": []
       },
       {
         "fullName": "mgifford/pdf-crawler",
         "previousUpdatedAt": "2026-12-04T16:39:40Z",
         "updatedAt": "2026-12-04T16:39:40Z",
-        "previousPushedAt": "2026-12-26T16:50:14Z",
-        "pushedAt": "2026-12-28T17:40:49Z",
+        "previousPushedAt": "2026-12-28T17:40:49Z",
+        "pushedAt": "2026-12-29T15:45:54Z",
+        "changes": []
+      },
+      {
+        "fullName": "mgifford/top-task-finder",
+        "previousUpdatedAt": "2026-11-05T15:02:48Z",
+        "updatedAt": "2026-11-05T15:02:48Z",
+        "previousPushedAt": "2026-12-26T18:28:09Z",
+        "pushedAt": "2026-12-29T05:51:41Z",
+        "changes": []
+      },
+      {
+        "fullName": "mgifford/tune-my-repos",
+        "previousUpdatedAt": "2026-11-11T17:54:06Z",
+        "updatedAt": "2026-11-11T17:54:06Z",
+        "previousPushedAt": "2026-12-27T15:54:01Z",
+        "pushedAt": "2026-12-29T15:00:48Z",
+        "changes": []
+      },
+      {
+        "fullName": "mgifford/vital-core",
+        "previousUpdatedAt": "2026-11-12T08:55:57Z",
+        "updatedAt": "2026-11-12T08:55:57Z",
+        "previousPushedAt": "2026-12-26T18:05:22Z",
+        "pushedAt": "2026-12-28T21:36:59Z",
+        "changes": []
+      },
+      {
+        "fullName": "mgifford/vital-core-data",
+        "previousUpdatedAt": "2026-11-12T11:40:57Z",
+        "updatedAt": "2026-11-12T11:40:57Z",
+        "previousPushedAt": "2026-12-28T15:36:13Z",
+        "pushedAt": "2026-12-29T14:31:43Z",
         "changes": []
       },
       {
         "fullName": "mgifford/vital-core-nsf-data",
         "previousUpdatedAt": "2026-11-12T11:02:24Z",
         "updatedAt": "2026-11-12T11:02:24Z",
-        "previousPushedAt": "2026-12-28T14:58:48Z",
-        "pushedAt": "2026-12-28T17:45:47Z",
+        "previousPushedAt": "2026-12-28T17:45:47Z",
+        "pushedAt": "2026-12-29T15:51:44Z",
+        "changes": []
+      },
+      {
+        "fullName": "mgifford/wcag-spine",
+        "previousUpdatedAt": "2026-11-12T10:14:00Z",
+        "updatedAt": "2026-11-12T10:14:00Z",
+        "previousPushedAt": "2026-12-28T09:18:36Z",
+        "pushedAt": "2026-12-29T09:03:07Z",
         "changes": []
       }
     ]
@@ -382,12 +494,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -425,10 +537,10 @@
       "stars": 91,
       "forksCount": 13,
       "watchers": 91,
-      "openIssues": 12,
+      "openIssues": 10,
       "createdAt": "2026-02-19T14:56:55Z",
       "updatedAt": "2026-12-19T10:33:02Z",
-      "pushedAt": "2026-12-28T16:35:41Z",
+      "pushedAt": "2026-12-29T05:58:15Z",
       "defaultBranch": "main",
       "readme": {
         "summary": "The open standard for project accessibility transparency, governance, and AIassisted inclusion.",
@@ -436,12 +548,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/ACCESSIBILITY.md.png",
       "hidden": false,
@@ -495,12 +607,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/accessibility-skills.png",
       "hidden": false,
@@ -554,12 +666,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/open-source-contracting.png",
       "hidden": false,
@@ -617,12 +729,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/a11y-contracting.png",
       "hidden": false,
@@ -670,12 +782,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -718,12 +830,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -759,10 +871,10 @@
       "stars": 13,
       "forksCount": 2,
       "watchers": 13,
-      "openIssues": 21,
+      "openIssues": 20,
       "createdAt": "2026-02-20T20:48:50Z",
       "updatedAt": "2026-12-17T18:33:35Z",
-      "pushedAt": "2026-12-28T17:46:55Z",
+      "pushedAt": "2026-12-29T15:08:29Z",
       "defaultBranch": "main",
       "readme": {
         "summary": "Opensource accessibility evaluation and research infrastructure, with reproducible evidence, W3C ACT investigation and comparisons across multiple testing tools.",
@@ -770,12 +882,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/open-scans.png",
       "hidden": false,
@@ -824,7 +936,7 @@
       "openIssues": 2,
       "createdAt": "2025-11-28T00:51:17Z",
       "updatedAt": "2026-11-02T18:09:38Z",
-      "pushedAt": "2026-12-07T15:53:27Z",
+      "pushedAt": "2026-12-29T15:02:43Z",
       "defaultBranch": "main",
       "readme": {
         "summary": "A practical contrast checker that reports both: WCAG 2.x contrast ratio (the compliance metric used today in most policies) APCA Lc (Accessible Perceptual Contrast Algorithm, a perceptual readability metric)",
@@ -832,12 +944,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/contrast-plus.png",
       "hidden": false,
@@ -887,12 +999,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -933,12 +1045,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -973,10 +1085,10 @@
       "stars": 8,
       "forksCount": 1,
       "watchers": 8,
-      "openIssues": 4,
+      "openIssues": 9,
       "createdAt": "2026-03-09T14:51:14Z",
       "updatedAt": "2026-12-04T16:39:40Z",
-      "pushedAt": "2026-12-28T17:40:49Z",
+      "pushedAt": "2026-12-29T15:45:54Z",
       "defaultBranch": "main",
       "readme": {
         "summary": "A free, zeroinfrastructure PDF accessibility scanner. Point it at any website, it will begin a process that might take an hour to crawl your site, discover most of the PDFs and then flag common accessibility issues. It then posts a public report of the discoveries. All through a GitHub issue. No servers to deploy, no a",
@@ -984,12 +1096,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/pdf-crawler.png",
       "hidden": false,
@@ -1041,12 +1153,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -1094,12 +1206,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/content-first-wireframe.png",
       "hidden": false,
@@ -1147,12 +1259,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -1193,12 +1305,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -1239,12 +1351,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/drupal-core-lab.png",
       "hidden": false,
@@ -1299,12 +1411,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/ui-palette-generator.png",
       "hidden": false,
@@ -1356,12 +1468,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/Find-Overlays.png",
       "hidden": false,
@@ -1406,7 +1518,7 @@
       "openIssues": 13,
       "createdAt": "2026-05-29T17:22:38Z",
       "updatedAt": "2026-11-12T08:55:57Z",
-      "pushedAt": "2026-12-26T18:05:22Z",
+      "pushedAt": "2026-12-28T21:36:59Z",
       "defaultBranch": "main",
       "readme": {
         "summary": "Opensource, continuous website quality monitoring for accessibility, performance, sustainability, and the public interest.",
@@ -1414,12 +1526,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/vital-core.png",
       "hidden": false,
@@ -1470,12 +1582,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/gh-summary.png",
       "hidden": false,
@@ -1523,12 +1635,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -1568,7 +1680,7 @@
       "openIssues": 0,
       "createdAt": "2026-03-05T20:04:19Z",
       "updatedAt": "2026-11-12T10:14:00Z",
-      "pushedAt": "2026-12-28T09:18:36Z",
+      "pushedAt": "2026-12-29T09:03:07Z",
       "defaultBranch": "main",
       "readme": {
         "summary": "An interactive GitHub Pages dashboard that visualises the \"Mirror Spine\" of WCAG 2.2 — bridging Responsibility (ARRM) and Technical Testing (ACT, Axecore, Alfa, Trusted Tester) for every Success Criterion.",
@@ -1576,12 +1688,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/wcag-spine.png",
       "hidden": false,
@@ -1626,7 +1738,7 @@
       "openIssues": 1,
       "createdAt": "2026-02-25T20:07:30Z",
       "updatedAt": "2026-11-05T15:02:48Z",
-      "pushedAt": "2026-12-26T18:28:09Z",
+      "pushedAt": "2026-12-29T05:51:41Z",
       "defaultBranch": "main",
       "readme": {
         "summary": "Top Task Finder helps you quickly generate a representative, prioritized list of URLs from any public website — perfect for accessibility audits, toptask reviews, and UX research.",
@@ -1634,12 +1746,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/top-task-finder.png",
       "hidden": false,
@@ -1687,12 +1799,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/wai-yaml-ld.png",
       "hidden": false,
@@ -1743,12 +1855,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/sam_gov_md.png",
       "hidden": false,
@@ -1801,12 +1913,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/o-hat-scanner.png",
       "hidden": false,
@@ -1854,12 +1966,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -1908,12 +2020,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -1958,12 +2070,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/EchoLocate.png",
       "hidden": false,
@@ -2017,12 +2129,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/accessible-buildings.png",
       "hidden": false,
@@ -2075,12 +2187,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/unosw.plus.png",
       "hidden": false,
@@ -2135,12 +2247,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/markdown-slides-editor.png",
       "hidden": false,
@@ -2190,12 +2302,12 @@
           "README is very short"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -2236,12 +2348,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -2282,12 +2394,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/inclusive-design-personas.png",
       "hidden": false,
@@ -2343,12 +2455,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/airtime2.png",
       "hidden": false,
@@ -2400,12 +2512,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/a11y-maps.png",
       "hidden": false,
@@ -2455,12 +2567,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/neighbourhood-solar.png",
       "hidden": false,
@@ -2515,12 +2627,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/risky-weather.png",
       "hidden": false,
@@ -2573,12 +2685,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/timezone-helper.png",
       "hidden": false,
@@ -2631,12 +2743,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/design-system-scan.png",
       "hidden": false,
@@ -2688,12 +2800,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -2736,12 +2848,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/holmes.png",
       "hidden": false,
@@ -2789,12 +2901,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -2835,12 +2947,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -2881,12 +2993,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -2927,12 +3039,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -2968,10 +3080,10 @@
       "stars": 1,
       "forksCount": 0,
       "watchers": 1,
-      "openIssues": 11,
+      "openIssues": 12,
       "createdAt": "2026-12-04T01:07:38Z",
       "updatedAt": "2026-12-18T15:38:06Z",
-      "pushedAt": "2026-12-25T18:12:53Z",
+      "pushedAt": "2026-12-29T15:51:14Z",
       "defaultBranch": "main",
       "readme": {
         "summary": "Discussion draft v0.3. Independent concept for personcentred, federated digital health infrastructure. Not an official initiative of any referenced organization. No certification, endorsement or live clinical service is claimed.",
@@ -2979,12 +3091,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -3027,7 +3139,7 @@
       "openIssues": 1,
       "createdAt": "2026-04-24T14:07:21Z",
       "updatedAt": "2026-12-12T00:55:05Z",
-      "pushedAt": "2026-12-28T16:36:05Z",
+      "pushedAt": "2026-12-29T04:15:48Z",
       "defaultBranch": "main",
       "readme": {
         "summary": "Scans and seed datasets for finding accessibility statements on United States government websites.",
@@ -3035,12 +3147,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/dot-gov-scans.png",
       "hidden": false,
@@ -3084,7 +3196,7 @@
       "openIssues": 1,
       "createdAt": "2026-11-07T17:32:12Z",
       "updatedAt": "2026-12-12T00:39:37Z",
-      "pushedAt": "2026-12-26T16:49:33Z",
+      "pushedAt": "2026-12-29T05:59:50Z",
       "defaultBranch": "main",
       "readme": {
         "summary": "A releasescoped, sourcetraceable accessibility evidence pipeline for Drupal Core, Drupal CMS and LocalGov Drupal. This does not certify accessibility or automatically determine conformance. It collects public issue evidence, classifies releasespecific applicability, and produces a draft evidence report and optional inc",
@@ -3092,12 +3204,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/openacr-release-evidence.png",
       "hidden": false,
@@ -3147,12 +3259,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/firefox-energy-scanner.png",
       "hidden": false,
@@ -3196,10 +3308,10 @@
       "stars": 1,
       "forksCount": 0,
       "watchers": 1,
-      "openIssues": 16,
+      "openIssues": 17,
       "createdAt": "2026-02-26T08:06:35Z",
       "updatedAt": "2026-11-25T09:29:25Z",
-      "pushedAt": "2026-12-28T17:32:55Z",
+      "pushedAt": "2026-12-29T13:04:05Z",
       "defaultBranch": "main",
       "readme": {
         "summary": "Opensource research and comparative monitoring of government websites across Europe and selected other countries.",
@@ -3209,12 +3321,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/eu-plus-government-scans.png",
       "hidden": false,
@@ -3262,12 +3374,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/record-a-goose-sighting.png",
       "hidden": false,
@@ -3324,12 +3436,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/We4Authors.png",
       "hidden": false,
@@ -3369,7 +3481,7 @@
       "openIssues": 0,
       "createdAt": "2026-10-14T09:07:27Z",
       "updatedAt": "2026-11-12T11:40:57Z",
-      "pushedAt": "2026-12-28T15:36:13Z",
+      "pushedAt": "2026-12-29T14:31:43Z",
       "defaultBranch": "main",
       "readme": {
         "summary": "This repository stores scan results and historical evidence generated by VITAL Scans.",
@@ -3377,12 +3489,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -3420,7 +3532,7 @@
       "openIssues": 1,
       "createdAt": "2026-01-13T13:52:13Z",
       "updatedAt": "2026-11-11T17:54:06Z",
-      "pushedAt": "2026-12-27T15:54:01Z",
+      "pushedAt": "2026-12-29T15:00:48Z",
       "defaultBranch": "main",
       "readme": {
         "summary": "AIpowered repository analysis and improvement tool based on open source and inner source best practices.",
@@ -3430,12 +3542,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/tune-my-repos.png",
       "hidden": false,
@@ -3477,10 +3589,10 @@
       "stars": 1,
       "forksCount": 0,
       "watchers": 1,
-      "openIssues": 3,
+      "openIssues": 2,
       "createdAt": "2026-01-09T02:18:16Z",
       "updatedAt": "2026-11-09T23:05:26Z",
-      "pushedAt": "2026-12-27T02:07:48Z",
+      "pushedAt": "2026-12-29T05:59:12Z",
       "defaultBranch": "main",
       "readme": {
         "summary": "A browsernative SVG optimization tool that prioritizes WCAG 2.2 AA accessibility and dynamic theming (light/dark mode).",
@@ -3488,12 +3600,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/a11y-svg.png",
       "hidden": false,
@@ -3537,10 +3649,10 @@
       "stars": 1,
       "forksCount": 0,
       "watchers": 1,
-      "openIssues": 2,
+      "openIssues": 1,
       "createdAt": "2026-02-21T16:39:19Z",
       "updatedAt": "2026-11-09T20:29:04Z",
-      "pushedAt": "2026-12-28T10:15:12Z",
+      "pushedAt": "2026-12-29T05:59:31Z",
       "defaultBranch": "main",
       "readme": {
         "summary": "Daily DAP benchmarks the quality and accessibility of the most visited U.S. government pages. It prioritizes hightraffic pages because regressions on those pages affect the most people seeking public services.",
@@ -3548,12 +3660,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -3593,10 +3705,10 @@
       "stars": 1,
       "forksCount": 1,
       "watchers": 1,
-      "openIssues": 0,
+      "openIssues": 1,
       "createdAt": "2025-05-19T16:01:57Z",
       "updatedAt": "2026-11-05T13:01:31Z",
-      "pushedAt": "2026-12-19T23:05:50Z",
+      "pushedAt": "2026-12-29T15:50:36Z",
       "defaultBranch": "main",
       "readme": {
         "summary": "This is the source code for Mike Gifford's personal website. It's built with Jekyll and hosted on GitHub Pages.",
@@ -3604,12 +3716,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/ox.ca.png",
       "hidden": false,
@@ -3663,12 +3775,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/SUSTAINABILITY.md.png",
       "hidden": false,
@@ -3722,12 +3834,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/whisper-slides.png",
       "hidden": false,
@@ -3779,12 +3891,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/AirScript.png",
       "hidden": false,
@@ -3837,12 +3949,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/wsg-mooc.png",
       "hidden": false,
@@ -3890,12 +4002,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/bellwether.png",
       "hidden": false,
@@ -3943,12 +4055,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -3993,12 +4105,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -4041,12 +4153,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -4092,12 +4204,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/inclusive-emergency-readiness.png",
       "hidden": false,
@@ -4151,12 +4263,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/open-site-review.png",
       "hidden": false,
@@ -4204,12 +4316,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/accessibility-tools.png",
       "hidden": false,
@@ -4257,12 +4369,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -4303,12 +4415,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/Hex-Bicup-Rotor.png",
       "hidden": false,
@@ -4363,12 +4475,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/apca-wcag2.png",
       "hidden": false,
@@ -4416,12 +4528,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/awesome-copilot.png",
       "hidden": false,
@@ -4471,12 +4583,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/ckeditor5.png",
       "hidden": false,
@@ -4524,12 +4636,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -4578,12 +4690,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/STYLES.md.png",
       "hidden": false,
@@ -4631,12 +4743,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -4677,12 +4789,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/axe-core.png",
       "hidden": false,
@@ -4730,12 +4842,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -4776,12 +4888,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -4824,12 +4936,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -4880,12 +4992,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -4926,12 +5038,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -4975,12 +5087,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -5021,12 +5133,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/a11ywatch.png",
       "hidden": false,
@@ -5075,12 +5187,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -5125,12 +5237,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/w3c-tpac-template.png",
       "hidden": false,
@@ -5178,12 +5290,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -5224,12 +5336,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/print-css-bookmarklet.png",
       "hidden": false,
@@ -5277,12 +5389,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -5325,12 +5437,12 @@
           "README is very short"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -5378,12 +5490,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/a11y-style-guide.png",
       "hidden": false,
@@ -5431,12 +5543,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/openlayers.png",
       "hidden": false,
@@ -5486,12 +5598,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -5534,12 +5646,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -5582,12 +5694,12 @@
           "README unavailable"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -5628,12 +5740,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -5676,12 +5788,12 @@
           "No README returned"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -5730,12 +5842,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -5778,12 +5890,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -5824,12 +5936,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -5872,12 +5984,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/html5demos.png",
       "hidden": false,
@@ -5899,6 +6011,61 @@
       }
     },
     {
+      "id": 1457961563,
+      "name": "Containers-Hamlet",
+      "fullName": "mgifford/Containers-Hamlet",
+      "url": "https://github.com/mgifford/Containers-Hamlet",
+      "description": "",
+      "language": "JavaScript",
+      "topics": [],
+      "homepage": "https://mgifford.github.io/Containers-Hamlet/",
+      "hasPages": true,
+      "archived": false,
+      "fork": false,
+      "visibility": "public",
+      "stars": 0,
+      "forksCount": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "createdAt": "2026-11-14T16:47:58Z",
+      "updatedAt": "2026-12-29T06:34:10Z",
+      "pushedAt": "2026-12-29T15:14:00Z",
+      "defaultBranch": "main",
+      "readme": {
+        "summary": "Six individual woodland retreats that happen to share a community.",
+        "score": 3,
+        "needsAttention": false,
+        "reasons": [
+          "No clear summary paragraph"
+        ],
+        "hasAiDisclosure": false,
+        "scannedAt": "2026-12-29T15:52:36.203Z"
+      },
+      "aiQuality": {
+        "hasAgentsMd": false,
+        "hasCopilotInstructions": false,
+        "scannedAt": "2026-12-29T15:52:36.203Z"
+      },
+      "screenshot": "",
+      "hidden": false,
+      "featured": false,
+      "featuredSource": "none",
+      "manualSortRank": null,
+      "theme": "General",
+      "cardTitle": "Containers-Hamlet",
+      "cardSummary": "Six individual woodland retreats that happen to share a community.",
+      "summary": "Six individual woodland retreats that happen to share a community.",
+      "featuredNarrative": "",
+      "highlight": "",
+      "websiteCheck": {
+        "repository": "mgifford/Containers-Hamlet",
+        "url": "https://mgifford.github.io/Containers-Hamlet/",
+        "status": "live",
+        "httpStatus": 200,
+        "finalUrl": "https://mgifford.github.io/Containers-Hamlet/"
+      }
+    },
+    {
       "id": 1513145104,
       "name": "marp-live",
       "fullName": "mgifford/marp-live",
@@ -5914,10 +6081,10 @@
       "stars": 0,
       "forksCount": 0,
       "watchers": 0,
-      "openIssues": 15,
+      "openIssues": 14,
       "createdAt": "2026-12-26T23:51:20Z",
       "updatedAt": "2026-12-27T04:15:16Z",
-      "pushedAt": "2026-12-28T17:52:32Z",
+      "pushedAt": "2026-12-29T14:51:03Z",
       "defaultBranch": "main",
       "readme": {
         "summary": "A localfirst Marp Markdown authoring workspace, built with Svelte, Vite, and Marp Core.",
@@ -5925,12 +6092,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -5985,12 +6152,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/python-acr.png",
       "hidden": false,
@@ -6038,12 +6205,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6093,12 +6260,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6146,12 +6313,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6204,12 +6371,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6260,12 +6427,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6320,12 +6487,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6368,12 +6535,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6414,12 +6581,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6460,12 +6627,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6520,12 +6687,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/dpg-dpi-govstack-map.png",
       "hidden": false,
@@ -6581,12 +6748,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6639,12 +6806,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/open-susty-scans.png",
       "hidden": false,
@@ -6692,12 +6859,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6747,12 +6914,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6798,7 +6965,7 @@
       "openIssues": 0,
       "createdAt": "2014-06-19T16:13:54Z",
       "updatedAt": "2026-11-23T21:49:14Z",
-      "pushedAt": "2026-12-28T16:48:18Z",
+      "pushedAt": "2026-12-29T05:52:09Z",
       "defaultBranch": "master",
       "readme": {
         "summary": "Project Atlas: OpenSource Work, Activity, and Knowledge",
@@ -6808,12 +6975,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6904,12 +7071,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -6928,61 +7095,6 @@
         "status": "live",
         "httpStatus": 200,
         "finalUrl": "https://mgifford.github.io/blocknote-diff-lab/"
-      }
-    },
-    {
-      "id": 1457961563,
-      "name": "Containers-Hamlet",
-      "fullName": "mgifford/Containers-Hamlet",
-      "url": "https://github.com/mgifford/Containers-Hamlet",
-      "description": "",
-      "language": "HTML",
-      "topics": [],
-      "homepage": "https://mgifford.github.io/Containers-Hamlet/",
-      "hasPages": true,
-      "archived": false,
-      "fork": false,
-      "visibility": "public",
-      "stars": 0,
-      "forksCount": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "createdAt": "2026-11-14T16:47:58Z",
-      "updatedAt": "2026-11-23T00:00:40Z",
-      "pushedAt": "2026-12-28T17:40:55Z",
-      "defaultBranch": "main",
-      "readme": {
-        "summary": "Six individual woodland retreats that happen to share a community.",
-        "score": 3,
-        "needsAttention": false,
-        "reasons": [
-          "No clear summary paragraph"
-        ],
-        "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
-      },
-      "aiQuality": {
-        "hasAgentsMd": false,
-        "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
-      },
-      "screenshot": "",
-      "hidden": false,
-      "featured": false,
-      "featuredSource": "none",
-      "manualSortRank": null,
-      "theme": "General",
-      "cardTitle": "Containers-Hamlet",
-      "cardSummary": "Six individual woodland retreats that happen to share a community.",
-      "summary": "Six individual woodland retreats that happen to share a community.",
-      "featuredNarrative": "",
-      "highlight": "",
-      "websiteCheck": {
-        "repository": "mgifford/Containers-Hamlet",
-        "url": "https://mgifford.github.io/Containers-Hamlet/",
-        "status": "live",
-        "httpStatus": 200,
-        "finalUrl": "https://mgifford.github.io/Containers-Hamlet/"
       }
     },
     {
@@ -7023,12 +7135,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7078,12 +7190,12 @@
           "README is very short"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7131,12 +7243,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7186,12 +7298,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/medblocks-ui.png",
       "hidden": false,
@@ -7239,12 +7351,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7292,12 +7404,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7337,7 +7449,7 @@
       "openIssues": 0,
       "createdAt": "2026-04-24T18:50:05Z",
       "updatedAt": "2026-11-12T14:45:08Z",
-      "pushedAt": "2026-12-28T17:09:51Z",
+      "pushedAt": "2026-12-29T15:19:40Z",
       "defaultBranch": "main",
       "readme": {
         "summary": "Scans and seed datasets for finding accessibility statements and related web signals on United States educational institution websites, with an emphasis on .edu domains and the April 2027 WCAG 2.1 AA compliance horizon for public highereducation institutions.",
@@ -7345,12 +7457,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7390,7 +7502,7 @@
       "openIssues": 0,
       "createdAt": "2026-10-23T20:14:46Z",
       "updatedAt": "2026-11-12T11:02:24Z",
-      "pushedAt": "2026-12-28T17:45:47Z",
+      "pushedAt": "2026-12-29T15:51:44Z",
       "defaultBranch": "main",
       "readme": {
         "summary": "vitalcorensfdata NSF Data",
@@ -7401,12 +7513,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7454,12 +7566,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7510,12 +7622,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7558,12 +7670,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7611,12 +7723,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7671,12 +7783,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7724,12 +7836,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7772,12 +7884,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7825,12 +7937,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7885,12 +7997,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7938,12 +8050,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -7989,12 +8101,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8045,12 +8157,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8087,10 +8199,10 @@
       "stars": 0,
       "forksCount": 2,
       "watchers": 0,
-      "openIssues": 26,
+      "openIssues": 27,
       "createdAt": "2026-03-31T13:56:36Z",
       "updatedAt": "2026-11-02T18:27:55Z",
-      "pushedAt": "2026-12-28T13:46:46Z",
+      "pushedAt": "2026-12-29T15:49:31Z",
       "defaultBranch": "main",
       "readme": {
         "summary": "Deep, repeatable testing of Drupal's git main branch, to find and confirm quality problems soon after they land.",
@@ -8098,12 +8210,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8151,12 +8263,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8189,7 +8301,7 @@
       "openIssues": 1,
       "createdAt": "2026-04-03T15:18:12Z",
       "updatedAt": "2026-11-02T18:11:12Z",
-      "pushedAt": "2026-12-27T17:55:39Z",
+      "pushedAt": "2026-12-28T20:22:39Z",
       "defaultBranch": "main",
       "readme": {
         "summary": "Daily HHS benchmarks the quality and accessibility of the most visited U.S. Department of Health and Human Services (HHS) pages. It prioritizes hightraffic pages because regressions on those pages affect the most people seeking public health services.",
@@ -8197,12 +8309,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8250,12 +8362,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8307,12 +8419,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8366,12 +8478,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8424,12 +8536,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8477,12 +8589,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8526,12 +8638,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8574,12 +8686,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8627,12 +8739,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8680,12 +8792,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8726,12 +8838,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8772,12 +8884,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8822,12 +8934,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8880,12 +8992,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8936,12 +9048,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -8984,12 +9096,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9019,7 +9131,7 @@
       "stars": 0,
       "forksCount": 0,
       "watchers": 0,
-      "openIssues": 0,
+      "openIssues": 1,
       "createdAt": "2026-07-29T17:54:37Z",
       "updatedAt": "2026-10-30T10:40:08Z",
       "pushedAt": "2026-10-30T10:40:12Z",
@@ -9030,12 +9142,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9079,12 +9191,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9125,12 +9237,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9178,12 +9290,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9231,12 +9343,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9290,12 +9402,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9343,12 +9455,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9396,12 +9508,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9449,12 +9561,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9502,12 +9614,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9548,12 +9660,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9604,12 +9716,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9650,12 +9762,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9698,12 +9810,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9751,12 +9863,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9797,12 +9909,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9853,12 +9965,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9899,12 +10011,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9945,12 +10057,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -9993,12 +10105,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -10041,12 +10153,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -10094,12 +10206,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -10147,12 +10259,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -10200,12 +10312,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -10246,12 +10358,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -10299,12 +10411,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -10352,12 +10464,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -10407,12 +10519,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/uswds-site.png",
       "hidden": false,
@@ -10460,12 +10572,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/FerroEHR.png",
       "hidden": false,
@@ -10513,12 +10625,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/uswds.png",
       "hidden": false,
@@ -10566,12 +10678,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -10615,12 +10727,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -10661,12 +10773,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -10703,10 +10815,10 @@
       "stars": 0,
       "forksCount": 1,
       "watchers": 0,
-      "openIssues": 27,
+      "openIssues": 28,
       "createdAt": "2026-09-29T12:52:54Z",
       "updatedAt": "2026-09-30T06:33:34Z",
-      "pushedAt": "2026-12-28T17:06:45Z",
+      "pushedAt": "2026-12-29T15:44:54Z",
       "defaultBranch": "main",
       "readme": {
         "summary": "Hugo static site for fosdem.org: the edition announcement, news, and the standing pages.",
@@ -10714,12 +10826,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -10767,12 +10879,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -10813,12 +10925,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -10861,12 +10973,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/ditap-1-pager.png",
       "hidden": false,
@@ -10914,12 +11026,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -10962,12 +11074,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/sunclipse.png",
       "hidden": false,
@@ -11015,12 +11127,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/uswds-sandbox.png",
       "hidden": false,
@@ -11068,12 +11180,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/medicare_monthly_enrollment_dashboard.png",
       "hidden": false,
@@ -11121,12 +11233,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/federal-contracting-skills.png",
       "hidden": false,
@@ -11174,12 +11286,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/ontario-home-energy-futures.png",
       "hidden": false,
@@ -11227,12 +11339,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/docs-inclusive-learning.png",
       "hidden": false,
@@ -11280,12 +11392,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -11326,12 +11438,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/xgov-opensource-repo-scraper.png",
       "hidden": false,
@@ -11379,12 +11491,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/wsg-webmcp-experiment.png",
       "hidden": false,
@@ -11434,12 +11546,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -11483,12 +11595,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -11529,12 +11641,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/daily-nsf.png",
       "hidden": false,
@@ -11584,12 +11696,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/digital-canada-ca.png",
       "hidden": false,
@@ -11637,12 +11749,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -11683,12 +11795,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/web.dev.png",
       "hidden": false,
@@ -11706,7 +11818,7 @@
         "url": "https://web.dev",
         "status": "live",
         "httpStatus": 200,
-        "finalUrl": "https://web.dev/?hl=pt-br"
+        "finalUrl": "https://web.dev/"
       }
     },
     {
@@ -11738,12 +11850,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/octicons.png",
       "hidden": false,
@@ -11791,12 +11903,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/accessibility-manual.png",
       "hidden": false,
@@ -11850,12 +11962,12 @@
           "README unavailable"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/Drupal-docs.png",
       "hidden": false,
@@ -11905,12 +12017,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/publiccode-editor.png",
       "hidden": false,
@@ -11958,12 +12070,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -12010,12 +12122,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/a11y-mermaid-studio.png",
       "hidden": false,
@@ -12063,12 +12175,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/opendesign.guide.png",
       "hidden": false,
@@ -12116,12 +12228,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/TheA11yMachine.png",
       "hidden": false,
@@ -12171,12 +12283,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -12217,12 +12329,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/susty-house.png",
       "hidden": false,
@@ -12272,12 +12384,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/drupal-diff.png",
       "hidden": false,
@@ -12331,12 +12443,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/o-hat-standalone.png",
       "hidden": false,
@@ -12387,12 +12499,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/DigitalPolicies.png",
       "hidden": false,
@@ -12440,12 +12552,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -12486,12 +12598,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -12534,12 +12646,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/astro.png",
       "hidden": false,
@@ -12587,12 +12699,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -12635,12 +12747,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -12681,12 +12793,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/accessibility-handbook.png",
       "hidden": false,
@@ -12736,12 +12848,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -12782,12 +12894,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/connect.png",
       "hidden": false,
@@ -12837,12 +12949,12 @@
           "README is very short"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -12883,12 +12995,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -12929,12 +13041,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -12975,12 +13087,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13021,12 +13133,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/badging.png",
       "hidden": false,
@@ -13079,12 +13191,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/CKEditor5-A11yFirst.png",
       "hidden": false,
@@ -13132,12 +13244,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/rockstar.png",
       "hidden": false,
@@ -13188,12 +13300,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13236,12 +13348,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/cribbage-grid.png",
       "hidden": false,
@@ -13289,12 +13401,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/codenames-game.png",
       "hidden": false,
@@ -13344,12 +13456,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13393,12 +13505,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13441,12 +13553,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/TraceA11y.png",
       "hidden": false,
@@ -13494,12 +13606,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13542,12 +13654,12 @@
           "README is very short"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13588,12 +13700,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13636,12 +13748,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13684,12 +13796,12 @@
           "README is very short"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13730,12 +13842,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "src/assets/screenshots/primero.png",
       "hidden": false,
@@ -13783,12 +13895,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13831,12 +13943,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13885,12 +13997,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13938,12 +14050,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -13984,12 +14096,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14039,12 +14151,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14092,12 +14204,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14145,12 +14257,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14198,12 +14310,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14244,12 +14356,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14292,12 +14404,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14341,12 +14453,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14387,12 +14499,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14442,12 +14554,12 @@
           "README is very short"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14488,12 +14600,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14543,12 +14655,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14597,12 +14709,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14652,12 +14764,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14706,12 +14818,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14752,12 +14864,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14805,12 +14917,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14861,12 +14973,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14907,12 +15019,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -14957,12 +15069,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15012,12 +15124,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15058,12 +15170,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15104,12 +15216,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15150,12 +15262,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15203,12 +15315,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15249,12 +15361,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15302,12 +15414,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15355,12 +15467,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15408,12 +15520,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15463,12 +15575,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15512,12 +15624,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15568,12 +15680,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15624,12 +15736,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": true,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": true,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15679,12 +15791,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15725,12 +15837,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15771,12 +15883,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15824,12 +15936,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15877,12 +15989,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15932,12 +16044,12 @@
           "README is very short"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -15985,12 +16097,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16031,12 +16143,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16084,12 +16196,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16140,12 +16252,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16188,12 +16300,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16244,12 +16356,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16297,12 +16409,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16353,12 +16465,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16406,12 +16518,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16459,12 +16571,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16516,12 +16628,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16569,12 +16681,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16622,12 +16734,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16668,12 +16780,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16714,12 +16826,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16770,12 +16882,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16818,12 +16930,12 @@
           "README unavailable"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16864,12 +16976,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16919,12 +17031,12 @@
           "README is very short"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -16965,12 +17077,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17011,12 +17123,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17057,12 +17169,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17103,12 +17215,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17151,12 +17263,12 @@
           "README unavailable"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17200,12 +17312,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17246,12 +17358,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17299,12 +17411,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17347,12 +17459,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17402,12 +17514,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17451,12 +17563,12 @@
           "Contains placeholder language"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17497,12 +17609,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17550,12 +17662,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17596,12 +17708,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17645,12 +17757,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17691,12 +17803,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17737,12 +17849,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17783,12 +17895,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17829,12 +17941,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17875,12 +17987,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17929,12 +18041,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -17977,12 +18089,12 @@
           "README unavailable"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -18030,12 +18142,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -18084,12 +18196,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -18140,12 +18252,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -18193,12 +18305,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -18239,12 +18351,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -18287,12 +18399,12 @@
           "README is very short"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -18333,12 +18445,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -18379,12 +18491,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -18427,12 +18539,12 @@
           "No clear summary paragraph"
         ],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -18473,12 +18585,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -18519,12 +18631,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -18572,12 +18684,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -18625,12 +18737,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -18678,12 +18790,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -18732,12 +18844,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -18778,12 +18890,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -18824,12 +18936,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -18878,12 +18990,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,
@@ -18924,12 +19036,12 @@
         "needsAttention": false,
         "reasons": [],
         "hasAiDisclosure": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "aiQuality": {
         "hasAgentsMd": false,
         "hasCopilotInstructions": false,
-        "scannedAt": "2026-12-28T17:56:41.763Z"
+        "scannedAt": "2026-12-29T15:52:36.203Z"
       },
       "screenshot": "",
       "hidden": false,

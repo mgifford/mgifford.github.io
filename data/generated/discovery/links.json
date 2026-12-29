@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "cursor": 202,
+  "cursor": 11,
   "summary": {
     "checked": 211,
     "pass": 55,
-    "warning": 116,
-    "fail": 19,
+    "warning": 115,
+    "fail": 20,
     "unableToVerify": 21,
-    "brokenLinks": 26
+    "brokenLinks": 27
   },
   "projects": {
     "mgifford/18f.gsa.gov": {
@@ -84,9 +84,27 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/a11y-maps/recipes/03-patterns.html"
+        },
+        {
+          "url": "https://mgifford.github.io/a11y-maps/recipes/04-directions.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/a11y-maps/recipes/04-directions.html"
+        },
+        {
+          "url": "https://mgifford.github.io/a11y-maps/recipes/05-filtered.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/a11y-maps/recipes/05-filtered.html"
+        },
+        {
+          "url": "https://mgifford.github.io/a11y-maps/accessibility.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/a11y-maps/accessibility.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-29T15:53:23.211Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -164,9 +182,33 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://a11y-style-guide.com/style-guide/section-general.html"
+        },
+        {
+          "url": "https://a11y-style-guide.com/style-guide/section-media.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://a11y-style-guide.com/style-guide/section-media.html"
+        },
+        {
+          "url": "https://a11y-style-guide.com/style-guide/section-navigation.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://a11y-style-guide.com/style-guide/section-navigation.html"
+        },
+        {
+          "url": "https://a11y-style-guide.com/style-guide/section-structure.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://a11y-style-guide.com/style-guide/section-structure.html"
+        },
+        {
+          "url": "https://a11y-style-guide.com/style-guide/section-resources.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://a11y-style-guide.com/style-guide/section-resources.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-29T15:53:23.211Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -264,9 +306,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://www.a11yproject.com/resources/"
+        },
+        {
+          "url": "https://www.a11yproject.com/about/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.a11yproject.com/about/"
+        },
+        {
+          "url": "https://www.a11yproject.com/checklist/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.a11yproject.com/checklist/"
+        },
+        {
+          "url": "https://www.a11yproject.com/resources/testing-accessibility/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.a11yproject.com/resources/testing-accessibility/"
+        },
+        {
+          "url": "https://www.a11yproject.com/resources/introduction-to-web-accessibility/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.a11yproject.com/resources/introduction-to-web-accessibility/"
+        },
+        {
+          "url": "https://www.a11yproject.com/spotlight/frank-elavsky",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.a11yproject.com/spotlight/frank-elavsky/"
+        },
+        {
+          "url": "https://www.a11yproject.com/posts/automated-tools-can-ensure-full-accessibility-compliance/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.a11yproject.com/posts/automated-tools-can-ensure-full-accessibility-compliance/"
+        },
+        {
+          "url": "https://www.a11yproject.com/posts/what-is-semantic-html/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.a11yproject.com/posts/what-is-semantic-html/"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-29T15:53:23.211Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -278,7 +362,7 @@
       "overall": "unable-to-verify",
       "homepage": {
         "status": "unable-to-verify",
-        "reason": "fetch failed"
+        "reason": "The operation was aborted due to timeout"
       },
       "canonical": null,
       "redirects": null,
@@ -8020,9 +8104,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://build.washingtonpost.com/support/"
+        },
+        {
+          "url": "https://build.washingtonpost.com/foundations/principles/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://build.washingtonpost.com/foundations/principles/"
+        },
+        {
+          "url": "https://build.washingtonpost.com/foundations/base/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://build.washingtonpost.com/foundations/base/"
+        },
+        {
+          "url": "https://build.washingtonpost.com/foundations/size/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://build.washingtonpost.com/foundations/size/"
+        },
+        {
+          "url": "https://build.washingtonpost.com/foundations/space/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://build.washingtonpost.com/foundations/space/"
+        },
+        {
+          "url": "https://build.washingtonpost.com/foundations/color/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://build.washingtonpost.com/foundations/color/"
+        },
+        {
+          "url": "https://build.washingtonpost.com/foundations/typography/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://build.washingtonpost.com/foundations/typography/"
+        },
+        {
+          "url": "https://build.washingtonpost.com/foundations/radius/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://build.washingtonpost.com/foundations/radius/"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-29T15:53:23.211Z",
       "robots": {
         "noindex": true,
         "nofollow": true
@@ -8064,9 +8190,21 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/wsg-mooc/liascript_courses/viewer.html?course=Visual_Designer.md"
+        },
+        {
+          "url": "https://mgifford.github.io/wsg-mooc/liascript_courses/viewer.html?course=Content_Author.md",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/wsg-mooc/liascript_courses/viewer.html?course=Content_Author.md"
+        },
+        {
+          "url": "https://mgifford.github.io/wsg-mooc/liascript_courses/viewer.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/wsg-mooc/liascript_courses/viewer.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-29T15:53:23.211Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -8138,7 +8276,7 @@
     "mgifford/xgov-opensource-repo-scraper": {
       "repository": "mgifford/xgov-opensource-repo-scraper",
       "website": "https://uk-x-gov-software-community.github.io/xgov-opensource-repo-scraper/",
-      "overall": "warning",
+      "overall": "fail",
       "homepage": {
         "status": 200,
         "ok": true,
@@ -8177,9 +8315,15 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://www.uk-x-gov-software-community.org.uk/xgov-opensource-repo-scraper/sbom-runtime.json.gz"
+        },
+        {
+          "url": "https://www.uk-x-gov-software-community.org.uk/xgov-opensource-repo-scraper/sbom/",
+          "status": "fail",
+          "httpStatus": 404,
+          "finalUrl": "https://www.uk-x-gov-software-community.org.uk/xgov-opensource-repo-scraper/sbom/"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-29T15:53:23.211Z",
       "robots": {
         "noindex": false,
         "nofollow": false

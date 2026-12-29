@@ -1,6 +1,6 @@
 {
   "schemaVersion": "0.1.0",
-  "sourceSnapshotAt": "2026-12-28T17:56:41.763Z",
+  "sourceSnapshotAt": "2026-12-29T15:52:36.203Z",
   "methodology": "Local, deterministic checks over the curated repository snapshot, projects.json and the explicit sitemap registry. No external URL, MCP or accessibility audit is claimed.",
   "summary": {
     "projects": 357,
@@ -9,16 +9,16 @@
     "descriptionWarnings": 11,
     "projectStatus": {
       "pass": 139,
-      "warning": 158,
-      "fail": 60,
+      "warning": 155,
+      "fail": 63,
       "not-applicable": 0,
       "not-tested": 0,
       "unable-to-verify": 0
     },
     "checkStatus": {
-      "pass": 1223,
-      "warning": 344,
-      "fail": 68,
+      "pass": 1231,
+      "warning": 343,
+      "fail": 71,
       "not-applicable": 292,
       "not-tested": 357,
       "unable-to-verify": 23
@@ -71,7 +71,7 @@
       "id": "external_urls",
       "label": "Live homepage, redirect and canonical checks",
       "status": "fail",
-      "evidence": "211 checked: 55 pass, 116 warning, 19 fail, 21 unable to verify; 26 broken links."
+      "evidence": "211 checked: 55 pass, 115 warning, 20 fail, 21 unable to verify; 27 broken links."
     },
     {
       "id": "mcp",
@@ -83,7 +83,7 @@
       "id": "accessibility",
       "label": "Accessibility of linked project sites",
       "status": "fail",
-      "evidence": "100 Atlas-host sites screened with axe WCAG 2.2 AA: 60 pass, 0 warning, 38 fail, 2 unable. Screening only; manual testing is still required."
+      "evidence": "110 Atlas-host sites screened with axe WCAG 2.2 AA: 68 pass, 0 warning, 40 fail, 2 unable. Screening only; manual testing is still required."
     }
   ],
   "projects": [
@@ -808,7 +808,7 @@
         },
         "homepageLinks": {
           "status": "unable-to-verify",
-          "evidence": "fetch failed"
+          "evidence": "The operation was aborted due to timeout"
         }
       },
       "recommendations": [
@@ -10379,7 +10379,7 @@
       "url": "https://github.com/mgifford/show-suggester",
       "id": "https://mgifford.github.io/projects.json#repo-1126517428",
       "website": "https://mgifford.github.io/show-suggester/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -10404,6 +10404,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "1 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
@@ -10718,6 +10722,10 @@
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
         },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
+        },
         "homepageLinks": {
           "status": "fail",
           "evidence": "missing"
@@ -10757,6 +10765,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "pass",
@@ -10950,6 +10962,10 @@
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
         },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
+        },
         "homepageLinks": {
           "status": "fail",
           "evidence": "cross-origin"
@@ -10989,6 +11005,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
@@ -11062,6 +11082,10 @@
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
         },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
+        },
         "homepageLinks": {
           "status": "fail",
           "evidence": "See data/generated/discovery/links.json."
@@ -11076,7 +11100,7 @@
       "url": "https://github.com/mgifford/susty-house",
       "id": "https://mgifford.github.io/projects.json#repo-1260623724",
       "website": "https://mgifford.github.io/susty-house/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -11101,6 +11125,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "1 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
@@ -11141,6 +11169,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
@@ -11478,6 +11510,10 @@
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
         },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
+        },
         "homepageLinks": {
           "status": "pass",
           "evidence": "Homepage, canonical and checked same-origin links passed."
@@ -11549,6 +11585,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
@@ -13521,7 +13561,7 @@
       "url": "https://github.com/mgifford/xgov-opensource-repo-scraper",
       "id": "https://mgifford.github.io/projects.json#repo-865529048",
       "website": "https://uk-x-gov-software-community.github.io/xgov-opensource-repo-scraper/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -13548,7 +13588,7 @@
           "evidence": "Declared website returned a 2xx response at the last check."
         },
         "homepageLinks": {
-          "status": "warning",
+          "status": "fail",
           "evidence": "missing"
         }
       },

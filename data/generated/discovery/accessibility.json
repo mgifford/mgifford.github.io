@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "cursor": 102,
+  "cursor": 112,
   "scope": "Public https sites on mgifford.github.io only; axe-core WCAG 2.2 AA screening, not a conformance claim.",
   "summary": {
-    "checked": 100,
-    "pass": 60,
+    "checked": 110,
+    "pass": 68,
     "warning": 0,
-    "fail": 38,
+    "fail": 40,
     "unableToVerify": 2
   },
   "projects": {
@@ -2492,6 +2492,232 @@
         "total": 1
       },
       "verifiedAt": "2026-12-28T17:57:48.242Z",
+      "httpStatus": 200
+    },
+    "mgifford/show-suggester": {
+      "repository": "mgifford/show-suggester",
+      "url": "https://mgifford.github.io/show-suggester/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "nodes": 159
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-29T15:53:36.903Z",
+      "httpStatus": 200
+    },
+    "mgifford/smart-cookbook": {
+      "repository": "mgifford/smart-cookbook",
+      "url": "https://mgifford.github.io/smart-cookbook/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-29T15:53:37.894Z",
+      "httpStatus": 200
+    },
+    "mgifford/SOO-Wizard": {
+      "repository": "mgifford/SOO-Wizard",
+      "url": "https://mgifford.github.io/SOO-Wizard/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-29T15:53:39.241Z",
+      "httpStatus": 200
+    },
+    "mgifford/STYLES.md": {
+      "repository": "mgifford/STYLES.md",
+      "url": "https://mgifford.github.io/STYLES.md",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-29T15:53:39.965Z",
+      "httpStatus": 200
+    },
+    "mgifford/sunclipse": {
+      "repository": "mgifford/sunclipse",
+      "url": "https://mgifford.github.io/sunclipse/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-29T15:53:40.730Z",
+      "httpStatus": 200
+    },
+    "mgifford/SUSTAINABILITY.md": {
+      "repository": "mgifford/SUSTAINABILITY.md",
+      "url": "https://mgifford.github.io/SUSTAINABILITY.md",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-29T15:53:42.368Z",
+      "httpStatus": 200
+    },
+    "mgifford/susty-house": {
+      "repository": "mgifford/susty-house",
+      "url": "https://mgifford.github.io/susty-house/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "nodes": 1
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-29T15:53:43.021Z",
+      "httpStatus": 200
+    },
+    "mgifford/svg-review": {
+      "repository": "mgifford/svg-review",
+      "url": "https://mgifford.github.io/svg-review/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-29T15:53:43.597Z",
+      "httpStatus": 200
+    },
+    "mgifford/timezone-helper": {
+      "repository": "mgifford/timezone-helper",
+      "url": "https://mgifford.github.io/timezone-helper/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-29T15:53:44.269Z",
+      "httpStatus": 200
+    },
+    "mgifford/top-task-finder": {
+      "repository": "mgifford/top-task-finder",
+      "url": "https://mgifford.github.io/top-task-finder/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-29T15:53:45.100Z",
       "httpStatus": 200
     }
   }
