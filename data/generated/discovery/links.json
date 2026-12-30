@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "cursor": 11,
+  "cursor": 31,
   "summary": {
     "checked": 211,
     "pass": 55,
     "warning": 115,
     "fail": 20,
     "unableToVerify": 21,
-    "brokenLinks": 27
+    "brokenLinks": 33
   },
   "projects": {
     "mgifford/18f.gsa.gov": {
@@ -450,9 +450,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://accessibility.civicactions.com/about/contact"
+        },
+        {
+          "url": "https://accessibility.civicactions.com/about/join",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://accessibility.civicactions.com/about/join"
+        },
+        {
+          "url": "https://accessibility.civicactions.com/calendar",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://accessibility.civicactions.com/calendar"
+        },
+        {
+          "url": "https://accessibility.civicactions.com/news/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://accessibility.civicactions.com/news/"
+        },
+        {
+          "url": "https://accessibility.civicactions.com/playbook/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://accessibility.civicactions.com/playbook/"
+        },
+        {
+          "url": "https://accessibility.civicactions.com/guide/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://accessibility.civicactions.com/guide/"
+        },
+        {
+          "url": "https://accessibility.civicactions.com/search",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://accessibility.civicactions.com/search"
+        },
+        {
+          "url": "https://accessibility.civicactions.com/join",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://accessibility.civicactions.com/join"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-30T15:20:08.924Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -674,13 +716,55 @@
           "finalUrl": "https://mgifford.github.io/ACCESSIBILITY.md/examples/ACCESSIBILITY-template.md"
         },
         {
+          "url": "https://mgifford.github.io/SUSTAINABILITY.md/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/SUSTAINABILITY.md/"
+        },
+        {
+          "url": "https://mgifford.github.io/STYLES.md/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/STYLES.md/"
+        },
+        {
           "url": "https://mgifford.github.io/ACCESSIBILITY.md/examples/repair-catalogue/README.html",
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/ACCESSIBILITY.md/examples/repair-catalogue/README.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ACCESSIBILITY.md/examples/repair-catalogue/browse.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ACCESSIBILITY.md/examples/repair-catalogue/browse.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ACCESSIBILITY.md/examples/repair-catalogue/technology-context.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ACCESSIBILITY.md/examples/repair-catalogue/technology-context.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ACCESSIBILITY.md/examples/CI_CD_ACCESSIBILITY_BEST_PRACTICES.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ACCESSIBILITY.md/examples/CI_CD_ACCESSIBILITY_BEST_PRACTICES.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ACCESSIBILITY.md/examples/AXE_RULES_COVERAGE.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ACCESSIBILITY.md/examples/AXE_RULES_COVERAGE.html"
+        },
+        {
+          "url": "https://mgifford.github.io/ACCESSIBILITY.md/examples/SHIFT_LEFT_ACCESSIBILITY_AUTOMATION.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/ACCESSIBILITY.md/examples/SHIFT_LEFT_ACCESSIBILITY_AUTOMATION.html"
         }
       ],
-      "verifiedAt": "2026-12-27T13:52:43.662Z",
+      "verifiedAt": "2026-12-30T15:20:08.924Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -722,9 +806,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/accessible-buildings/framework/photo-guidance/"
+        },
+        {
+          "url": "https://mgifford.github.io/accessible-buildings/framework/audio-descriptions/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/accessible-buildings/framework/audio-descriptions/"
+        },
+        {
+          "url": "https://mgifford.github.io/accessible-buildings/framework/quiet-spaces/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/accessible-buildings/framework/quiet-spaces/"
+        },
+        {
+          "url": "https://mgifford.github.io/accessible-buildings/framework/emergency-support/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/accessible-buildings/framework/emergency-support/"
+        },
+        {
+          "url": "https://mgifford.github.io/accessible-buildings/framework/emergency-readiness/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/accessible-buildings/framework/emergency-readiness/"
+        },
+        {
+          "url": "https://mgifford.github.io/accessible-buildings/framework/event-spaces/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/accessible-buildings/framework/event-spaces/"
+        },
+        {
+          "url": "https://mgifford.github.io/accessible-buildings/framework/museums/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/accessible-buildings/framework/museums/"
+        },
+        {
+          "url": "https://mgifford.github.io/accessible-buildings/publishing/website-placement/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/accessible-buildings/publishing/website-placement/"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-30T15:20:08.924Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -766,9 +892,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/aedesproject-uif/notebooks/01_west_nile_virus_surveillance.html"
+        },
+        {
+          "url": "https://mgifford.github.io/aedesproject-uif/notebooks/02_tick_disease_surveillance.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/aedesproject-uif/notebooks/02_tick_disease_surveillance.html"
+        },
+        {
+          "url": "https://mgifford.github.io/aedesproject-uif/notebooks/07_regional_tracking.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/aedesproject-uif/notebooks/07_regional_tracking.html"
+        },
+        {
+          "url": "https://mgifford.github.io/aedesproject-uif/notebooks/04_climate_disease_correlation.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/aedesproject-uif/notebooks/04_climate_disease_correlation.html"
+        },
+        {
+          "url": "https://mgifford.github.io/aedesproject-uif/notebooks/05_climate_change_impact_analysis.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/aedesproject-uif/notebooks/05_climate_change_impact_analysis.html"
+        },
+        {
+          "url": "https://mgifford.github.io/aedesproject-uif/notebooks/03_multi_disease_dashboard.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/aedesproject-uif/notebooks/03_multi_disease_dashboard.html"
+        },
+        {
+          "url": "https://mgifford.github.io/aedesproject-uif/notebooks/08_comprehensive_surveillance_dashboard.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/aedesproject-uif/notebooks/08_comprehensive_surveillance_dashboard.html"
+        },
+        {
+          "url": "https://mgifford.github.io/aedesproject-uif/notebooks/09_model_validation_report.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/aedesproject-uif/notebooks/09_model_validation_report.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-30T15:20:08.924Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -810,9 +978,15 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/ai-browser-test/experiment-recipes.html"
+        },
+        {
+          "url": "https://mgifford.github.io/SUSTAINABILITY.md/reporting-sustainability-metrics/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/SUSTAINABILITY.md/reporting-sustainability-metrics/"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-30T15:20:08.924Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -854,9 +1028,15 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/AirScript/local-setup.html"
+        },
+        {
+          "url": "https://mgifford.github.io/AirScript/mac-internet-sharing.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/AirScript/mac-internet-sharing.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-30T15:20:08.924Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -923,9 +1103,15 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/top-task-finder/"
+        },
+        {
+          "url": "https://mgifford.github.io/open-scans/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/open-scans/"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-30T15:20:08.924Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -1017,9 +1203,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://astro.build/integrations/"
+        },
+        {
+          "url": "https://astro.build/showcase/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://astro.build/showcase/"
+        },
+        {
+          "url": "https://astro.build/chat/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://discord.com/invite/grF4GTXXYm"
+        },
+        {
+          "url": "https://astro.build/agencies/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://astro.build/agencies/"
+        },
+        {
+          "url": "https://astro.build/case-studies/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://astro.build/case-studies/"
+        },
+        {
+          "url": "https://astro.build/chat",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://discord.com/invite/grF4GTXXYm"
+        },
+        {
+          "url": "https://astro.build/blog/astro-750/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://astro.build/blog/astro-750/"
+        },
+        {
+          "url": "https://astro.build/integrations/?search=&categories%5B%5D=adapters",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://astro.build/integrations/?search=&categories%5B%5D=adapters"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-30T15:20:08.924Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -1061,9 +1289,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://awesome-copilot.github.com/skills/"
+        },
+        {
+          "url": "https://awesome-copilot.github.com/plugins/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://awesome-copilot.github.com/plugins/"
+        },
+        {
+          "url": "https://awesome-copilot.github.com/extensions/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://awesome-copilot.github.com/extensions/"
+        },
+        {
+          "url": "https://awesome-copilot.github.com/hooks/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://awesome-copilot.github.com/hooks/"
+        },
+        {
+          "url": "https://awesome-copilot.github.com/workflows/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://awesome-copilot.github.com/workflows/"
+        },
+        {
+          "url": "https://awesome-copilot.github.com/tools/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://awesome-copilot.github.com/tools/"
+        },
+        {
+          "url": "https://awesome-copilot.github.com/learning-hub/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://awesome-copilot.github.com/learning-hub/"
+        },
+        {
+          "url": "https://awesome-copilot.github.com/contributors/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://awesome-copilot.github.com/contributors/"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-30T15:20:08.924Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -1105,9 +1375,51 @@
           "status": "fail",
           "httpStatus": 404,
           "finalUrl": "https://www.deque.com/https:/www.deque.com/axe/axe-core/"
+        },
+        {
+          "url": "https://www.deque.com/%22https:////axe.deque.com//signup?product=axe-mcp-server\\%22",
+          "status": "fail",
+          "httpStatus": 404,
+          "finalUrl": "https://www.deque.com/https:/axe.deque.com/signup?product=axe-mcp-server%22"
+        },
+        {
+          "url": "https://www.deque.com/%22https:////chrome.google.com//webstore//detail//axe-devtools-web-accessib//lhdoppojpmngadmnindnejefpokejbdd?utm_source=deque.com&utm_medium=referral&utm_campaign=axe_chrome_logo&utm_campaign=axe\\%22",
+          "status": "fail",
+          "httpStatus": 404,
+          "finalUrl": "https://www.deque.com/https:/chrome.google.com/webstore/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd?utm_source=deque.com&utm_medium=referral&utm_campaign=axe_chrome_logo"
+        },
+        {
+          "url": "https://www.deque.com/%22https:////addons.mozilla.org//en-US//firefox//addon//axe-devtools//?utm_campaign=axe\\%22",
+          "status": "fail",
+          "httpStatus": 404,
+          "finalUrl": "https://www.deque.com/https:/addons.mozilla.org/en-US/firefox/addon/axe-devtools/?utm_campaign=axe\\%22"
+        },
+        {
+          "url": "https://www.deque.com/%22https:////microsoftedge.microsoft.com//addons//detail//axe-devtools-web-access//kcenlimkmjjkdfcaleembgmldmnnlfkn?utm_campaign=axe\\%22",
+          "status": "fail",
+          "httpStatus": 404,
+          "finalUrl": "https://www.deque.com/https:/microsoftedge.microsoft.com/addons/detail/axe-devtools-web-access/kcenlimkmjjkdfcaleembgmldmnnlfkn?utm_campaign=axe\\%22"
+        },
+        {
+          "url": "https://www.deque.com/%22https:////github.com//dequelabs//axe-core/%22",
+          "status": "fail",
+          "httpStatus": 404,
+          "finalUrl": "https://www.deque.com/https:/github.com/dequelabs/axe-core/"
+        },
+        {
+          "url": "https://www.deque.com/%22https:////github.com//microsoft//axe-windows/%22",
+          "status": "fail",
+          "httpStatus": 404,
+          "finalUrl": "https://www.deque.com/https:/github.com/microsoft/axe-windows/"
+        },
+        {
+          "url": "https://www.deque.com/sign-in/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.deque.com/sign-in/"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-30T15:20:08.924Z",
       "robots": {
         "noindex": false,
         "nofollow": false

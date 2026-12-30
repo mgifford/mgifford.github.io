@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "cursor": 112,
+  "cursor": 122,
   "scope": "Public https sites on mgifford.github.io only; axe-core WCAG 2.2 AA screening, not a conformance claim.",
   "summary": {
-    "checked": 110,
-    "pass": 68,
+    "checked": 120,
+    "pass": 73,
     "warning": 0,
-    "fail": 40,
+    "fail": 45,
     "unableToVerify": 2
   },
   "projects": {
@@ -2718,6 +2718,284 @@
         "total": 0
       },
       "verifiedAt": "2026-12-29T15:53:45.100Z",
+      "httpStatus": 200
+    },
+    "mgifford/TraceA11y": {
+      "repository": "mgifford/TraceA11y",
+      "url": "https://mgifford.github.io/TraceA11y/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "label",
+            "impact": "critical",
+            "help": "Form elements must have labels",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label?application=playwright",
+            "nodes": 1
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "impact": "serious",
+            "help": "Elements must have their visible text as part of their accessible name",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+            "nodes": 1
+          },
+          {
+            "id": "nested-interactive",
+            "impact": "serious",
+            "help": "Interactive controls must not be nested",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=playwright",
+            "nodes": 1
+          }
+        ],
+        "counts": {
+          "critical": 1,
+          "serious": 2,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 1,
+        "serious": 2,
+        "moderate": 0,
+        "minor": 0,
+        "total": 3
+      },
+      "verifiedAt": "2026-12-30T15:20:22.103Z",
+      "httpStatus": 200
+    },
+    "mgifford/tune-my-repos": {
+      "repository": "mgifford/tune-my-repos",
+      "url": "https://mgifford.github.io/tune-my-repos/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-30T15:20:22.725Z",
+      "httpStatus": 200
+    },
+    "mgifford/ui-palette-generator": {
+      "repository": "mgifford/ui-palette-generator",
+      "url": "https://mgifford.github.io/ui-palette-generator/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "nodes": 10
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "impact": "serious",
+            "help": "Elements must have their visible text as part of their accessible name",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+            "nodes": 2
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 2,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 2,
+        "moderate": 0,
+        "minor": 0,
+        "total": 2
+      },
+      "verifiedAt": "2026-12-30T15:20:24.469Z",
+      "httpStatus": 200
+    },
+    "mgifford/User-Interface-Options-UIO-Bookmarklet": {
+      "repository": "mgifford/User-Interface-Options-UIO-Bookmarklet",
+      "url": "https://mgifford.github.io/User-Interface-Options-UIO-Bookmarklet/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-30T15:20:24.957Z",
+      "httpStatus": 200
+    },
+    "mgifford/uswds": {
+      "repository": "mgifford/uswds",
+      "url": "https://mgifford.github.io/uswds/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "nodes": 35
+          },
+          {
+            "id": "link-in-text-block",
+            "impact": "serious",
+            "help": "Links must be distinguishable without relying on color",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=playwright",
+            "nodes": 55
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 2,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 2,
+        "moderate": 0,
+        "minor": 0,
+        "total": 2
+      },
+      "verifiedAt": "2026-12-30T15:20:26.648Z",
+      "httpStatus": 200
+    },
+    "mgifford/uswds-sandbox": {
+      "repository": "mgifford/uswds-sandbox",
+      "url": "https://mgifford.github.io/uswds-sandbox/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "target-size",
+            "impact": "serious",
+            "help": "All touch targets must be 24px large, or leave sufficient space",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
+            "nodes": 1
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-30T15:20:27.649Z",
+      "httpStatus": 200
+    },
+    "mgifford/vital-core": {
+      "repository": "mgifford/vital-core",
+      "url": "https://mgifford.github.io/vital-core/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-30T15:20:28.962Z",
+      "httpStatus": 200
+    },
+    "mgifford/vital-core-nsf": {
+      "repository": "mgifford/vital-core-nsf",
+      "url": "https://mgifford.github.io/vital-core-nsf/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-30T15:20:30.098Z",
+      "httpStatus": 200
+    },
+    "mgifford/w3c-a11y-maturity-model": {
+      "repository": "mgifford/w3c-a11y-maturity-model",
+      "url": "https://mgifford.github.io/w3c-a11y-maturity-model/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-30T15:20:30.678Z",
+      "httpStatus": 200
+    },
+    "mgifford/w3c-tpac-arrm-breakout": {
+      "repository": "mgifford/w3c-tpac-arrm-breakout",
+      "url": "https://mgifford.github.io/w3c-tpac-arrm-breakout/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "link-in-text-block",
+            "impact": "serious",
+            "help": "Links must be distinguishable without relying on color",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=playwright",
+            "nodes": 2
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-30T15:20:31.197Z",
       "httpStatus": 200
     }
   }

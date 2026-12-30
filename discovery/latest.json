@@ -1,6 +1,6 @@
 {
   "schemaVersion": "0.1.0",
-  "sourceSnapshotAt": "2026-12-29T15:52:36.203Z",
+  "sourceSnapshotAt": "2026-12-30T15:19:24.747Z",
   "methodology": "Local, deterministic checks over the curated repository snapshot, projects.json and the explicit sitemap registry. No external URL, MCP or accessibility audit is claimed.",
   "summary": {
     "projects": 357,
@@ -9,16 +9,16 @@
     "descriptionWarnings": 11,
     "projectStatus": {
       "pass": 139,
-      "warning": 155,
-      "fail": 63,
+      "warning": 150,
+      "fail": 68,
       "not-applicable": 0,
       "not-tested": 0,
       "unable-to-verify": 0
     },
     "checkStatus": {
-      "pass": 1231,
+      "pass": 1236,
       "warning": 343,
-      "fail": 71,
+      "fail": 76,
       "not-applicable": 292,
       "not-tested": 357,
       "unable-to-verify": 23
@@ -65,13 +65,13 @@
       "id": "catalogue_websites",
       "label": "Declared catalogue websites return a live response",
       "status": "fail",
-      "evidence": "211 checked: 187 live, 6 missing, 5 unavailable, 13 unverified."
+      "evidence": "211 checked: 187 live, 7 missing, 4 unavailable, 13 unverified."
     },
     {
       "id": "external_urls",
       "label": "Live homepage, redirect and canonical checks",
       "status": "fail",
-      "evidence": "211 checked: 55 pass, 115 warning, 20 fail, 21 unable to verify; 27 broken links."
+      "evidence": "211 checked: 55 pass, 115 warning, 20 fail, 21 unable to verify; 33 broken links."
     },
     {
       "id": "mcp",
@@ -83,7 +83,7 @@
       "id": "accessibility",
       "label": "Accessibility of linked project sites",
       "status": "fail",
-      "evidence": "110 Atlas-host sites screened with axe WCAG 2.2 AA: 68 pass, 0 warning, 40 fail, 2 unable. Screening only; manual testing is still required."
+      "evidence": "120 Atlas-host sites screened with axe WCAG 2.2 AA: 73 pass, 0 warning, 45 fail, 2 unable. Screening only; manual testing is still required."
     }
   ],
   "projects": [
@@ -6476,7 +6476,7 @@
         },
         "websiteReachability": {
           "status": "fail",
-          "evidence": "Declared website returned 503."
+          "evidence": "Declared website returned 404."
         },
         "homepageLinks": {
           "status": "fail",
@@ -11604,7 +11604,7 @@
       "url": "https://github.com/mgifford/TraceA11y",
       "id": "https://mgifford.github.io/projects.json#repo-1200057653",
       "website": "https://mgifford.github.io/TraceA11y/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -11629,6 +11629,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "3 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
@@ -11670,6 +11674,10 @@
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
         },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
+        },
         "homepageLinks": {
           "status": "pass",
           "evidence": "Homepage, canonical and checked same-origin links passed."
@@ -11684,7 +11692,7 @@
       "url": "https://github.com/mgifford/ui-palette-generator",
       "id": "https://mgifford.github.io/projects.json#repo-1120357738",
       "website": "https://mgifford.github.io/ui-palette-generator/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -11709,6 +11717,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "2 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "pass",
@@ -11854,6 +11866,10 @@
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
         },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
+        },
         "homepageLinks": {
           "status": "warning",
           "evidence": "missing"
@@ -11868,7 +11884,7 @@
       "url": "https://github.com/mgifford/uswds",
       "id": "https://mgifford.github.io/projects.json#repo-384115788",
       "website": "https://mgifford.github.io/uswds/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -11893,6 +11909,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "2 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "pass",
@@ -11940,7 +11960,7 @@
       "url": "https://github.com/mgifford/uswds-sandbox",
       "id": "https://mgifford.github.io/projects.json#repo-1301964782",
       "website": "https://mgifford.github.io/uswds-sandbox/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -11965,6 +11985,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "1 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "pass",
@@ -12182,6 +12206,10 @@
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
         },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
+        },
         "homepageLinks": {
           "status": "warning",
           "evidence": "missing"
@@ -12253,6 +12281,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
@@ -12359,6 +12391,10 @@
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
         },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
+        },
         "homepageLinks": {
           "status": "warning",
           "evidence": "missing"
@@ -12373,7 +12409,7 @@
       "url": "https://github.com/mgifford/w3c-tpac-arrm-breakout",
       "id": "https://mgifford.github.io/projects.json#repo-1092602079",
       "website": "https://mgifford.github.io/w3c-tpac-arrm-breakout/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -12398,6 +12434,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "1 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "pass",
