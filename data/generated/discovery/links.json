@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "cursor": 31,
+  "cursor": 51,
   "summary": {
     "checked": 211,
     "pass": 55,
-    "warning": 115,
-    "fail": 20,
+    "warning": 114,
+    "fail": 21,
     "unableToVerify": 21,
-    "brokenLinks": 33
+    "brokenLinks": 34
   },
   "projects": {
     "mgifford/18f.gsa.gov": {
@@ -1541,9 +1541,51 @@
           "status": "fail",
           "httpStatus": 404,
           "finalUrl": "https://www.bbc.co.uk/notifications"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.bbc.co.uk/news"
+        },
+        {
+          "url": "https://www.bbc.co.uk/sport",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.bbc.co.uk/sport"
+        },
+        {
+          "url": "https://www.bbc.co.uk/weather",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.bbc.co.uk/weather"
+        },
+        {
+          "url": "https://www.bbc.co.uk/iplayer",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.bbc.co.uk/iplayer"
+        },
+        {
+          "url": "https://www.bbc.co.uk/sounds",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.bbc.co.uk/sounds"
+        },
+        {
+          "url": "https://www.bbc.co.uk/bitesize",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.bbc.co.uk/bitesize"
+        },
+        {
+          "url": "https://www.bbc.co.uk/cbeebies",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://www.bbc.co.uk/cbeebies"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-31T15:29:14.639Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -1606,9 +1648,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/blocknote-diff-lab/assets/2854.patch"
+        },
+        {
+          "url": "https://mgifford.github.io/blocknote-diff-lab/assets/inert.patch",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/blocknote-diff-lab/assets/inert.patch"
+        },
+        {
+          "url": "https://mgifford.github.io/blocknote-diff-lab/assets/activation.patch",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/blocknote-diff-lab/assets/activation.patch"
+        },
+        {
+          "url": "https://mgifford.github.io/blocknote-diff-lab/assets/fixture.patch",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/blocknote-diff-lab/assets/fixture.patch"
+        },
+        {
+          "url": "https://mgifford.github.io/blocknote-diff-lab/assets/before-focus.json",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/blocknote-diff-lab/assets/before-focus.json"
+        },
+        {
+          "url": "https://mgifford.github.io/blocknote-diff-lab/assets/after-focus.json",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/blocknote-diff-lab/assets/after-focus.json"
+        },
+        {
+          "url": "https://mgifford.github.io/blocknote-diff-lab/assets/before-activation.json",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/blocknote-diff-lab/assets/before-activation.json"
+        },
+        {
+          "url": "https://mgifford.github.io/blocknote-diff-lab/assets/after-activation.json",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/blocknote-diff-lab/assets/after-activation.json"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-31T15:29:14.639Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -1650,9 +1734,15 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/caart/procurement_form_en301549.html"
+        },
+        {
+          "url": "https://mgifford.github.io/caart/procurement_form_en301549_i18n.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/caart/procurement_form_en301549_i18n.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-31T15:29:14.639Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -1661,7 +1751,7 @@
     "mgifford/civicactions-a11ysite": {
       "repository": "mgifford/civicactions-a11ysite",
       "website": "https://mgifford.github.io/civicactions-a11ysite/",
-      "overall": "warning",
+      "overall": "fail",
       "homepage": {
         "status": 200,
         "ok": true,
@@ -1694,9 +1784,27 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/civicactions-a11ysite/about/"
+        },
+        {
+          "url": "https://mgifford.github.io/civicactions-a11ysite/search/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/civicactions-a11ysite/search/"
+        },
+        {
+          "url": "https://mgifford.github.io/civicactions-a11ysite/about/contact/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/civicactions-a11ysite/about/contact/"
+        },
+        {
+          "url": "https://mgifford.github.io/civicactions-a11ysite/accessibility-statement/",
+          "status": "fail",
+          "httpStatus": 404,
+          "finalUrl": "https://mgifford.github.io/civicactions-a11ysite/accessibility-statement/"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-31T15:29:14.639Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -1751,9 +1859,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://ckan.org/showcase"
+        },
+        {
+          "url": "https://ckan.org/government",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://ckan.org/government"
+        },
+        {
+          "url": "https://ckan.org/enterprise",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://ckan.org/enterprise"
+        },
+        {
+          "url": "https://ckan.org/community",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://ckan.org/community"
+        },
+        {
+          "url": "https://ckan.org/commercial",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://ckan.org/commercial"
+        },
+        {
+          "url": "https://ckan.org/blog",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://ckan.org/blog"
+        },
+        {
+          "url": "https://ckan.org/events",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://ckan.org/events"
+        },
+        {
+          "url": "https://ckan.org/faq",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://ckan.org/faq"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-31T15:29:14.639Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -1801,9 +1951,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://ckeditor.com/ckeditor-5/demo/"
+        },
+        {
+          "url": "https://ckeditor.com/docs/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://ckeditor.com/docs/"
+        },
+        {
+          "url": "https://ckeditor.com/ckeditor-5-lts/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://ckeditor.com/ckeditor-5-lts/"
+        },
+        {
+          "url": "https://ckeditor.com/ckeditor-5/capabilities/ai-features/editing-toolkit/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://ckeditor.com/ckeditor-5/capabilities/ai-features/editing-toolkit/"
+        },
+        {
+          "url": "https://ckeditor.com/ckeditor-5/capabilities/ai-features/editing-toolkit/compare/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://ckeditor.com/ckeditor-5/capabilities/ai-features/editing-toolkit/compare/"
+        },
+        {
+          "url": "https://ckeditor.com/ckeditor-5/capabilities/ai-features/editing-toolkit/coauthor/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://ckeditor.com/ckeditor-5/capabilities/ai-features/editing-toolkit/coauthor/"
+        },
+        {
+          "url": "https://ckeditor.com/ckeditor-5/capabilities/ai-features/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://ckeditor.com/ckeditor-5/capabilities/ai-features/"
+        },
+        {
+          "url": "https://ckeditor.com/ckeditor-5/capabilities/ai-features/ai-chat/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://ckeditor.com/ckeditor-5/capabilities/ai-features/ai-chat/"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-31T15:29:14.639Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -1845,9 +2037,33 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/CKEditor5-A11yFirst/DEVELOPER_GUIDE.html"
+        },
+        {
+          "url": "https://mgifford.github.io/CKEditor5-A11yFirst/USER_GUIDE.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/CKEditor5-A11yFirst/USER_GUIDE.html"
+        },
+        {
+          "url": "https://mgifford.github.io/CKEditor5-A11yFirst/demo/README.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/CKEditor5-A11yFirst/demo/README.html"
+        },
+        {
+          "url": "https://mgifford.github.io/CKEditor5-A11yFirst/CKEditor4/a11yfirst.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/CKEditor5-A11yFirst/CKEditor4/a11yfirst.html"
+        },
+        {
+          "url": "https://mgifford.github.io/CKEditor5-A11yFirst/EDITOR_USER_STORIES.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/CKEditor5-A11yFirst/EDITOR_USER_STORIES.html"
         }
       ],
-      "verifiedAt": "2026-12-06T15:55:35.235Z",
+      "verifiedAt": "2026-12-31T15:29:14.639Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -1939,9 +2155,51 @@
           "status": "pass",
           "httpStatus": 200,
           "finalUrl": "https://mgifford.github.io/Containers-Hamlet/homes/"
+        },
+        {
+          "url": "https://mgifford.github.io/Containers-Hamlet/design-lab/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Containers-Hamlet/design-lab/"
+        },
+        {
+          "url": "https://mgifford.github.io/Containers-Hamlet/living/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Containers-Hamlet/living/"
+        },
+        {
+          "url": "https://mgifford.github.io/Containers-Hamlet/participate/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Containers-Hamlet/participate/"
+        },
+        {
+          "url": "https://mgifford.github.io/Containers-Hamlet/community/ownership/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Containers-Hamlet/community/ownership/"
+        },
+        {
+          "url": "https://mgifford.github.io/Containers-Hamlet/community/scenarios/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Containers-Hamlet/community/scenarios/"
+        },
+        {
+          "url": "https://mgifford.github.io/Containers-Hamlet/homes/Cedar-1-simple/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Containers-Hamlet/homes/Cedar-1-simple/"
+        },
+        {
+          "url": "https://mgifford.github.io/Containers-Hamlet/homes/Birch-2-wide/",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/Containers-Hamlet/homes/Birch-2-wide/"
         }
       ],
-      "verifiedAt": "2026-12-27T13:52:43.662Z",
+      "verifiedAt": "2026-12-31T15:29:14.639Z",
       "robots": {
         "noindex": false,
         "nofollow": false
@@ -2056,6 +2314,12 @@
       },
       "links": [
         {
+          "url": "https://mgifford.github.io/daily-cap/reports/daily/2026-12-30/index.html",
+          "status": "pass",
+          "httpStatus": 200,
+          "finalUrl": "https://mgifford.github.io/daily-cap/reports/daily/2026-12-30/index.html"
+        },
+        {
           "url": "https://mgifford.github.io/daily-cap/reports/daily/2026-12-23/index.html",
           "status": "pass",
           "httpStatus": 200,
@@ -2068,13 +2332,13 @@
           "finalUrl": "https://mgifford.github.io/daily-cap/reports/daily/2026-12-16/index.html"
         },
         {
-          "url": "https://mgifford.github.io/daily-cap/reports/daily/2026-12-09/index.html",
+          "url": "https://mgifford.github.io/daily-cap/reports/archive/index.html",
           "status": "pass",
           "httpStatus": 200,
-          "finalUrl": "https://mgifford.github.io/daily-cap/reports/daily/2026-12-09/index.html"
+          "finalUrl": "https://mgifford.github.io/daily-cap/reports/archive/index.html"
         }
       ],
-      "verifiedAt": "2026-12-27T13:52:43.662Z",
+      "verifiedAt": "2026-12-31T15:29:14.639Z",
       "robots": {
         "noindex": false,
         "nofollow": false

@@ -1005,7 +1005,7 @@
       "@type": "SoftwareSourceCode",
       "@id": "https://mgifford.github.io/projects.json#repo-1427014979",
       "name": "permutations",
-      "description": "A service can report 99 % accessibility and still fail a quarter of the people who try to use it. This repository exists to show that this is arithmetic, not opinion — and to teach the arithmetic to people who were never shown it.",
+      "description": "A 99 % score does not mean 99 % of people can complete a service. The score covers what a tool can test on one page. Whether an error stops a person is learned from people, not from the score.",
       "codeRepository": "https://github.com/mgifford/permutations",
       "url": "https://mgifford.github.io/permutations/",
       "keywords": [

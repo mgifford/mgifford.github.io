@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "cursor": 122,
+  "cursor": 132,
   "scope": "Public https sites on mgifford.github.io only; axe-core WCAG 2.2 AA screening, not a conformance claim.",
   "summary": {
-    "checked": 120,
-    "pass": 73,
+    "checked": 130,
+    "pass": 78,
     "warning": 0,
-    "fail": 45,
+    "fail": 50,
     "unableToVerify": 2
   },
   "projects": {
@@ -2996,6 +2996,277 @@
         "total": 1
       },
       "verifiedAt": "2026-12-30T15:20:31.197Z",
+      "httpStatus": 200
+    },
+    "mgifford/w3c-tpac-susty-breakout": {
+      "repository": "mgifford/w3c-tpac-susty-breakout",
+      "url": "https://mgifford.github.io/w3c-tpac-susty-breakout/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "link-in-text-block",
+            "impact": "serious",
+            "help": "Links must be distinguishable without relying on color",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=playwright",
+            "nodes": 2
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-31T15:29:20.896Z",
+      "httpStatus": 200
+    },
+    "mgifford/w3c-tpac-template": {
+      "repository": "mgifford/w3c-tpac-template",
+      "url": "https://mgifford.github.io/w3c-tpac-template/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "link-in-text-block",
+            "impact": "serious",
+            "help": "Links must be distinguishable without relying on color",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=playwright",
+            "nodes": 5
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2026-12-31T15:29:21.474Z",
+      "httpStatus": 200
+    },
+    "mgifford/wai-yaml-ld": {
+      "repository": "mgifford/wai-yaml-ld",
+      "url": "https://mgifford.github.io/wai-yaml-ld/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "link-in-text-block",
+            "impact": "serious",
+            "help": "Links must be distinguishable without relying on color",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=playwright",
+            "nodes": 7
+          },
+          {
+            "id": "target-size",
+            "impact": "serious",
+            "help": "All touch targets must be 24px large, or leave sufficient space",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
+            "nodes": 2
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 2,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 2,
+        "moderate": 0,
+        "minor": 0,
+        "total": 2
+      },
+      "verifiedAt": "2026-12-31T15:29:22.096Z",
+      "httpStatus": 200
+    },
+    "mgifford/WCAG_by_Role": {
+      "repository": "mgifford/WCAG_by_Role",
+      "url": "https://mgifford.github.io/WCAG_by_Role/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-31T15:29:25.662Z",
+      "httpStatus": 200
+    },
+    "mgifford/wcag-spine": {
+      "repository": "mgifford/wcag-spine",
+      "url": "https://mgifford.github.io/wcag-spine/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-31T15:29:32.878Z",
+      "httpStatus": 200
+    },
+    "mgifford/We4Authors": {
+      "repository": "mgifford/We4Authors",
+      "url": "https://mgifford.github.io/We4Authors/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-31T15:29:33.698Z",
+      "httpStatus": 200
+    },
+    "mgifford/whisper-slides": {
+      "repository": "mgifford/whisper-slides",
+      "url": "https://mgifford.github.io/whisper-slides/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-31T15:29:35.739Z",
+      "httpStatus": 200
+    },
+    "mgifford/whisper-web": {
+      "repository": "mgifford/whisper-web",
+      "url": "https://mgifford.github.io/whisper-web/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2026-12-31T15:29:36.406Z",
+      "httpStatus": 200
+    },
+    "mgifford/wolford-or-gifsack": {
+      "repository": "mgifford/wolford-or-gifsack",
+      "url": "https://mgifford.github.io/wolford-or-gifsack/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "document-title",
+            "impact": "serious",
+            "help": "Documents must have <title> element to aid in navigation",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/document-title?application=playwright",
+            "nodes": 1
+          },
+          {
+            "id": "html-has-lang",
+            "impact": "serious",
+            "help": "<html> element must have a lang attribute",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=playwright",
+            "nodes": 1
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 2,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 2,
+        "moderate": 0,
+        "minor": 0,
+        "total": 2
+      },
+      "verifiedAt": "2026-12-31T15:29:37.111Z",
+      "httpStatus": 200
+    },
+    "mgifford/wsg-mooc": {
+      "repository": "mgifford/wsg-mooc",
+      "url": "https://mgifford.github.io/wsg-mooc/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "nodes": 5
+          },
+          {
+            "id": "link-in-text-block",
+            "impact": "serious",
+            "help": "Links must be distinguishable without relying on color",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=playwright",
+            "nodes": 1
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 2,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 2,
+        "moderate": 0,
+        "minor": 0,
+        "total": 2
+      },
+      "verifiedAt": "2026-12-31T15:29:37.619Z",
       "httpStatus": 200
     }
   }

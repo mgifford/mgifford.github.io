@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "cursor": 114,
+  "cursor": 134,
   "totalProjects": 211,
   "summary": {
     "checked": 212,
@@ -1865,8 +1865,8 @@
       "finalUrl": "https://mgifford.github.io/occ/sitemap.xml",
       "urls": 31,
       "hash": "2128e9bdc6274974200bb401e236bd86f5af38eb3110e22dbd0589cd4f234077",
-      "etag": "W/\"6b2eb267-9ea\"",
-      "lastModified": "Fri, 25 Dec 2026 18:13:59 GMT",
+      "etag": "W/\"6b3630a1-9ea\"",
+      "lastModified": "Thu, 31 Dec 2026 10:38:25 GMT",
       "verifiedAt": "2026-12-27T13:52:29.551Z",
       "reason": null,
       "lastValid": {
@@ -1885,7 +1885,7 @@
       "finalUrl": "https://primer.style/",
       "urls": 0,
       "hash": null,
-      "etag": "\"t7soo03kqh4ryg\"",
+      "etag": "\"5ahnybk4xg4ryg\"",
       "lastModified": null,
       "verifiedAt": null,
       "reason": "not-a-urlset",
@@ -1899,16 +1899,16 @@
       "httpStatus": 200,
       "finalUrl": "https://mgifford.github.io/oln/sitemap.xml",
       "urls": 257,
-      "hash": "dbd9475ad304d8a4470ca5ca7a95278e93856425d231bc1af036b60d7f608515",
-      "etag": "W/\"6b307c0f-827c\"",
-      "lastModified": "Sun, 27 Dec 2026 02:46:39 GMT",
-      "verifiedAt": "2026-12-27T13:52:29.551Z",
+      "hash": "4cde1b410c2594d0cdf069dbc93085b80f24e041f253e5a51e75f551e84fdc42",
+      "etag": "W/\"6b313d64-827c\"",
+      "lastModified": "Sun, 27 Dec 2026 16:31:32 GMT",
+      "verifiedAt": "2026-12-31T15:29:14.018Z",
       "reason": null,
       "lastValid": {
         "sitemap": "https://mgifford.github.io/oln/sitemap.xml",
         "urls": 257,
-        "hash": "dbd9475ad304d8a4470ca5ca7a95278e93856425d231bc1af036b60d7f608515",
-        "verifiedAt": "2026-12-27T13:52:29.551Z"
+        "hash": "4cde1b410c2594d0cdf069dbc93085b80f24e041f253e5a51e75f551e84fdc42",
+        "verifiedAt": "2026-12-31T15:29:14.018Z"
       }
     },
     "mgifford/ontario-home-energy-futures": {

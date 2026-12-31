@@ -1,6 +1,6 @@
 {
   "schemaVersion": "0.1.0",
-  "sourceSnapshotAt": "2026-12-30T15:19:24.747Z",
+  "sourceSnapshotAt": "2026-12-31T15:28:35.209Z",
   "methodology": "Local, deterministic checks over the curated repository snapshot, projects.json and the explicit sitemap registry. No external URL, MCP or accessibility audit is claimed.",
   "summary": {
     "projects": 357,
@@ -9,16 +9,16 @@
     "descriptionWarnings": 11,
     "projectStatus": {
       "pass": 139,
-      "warning": 150,
-      "fail": 68,
+      "warning": 144,
+      "fail": 74,
       "not-applicable": 0,
       "not-tested": 0,
       "unable-to-verify": 0
     },
     "checkStatus": {
-      "pass": 1236,
-      "warning": 343,
-      "fail": 76,
+      "pass": 1241,
+      "warning": 342,
+      "fail": 82,
       "not-applicable": 292,
       "not-tested": 357,
       "unable-to-verify": 23
@@ -71,7 +71,7 @@
       "id": "external_urls",
       "label": "Live homepage, redirect and canonical checks",
       "status": "fail",
-      "evidence": "211 checked: 55 pass, 115 warning, 20 fail, 21 unable to verify; 33 broken links."
+      "evidence": "211 checked: 55 pass, 114 warning, 21 fail, 21 unable to verify; 34 broken links."
     },
     {
       "id": "mcp",
@@ -83,7 +83,7 @@
       "id": "accessibility",
       "label": "Accessibility of linked project sites",
       "status": "fail",
-      "evidence": "120 Atlas-host sites screened with axe WCAG 2.2 AA: 73 pass, 0 warning, 45 fail, 2 unable. Screening only; manual testing is still required."
+      "evidence": "130 Atlas-host sites screened with axe WCAG 2.2 AA: 78 pass, 0 warning, 50 fail, 2 unable. Screening only; manual testing is still required."
     }
   ],
   "projects": [
@@ -2662,7 +2662,7 @@
       "url": "https://github.com/mgifford/civicactions-a11ysite",
       "id": "https://mgifford.github.io/projects.json#repo-1110624736",
       "website": "https://mgifford.github.io/civicactions-a11ysite/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -2693,7 +2693,7 @@
           "evidence": "0 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
-          "status": "warning",
+          "status": "fail",
           "evidence": "missing"
         }
       },
@@ -12453,7 +12453,7 @@
       "url": "https://github.com/mgifford/w3c-tpac-susty-breakout",
       "id": "https://mgifford.github.io/projects.json#repo-1087843687",
       "website": "https://mgifford.github.io/w3c-tpac-susty-breakout/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -12479,6 +12479,10 @@
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
         },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "1 axe rules reported; manual testing is still required."
+        },
         "homepageLinks": {
           "status": "pass",
           "evidence": "Homepage, canonical and checked same-origin links passed."
@@ -12493,7 +12497,7 @@
       "url": "https://github.com/mgifford/w3c-tpac-template",
       "id": "https://mgifford.github.io/projects.json#repo-1087831645",
       "website": "https://mgifford.github.io/w3c-tpac-template/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -12518,6 +12522,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "1 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "pass",
@@ -12862,7 +12870,7 @@
       "url": "https://github.com/mgifford/wai-yaml-ld",
       "id": "https://mgifford.github.io/projects.json#repo-1162899950",
       "website": "https://mgifford.github.io/wai-yaml-ld/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -12887,6 +12895,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "2 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
@@ -12992,6 +13004,10 @@
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
         },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
+        },
         "homepageLinks": {
           "status": "pass",
           "evidence": "Homepage, canonical and checked same-origin links passed."
@@ -13064,6 +13080,10 @@
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
         },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
+        },
         "homepageLinks": {
           "status": "warning",
           "evidence": "missing"
@@ -13103,6 +13123,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
@@ -13349,6 +13373,10 @@
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
         },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
+        },
         "homepageLinks": {
           "status": "warning",
           "evidence": "missing"
@@ -13389,6 +13417,10 @@
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
         },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
+        },
         "homepageLinks": {
           "status": "warning",
           "evidence": "missing"
@@ -13403,7 +13435,7 @@
       "url": "https://github.com/mgifford/wolford-or-gifsack",
       "id": "https://mgifford.github.io/projects.json#repo-118292384",
       "website": "https://mgifford.github.io/wolford-or-gifsack/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -13428,6 +13460,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "2 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
@@ -13481,7 +13517,7 @@
       "url": "https://github.com/mgifford/wsg-mooc",
       "id": "https://mgifford.github.io/projects.json#repo-1134976274",
       "website": "https://mgifford.github.io/wsg-mooc/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -13506,6 +13542,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "2 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
