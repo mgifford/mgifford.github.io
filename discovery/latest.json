@@ -1,26 +1,26 @@
 {
   "schemaVersion": "0.1.0",
-  "sourceSnapshotAt": "2026-12-31T15:28:35.209Z",
+  "sourceSnapshotAt": "2027-01-01T03:46:33.774Z",
   "methodology": "Local, deterministic checks over the curated repository snapshot, projects.json and the explicit sitemap registry. No external URL, MCP or accessibility audit is claimed.",
   "summary": {
-    "projects": 357,
-    "withWebsite": 211,
+    "projects": 358,
+    "withWebsite": 212,
     "registeredSitemaps": 7,
     "descriptionWarnings": 11,
     "projectStatus": {
       "pass": 139,
-      "warning": 144,
+      "warning": 145,
       "fail": 74,
       "not-applicable": 0,
       "not-tested": 0,
       "unable-to-verify": 0
     },
     "checkStatus": {
-      "pass": 1241,
-      "warning": 342,
+      "pass": 1244,
+      "warning": 343,
       "fail": 82,
       "not-applicable": 292,
-      "not-tested": 357,
+      "not-tested": 358,
       "unable-to-verify": 23
     }
   },
@@ -35,7 +35,7 @@
       "id": "registry",
       "label": "Machine-readable project registry",
       "status": "pass",
-      "evidence": "357 project records in projects.json."
+      "evidence": "358 project records in projects.json."
     },
     {
       "id": "jsonld",
@@ -53,7 +53,7 @@
       "id": "project_sitemaps",
       "label": "Verified project sitemaps",
       "status": "warning",
-      "evidence": "7 verified project sitemaps registered; 7 of 211 catalogue websites are covered."
+      "evidence": "7 verified project sitemaps registered; 7 of 212 catalogue websites are covered."
     },
     {
       "id": "project_metadata",
@@ -7763,6 +7763,38 @@
         "homepageLinks": {
           "status": "unable-to-verify",
           "evidence": "response exceeds size limit"
+        }
+      },
+      "recommendations": [
+        "Publish a sitemap.xml, verify it returns a urlset, then register it in data/discovery/sitemaps.yml."
+      ]
+    },
+    {
+      "repository": "mgifford/OGDS-Playground",
+      "url": "https://github.com/mgifford/OGDS-Playground",
+      "id": "https://mgifford.github.io/projects.json#repo-1519643339",
+      "website": "https://mgifford.github.io/OGDS-Playground/",
+      "overall": "warning",
+      "checks": {
+        "source": {
+          "status": "pass",
+          "evidence": "https://github.com/mgifford/OGDS-Playground"
+        },
+        "description": {
+          "status": "pass",
+          "evidence": "Catalogue description is present."
+        },
+        "website": {
+          "status": "pass",
+          "evidence": "https://mgifford.github.io/OGDS-Playground/"
+        },
+        "sitemap": {
+          "status": "warning",
+          "evidence": "No verified sitemap is registered."
+        },
+        "projectMetadata": {
+          "status": "not-tested",
+          "evidence": "project.json ingestion is not implemented yet; only the validator exists."
         }
       },
       "recommendations": [
