@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "cursor": 132,
+  "cursor": 6,
   "scope": "Public https sites on mgifford.github.io only; axe-core WCAG 2.2 AA screening, not a conformance claim.",
   "summary": {
-    "checked": 130,
-    "pass": 78,
+    "checked": 134,
+    "pass": 82,
     "warning": 0,
     "fail": 50,
     "unableToVerify": 2
@@ -42,7 +42,7 @@
             "impact": "serious",
             "help": "All touch targets must be 24px large, or leave sufficient space",
             "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
-            "nodes": 20
+            "nodes": 19
           }
         ],
         "counts": {
@@ -57,7 +57,7 @@
         "minor": 0,
         "total": 4
       },
-      "verifiedAt": "2026-12-07T07:44:21.740Z",
+      "verifiedAt": "2027-01-01T15:55:56.524Z",
       "httpStatus": 200
     },
     "mgifford/a11y-maps": {
@@ -92,7 +92,7 @@
             "impact": "serious",
             "help": "Elements must have their visible text as part of their accessible name",
             "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
-            "nodes": 2
+            "nodes": 1
           }
         ],
         "counts": {
@@ -107,43 +107,28 @@
         "minor": 0,
         "total": 1
       },
-      "verifiedAt": "2026-12-07T07:47:16.698Z",
+      "verifiedAt": "2027-01-01T15:55:58.767Z",
       "httpStatus": 200
     },
     "mgifford/a11y-svg": {
       "repository": "mgifford/a11y-svg",
       "url": "https://mgifford.github.io/a11y-svg/",
-      "status": "fail",
+      "status": "pass",
       "summary": {
-        "violations": [
-          {
-            "id": "color-contrast",
-            "impact": "serious",
-            "help": "Elements must meet minimum color contrast ratio thresholds",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
-            "nodes": 6
-          },
-          {
-            "id": "label-content-name-mismatch",
-            "impact": "serious",
-            "help": "Elements must have their visible text as part of their accessible name",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
-            "nodes": 1
-          }
-        ],
+        "violations": [],
         "counts": {
           "critical": 0,
-          "serious": 2,
+          "serious": 0,
           "moderate": 0,
           "minor": 0
         },
         "critical": 0,
-        "serious": 2,
+        "serious": 0,
         "moderate": 0,
         "minor": 0,
-        "total": 2
+        "total": 0
       },
-      "verifiedAt": "2026-12-07T07:47:17.747Z",
+      "verifiedAt": "2027-01-01T15:55:59.775Z",
       "httpStatus": 200
     },
     "mgifford/accessibility-sandbox": {
@@ -173,6 +158,27 @@
         "total": 1
       },
       "verifiedAt": "2026-12-07T07:47:18.435Z",
+      "httpStatus": 200
+    },
+    "mgifford/accessibility-skills": {
+      "repository": "mgifford/accessibility-skills",
+      "url": "https://mgifford.github.io/accessibility-skills/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2027-01-01T15:56:01.353Z",
       "httpStatus": 200
     },
     "mgifford/accessibility-tools": {
@@ -3267,6 +3273,77 @@
         "total": 2
       },
       "verifiedAt": "2026-12-31T15:29:37.619Z",
+      "httpStatus": 200
+    },
+    "mgifford/wsg-priority": {
+      "repository": "mgifford/wsg-priority",
+      "url": "https://mgifford.github.io/wsg-priority/",
+      "status": "fail",
+      "summary": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "nodes": 1
+          }
+        ],
+        "counts": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0,
+        "total": 1
+      },
+      "verifiedAt": "2027-01-01T15:55:53.857Z",
+      "httpStatus": 200
+    },
+    "mgifford/wsg-webmcp-experiment": {
+      "repository": "mgifford/wsg-webmcp-experiment",
+      "url": "https://mgifford.github.io/wsg-webmcp-experiment/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2027-01-01T15:55:54.678Z",
+      "httpStatus": 200
+    },
+    "mgifford/year-in-review-cif": {
+      "repository": "mgifford/year-in-review-cif",
+      "url": "https://mgifford.github.io/year-in-review-cif/",
+      "status": "pass",
+      "summary": {
+        "violations": [],
+        "counts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      },
+      "verifiedAt": "2027-01-01T15:55:55.591Z",
       "httpStatus": 200
     }
   }

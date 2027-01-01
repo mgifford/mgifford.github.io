@@ -1,6 +1,6 @@
 {
   "schemaVersion": "0.1.0",
-  "sourceSnapshotAt": "2027-01-01T03:46:33.774Z",
+  "sourceSnapshotAt": "2027-01-01T15:55:08.764Z",
   "methodology": "Local, deterministic checks over the curated repository snapshot, projects.json and the explicit sitemap registry. No external URL, MCP or accessibility audit is claimed.",
   "summary": {
     "projects": 358,
@@ -9,16 +9,16 @@
     "descriptionWarnings": 11,
     "projectStatus": {
       "pass": 139,
-      "warning": 145,
-      "fail": 74,
+      "warning": 144,
+      "fail": 75,
       "not-applicable": 0,
       "not-tested": 0,
       "unable-to-verify": 0
     },
     "checkStatus": {
-      "pass": 1244,
-      "warning": 343,
-      "fail": 82,
+      "pass": 1249,
+      "warning": 342,
+      "fail": 83,
       "not-applicable": 292,
       "not-tested": 358,
       "unable-to-verify": 23
@@ -65,13 +65,13 @@
       "id": "catalogue_websites",
       "label": "Declared catalogue websites return a live response",
       "status": "fail",
-      "evidence": "211 checked: 187 live, 7 missing, 4 unavailable, 13 unverified."
+      "evidence": "212 checked: 188 live, 7 missing, 4 unavailable, 13 unverified."
     },
     {
       "id": "external_urls",
       "label": "Live homepage, redirect and canonical checks",
       "status": "fail",
-      "evidence": "211 checked: 55 pass, 114 warning, 21 fail, 21 unable to verify; 34 broken links."
+      "evidence": "211 checked: 55 pass, 113 warning, 22 fail, 21 unable to verify; 35 broken links."
     },
     {
       "id": "mcp",
@@ -83,7 +83,7 @@
       "id": "accessibility",
       "label": "Accessibility of linked project sites",
       "status": "fail",
-      "evidence": "130 Atlas-host sites screened with axe WCAG 2.2 AA: 78 pass, 0 warning, 50 fail, 2 unable. Screening only; manual testing is still required."
+      "evidence": "134 Atlas-host sites screened with axe WCAG 2.2 AA: 82 pass, 0 warning, 50 fail, 2 unable. Screening only; manual testing is still required."
     }
   ],
   "projects": [
@@ -560,7 +560,7 @@
       "url": "https://github.com/mgifford/a11y-svg",
       "id": "https://mgifford.github.io/projects.json#repo-1130781657",
       "website": "https://mgifford.github.io/a11y-svg/",
-      "overall": "fail",
+      "overall": "warning",
       "checks": {
         "source": {
           "status": "pass",
@@ -587,8 +587,8 @@
           "evidence": "Declared website returned a 2xx response at the last check."
         },
         "externalAccessibility": {
-          "status": "fail",
-          "evidence": "2 axe rules reported; manual testing is still required."
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
@@ -1353,6 +1353,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
@@ -3979,7 +3983,7 @@
       "url": "https://github.com/mgifford/digitalbuyingguide.org",
       "id": "https://mgifford.github.io/projects.json#repo-1060252176",
       "website": "https://mgifford.github.io/digitalbuyingguide.org/en/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -4010,7 +4014,7 @@
           "evidence": "0 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
-          "status": "warning",
+          "status": "fail",
           "evidence": "missing"
         }
       },
@@ -7795,6 +7799,10 @@
         "projectMetadata": {
           "status": "not-tested",
           "evidence": "project.json ingestion is not implemented yet; only the validator exists."
+        },
+        "websiteReachability": {
+          "status": "pass",
+          "evidence": "Declared website returned a 2xx response at the last check."
         }
       },
       "recommendations": [
@@ -13593,7 +13601,7 @@
       "url": "https://github.com/mgifford/wsg-priority",
       "id": "https://mgifford.github.io/projects.json#repo-1021589159",
       "website": "https://mgifford.github.io/wsg-priority/",
-      "overall": "warning",
+      "overall": "fail",
       "checks": {
         "source": {
           "status": "pass",
@@ -13618,6 +13626,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "fail",
+          "evidence": "1 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
@@ -13658,6 +13670,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",
@@ -13738,6 +13754,10 @@
         "websiteReachability": {
           "status": "pass",
           "evidence": "Declared website returned a 2xx response at the last check."
+        },
+        "externalAccessibility": {
+          "status": "pass",
+          "evidence": "0 axe rules reported; manual testing is still required."
         },
         "homepageLinks": {
           "status": "warning",

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "cursor": 134,
-  "totalProjects": 211,
+  "cursor": 154,
+  "totalProjects": 212,
   "summary": {
     "checked": 212,
     "verified": 26,
@@ -2165,7 +2165,7 @@
       "finalUrl": "https://code.open.canada.ca/sitemap.xml",
       "urls": 0,
       "hash": null,
-      "etag": "W/\"6b2bf749-b83\"",
+      "etag": "W/\"6b2bf74b-b83\"",
       "lastModified": null,
       "verifiedAt": null,
       "reason": "missing",
@@ -2194,16 +2194,16 @@
       "httpStatus": 200,
       "finalUrl": "https://ox.ca/sitemap.xml",
       "urls": 15,
-      "hash": "8f248c3d9d8ffb40680d8afc0e6d08c409c170c5bc5e77c17f8c1956492ae756",
-      "etag": "W/\"6b270e0c-8dd\"",
-      "lastModified": "Sat, 19 Dec 2026 23:06:52 GMT",
-      "verifiedAt": "2026-12-27T13:52:29.551Z",
+      "hash": "1f245912b1e424381a84d21dd71179f6fff4fbe89b8b70e1194e5412e02dd9f6",
+      "etag": "W/\"6b33dbcd-8dd\"",
+      "lastModified": "Tue, 29 Dec 2026 16:11:57 GMT",
+      "verifiedAt": "2027-01-01T15:55:46.419Z",
       "reason": null,
       "lastValid": {
         "sitemap": "https://ox.ca/sitemap.xml",
         "urls": 15,
-        "hash": "8f248c3d9d8ffb40680d8afc0e6d08c409c170c5bc5e77c17f8c1956492ae756",
-        "verifiedAt": "2026-12-27T13:52:29.551Z"
+        "hash": "1f245912b1e424381a84d21dd71179f6fff4fbe89b8b70e1194e5412e02dd9f6",
+        "verifiedAt": "2027-01-01T15:55:46.419Z"
       }
     },
     "mgifford/ParaCharts": {
@@ -2301,19 +2301,19 @@
       "website": "https://www.primero.org",
       "sitemap": "https://www.primero.org/sitemap.xml",
       "status": "verified",
-      "httpStatus": 304,
+      "httpStatus": 200,
       "finalUrl": "https://www.primero.org/sitemap.xml",
-      "urls": 53,
-      "hash": "9dfd4095002bffdb26ff884b7d41ad4928f67e0e4c5aa2a68b0c4138f9434a00",
-      "etag": "\"e38a2b90e6bc9a6b11854fa8afb6836a\"",
+      "urls": 59,
+      "hash": "2b82f5a72a539abf5bfd0cfb8276d359ec4f8314c7104d4dc68c71333e5fd663",
+      "etag": "W/\"f984885edc98a10babfbae6c17f7d85d\"",
       "lastModified": null,
-      "verifiedAt": "2026-12-05T18:44:02.059Z",
+      "verifiedAt": "2027-01-01T15:55:46.419Z",
       "reason": null,
       "lastValid": {
         "sitemap": "https://www.primero.org/sitemap.xml",
-        "urls": 53,
-        "hash": "9dfd4095002bffdb26ff884b7d41ad4928f67e0e4c5aa2a68b0c4138f9434a00",
-        "verifiedAt": "2026-12-05T18:44:02.059Z"
+        "urls": 59,
+        "hash": "2b82f5a72a539abf5bfd0cfb8276d359ec4f8314c7104d4dc68c71333e5fd663",
+        "verifiedAt": "2027-01-01T15:55:46.419Z"
       }
     },
     "mgifford/print-css-bookmarklet": {
@@ -2355,8 +2355,8 @@
       "finalUrl": "https://resources.data.gov/",
       "urls": 0,
       "hash": null,
-      "etag": "\"aef711415579f5448e38a627a0d62d81\"",
-      "lastModified": "Thu, 10 Dec 2026 15:45:37 GMT",
+      "etag": "\"eb8c77a6510b46fabb5861f641d2bd6c\"",
+      "lastModified": "Wed, 30 Dec 2026 19:28:08 GMT",
       "verifiedAt": null,
       "reason": "cross-origin-redirect",
       "lastValid": null
@@ -2370,8 +2370,8 @@
       "finalUrl": "https://digital.gov/resources/an-introduction-to-typography",
       "urls": 0,
       "hash": null,
-      "etag": "\"7895a8b458ed53abf0fecf63ea4df089\"",
-      "lastModified": "Sun, 27 Dec 2026 13:05:29 GMT",
+      "etag": "\"38cf0be07e206698982d1e63dce78283\"",
+      "lastModified": "Fri, 01 Jan 2027 15:06:50 GMT",
       "verifiedAt": null,
       "reason": "cross-origin-redirect",
       "lastValid": null

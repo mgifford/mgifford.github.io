@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "scope": "Declared catalogue websites; 2xx means reachable at check time, not a content or accessibility claim.",
   "summary": {
-    "checked": 211,
-    "live": 187,
+    "checked": 212,
+    "live": 188,
     "missing": 7,
     "unavailable": 4,
     "unverified": 13
@@ -867,6 +867,13 @@
       "httpStatus": 200,
       "finalUrl": "https://primer.style/octicons/"
     },
+    "mgifford/OGDS-Playground": {
+      "repository": "mgifford/OGDS-Playground",
+      "url": "https://mgifford.github.io/OGDS-Playground/",
+      "status": "live",
+      "httpStatus": 200,
+      "finalUrl": "https://mgifford.github.io/OGDS-Playground/"
+    },
     "mgifford/oln": {
       "repository": "mgifford/oln",
       "url": "https://mgifford.github.io/oln/",
@@ -1434,7 +1441,7 @@
       "url": "https://web.dev",
       "status": "live",
       "httpStatus": 200,
-      "finalUrl": "https://web.dev/?hl=fa"
+      "finalUrl": "https://web.dev/?hl=id"
     },
     "mgifford/whisper-slides": {
       "repository": "mgifford/whisper-slides",
