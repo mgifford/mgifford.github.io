@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T03:46:48.041Z",
+  "generatedAt": "2027-01-02T03:25:56.689Z",
   "timezone": "America/Toronto",
   "days": [
     {
@@ -1548,22 +1548,20 @@
     },
     {
       "date": "2026-11-17",
-      "total": 77,
-      "human": 47,
-      "automated": 30,
+      "total": 38,
+      "human": 19,
+      "automated": 19,
       "repositories": [
-        "mgifford/FOSDEM-website",
         "mgifford/drupal-core-lab",
         "mgifford/firefox-energy-scanner",
         "mgifford/open-scans",
         "mgifford/tune-my-repos",
-        "mgifford/vital-core",
         "mgifford/vital-core-nsf",
         "mgifford/w3c-a11y-maturity-model"
       ],
       "byCategory": {
-        "pull_request": 58,
-        "issue": 19
+        "pull_request": 26,
+        "issue": 12
       }
     },
     {
@@ -1848,9 +1846,9 @@
     },
     {
       "date": "2026-12-01",
-      "total": 51,
-      "human": 41,
-      "automated": 10,
+      "total": 43,
+      "human": 34,
+      "automated": 9,
       "repositories": [
         "mgifford/AirScript",
         "mgifford/DiDay",
@@ -1858,41 +1856,31 @@
         "mgifford/drupal-core-lab",
         "mgifford/drupal-open-dash",
         "mgifford/edu-scans",
-        "mgifford/mgifford.github.io",
         "mgifford/oln",
-        "mgifford/open-scans",
-        "mgifford/vital-core-data",
-        "mgifford/vital-core-nsf-data"
+        "mgifford/open-scans"
       ],
       "byCategory": {
-        "code_development": 8,
         "pull_request": 43
       }
     },
     {
       "date": "2026-12-02",
-      "total": 135,
-      "human": 117,
-      "automated": 18,
+      "total": 45,
+      "human": 37,
+      "automated": 8,
       "repositories": [
-        "localgovdrupal/vital-core-lgd-data",
-        "mgifford/daily-cap",
-        "mgifford/daily-dap",
         "mgifford/dot-gov-scans",
-        "mgifford/drupal-core",
         "mgifford/drupal-core-lab",
         "mgifford/edu-scans",
-        "mgifford/eu-plus-government-scans",
         "mgifford/oln",
         "mgifford/tune-my-repos",
         "mgifford/vital-core",
         "mgifford/vital-core-data",
         "mgifford/vital-core-nsf",
-        "mgifford/vital-core-nsf-data",
-        "mgifford/wcag-spine"
+        "mgifford/vital-core-nsf-data"
       ],
       "byCategory": {
-        "code_development": 98,
+        "code_development": 8,
         "pull_request": 35,
         "issue": 2
       }
@@ -2916,9 +2904,9 @@
     },
     {
       "date": "2026-12-31",
-      "total": 274,
-      "human": 200,
-      "automated": 74,
+      "total": 277,
+      "human": 202,
+      "automated": 75,
       "repositories": [
         "mgifford/ACCESSIBILITY.md",
         "mgifford/AirScript",
@@ -2950,10 +2938,48 @@
         "mgifford/wcag-spine"
       ],
       "byCategory": {
-        "code_development": 141,
+        "code_development": 144,
         "pull_request": 74,
         "issue": 58,
         "repository_administration": 1
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "total": 372,
+      "human": 280,
+      "automated": 92,
+      "repositories": [
+        "mgifford/ACCESSIBILITY.md",
+        "mgifford/DiDay",
+        "mgifford/FOSDEM-website",
+        "mgifford/SUSTAINABILITY.md",
+        "mgifford/a11y-svg",
+        "mgifford/accessibility-skills",
+        "mgifford/alt-text-scan",
+        "mgifford/apca-wcag2",
+        "mgifford/contrast-plus",
+        "mgifford/daily-dap",
+        "mgifford/daily-hhs",
+        "mgifford/dot-gov-scans",
+        "mgifford/drupal-open-dash",
+        "mgifford/edu-scans",
+        "mgifford/eu-plus-government-scans",
+        "mgifford/mgifford.github.io",
+        "mgifford/neighbourhood-solar",
+        "mgifford/open-accessibility-workbench",
+        "mgifford/open-scans",
+        "mgifford/permutations",
+        "mgifford/top-task-finder",
+        "mgifford/tune-my-repos",
+        "mgifford/vital-core-data",
+        "mgifford/vital-core-nsf-data",
+        "mgifford/wcag-spine"
+      ],
+      "byCategory": {
+        "pull_request": 135,
+        "code_development": 173,
+        "issue": 64
       }
     }
   ]

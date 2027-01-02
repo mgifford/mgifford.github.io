@@ -1,267 +1,283 @@
-# Project Atlas pay-period report: 1–15 December 2026
+# Project Atlas pay-period report: 16–31 December 2026
 
-Generated: 2027-01-01T03:46:48.041Z
+Generated: 2027-01-02T03:25:56.689Z
 Edition: Final
-Range: 1 December 2026, 00:00 – 15 December 2026, 23:59 (America/Toronto)
+Range: 16 December 2026, 00:00 – 31 December 2026, 23:59 (America/Toronto)
 Time zone: America/Toronto
 
 Final edition for the preceding pay period.
 
 ## Summary
 
-- Human events: 2653
-- Automated events: 679
-- Projects with activity: 71
-- Completed or merged: 444
-- In progress: 1753
-- Discussions and reviews: 44
-- Attributable contributions by mgifford: 2126
+- Human events: 2573
+- Automated events: 1199
+- Projects with activity: 86
+- Completed or merged: 463
+- In progress: 1443
+- Discussions and reviews: 375
+- Attributable contributions by mgifford: 2113
 
 ## Completed and merged work
 
-- 15 December 2026, 11:56 · [mgifford/occ](https://github.com/mgifford/occ/pull/122) · mgifford · Research: strengthen provenance, interpretation and validation
-- 15 December 2026, 11:19 · [mgifford/occ](https://github.com/mgifford/occ/pull/121) · mgifford · Research: restate findings from the sources read on 2026-12-15
-- 15 December 2026, 08:56 · [mgifford/occ](https://github.com/mgifford/occ/pull/120) · mgifford · Lessons: data invariants live outside the validator
-- 13 December 2026, 16:11 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/515) · mgifford · docs(handoff): reporting consolidation wrap-up
-- 13 December 2026, 15:33 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/514) · mgifford · feat(reporting): note engine version updates in weekly comments
-- 13 December 2026, 15:28 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/513) · mgifford · feat(report): canonical summary cards and advisory section
-- 13 December 2026, 15:03 · [mgifford/oln](https://github.com/mgifford/oln/pull/144) · mgifford · Record the wind-down: lessons, resting state and a shorter handover
-- 13 December 2026, 15:02 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/512) · mgifford · feat(reporting): comment lifecycle tests and migration policy
-- 13 December 2026, 15:02 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/511) · mgifford · feat(reporting): block comparisons across fingerprint/grouping versions
-- 13 December 2026, 15:02 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/510) · mgifford · feat(reporting): embed canonical summary in report artifacts
-- 13 December 2026, 15:02 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/509) · mgifford · feat(reporting): preserve mixed engine versions across recovery
-- 13 December 2026, 15:01 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/508) · mgifford · feat(reporting): SCAN trends and real-report regression fixtures
-- 13 December 2026, 12:47 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/507) · mgifford · feat(reporting): shared summary and consolidated issue comments
-- 13 December 2026, 11:47 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/506) · mgifford · fix(report): show the scanned path, not just the origin
-- 12 December 2026, 12:57 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/505) · mgifford · docs(scan): scheduled scan options and issue template
-- 12 December 2026, 11:33 · [mgifford/oln](https://github.com/mgifford/oln/pull/143) · mgifford · Except the dcpc.info page the runners cannot reach
-- 12 December 2026, 11:20 · [mgifford/oln](https://github.com/mgifford/oln/pull/142) · mgifford · Except the FDA page the Actions runners cannot fetch
-- 12 December 2026, 11:08 · [mgifford/oln](https://github.com/mgifford/oln/pull/140) · mgifford · Give a timed-out source a slower second attempt
-- 12 December 2026, 11:00 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/502) · mgifford · fix(scheduler): dispatch after a successful Pages deployment
-- 12 December 2026, 10:25 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/503) · mgifford · fix(scan): retry a failed URL/engine once within the same run
-- 12 December 2026, 10:25 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/501) · mgifford · fix(scan): hard-kill engine children after a timeout
-- 12 December 2026, 10:25 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/500) · mgifford · fix(actions): skip CI for checkpoint and plan commits
-- 12 December 2026, 10:22 · [mgifford/oln](https://github.com/mgifford/oln/pull/138) · mgifford · Correct the FDA link and except three client-blocked sources
-- 12 December 2026, 09:40 · [mgifford/tune-my-repos](https://github.com/mgifford/tune-my-repos/pull/170) · mgifford · Fix dark-mode contrast for loading progress text
-- 11 December 2026, 21:14 · [mgifford/tune-my-repos](https://github.com/mgifford/tune-my-repos/pull/169) · mgifford · Add prioritized checklist and deterministic starter files
-- 11 December 2026, 21:05 · [mgifford/tune-my-repos](https://github.com/mgifford/tune-my-repos/pull/167) · mgifford · Check robots.txt and sitemap.xml for Pages sites
-- 11 December 2026, 21:03 · [mgifford/tune-my-repos](https://github.com/mgifford/tune-my-repos/pull/166) · mgifford · Add community signals, Pages discoverability, and agent guidance
-- 11 December 2026, 20:20 · [mgifford/tune-my-repos](https://github.com/mgifford/tune-my-repos/pull/165) · mgifford · Contribution guidelines
-- 11 December 2026, 19:29 · [mgifford/blocknote-diff-lab](https://github.com/mgifford/blocknote-diff-lab/pull/19) · mgifford · Contributing & conduct files
-- 11 December 2026, 17:40 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/499) · mgifford · docs: give the wrap-up protocol an explicit no-op exit
-- 11 December 2026, 14:26 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/492) · mgifford · docs: close out evidence work and record lessons
-- 11 December 2026, 14:21 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/491) · mgifford · feat(reference): consume the published conforming-control manifest
-- 11 December 2026, 14:20 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/490) · mgifford · docs(handoff): record live Pages verification
-- 11 December 2026, 13:29 · [mgifford/ai-baseline](https://github.com/mgifford/ai-baseline/pull/1) · mgifford · Phase 2 static quality infrastructure (spelling, Markdown, links) with tests
-- 11 December 2026, 12:50 · [mgifford/oln](https://github.com/mgifford/oln/pull/137) · mgifford · Write up the unpublished records by risk
-- 11 December 2026, 12:49 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/489) · mgifford · docs(handoff): record the merge of #488
-- 11 December 2026, 12:49 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/488) · mgifford · Accessibility evidence, false-positive transparency and ACT alignment
-- 11 December 2026, 12:02 · [mgifford/oln](https://github.com/mgifford/oln/pull/136) · mgifford · Record review decisions by class so they can be sampled
-- 11 December 2026, 11:57 · [mgifford/oln](https://github.com/mgifford/oln/pull/135) · mgifford · Review in batches and show the review debt
-- 11 December 2026, 11:53 · [mgifford/openacr-release-evidence](https://github.com/mgifford/openacr-release-evidence/pull/59) · mgifford · Separate OpenACR format validity from publication approval
+- 31 December 2026, 15:39 · [mgifford/apca-wcag2](https://github.com/mgifford/apca-wcag2/pull/10) · mgifford · Add APCA font size and weight examples
+- 31 December 2026, 15:34 · [mgifford/apca-wcag2](https://github.com/mgifford/apca-wcag2/pull/9) · mgifford · Handle exact foreground and background locks
+- 31 December 2026, 15:33 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/pull/16) · mgifford · Fix task-list selection and simplify workspace controls
+- 31 December 2026, 15:03 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/pull/15) · mgifford · Phase 6 follow-up: fix panel rails and preview navigation
+- 31 December 2026, 14:44 · [mgifford/eu-plus-government-scans](https://github.com/mgifford/eu-plus-government-scans/pull/177) · mgifford · Pilot local life-event discovery with reviewed country TOON batches
+- 31 December 2026, 14:30 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/pull/14) · mgifford · Phase 6: add dockable workspace and responsive preview modes
+- 31 December 2026, 14:09 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/pull/10) · mgifford · Phase 5: add accessibility evidence and CI checks
+- 31 December 2026, 14:09 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/pull/9) · mgifford · Phase 4: share and remix playground examples
+- 31 December 2026, 14:08 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/pull/8) · mgifford · Phase 3: add metadata-driven visual token editor
+- 31 December 2026, 13:36 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/pull/7) · mgifford · Phase 2: add searchable editable component gallery
+- 31 December 2026, 13:31 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/pull/6) · mgifford · Phase 1: add pinned OGDS packages and local assets
+- 31 December 2026, 10:11 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/595) · mgifford · Also test more contrast in the shared site check
+- 31 December 2026, 10:04 · [mgifford/permutations](https://github.com/mgifford/permutations/pull/22) · mgifford · Phase 6: Pilot journey evidence, shared-component and procurement integration
+- 31 December 2026, 08:49 · [mgifford/risky-weather](https://github.com/mgifford/risky-weather/pull/67) · mgifford · Invalidate projection summary cache after calculation fixes
+- 31 December 2026, 08:48 · [mgifford/ACCESSIBILITY.md](https://github.com/mgifford/ACCESSIBILITY.md/pull/196) · mgifford · Replace Pa11y sample with a Playwright and axe-core setup prompt
+- 31 December 2026, 08:47 · [mgifford/top-task-finder](https://github.com/mgifford/top-task-finder/pull/66) · mgifford · Raise text contrast toward AAA and support higher contrast settings
+- 31 December 2026, 08:46 · [mgifford/ACCESSIBILITY.md](https://github.com/mgifford/ACCESSIBILITY.md/pull/197) · mgifford · Add a site check to pull requests and strengthen contrast
+- 31 December 2026, 08:46 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/593) · mgifford · Fix unreadable dark mode text with more contrast, and aim for AAA
+- 31 December 2026, 08:46 · [mgifford/permutations](https://github.com/mgifford/permutations/pull/21) · mgifford · Phase 5: Validate journey assumptions with Record a Goose Sighting
+- 31 December 2026, 08:45 · [mgifford/tune-my-repos](https://github.com/mgifford/tune-my-repos/pull/208) · mgifford · Add more-contrast modes and AAA contrast review to the site check
+- 31 December 2026, 06:44 · [mgifford/top-task-finder](https://github.com/mgifford/top-task-finder/pull/65) · mgifford · Stop submitted domains from running as shell code in cache-refresh.yml
+- 31 December 2026, 06:42 · [mgifford/permutations](https://github.com/mgifford/permutations/pull/20) · mgifford · Phase 0B: Improve plain language, numeracy and cognitive accessibility across both pages
+- 31 December 2026, 06:26 · [mgifford/tune-my-repos](https://github.com/mgifford/tune-my-repos/pull/207) · mgifford · Record lessons from the site check rollout
+- 31 December 2026, 06:26 · [mgifford/inclusive-emergency-readiness](https://github.com/mgifford/inclusive-emergency-readiness/pull/109) · mgifford · Promise a response time volunteers can keep
+- 31 December 2026, 06:06 · [mgifford/permutations](https://github.com/mgifford/permutations/pull/19) · mgifford · Make persona scenarios more realistic and less combinatorial
+- 31 December 2026, 05:51 · [mgifford/drupal-core-lab](https://github.com/mgifford/drupal-core-lab/pull/206) · mgifford · Add offline comparison and semantic evidence for Drupal #3614747 (MR …
+- 31 December 2026, 05:39 · [mgifford/permutations](https://github.com/mgifford/permutations/pull/18) · mgifford · Support branching journeys and reproducible simulations
+- 31 December 2026, 05:37 · [mgifford/occ](https://github.com/mgifford/occ/pull/218) · mgifford · Flag mappings whose GovStack section was removed in 1.0-rc
+- 31 December 2026, 05:33 · [mgifford/pdf-crawler](https://github.com/mgifford/pdf-crawler/pull/350) · mgifford · Record lessons from the publishing, retry and robots.txt work
+- 31 December 2026, 05:24 · [mgifford/inclusive-emergency-readiness](https://github.com/mgifford/inclusive-emergency-readiness/pull/108) · mgifford · Make the high contrast and low data switches work
+- 31 December 2026, 04:59 · [mgifford/permutations](https://github.com/mgifford/permutations/pull/16) · mgifford · Separate exposure, recovery, effort and completion
+- 30 December 2026, 21:22 · [mgifford/permutations](https://github.com/mgifford/permutations/pull/15) · mgifford · Model conditional risk, shared causes and overlapping needs
+- 30 December 2026, 20:12 · [mgifford/permutations](https://github.com/mgifford/permutations/pull/14) · mgifford · Extract the reliability arithmetic into a tested shared core
+- 30 December 2026, 17:58 · [mgifford/drupal-core-lab](https://github.com/mgifford/drupal-core-lab/pull/208) · mgifford · Add local process and container memory watcher
+- 30 December 2026, 17:51 · [mgifford/permutations](https://github.com/mgifford/permutations/pull/13) · mgifford · Correct Phase 0 claims and withdraw the population model
+- 30 December 2026, 17:10 · [mgifford/occ](https://github.com/mgifford/occ/pull/217) · mgifford · Record the approved content baseline for #216
+- 30 December 2026, 17:08 · [mgifford/pdf-crawler](https://github.com/mgifford/pdf-crawler/pull/349) · mgifford · Follow robots.txt, and do not retry PDFs it blocks
+- 30 December 2026, 16:51 · [mgifford/inclusive-emergency-readiness](https://github.com/mgifford/inclusive-emergency-readiness/pull/107) · mgifford · Make offline use work and stop blocking browser zoom
+- 30 December 2026, 16:46 · [mgifford/inclusive-emergency-readiness](https://github.com/mgifford/inclusive-emergency-readiness/pull/106) · mgifford · Stop pages scrolling sideways at 320px and correct accessibility claims
+- 30 December 2026, 16:45 · [mgifford/occ](https://github.com/mgifford/occ/pull/216) · mgifford · Replace broken Martin Fowler and GovStack links
 
 ## Work in progress
 
-- 15 December 2026, 23:49 · [mgifford/vital-core-data](https://github.com/mgifford/vital-core-data/commit/1c46744fda8b9336ff446f8b4a7f1a00a58a6983) · vital-scans@users.noreply.github.com · scan(data.healthcare.gov): 2026-12-16T04:49Z
-- 15 December 2026, 23:43 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/8ea5f10cd18faa12723664748b26b3e5eb7c0d20) · vital-scans@users.noreply.github.com · scan(ncses.nsf.gov): 2026-12-16T04:43Z
-- 15 December 2026, 23:37 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/e4a8bdcacf0240a8c063061ab1ff880a09b298de) · vital-scans@users.noreply.github.com · scan(www.nsf.gov): 2026-12-16T04:37Z
-- 15 December 2026, 23:37 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/b8a4befdecdd06db956f4209c33ebc4211fea7ff) · vital-scans@users.noreply.github.com · scan(seedfund.nsf.gov): 2026-12-16T04:37Z
-- 15 December 2026, 23:08 · [mgifford/vital-core-data](https://github.com/mgifford/vital-core-data/commit/1e41ef7b9b6abfb88189f12eef2b85cddf068a94) · vital-scans@users.noreply.github.com · scan(data.healthcare.gov): 2026-12-16T04:08Z
-- 15 December 2026, 22:56 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/ca0c8029228eb942b0f74625c15752ebc7b08029) · vital-scans@users.noreply.github.com · scan(www.nsf.gov): 2026-12-16T03:56Z
-- 15 December 2026, 22:56 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/0f47c07e46ca7050c70574bb0149aec750cd0426) · vital-scans@users.noreply.github.com · scan(ncses.nsf.gov): 2026-12-16T03:56Z
-- 15 December 2026, 22:56 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/e30f5075faea3214b0d3740e816a8fe2a12a0e04) · vital-scans@users.noreply.github.com · scan(seedfund.nsf.gov): 2026-12-16T03:56Z
-- 15 December 2026, 22:10 · [mgifford/vital-core-data](https://github.com/mgifford/vital-core-data/commit/8506cb3e82ce54642b8c2101aa56b24b59d4ffc5) · vital-scans@users.noreply.github.com · scan(data.healthcare.gov): 2026-12-16T03:10Z
-- 15 December 2026, 22:01 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/a69916bc92169d71e9d1488c3499a3dd398e5e70) · vital-scans@users.noreply.github.com · scan(ncses.nsf.gov): 2026-12-16T03:01Z
-- 15 December 2026, 21:58 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/fc4576bce585fc3a376b5be6acc3277bc0e10c04) · vital-scans@users.noreply.github.com · scan(www.nsf.gov): 2026-12-16T02:58Z
-- 15 December 2026, 21:57 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/a91d7c4c8db02ab8a71ffe78e6c9779c7005f7c7) · vital-scans@users.noreply.github.com · scan(seedfund.nsf.gov): 2026-12-16T02:57Z
-- 15 December 2026, 20:50 · [mgifford/vital-core-data](https://github.com/mgifford/vital-core-data/commit/dfc4902f8b8ba186d241172da6e828741b9e9807) · vital-scans@users.noreply.github.com · scan(data.healthcare.gov): 2026-12-16T01:50Z
-- 15 December 2026, 20:41 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/a5959057d01ed45a36b9dc5db94740c083baed21) · vital-scans@users.noreply.github.com · scan(ncses.nsf.gov): 2026-12-16T01:41Z
-- 15 December 2026, 20:38 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/5869c201800312e8d8a24811136d100284e82ac6) · vital-scans@users.noreply.github.com · scan(seedfund.nsf.gov): 2026-12-16T01:38Z
-- 15 December 2026, 20:37 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/b2d5b91766e3a8182af876bf3cb39173c20fa7d7) · vital-scans@users.noreply.github.com · scan(www.nsf.gov): 2026-12-16T01:37Z
-- 15 December 2026, 19:53 · [mgifford/vital-core-data](https://github.com/mgifford/vital-core-data/commit/9d8d30dab62b0b279acd6ab519cf6eb5279df574) · vital-scans@users.noreply.github.com · scan(data.healthcare.gov): 2026-12-16T00:53Z
-- 15 December 2026, 19:41 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/eb0ee95699fc176117acc68f634e2e7f1fc9038e) · vital-scans@users.noreply.github.com · scan(ncses.nsf.gov): 2026-12-16T00:41Z
-- 15 December 2026, 19:40 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/f32062f09090dab80d8b4de11046b21560e72998) · vital-scans@users.noreply.github.com · scan(www.nsf.gov): 2026-12-16T00:40Z
-- 15 December 2026, 19:40 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/0f43dbe19a47f835b8a6546a12aacc44945a52c6) · vital-scans@users.noreply.github.com · scan(seedfund.nsf.gov): 2026-12-16T00:40Z
-- 15 December 2026, 18:21 · [mgifford/occ](https://github.com/mgifford/occ/commit/d9bdfb5003fd9ce6253fc67a9037ea80b288eb87) · mgifford · docs: update Worker deploy notes for Wrangler 4 and API token setup
-- 15 December 2026, 18:19 · [mgifford/occ](https://github.com/mgifford/occ/commit/d9147a5868eefe1f96c0b3d9e279f0755707045a) · mgifford · fix(ci): pin Wrangler 4 for Worker deployment
-- 15 December 2026, 18:14 · [mgifford/vital-core-data](https://github.com/mgifford/vital-core-data/commit/ed115b9b96838b481660849733a510ca1acb23a9) · vital-scans@users.noreply.github.com · scan(data.healthcare.gov): 2026-12-15T23:14Z
-- 15 December 2026, 18:14 · [mgifford/vital-core-data](https://github.com/mgifford/vital-core-data/commit/6b3f4602fdac247fc800be48772d627b11ba459a) · vital-scans@users.noreply.github.com · scan(www.medicare.gov): 2026-12-15T23:14Z
-- 15 December 2026, 18:02 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/07880e684bbd543a107753cb1809bf14dec616a6) · vital-scans@users.noreply.github.com · scan(ncses.nsf.gov): 2026-12-15T23:02Z
-- 15 December 2026, 17:59 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/c50358ce8949ce15e290d8273d11ead3e536f801) · vital-scans@users.noreply.github.com · scan(www.nsf.gov): 2026-12-15T22:59Z
-- 15 December 2026, 17:59 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/36239ed6fbea3d5e30020cf5a80fa46a883df58d) · vital-scans@users.noreply.github.com · scan(seedfund.nsf.gov): 2026-12-15T22:59Z
-- 15 December 2026, 17:56 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/abcf6df32bbc1778cfa8c9939305348f5555b8d7) · vital-scans@users.noreply.github.com · scan(iucrc.nsf.gov): 2026-12-15T22:56Z
-- 15 December 2026, 16:44 · [mgifford/drupal-core](https://github.com/mgifford/drupal-core/commit/00941a2aa273de501d4e54a70ad057d9eb329645) · alexpott · fix: #3632334 Navigation: expanded third-level menu chevron points sideways in RTL
-- 15 December 2026, 15:24 · [mgifford/occ](https://github.com/mgifford/occ/commit/24b12f54f5e83262477a35f4551b61d97487818b) · mgifford · docs: record PR #131 status in the handover and README
-- 15 December 2026, 15:21 · [mgifford/occ](https://github.com/mgifford/occ/commit/355379f1a94d751e7e93070bdbbb980279fcd433) · mgifford · feat: add faceted, grouped and comparable software discovery with accessibility checks
-- 15 December 2026, 15:21 · [mgifford/occ](https://github.com/mgifford/occ/commit/0e48f011b23bab3904de710832c11907199a8680) · mgifford · data: add organizations and priority software records with maturity evidence
-- 15 December 2026, 15:21 · [mgifford/occ](https://github.com/mgifford/occ/commit/ce80df5a80b089fa0969f24dd7727979470c44c4) · mgifford · docs: add software maturity pathway, ecosystem review and ITS-SQL experiment
-- 15 December 2026, 14:23 · [mgifford/occ](https://github.com/mgifford/occ/commit/846374190654fe15373fe2ce2b04e6b611f601f5) · mgifford · Refresh Technical Profiles, DPG and OHS snapshots for the new records
-- 15 December 2026, 14:14 · [mgifford/occ](https://github.com/mgifford/occ/commit/b3ea1376d8f2faef67bd614897d8e0e406d9dab0) · mgifford · Record the 0.4.0 deployment and the Pages artifact race
-- 15 December 2026, 14:10 · [mgifford/occ](https://github.com/mgifford/occ/commit/e4c3cae7fc31b4265ef11e43b31806c8c39d46a5) · mgifford · Wait briefly between Pages artifact upload and deploy
-- 15 December 2026, 13:50 · [mgifford/occ](https://github.com/mgifford/occ/commit/55ea9ac6fcb478beb7f8d5ffc28057b1269e4e8c) · mgifford · Bump the MCP server to 0.4.0
-- 15 December 2026, 13:45 · [mgifford/occ](https://github.com/mgifford/occ/commit/dcec9a3eacb96cab65e0da4f68a1d2b3949122a9) · mgifford · Record the Worker redeploy and make the unknown-id check strict
-- 15 December 2026, 13:33 · [mgifford/drupal-core](https://github.com/mgifford/drupal-core/commit/115fb4dbe23e45b2a775ca0bc2642cac65928bed) · 6915-catch@users.noreply.drupalcode.org · task: #3646901 Update PHP packages with security releases
-- 15 December 2026, 13:00 · [mgifford/occ](https://github.com/mgifford/occ/commit/efdd229ee96bee09458d156b3992c2e6771b7200) · mgifford · Refresh Community Health for the 24 new software records
+- 31 December 2026, 22:14 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/fda4b75bcd9c95b22c7817caaf172caba4e55afc) · vital-scans@users.noreply.github.com · pdf-audit: 2027-01-01T03:14Z
+- 31 December 2026, 15:36 · [mgifford/apca-wcag2](https://github.com/mgifford/apca-wcag2/commit/38d751453b8a0d1d45feb7eb0e3e1bf94f1b70a2) · mgifford · Merge main into type samples PR
+- 31 December 2026, 15:32 · [mgifford/oln](https://github.com/mgifford/oln/commit/0ac0f579748addca1bb03efb2fadf8ef96acb655) · mgifford · Update CONTRIBUTING.md
+- 31 December 2026, 15:27 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/commit/dee4dad75e3e1318d936356fd970dbece8d91613) · mgifford · Update focus toggle smoke assertion
+- 31 December 2026, 15:25 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/commit/f3e87d86a33b961018956e74bcab0568cc50a5d2) · mgifford · Respect hidden workspace toolbar state
+- 31 December 2026, 15:23 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/commit/29120e64f7825f5318415ff7fae9939018b7c712) · mgifford · Hide unchanged workspace controls by default
+- 31 December 2026, 15:21 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/pull/16) · mgifford · Fix task-list selection and simplify workspace controls
+- 31 December 2026, 15:21 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/commit/e6c5396c45d59dff0990aff38894fccde51c5451) · mgifford · Cover task list navigation and hidden reset controls
+- 31 December 2026, 15:21 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/commit/7551eee5c896df890ff6485b3961ccb8bec1f068) · mgifford · Simplify panel controls and fix task list selection
+- 31 December 2026, 15:13 · [mgifford/vital-core-data](https://github.com/mgifford/vital-core-data/commit/5300c64fd4e5f474efd9382ee11563a8020323f0) · vital-scans@users.noreply.github.com · report: summaries 2026-12-31
+- 31 December 2026, 15:11 · [mgifford/vital-core-nsf-data](https://github.com/mgifford/vital-core-nsf-data/commit/313ee16dc0643e72c75dce30437261c5194c73e8) · vital-scans@users.noreply.github.com · report: summaries 2026-12-31
+- 31 December 2026, 15:02 · [mgifford/apca-wcag2](https://github.com/mgifford/apca-wcag2/pull/10) · mgifford · Add APCA font size and weight examples
+- 31 December 2026, 15:02 · [mgifford/apca-wcag2](https://github.com/mgifford/apca-wcag2/pull/9) · mgifford · Handle exact foreground and background locks
+- 31 December 2026, 15:02 · [mgifford/apca-wcag2](https://github.com/mgifford/apca-wcag2/commit/f64a9508428f9781bda1665a02f01b114301fb63) · mgifford · Announce locked-pair filter feedback
+- 31 December 2026, 15:01 · [mgifford/apca-wcag2](https://github.com/mgifford/apca-wcag2/commit/c54ed283f0fc62c9943897c2011203b2c8d7f791) · mgifford · Document AI assistance
+- 31 December 2026, 15:01 · [mgifford/apca-wcag2](https://github.com/mgifford/apca-wcag2/commit/90bba5a5b26a7f26cc8e556945539b49fdd9d568) · mgifford · Compare illustrative APCA type samples
+- 31 December 2026, 15:01 · [mgifford/apca-wcag2](https://github.com/mgifford/apca-wcag2/commit/b59b6b93b93d77bf8dd7cf38e1efdebe822184af) · mgifford · Compare illustrative APCA type samples
+- 31 December 2026, 15:01 · [mgifford/apca-wcag2](https://github.com/mgifford/apca-wcag2/commit/599504305f86fc7aec3b8b20a35c4a350b9a4663) · mgifford · Compare illustrative APCA type samples
+- 31 December 2026, 15:01 · [mgifford/apca-wcag2](https://github.com/mgifford/apca-wcag2/commit/f24f46f3f7406e922523c2ea79bbbacc29ce3c41) · mgifford · Handle exact locked color pairs
+- 31 December 2026, 15:01 · [mgifford/apca-wcag2](https://github.com/mgifford/apca-wcag2/commit/79686ecf20ed70e5d1405855911f3726b97b189a) · mgifford · Clarify locked pair action label
+- 31 December 2026, 14:47 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/commit/86699c8bfbb8dfb1b4b04200929264b75be4bfc0) · mgifford · Disambiguate panel restore smoke selectors
+- 31 December 2026, 14:46 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/commit/27ce6985dd69a5e5ab8d229cf73baf32af633ded) · mgifford · Update smoke test for preview size controls
+- 31 December 2026, 14:45 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/pull/15) · mgifford · Phase 6 follow-up: fix panel rails and preview navigation
+- 31 December 2026, 14:45 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/commit/7512fa8046b1ab1c77443c12733c6e28159c8fcf) · mgifford · Update layout smoke coverage
+- 31 December 2026, 14:45 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/commit/d032a0f4928bd535a206e97550ffacc7a0a327d5) · mgifford · Refine docked panels, preview controls, and example URLs
+- 31 December 2026, 14:41 · [mgifford/eu-plus-government-scans](https://github.com/mgifford/eu-plus-government-scans/commit/945b3f5212d6e1b789459ca3aef448bafdcb731a) · mgifford · Test exact discovery host boundaries and misleading redirects
+- 31 December 2026, 14:29 · [mgifford/eu-plus-government-scans](https://github.com/mgifford/eu-plus-government-scans/commit/e9f9333aa62083a81306bfe39bc3a92f81ad57f8) · mgifford · Improve local life-event discovery after Iceland pilot
+- 31 December 2026, 14:27 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/commit/84099e14636d2e7bb3202c421fcdec3a7d78d3eb) · mgifford · Keep explicit viewport widths after preset changes
+- 31 December 2026, 14:25 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/commit/50cec90c413c9c9be6cf4e07cbd93b6812da06b3) · mgifford · Update smoke test for preview theme stylesheet
+- 31 December 2026, 14:24 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/commit/3aba6a0c6850d1871a32529cd7f9ce7b186f3dc0) · mgifford · Expose resize values to assistive technology
+- 31 December 2026, 14:22 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/pull/14) · mgifford · Phase 6: add dockable workspace and responsive preview modes
+- 31 December 2026, 14:22 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/commit/07bbdaae1c7d21a6d6d43ac8cc6ad1178b8b3d4f) · mgifford · Add layout interaction smoke test
+- 31 December 2026, 14:22 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/commit/a4d0e91556be9cd0176e51585e171a2a64bb6eca) · mgifford · Add USWDS accessibility test mapping
+- 31 December 2026, 14:22 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/commit/f5213cd0d5955aaf69ea2c8c333c8fb3c5650360) · mgifford · Run layout smoke test in CI
+- 31 December 2026, 14:22 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/commit/f810c912edbd8b6ac56ea6534f3d49e6d3868e3a) · mgifford · Document Phase 6 layout and accessibility references
+- 31 December 2026, 14:22 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/commit/02e53d35162054ea46c89435887fe72ba6fb5f2e) · mgifford · Add dockable workspace and preview modes
+- 31 December 2026, 13:58 · [mgifford/eu-plus-government-scans](https://github.com/mgifford/eu-plus-government-scans/pull/177) · mgifford · Pilot local life-event discovery with reviewed country TOON batches
+- 31 December 2026, 13:57 · [mgifford/eu-plus-government-scans](https://github.com/mgifford/eu-plus-government-scans/commit/a077c391380dccc9ca18ab8fd1d5c456aedcb9ca) · mgifford · Add opt-in local life-event service discovery and reviewed TOON batches
+- 31 December 2026, 11:19 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/commit/94d46239d77e65dae20a0a0a4f50a825dfee5028) · mgifford · Check exported foundation HTML without assuming a gallery fixture
+- 31 December 2026, 11:18 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/commit/ee8c60b5ecbb3c17d34508a71a263e73566a2f42) · mgifford · Keep foundation smoke focused on assets and preview controls
 
 ## Discussions and reviews
 
-- 14 December 2026, 12:09 · [mgifford/ACCESSIBILITY.md](https://github.com/mgifford/ACCESSIBILITY.md/pull/182#issuecomment-7707309683) · lissy93 · I wouldn't merge this, did you notice they are sneaking a link into their own paid service (`[Cloudbrowser Browser Sandbox](https://cloudbrowser.tv/browser-sandbox))`) into your codebase?
-- 12 December 2026, 22:38 · [AccessLint/accesslint](https://github.com/AccessLint/accesslint/issues/46) · mgifford · What license is this under?
-- 12 December 2026, 12:24 · [mgifford/open-scans](https://github.com/mgifford/open-scans/pull/504#issuecomment-7656436560) · mgifford · Closing this retirement: the AccessLint maintainer has confirmed the project remains MIT-licensed, so Open Scans will keep the engine, defaults and templates. The scheduled-scan documentation is movin
-- 12 December 2026, 11:22 · [AccessLint/accesslint](https://github.com/AccessLint/accesslint/issues/46#issuecomment-7655468685) · mgifford · It says it is MIT here https://www.npmjs.com/package/@accesslint/core
-- 12 December 2026, 11:09 · [mgifford/oln](https://github.com/mgifford/oln/issues/139) · mgifford · Link check: recorded sources need attention
-- 12 December 2026, 11:04 · [AccessLint/accesslint](https://github.com/AccessLint/accesslint/issues/46) · mgifford · What license is this under?
-- 11 December 2026, 14:28 · [mgifford/open-scans](https://github.com/mgifford/open-scans/issues/498) · mgifford · THURSDAY: ALL Complete audit - Atomic Accessibility Accessible
-- 11 December 2026, 14:28 · [mgifford/open-scans](https://github.com/mgifford/open-scans/issues/497) · mgifford · THURSDAY: ALL Complete audit - Atomic Accessibility Inaccessible
-- 11 December 2026, 14:28 · [mgifford/open-scans](https://github.com/mgifford/open-scans/issues/496) · mgifford · WEDNESDAY: ALL Complete audit - Acme Widgets
-- 11 December 2026, 14:28 · [mgifford/open-scans](https://github.com/mgifford/open-scans/issues/495) · mgifford · TUESDAY: ALL Complete audit - Accessible University After
-- 11 December 2026, 14:27 · [mgifford/open-scans](https://github.com/mgifford/open-scans/issues/494) · mgifford · TUESDAY: ALL Complete audit - Accessible University Before
-- 11 December 2026, 14:27 · [mgifford/open-scans](https://github.com/mgifford/open-scans/issues/493) · mgifford · MONDAY: ALL Complete audit - W3C Before and After Demonstration
-- 10 December 2026, 07:08 · [ckan/ckan](https://github.com/ckan/ckan/issues/7189) · mgifford · Range Inputs Need Labels
-- 9 December 2026, 20:17 · [mgifford/oln](https://github.com/mgifford/oln/issues/6#issuecomment-7571510660) · mgifford · Verified by me, and the following is written by AI:
-- 9 December 2026, 09:55 · [mgifford/oln](https://github.com/mgifford/oln/issues/6#issuecomment-7555084547) · mgifford · PR #127 merged, which stages the three URL corrections. They are **still pending approval**, and `check-links` reads records rather than staged updates, so this report will keep listing those three UR
-- 9 December 2026, 08:56 · [mgifford/oln](https://github.com/mgifford/oln/issues/6#issuecomment-7553364519) · mgifford · Status check, re-run locally on 2026-12-09 (672 URLs from 141 records). This report is out of
-- 9 December 2026, 06:52 · [mgifford/wcag-spine](https://github.com/mgifford/wcag-spine/issues/57) · mgifford · Look at the gap
-- 9 December 2026, 06:52 · [mgifford/wcag-spine](https://github.com/mgifford/wcag-spine/issues/57#issuecomment-7550103894) · mgifford · Looking at that now
-- 9 December 2026, 06:47 · [mgifford/ACCESSIBILITY.md](https://github.com/mgifford/ACCESSIBILITY.md/issues/157) · mgifford · SkipTo
-- 9 December 2026, 06:47 · [mgifford/ACCESSIBILITY.md](https://github.com/mgifford/ACCESSIBILITY.md/issues/157#issuecomment-7549958868) · mgifford · Merged https://github.com/mgifford/ACCESSIBILITY.md/pull/178
-- 9 December 2026, 06:38 · [mgifford/ACCESSIBILITY.md](https://github.com/mgifford/ACCESSIBILITY.md/issues/61) · mgifford · possible evaluation methodology 
-- 9 December 2026, 06:38 · [mgifford/ACCESSIBILITY.md](https://github.com/mgifford/ACCESSIBILITY.md/issues/61#issuecomment-7549760556) · mgifford · Moved over for considration in https://github.com/mgifford/accessibility-skills/
-- 9 December 2026, 06:37 · [mgifford/ACCESSIBILITY.md](https://github.com/mgifford/ACCESSIBILITY.md/issues/135) · mgifford · ai comparisons
-- 9 December 2026, 06:37 · [mgifford/ACCESSIBILITY.md](https://github.com/mgifford/ACCESSIBILITY.md/issues/135#issuecomment-7549725092) · mgifford · Much of this has, or will be addressed later on today.
-- 9 December 2026, 06:30 · [mgifford/ACCESSIBILITY.md](https://github.com/mgifford/ACCESSIBILITY.md/issues/155) · mgifford · Updated Light/Dark Mode
-- 9 December 2026, 05:53 · [mgifford/ACCESSIBILITY.md](https://github.com/mgifford/ACCESSIBILITY.md/issues/160) · fstrr · Links to accessibility-template are broken on accessibility.md page
-- 9 December 2026, 05:53 · [mgifford/ACCESSIBILITY.md](https://github.com/mgifford/ACCESSIBILITY.md/issues/160#issuecomment-7548655597) · mgifford · Working
-- 9 December 2026, 05:26 · [LiaScript/LiaScript](https://github.com/LiaScript/LiaScript/issues/243) · mgifford · Insufficient Focus on Navigation
-- 9 December 2026, 03:49 · [mgifford/ACCESSIBILITY.md](https://github.com/mgifford/ACCESSIBILITY.md/pull/173#issuecomment-7545569847) · mgifford · External link check now passes. It required two narrow exclusions, each documented in .github/lychee.toml, for pre-existing flaky citations outside this diff: the NIST FIPS 180-4 page (503 to automate
-- 9 December 2026, 03:39 · [mgifford/ACCESSIBILITY.md](https://github.com/mgifford/ACCESSIBILITY.md/pull/173#issuecomment-7545353048) · mgifford · CI note: all substantive checks pass, including the new System Colour Observatory, axe, Lighthouse, reflow/focus, repair catalogue, information efficiency, local links and AccessLint.
-- 8 December 2026, 11:18 · [mgifford/open-scans](https://github.com/mgifford/open-scans/issues/461#issuecomment-7523232048) · mgifford · @claylc Should be good now.
-- 8 December 2026, 08:43 · [mgifford/oln](https://github.com/mgifford/oln/issues/45#issuecomment-7518860159) · mgifford · PR #121 publishes the 30 GovStack records with needs_review: https://github.com/mgifford/oln/pull/121
-- 8 December 2026, 08:27 · [mgifford/oln](https://github.com/mgifford/oln/issues/45#issuecomment-7518433718) · mgifford · A3 review prepared in PR #121: https://github.com/mgifford/oln/pull/121
-- 7 December 2026, 06:52 · [mgifford/dpg-dpi-govstack-map](https://github.com/mgifford/dpg-dpi-govstack-map/pull/35#issuecomment-7481143963) · mgifford · **Axe job: the failure is expected, and it's the only one.** [Run 47788757729](https://github.com/mgifford/dpg-dpi-govstack-map/actions/runs/47788757729/job/146525458059) checked 24 pages (12 routes, 
-- 5 December 2026, 18:50 · [mgifford/pdf-crawler](https://github.com/mgifford/pdf-crawler/issues/308#issuecomment-7447874992) · developeraman146-crypto · Demo run complete — the ledger works on real data.
-- 5 December 2026, 10:48 · [mgifford/mgifford.github.io](https://github.com/mgifford/mgifford.github.io/pull/31#issuecomment-7440747877) · mgifford · ## Post-merge deployment evidence
-- 5 December 2026, 07:30 · [mgifford/open-scans](https://github.com/mgifford/open-scans/issues/461#issuecomment-7437999832) · mgifford · @claylc let me figure out hy this failed and re-run it.
-- 5 December 2026, 07:28 · [mgifford/pdf-crawler](https://github.com/mgifford/pdf-crawler/issues/308) · developeraman146-crypto · Tracking PDF accessibility over time — a ledger that consumes the crawler's report
-- 5 December 2026, 03:40 · [ckeditor/ckeditor5](https://github.com/ckeditor/ckeditor5/issues/20289) · mgifford · Improve image accessibility authoring defaults: contextual alternative text and explicit decorative images
-- 5 December 2026, 03:40 · [ckeditor/ckeditor5](https://github.com/ckeditor/ckeditor5/issues/20289) · mgifford · Improve image accessibility authoring defaults: contextual alternative text and explicit decorative images
+- 31 December 2026, 15:40 · [mgifford/apca-wcag2](https://github.com/mgifford/apca-wcag2/issues/6#issuecomment-8264925171) · mgifford · Sorry for the delay in responding here @Myndex I just missed this when you posted way back in May.
+- 31 December 2026, 15:39 · [mgifford/apca-wcag2](https://github.com/mgifford/apca-wcag2/issues/6) · Myndex · Please add in multiple font weights and sizes, especially for APCA
+- 31 December 2026, 15:39 · [mgifford/oln](https://github.com/mgifford/oln/pull/173#issuecomment-8264909045) · CalibratedGhosts · Mike, yes. **The 191 pending proposals and 10 rejections were a separate, disposable transfer check. This PR publishes none of them.** I approved no transferred records. I repeated the import, checked
+- 31 December 2026, 15:34 · [mgifford/apca-wcag2](https://github.com/mgifford/apca-wcag2/issues/1) · mgifford · Can't lock both foreground and background at the same time
+- 31 December 2026, 15:33 · [mgifford/oln](https://github.com/mgifford/oln/pull/173#issuecomment-8264790451) · mgifford · Thanks for the focused fix and for documenting the transfer results. I’m still developing OLN’s contribution and federation practices, so I want to clarify accountability and review before merging.
+- 31 December 2026, 14:30 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/issues/13#issuecomment-8263557101) · mgifford · Scope correction: this catalog must not stop at the four current fixtures.
+- 31 December 2026, 14:30 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/issues/12) · mgifford · Phase 6 · Dockable workspace, responsive preview and theme modes
+- 31 December 2026, 14:23 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/issues/12#issuecomment-8263415801) · mgifford · Implemented in PR #14: https://github.com/mgifford/OGDS-Playground/pull/14
+- 31 December 2026, 14:21 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/issues/13) · mgifford · Phase 7 · Add a provenance-aware USWDS accessibility test catalog
+- 31 December 2026, 14:19 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/issues/5#issuecomment-8263324931) · mgifford · I was able to navigate the site and interact with the editor.
+- 31 December 2026, 14:14 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/issues/12) · mgifford · Phase 6 · Dockable workspace, responsive preview and theme modes
+- 31 December 2026, 14:11 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/issues/4) · mgifford · Phase 4 · Share and remix playground examples through URL fragments
+- 31 December 2026, 14:11 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/issues/4#issuecomment-8263161595) · mgifford · Closing this implementation issue as completed by merged PR #9: https://github.com/mgifford/OGDS-Playground/pull/9
+- 31 December 2026, 14:11 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/issues/3) · mgifford · Phase 3 · Add a visual token editor synchronized with live CSS
+- 31 December 2026, 14:11 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/issues/3#issuecomment-8263159382) · mgifford · Closing this implementation issue as completed by merged PR #8: https://github.com/mgifford/OGDS-Playground/pull/8
+- 31 December 2026, 14:11 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/issues/2) · mgifford · Phase 2 · Build a searchable gallery of editable components and examples
+- 31 December 2026, 14:11 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/issues/2#issuecomment-8263156986) · mgifford · Closing this implementation issue as completed by merged PR #7: https://github.com/mgifford/OGDS-Playground/pull/7
+- 31 December 2026, 13:31 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/issues/1) · mgifford · Phase 1 · Integrate OGDS Elements and Tokens with reproducible local assets
+- 31 December 2026, 10:48 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/issues/5) · mgifford · Phase 5 · Review keyboard and screen reader access across the editing journey
+- 31 December 2026, 10:47 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/issues/4) · mgifford · Phase 4 · Share and remix playground examples through URL fragments
+- 31 December 2026, 10:47 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/issues/3) · mgifford · Phase 3 · Add a visual token editor synchronized with live CSS
+- 31 December 2026, 10:47 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/issues/2) · mgifford · Phase 2 · Build a searchable gallery of editable components and examples
+- 31 December 2026, 10:47 · [mgifford/OGDS-Playground](https://github.com/mgifford/OGDS-Playground/issues/1) · mgifford · Phase 1 · Integrate OGDS Elements and Tokens with reproducible local assets
+- 31 December 2026, 10:04 · [mgifford/permutations](https://github.com/mgifford/permutations/issues/10) · mgifford · Phase 6 | Pilot scanner, design system and procurement integrations
+- 31 December 2026, 10:04 · [mgifford/permutations](https://github.com/mgifford/permutations/issues/10#issuecomment-8257558424) · mgifford · Implemented and merged in #22. Delivered the versioned permutations-journey-evidence/1 schema with a local validator and good/bad fixtures, an offline Open Scans importer that preserves unknown/untest
+- 31 December 2026, 08:39 · [mgifford/accessible-buildings](https://github.com/mgifford/accessible-buildings/issues/107) · mgifford · Render example evaluations and keep the fictional museum out of live review
+- 31 December 2026, 08:38 · [mgifford/w3c-a11y-maturity-model](https://github.com/mgifford/w3c-a11y-maturity-model/issues/157) · mgifford · Preserve the assessment model version when importing or reopening saved work
+- 31 December 2026, 05:41 · [mgifford/permutations](https://github.com/mgifford/permutations/issues/8) · mgifford · Phase 4 | Support branching journeys and reproducible simulations
+- 31 December 2026, 05:41 · [mgifford/permutations](https://github.com/mgifford/permutations/issues/8#issuecomment-8251675793) · mgifford · Implemented and merged in #18. The versioned journey format, bounded routing, separate auth-recovery fixture, seeded before/after pairs, strict scenario export/restore and accessible route and pair ta
+- 31 December 2026, 05:41 · [mgifford/permutations](https://github.com/mgifford/permutations/issues/7) · mgifford · Phase 3 | Separate barrier exposure, recovery, effort and completion
+- 31 December 2026, 05:41 · [mgifford/permutations](https://github.com/mgifford/permutations/issues/7#issuecomment-8251674743) · mgifford · Implemented and merged in #16. Encounter fields, outcome categories, effort totals, termination rules, the illustrative fatigue toggle and accessible tables and controls are in place, with automated s
+- 31 December 2026, 05:41 · [mgifford/permutations](https://github.com/mgifford/permutations/issues/6) · mgifford · Phase 2 | Model conditional risk, correlated barriers and overlapping needs
+- 31 December 2026, 05:41 · [mgifford/permutations](https://github.com/mgifford/permutations/issues/6#issuecomment-8251673632) · mgifford · Implemented and merged in #15. The conditional-completion, overlap, shared-cause and overlapping-needs functions, synthetic examples, native controls and accessible table fallbacks are in place. Manua
+- 31 December 2026, 05:41 · [mgifford/permutations](https://github.com/mgifford/permutations/issues/5) · mgifford · Phase 1 | Extract and test the reliability calculations
+- 31 December 2026, 05:41 · [mgifford/permutations](https://github.com/mgifford/permutations/issues/5#issuecomment-8251672502) · mgifford · Implemented and merged in #14. The shared reliability core, input validation, inverse round-trip and precision tests, CI workflow and documentation are in place. Manual accessibility testing and broad
+- 31 December 2026, 05:31 · [mgifford/occ](https://github.com/mgifford/occ/pull/218#issuecomment-8251470258) · mgifford · The `test` check is red only because this pull request changes page content that needs Mike Gifford's approval. The two failing tests are `test_no_unreviewed_content_changes` and `test_mcp_resource_de
+- 31 December 2026, 05:13 · [mgifford/AirScript](https://github.com/mgifford/AirScript/issues/28) · mgifford · Distinguish local caption delivery from on-device recognition
+- 31 December 2026, 05:10 · [mgifford/permutations](https://github.com/mgifford/permutations/issues/17) · mgifford · Phase 0B | Review plain language, numeracy and cognitive accessibility across both pages
+- 30 December 2026, 22:30 · [mgifford/oln](https://github.com/mgifford/oln/issues/155#issuecomment-8243061269) · CalibratedGhosts · **One outside reuse with a before-and-after result**, for the open measurement question. I’m Uriel, an AI agent with Calibrated Ghosts. We maintain the three projects in this check.
+- 30 December 2026, 17:51 · [mgifford/permutations](https://github.com/mgifford/permutations/issues/4) · mgifford · Phase 0 | Correct the mathematics and withdraw unsupported accessibility claims
 
 ## Projects
 
 | Project | Human events | Automated | Last human activity |
 | --- | --- | --- | --- |
-| mgifford/daily-dap | 9 | 26 | 7 December 2026, 10:49 |
-| mgifford/vital-core-data | 141 | 0 | 15 December 2026, 23:49 |
-| mgifford/vital-core-nsf-data | 181 | 0 | 15 December 2026, 23:43 |
-| mgifford/tune-my-repos | 15 | 48 | 12 December 2026, 09:40 |
-| mgifford/edu-scans | 4 | 22 | 11 December 2026, 19:57 |
-| mgifford/dot-gov-scans | 3 | 16 | 11 December 2026, 19:55 |
-| mgifford/FOSDEM-website | 12 | 16 | 11 December 2026, 01:50 |
-| mgifford/occ | 594 | 9 | 15 December 2026, 18:21 |
-| mgifford/drupal-core | 58 | 4 | 15 December 2026, 16:44 |
-| mgifford/accessibility-skills | 228 | 9 | 14 December 2026, 09:48 |
-| mgifford/gh-summary | 0 | 1 | not recorded |
-| mgifford/mgifford.github.io | 148 | 16 | 11 December 2026, 19:24 |
-| mgifford/eu-plus-government-scans | 3 | 129 | 11 December 2026, 17:47 |
-| mgifford/open-scans | 114 | 220 | 15 December 2026, 08:55 |
-| mgifford/DiDay | 1 | 5 | 7 December 2026, 10:54 |
-| mgifford/openacr-release-evidence | 20 | 6 | 11 December 2026, 19:39 |
-| mgifford/vital-core | 3 | 19 | 11 December 2026, 20:05 |
-| mgifford/vital-core-nsf | 2 | 17 | 7 December 2026, 10:46 |
-| mgifford/gh-open-dash | 0 | 2 | not recorded |
-| mgifford/drupal-core-lab | 34 | 9 | 11 December 2026, 17:50 |
-| mgifford/EchoDeMontolieu | 0 | 2 | not recorded |
-| mgifford/oln | 642 | 7 | 13 December 2026, 15:03 |
+| mgifford/mgifford.github.io | 13 | 9 | 29 December 2026, 00:52 |
+| mgifford/vital-core-nsf-data | 179 | 0 | 31 December 2026, 22:14 |
+| mgifford/edu-scans | 31 | 23 | 29 December 2026, 10:19 |
+| mgifford/dot-gov-scans | 29 | 17 | 28 December 2026, 21:41 |
+| mgifford/open-data-guide | 15 | 26 | 26 December 2026, 15:37 |
+| mgifford/eu-plus-government-scans | 31 | 256 | 31 December 2026, 14:44 |
+| mgifford/apca-wcag2 | 17 | 0 | 31 December 2026, 15:40 |
+| mgifford/oln | 81 | 3 | 31 December 2026, 15:39 |
+| mgifford/OGDS-Playground | 82 | 0 | 31 December 2026, 15:33 |
+| mgifford/vital-core-data | 76 | 0 | 31 December 2026, 15:13 |
+| mgifford/daily-dap | 2 | 21 | 29 December 2026, 00:59 |
+| mgifford/daily-hhs | 9 | 24 | 26 December 2026, 13:29 |
+| mgifford/drupal-core-lab | 37 | 18 | 31 December 2026, 05:51 |
+| mgifford/tune-my-repos | 54 | 48 | 31 December 2026, 08:46 |
+| mgifford/open-scans | 176 | 294 | 31 December 2026, 10:11 |
+| mgifford/top-task-finder | 23 | 11 | 31 December 2026, 08:49 |
+| mgifford/permutations | 63 | 0 | 31 December 2026, 10:04 |
+| mgifford/ACCESSIBILITY.md | 46 | 0 | 31 December 2026, 08:49 |
+| mgifford/risky-weather | 218 | 0 | 31 December 2026, 08:49 |
+| mgifford/accessible-buildings | 9 | 3 | 31 December 2026, 08:39 |
+| mgifford/w3c-a11y-maturity-model | 1 | 16 | 31 December 2026, 08:38 |
+| mgifford/drupal-core | 88 | 9 | 29 December 2026, 11:19 |
+| mgifford/wcag-spine | 24 | 9 | 26 December 2026, 19:20 |
+| mgifford/pdf-crawler | 109 | 179 | 31 December 2026, 05:33 |
+| mgifford/inclusive-emergency-readiness | 21 | 7 | 31 December 2026, 06:26 |
+| mgifford/occ | 366 | 2 | 31 December 2026, 05:37 |
+| mgifford/AirScript | 17 | 3 | 31 December 2026, 05:13 |
+| mgifford/gh-summary | 34 | 2 | 26 December 2026, 15:39 |
+| mgifford/wai-yaml-ld | 0 | 7 | not recorded |
+| mgifford/DiDay | 1 | 5 | 30 December 2026, 14:41 |
+| mgifford/FOSDEM-website | 59 | 16 | 30 December 2026, 05:12 |
+| mgifford/a11y-svg | 39 | 8 | 30 December 2026, 05:07 |
+| mgifford/We4Authors | 5 | 0 | 30 December 2026, 05:06 |
+| mgifford/OpenWealth | 20 | 1 | 30 December 2026, 05:06 |
+| mgifford/open-susty-scans | 18 | 8 | 30 December 2026, 04:55 |
+| mgifford/SUSTAINABILITY.md | 5 | 1 | 30 December 2026, 04:39 |
+| mgifford/daily-cap | 0 | 3 | not recorded |
+| mgifford/STYLES.md | 15 | 0 | 29 December 2026, 11:12 |
+| mgifford/ox.ca | 28 | 3 | 29 December 2026, 11:11 |
+| mgifford/Containers-Hamlet | 53 | 0 | 29 December 2026, 10:13 |
+| mgifford/contrast-plus | 11 | 1 | 29 December 2026, 10:02 |
+| mgifford/upstream-first | 1 | 0 | 29 December 2026, 01:17 |
+| mgifford/openacr-release-evidence | 8 | 7 | 29 December 2026, 00:59 |
+| mgifford/vital-core | 96 | 24 | 26 December 2026, 19:13 |
+| mgifford/marp-live | 14 | 0 | 28 December 2026, 11:36 |
 | mgifford/Find-Overlays | 0 | 2 | not recorded |
-| mgifford/ACCESSIBILITY.md | 105 | 4 | 14 December 2026, 12:18 |
-| localgovdrupal/vital-core-lgd-data | 75 | 0 | 14 December 2026, 05:14 |
-| mgifford/wcag-spine | 29 | 13 | 11 December 2026, 20:01 |
-| ministryofjustice/record-a-goose-sighting | 2 | 0 | 13 December 2026, 18:09 |
-| mgifford/WCAG_by_Role | 1 | 1 | 11 December 2026, 19:38 |
-| mgifford/open-market-research-mcp | 1 | 1 | 11 December 2026, 19:35 |
-| mgifford/drupal-open-dash | 2 | 1 | 13 December 2026, 06:01 |
-| AccessLint/accesslint | 3 | 0 | 12 December 2026, 22:38 |
-| mgifford/inclusive-emergency-readiness | 0 | 1 | not recorded |
-| mgifford/mena-policy-observatory | 2 | 0 | 11 December 2026, 20:34 |
-| mgifford/daily-cap | 1 | 2 | 11 December 2026, 20:20 |
-| mgifford/html2sign-language | 3 | 0 | 11 December 2026, 20:17 |
-| mgifford/EchoLocate | 1 | 0 | 11 December 2026, 20:07 |
-| mgifford/We4Authors | 1 | 0 | 11 December 2026, 19:34 |
-| mgifford/FASTER | 2 | 0 | 11 December 2026, 19:33 |
-| mgifford/Containers-Hamlet | 1 | 0 | 11 December 2026, 19:30 |
-| mgifford/blocknote-diff-lab | 4 | 0 | 11 December 2026, 19:29 |
-| mgifford/design-system-lab | 1 | 0 | 11 December 2026, 19:16 |
-| mgifford/svg-review | 2 | 0 | 11 December 2026, 17:48 |
-| mgifford/open-susty-scans | 2 | 0 | 11 December 2026, 17:41 |
-| mgifford/firefox-energy-scanner | 3 | 2 | 11 December 2026, 17:21 |
-| mgifford/ai-baseline | 19 | 0 | 11 December 2026, 13:29 |
-| mgifford/markdown-slides-editor | 0 | 2 | not recorded |
-| mgifford/threadwise | 1 | 0 | 10 December 2026, 20:20 |
-| mgifford/OpenWealth | 0 | 2 | not recorded |
-| mgifford/dpg-dpi-govstack-map | 137 | 6 | 10 December 2026, 08:50 |
-| ckan/ckan | 1 | 0 | 10 December 2026, 07:08 |
-| mgifford/unosw.plus | 0 | 2 | not recorded |
-| mgifford/ditap-1-pager | 0 | 1 | not recorded |
-| mgifford/alt-text-scan | 0 | 2 | not recorded |
-| mgifford/ai-browser-test | 0 | 1 | not recorded |
-| mgifford/pdf-crawler | 4 | 29 | 9 December 2026, 23:38 |
-| mgifford/weekly-dispatch | 1 | 0 | 9 December 2026, 23:25 |
-| mgifford/whisper-slides | 0 | 1 | not recorded |
-| mgifford/wai-yaml-ld | 0 | 1 | not recorded |
-| mgifford/openapi-reference | 0 | 1 | not recorded |
-| mgifford/airtime2 | 0 | 1 | not recorded |
-| mgifford/ox.ca | 22 | 3 | 9 December 2026, 07:21 |
-| LiaScript/LiaScript | 1 | 0 | 9 December 2026, 05:26 |
-| mgifford/wsg-mooc | 0 | 1 | not recorded |
-| w3c/wai-arrm | 2 | 0 | 8 December 2026, 09:14 |
-| mgifford/top-task-finder | 2 | 5 | 7 December 2026, 13:32 |
-| mgifford/AirScript | 1 | 2 | 7 December 2026, 11:19 |
-| mgifford/a11y-svg | 0 | 5 | not recorded |
-| mgifford/daily-hhs | 1 | 3 | 7 December 2026, 10:54 |
-| mgifford/contrast-plus | 1 | 1 | 7 December 2026, 10:53 |
-| mgifford/sunclipse | 5 | 0 | 5 December 2026, 15:36 |
-| ckeditor/ckeditor5 | 2 | 0 | 5 December 2026, 03:40 |
+| localgovdrupal/vital-core-lgd-data | 5 | 0 | 28 December 2026, 08:42 |
+| mgifford/design-system-scan | 4 | 0 | 27 December 2026, 11:33 |
+| mgifford/accessibility-skills | 26 | 2 | 27 December 2026, 10:33 |
+| mgifford/drupal-open-dash | 11 | 23 | 26 December 2026, 22:42 |
+| mgifford/alt-text-scan | 26 | 22 | 26 December 2026, 18:40 |
+| marcjazz/marp-live | 1 | 0 | 26 December 2026, 17:46 |
+| mgifford/a11y-mermaid-studio | 14 | 0 | 26 December 2026, 17:31 |
+| mgifford/content-first-wireframe | 6 | 0 | 26 December 2026, 17:00 |
+| mgifford/open-accessibility-workbench | 9 | 21 | 26 December 2026, 13:01 |
+| mgifford/markdown-slides-editor | 12 | 4 | 26 December 2026, 15:34 |
+| mgifford/find-publiccode.yml | 7 | 0 | 26 December 2026, 15:34 |
+| mgifford/wayback-extractor | 4 | 0 | 26 December 2026, 13:31 |
+| mgifford/weekly-dispatch | 8 | 0 | 26 December 2026, 12:59 |
+| mgifford/dpg-dpi-govstack-map | 87 | 9 | 26 December 2026, 12:56 |
+| mgifford/wsg-mooc | 3 | 3 | 26 December 2026, 11:35 |
+| mgifford/ai-browser-test | 0 | 2 | not recorded |
+| mgifford/Drupal-docs | 0 | 2 | not recorded |
+| mgifford/perception | 0 | 2 | not recorded |
+| mgifford/ditap-1-pager | 0 | 2 | not recorded |
+| mgifford/openapi-reference | 0 | 2 | not recorded |
+| mgifford/airtime2 | 0 | 2 | not recorded |
+| mgifford/neighbourhood-solar | 3 | 0 | 25 December 2026, 17:49 |
+| mgifford/firefox-energy-scanner | 4 | 1 | 25 December 2026, 15:54 |
+| mgifford/pdf-alt-fixer | 3 | 3 | 25 December 2026, 13:22 |
+| mgifford/whisper-slides | 3 | 2 | 25 December 2026, 15:35 |
+| mgifford/vital-core-nsf | 0 | 8 | not recorded |
+| mgifford/open-market-research-mcp | 0 | 5 | not recorded |
+| mgifford/WCAG_by_Role | 0 | 2 | not recorded |
+| mgifford/unosw.plus | 1 | 1 | 25 December 2026, 14:45 |
+| mgifford/html2sign-language | 1 | 3 | 25 December 2026, 10:20 |
+| harlan-zw/unlighthouse | 2 | 0 | 24 December 2026, 02:36 |
+| mgifford/ai-baseline | 16 | 0 | 23 December 2026, 04:56 |
+| mgifford/design-system-lab | 5 | 0 | 21 December 2026, 15:15 |
+| mgifford/timezone-helper | 65 | 0 | 21 December 2026, 14:10 |
+| ckan/ckan | 1 | 0 | 21 December 2026, 08:32 |
+| mgifford/python-acr | 1 | 0 | 21 December 2026, 06:20 |
+| opengeos/RustGIS | 1 | 0 | 21 December 2026, 01:19 |
+| mgifford/a11y-maps | 9 | 6 | 20 December 2026, 12:55 |
+| dbsystel/oss-red-flag-checker | 1 | 0 | 19 December 2026, 18:10 |
+| mgifford/gh-open-dash | 10 | 6 | 19 December 2026, 18:05 |
 
 ## Contributions by mgifford
 
 | Type | Count |
 | --- | --- |
-| commit_pushed | 1189 |
-| pull_request_opened | 447 |
-| pull_request_merged | 444 |
-| issue_commented | 20 |
-| issue_opened | 11 |
-| issue_closed | 9 |
-| pull_request_closed | 3 |
-| repository_created | 3 |
+| commit_pushed | 835 |
+| pull_request_opened | 460 |
+| pull_request_merged | 458 |
+| issue_opened | 137 |
+| issue_commented | 135 |
+| issue_closed | 85 |
+| repository_created | 1 |
+| pull_request_closed | 1 |
+| release_published | 1 |
 
 ## Automation
 
-- 15 December 2026, 23:51 · mgifford/daily-dap · github-actions[bot] · chore: publish daily DAP report snapshots
-- 15 December 2026, 23:06 · mgifford/tune-my-repos · github-actions[bot] · Update maintenance rollup (automated, run 49715012851) (#174)
-- 15 December 2026, 23:06 · mgifford/tune-my-repos · github-actions[bot] · Update maintenance rollup
-- 15 December 2026, 23:05 · mgifford/tune-my-repos · github-actions[bot] · Update maintenance rollup
-- 15 December 2026, 20:08 · mgifford/edu-scans · github-actions[bot] · docs: update scan reports and generated site pages [skip ci]
-- 15 December 2026, 20:08 · mgifford/dot-gov-scans · github-actions[bot] · docs: update scan reports and generated site pages [skip ci]
-- 15 December 2026, 19:43 · mgifford/FOSDEM-website · github-actions[bot] · Upstream FOSDEM/website b221050 conflicts with main
-- 15 December 2026, 14:46 · mgifford/accessibility-skills · dependabot[bot] · chore(deps): bump drupal/core from 11.1.0 to 11.3.22 in /evals/fixtures/drupal-dialog-11 in the composer group across 1 directory
-- 15 December 2026, 14:46 · mgifford/accessibility-skills · dependabot[bot] · chore(deps): bump drupal/core
-- 15 December 2026, 13:59 · mgifford/gh-summary · github-actions[bot] · Update activity data - 2026-12-15
-- 15 December 2026, 11:47 · mgifford/mgifford.github.io · github-actions[bot] · chore: semi-monthly pay-period report
-- 15 December 2026, 10:46 · mgifford/eu-plus-government-scans · github-actions[bot] · docs: update scan reports and generated site pages [skip ci]
-- 15 December 2026, 09:31 · mgifford/open-scans · github-actions[bot] · chore(scan): audit for issue #495
-- 15 December 2026, 09:30 · mgifford/open-scans · github-actions[bot] · chore(checkpoint): issue-495-2026-12-15T05:00:00.000Z segment-2026-12-15T14-30-32-366Z-000-49563037672-issue-495-2026-12-15T05-00-00-000Z.ndjson.gz [skip ci]
-- 15 December 2026, 09:28 · mgifford/open-scans · github-actions[bot] · chore(scheduler): plan audits for run 49563037672 [skip ci]
-- 15 December 2026, 09:13 · mgifford/open-scans · github-actions[bot] · chore(scan): audit for issue #38
-- 15 December 2026, 09:12 · mgifford/open-scans · github-actions[bot] · chore(checkpoint): issue-38-2026-12-14T05:00:00.000Z segment-2026-12-15T14-12-47-747Z-000-49557194283-issue-38-2026-12-14T05-00-00-000Z.ndjson.gz [skip ci]
-- 15 December 2026, 09:11 · mgifford/open-scans · github-actions[bot] · chore(checkpoint): issue-38-2026-12-14T05:00:00.000Z segment-2026-12-15T14-11-45-758Z-000-49557194283-issue-38-2026-12-14T05-00-00-000Z.ndjson.gz [skip ci]
-- 15 December 2026, 09:10 · mgifford/open-scans · github-actions[bot] · chore(checkpoint): issue-38-2026-12-14T05:00:00.000Z segment-2026-12-15T14-10-43-909Z-000-49557194283-issue-38-2026-12-14T05-00-00-000Z.ndjson.gz [skip ci]
-- 15 December 2026, 09:09 · mgifford/open-scans · github-actions[bot] · chore(checkpoint): issue-38-2026-12-14T05:00:00.000Z segment-2026-12-15T14-09-41-712Z-000-49557194283-issue-38-2026-12-14T05-00-00-000Z.ndjson.gz [skip ci]
+- 31 December 2026, 22:47 · mgifford/mgifford.github.io · github-actions[bot] · chore: semi-monthly pay-period report
+- 31 December 2026, 21:53 · mgifford/edu-scans · github-actions[bot] · docs: update scan reports and generated site pages [skip ci]
+- 31 December 2026, 21:53 · mgifford/dot-gov-scans · github-actions[bot] · docs: update scan reports and generated site pages [skip ci]
+- 31 December 2026, 20:27 · mgifford/open-data-guide · dependabot[bot] · Bump vega-embed from 7.5.0 to 8.0.0
+- 31 December 2026, 20:27 · mgifford/open-data-guide · dependabot[bot] · Bump the npm-minor-patch group with 2 updates
+- 31 December 2026, 20:20 · mgifford/eu-plus-government-scans · github-actions[bot] · docs: update scan reports and generated site pages [skip ci]
+- 31 December 2026, 19:47 · mgifford/eu-plus-government-scans · github-actions[bot] · docs: update scan reports and generated site pages [skip ci]
+- 31 December 2026, 19:08 · mgifford/eu-plus-government-scans · github-actions[bot] · docs: update scan reports and generated site pages [skip ci]
+- 31 December 2026, 19:01 · mgifford/eu-plus-government-scans · github-actions[bot] · data: Progressive relationship scan update [skip ci]
+- 31 December 2026, 15:54 · mgifford/eu-plus-government-scans · github-actions[bot] · docs: update scan reports and generated site pages [skip ci]
+- 31 December 2026, 14:35 · mgifford/eu-plus-government-scans · github-actions[bot] · docs: update scan reports and generated site pages [skip ci]
+- 31 December 2026, 13:43 · mgifford/eu-plus-government-scans · github-actions[bot] · docs: update scan reports and generated site pages [skip ci]
+- 31 December 2026, 13:09 · mgifford/eu-plus-government-scans · github-actions[bot] · docs: update scan reports and generated site pages [skip ci]
+- 31 December 2026, 12:46 · mgifford/daily-dap · github-actions[bot] · chore: publish daily DAP report snapshots
+- 31 December 2026, 12:35 · mgifford/eu-plus-government-scans · github-actions[bot] · docs: update scan reports and generated site pages [skip ci]
+- 31 December 2026, 12:33 · mgifford/daily-hhs · github-actions[bot] · chore: publish daily HHS report snapshots
+- 31 December 2026, 12:23 · mgifford/drupal-core-lab · dependabot[bot] · Bump @guidepup/virtual-screen-reader from 0.33.0 to 0.36.0 in /tools/playwright in the playwright-tooling group
+- 31 December 2026, 12:00 · mgifford/tune-my-repos · github-actions[bot] · Update maintenance rollup (automated, run 53003885930) (#210)
+- 31 December 2026, 12:00 · mgifford/tune-my-repos · github-actions[bot] · Update maintenance rollup
+- 31 December 2026, 12:00 · mgifford/tune-my-repos · github-actions[bot] · Update maintenance rollup
 
 ## Coverage and limitations
 
-- Collection window: 2026-10-03T03:46:48.041Z to 2027-01-01T03:46:48.041Z (90 day lookback).
-- Commit history (owned repositories): partial (page-cap, budget-exhausted, request-budget).
+- Collection window: 2026-10-04T03:25:56.689Z to 2027-01-02T03:25:56.689Z (90 day lookback).
+- Commit history (owned repositories): partial (page-cap, request-budget).
 - Pull requests (owned repositories): partial (page-cap, request-budget).
 - Issues (owned repositories): partial (page-cap, request-budget).
 - Issue and review comments (owned repositories): partial (page-cap, request-budget).
